@@ -1620,8 +1620,7 @@ a { color: inherit; }
 
 @media (max-width: 860px) {
     .wf { padding-inline-start: 26px; }
-    .wf-steps, .wf-compare { grid-template-columns: 1fr; }
-    .wf-steps { gap: 26px; }
+    .wf-compare { grid-template-columns: 1fr; }
     .wf-devices { grid-template-columns: repeat(2, 1fr); }
     .wf-grid { grid-template-columns: 1fr; gap: 20px; }
     .wf-points { grid-template-columns: 1fr; }
@@ -1634,6 +1633,41 @@ a { color: inherit; }
     .wf-library-head { gap: 8px; padding: 8px 10px; }
     .wf-library-action { font-size: 11px; padding: 4px 10px; }
     .wf-library-grid { grid-template-columns: repeat(3, 1fr); padding: 8px; }
+
+    /* Flow cards + phone shots: swipe sideways instead of a tall stack */
+    .wf-steps,
+    .shot-row-phones {
+        display: flex;
+        gap: 14px;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x mandatory;
+        scroll-padding-inline: calc(var(--page-x) + 26px) var(--page-x);
+        scrollbar-width: none;
+        margin-inline: calc(-1 * var(--page-x) - 26px) calc(-1 * var(--page-x));
+        padding-inline: calc(var(--page-x) + 26px) var(--page-x);
+        padding-block: 14px 8px;
+    }
+    .wf-steps::-webkit-scrollbar,
+    .shot-row-phones::-webkit-scrollbar { display: none; }
+    .wf-steps {
+        grid-template-columns: none;
+    }
+    .wf-steps > div {
+        flex: 0 0 min(78vw, 300px);
+        scroll-snap-align: start;
+    }
+    .wf-steps > div:hover { transform: rotate(var(--tilt, -1deg)); }
+    .shot-row-phones {
+        grid-template-columns: none;
+        justify-content: flex-start;
+        margin-block-start: 22px;
+    }
+    .shot-row-phones .shot {
+        flex: 0 0 min(62vw, 220px);
+        scroll-snap-align: start;
+    }
 }
 
 /* ---------- 2.0 story ---------- */
@@ -1862,9 +1896,6 @@ a { color: inherit; }
     .wf-collab, .wf-auto, .wf-tickets { grid-template-columns: 1fr; }
     .wf-auto-cli { grid-column: auto; }
     .shot-row-phones { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-}
-@media (max-width: 520px) {
-    .shot-row-phones { grid-template-columns: minmax(0, 220px); }
 }
 
 /* ---------- Footer ---------- */

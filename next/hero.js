@@ -12,7 +12,7 @@
     const STRIP_FRAMES = 18;
     const WAVE_BARS = 150;
     const END_P = 0.965;
-    const SPEED_IDLE = 0.17; // timeline fraction per second outside a clip
+    const SPEED_IDLE = 0.38; // timeline fraction per second outside a clip
     const SPEED_MARKING = 0.085; // slower while a clip is being marked
     const HOLD_AFTER_MARK_MS = 260;
     const HOLD_FOR_STILL_MS = 650; // the shutter press
@@ -233,7 +233,7 @@
     hero.classList.add('hero-armed');
     setPlayhead(0);
 
-    const start = () => setTimeout(run, 300);
+    const start = () => setTimeout(run, 120);
     const io = new IntersectionObserver(entries => {
         if (entries.some(e => e.isIntersecting)) {
             io.disconnect();
