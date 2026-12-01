@@ -1,37 +1,28 @@
-# Next 页面素材清单
+# 2.0 页面截图清单
 
-来源：`site-src/templates/index.html` 里各区块的 Asset 说明。图片用 webp；Log 对比图宽 2400 px。
+截图位用 `{{shot:名字}}` 写在 `site-src/templates/index.html` 里，规格在 `site-src/shots.json`，每种语言的 alt 文案在 `i18n/<lang>.json` 的 `shots` 下。
 
-## 必需（按优先级）
+**换图方法：** 把截图存成 `next/img/shots/<名字>.webp`，重新跑一次 `python3 site-src/build.py`。文件在就显示图片，不在就显示虚线占位框。比例按下表裁，不对的话改 `shots.json` 里的 `ratio`。
 
-### In Photos — 最花功夫
-- 一个片段在 Photos 里的真实日期网格（拍摄当天，8–12 张相邻照片）+ 它的 Info 面板，iPhone 或 Mac 均可
-- 一组"普通导出"的同样画面，用作对比
+| 名字 | 比例 | 放在哪 | 拍什么 |
+|---|---|---|---|
+| `flow-import` | 9:19.5 | 怎么用 | iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源 |
+| `flow-timeline` | 9:19.5 | 怎么用 | iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段 |
+| `flow-export` | 9:19.5 | 怎么用 | iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭 |
+| `photos-day` | 16:10 | 在「照片」里 | Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）。**最值得花功夫的一张** |
+| `find-workbench` | 16:10 | 本地智能 | Mac · 找片段窗口，一段 5–15 分钟、有人声 / 笑声 / 动物 / 画面文字的录像 |
+| `log-compare` | 16:9 | Log | Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比 |
+| `spherical-editor` | 16:10 | 360° 全景 | Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角 |
+| `bay-mac` | 16:10 | 画质与格式（深色区） | Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材 |
+| `collab-share` | 4:3 | 多设备与协作 | Mac 或 iPad · 共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行 |
 
-### Shoot Log
-1. Photos 网格批量套 LUT 前后的对比（iPhone、Mac 各一组）
-2. 每个相机品牌一张 Log 原片 + 对应调色后画面：Apple Log 2、DJI D-Log、GoPro GP-Log、Insta360 I-Log（2400 px 宽）
-3. 一段录屏：主页 → 选视频 → Apply LUT → 打开 Photos
+## 不需要新素材
 
-> 现在网格里的 `strip-01…18` 只是普通缩略图，由 CSS 滤镜模拟 Log 灰平效果；换成真实素材需要成对的 Log / 调色后画面。
-
-### Find moments
-- 一段 5–15 分钟的录像，包含人声、笑声、动物、屏幕文字
-- 每种搜索对应的 Find Clips 截图
-
-### How it works
-- 3 段 iPhone 录屏或截图：导入面板（含各来源）、时间线（已标出片段）、导出面板
-
-### Every device
-- 同一个项目在四台设备上的截图；App Store 那套几乎够用
-- Apple TV 编辑器那张要换成真实素材，不能用示意图
-
-### Edit bay
-- 一张干净的 Mac 编辑器截图，打开的文件来自 SMB 共享，最好是 HDR 素材
+- Hero：沿用 `moment-summit` / `moment-zebra` / `moment-dance` 和 `strip-01…18`
+- 「长视频」两条轨道、「Log」网格：沿用 strip 缩略图（Log 网格用 CSS 滤镜模拟灰平效果）
+- 设备插画、快捷指令卡片、命令行、价格卡片：纯 HTML/CSS
 
 ## 可选
-- Keep rolling：5 段 3–4 秒循环短片，每个场景一段（其余复用 hero 素材）
 
-## 不需要
-- Hero：已有 `moment-summit` / `moment-zebra` / `moment-dance` 与 `strip-01…18`
-- Privacy:不需要新素材
+- 「长视频」的五个场景标签，每个配一段 3–4 秒循环短片
+- 「Log」网格换成真实的成对 Log / 调色后缩略图

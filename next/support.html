@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="light dark">
     <title>Trimly | Support</title>
-    <meta name="description" content="Answers to common questions about Trimly, and how to contact us.">
+    <meta name="description" content="Answers to common Trimly questions, and how to reach me.">
     <link rel="canonical" href="https://trimly.zshbleaker.me/next/support.html">
     <link rel="alternate" hreflang="en" href="https://trimly.zshbleaker.me/next/support.html">
     <link rel="alternate" hreflang="zh-Hans" href="https://trimly.zshbleaker.me/next/zh/support.html">
@@ -15,7 +15,7 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/support.html">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/support.html">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="next.css">
+    <link rel="stylesheet" href="next.css?v=d5006e982d">
 </head>
 <body>
     <header class="nav">
@@ -42,41 +42,51 @@
     <main class="page">
         <header class="page-head">
             <p class="page-eyebrow">Support</p>
-            <h1>How can we help?</h1>
-            <p class="page-lede">Answers to the questions people ask most. If yours isn&rsquo;t here, write to us.</p>
+            <h1>Something not working?</h1>
+            <p class="page-lede">These are the questions people ask most. If yours isn’t here, just write to me and I’ll get back to you as soon as I can.</p>
         </header>
 
         <div class="contact-card">
             <div>
-                <h2>Contact</h2>
-                <p>Send feedback from <b>Settings</b> in Trimly: it attaches the app&rsquo;s log, which helps us see what happened. Or email us directly.</p>
+                <h2>Write to me</h2>
+                <p>The easiest way is <b>Settings</b> in Trimly: feedback sent from there includes the app’s logs, which makes problems much faster to track down. Plain email works too.</p>
             </div>
             <a class="btn-store btn-small" href="mailto:hi@zshbleaker.me?subject=Trimly%20Support">hi@zshbleaker.me</a>
         </div>
 
         <nav class="page-chips" aria-label="Topics">
-            <a href="#start">Getting started</a>
+            <a href="#start">Purchase and devices</a>
             <a href="#open">Opening videos</a>
-            <a href="#edit">Editing</a>
-            <a href="#export">Exporting and Photos</a>
+            <a href="#edit">Editing and Find Clips</a>
+            <a href="#export">Export and Photos</a>
             <a href="#log">LUTs and Log</a>
-            <a href="#sync">Sync and privacy</a>
+            <a href="#spherical">360° video</a>
+            <a href="#sync">Sync, sharing and privacy</a>
             <a href="#network">NAS and network shares</a>
+            <a href="#automation">Automation</a>
         </nav>
 
         <section class="faq-group" id="start">
-            <h2>Getting started</h2>
+            <h2>Purchase and devices</h2>
             <details class="faq-item">
-                <summary>Which devices does Trimly work on?</summary>
-                <div class="faq-answer"><p>iPhone and iPad with iOS 18 or later, Mac with macOS 15 or later, and Apple TV with tvOS 18 or later. One purchase covers all of them.</p></div>
+                <summary>Which devices does Trimly run on?</summary>
+                <div class="faq-answer"><p>iPhone with iOS&nbsp;26 or later, iPad with iPadOS&nbsp;26 or later, Mac with Apple silicon and macOS&nbsp;26 or later, and Apple&nbsp;TV with tvOS&nbsp;26 or later.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Is there a subscription?</summary>
-                <div class="faq-answer"><p>No. Trimly is a one-time purchase on the App Store.</p></div>
+                <summary>How much does Trimly cost?</summary>
+                <div class="faq-answer"><p>From 2.0, Trimly is free to download. You get a 3-day trial with everything unlocked, and nothing is charged when it ends. After that, pay once to unlock the full version for good. There’s no subscription, and one purchase covers iPhone, iPad, Mac and Apple&nbsp;TV.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>What can I do without paying?</summary>
+                <div class="faq-answer"><p>Open footage, play it, mark clips, try LUTs and 360 angles, and see the results live. Exporting, saving to Photos, sharing, the smart features, NAS, multiple and shared workspaces, and features outside the app such as Shortcuts and the command line need the full version.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>I bought Trimly before 2.0. Do I need to pay again?</summary>
+                <div class="faq-answer"><p>No. After updating to 2.0, Trimly checks your App Store purchase and gives you the full version. If it doesn’t pick it up, tap <b>Restore Purchases</b> on the purchase page.</p></div>
             </details>
             <details class="faq-item">
                 <summary>Do I need an account?</summary>
-                <div class="faq-answer"><p>No. There is no sign-in. If you use iCloud, your edits sync through your own iCloud account.</p></div>
+                <div class="faq-answer"><p>No. Purchases go through your Apple Account and edits sync through your own iCloud. Trimly has no account system.</p></div>
             </details>
         </section>
 
@@ -84,51 +94,51 @@
             <h2>Opening videos</h2>
             <details class="faq-item">
                 <summary>Where can I open videos from?</summary>
-                <div class="faq-answer"><p>Your Photos library, the Files app, external drives, and network shares over SMB or WebDAV. You can also share a video to Trimly from another app, or drag files onto Trimly on Mac and iPad.</p></div>
+                <div class="faq-answer"><p>Photos, the Files app, external drives, and a NAS over SMB or WebDAV. You can also share a video to Trimly from another app, or drag files in on Mac and iPad.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Does Trimly make a copy of my video?</summary>
-                <div class="faq-answer"><p>No. Trimly reads the original where it already is, so a long recording never takes up space twice.</p><p>The one exception is a video shared to Trimly from another app on iPhone or iPad. That one is copied, and you can review and delete those copies in <b>Settings&nbsp;▸ Imported Copies</b>.</p></div>
+                <summary>Does Trimly copy my videos?</summary>
+                <div class="faq-answer"><p>No. Trimly reads the original where it is, so a long recording doesn’t take up space twice.</p><p>The one exception is videos shared into Trimly from another app on iPhone or iPad. Those are copied; you can see and delete the copies in <b>Settings&nbsp;▸ Imported Copies</b>.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Which formats can Trimly open?</summary>
-                <div class="faq-answer"><p>Most video and audio files your Apple device can play, such as MOV and MP4 video and common audio formats. Trimly also opens raw PCM recordings; it asks you for the sample format when you open one.</p></div>
+                <summary>Which formats can it open?</summary>
+                <div class="faq-answer"><p>Most video and audio your Apple device can play, such as MOV and MP4. It also opens MKV and WebM, raw PCM recordings (you’re asked for the sample format), and raw files from DJI, Insta360 and GoPro 360 cameras.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Why is a video from Photos slow to open?</summary>
-                <div class="faq-answer"><p>If the original is stored in iCloud, it has to download first; you can cancel the download at any time. Videos you have edited in Photos can also take a little longer, because Photos prepares the edited version before Trimly can read it.</p></div>
+                <summary>Why is opening from Photos sometimes slow?</summary>
+                <div class="faq-answer"><p>If the original is in iCloud it has to download first, and you can cancel at any time. Videos edited in Photos also take a little longer, because Photos has to prepare the edited version first.</p></div>
             </details>
         </section>
 
         <section class="faq-group" id="edit">
-            <h2>Editing</h2>
+            <h2>Editing and Find Clips</h2>
             <details class="faq-item">
                 <summary>Can I cut several clips from one video?</summary>
-                <div class="faq-answer"><p>Yes, as many as you like. Give each clip a label, and capture stills or Live Photos at any frame.</p></div>
+                <div class="faq-answer"><p>Yes, as many as you like. Each clip can have a label, and you can grab a still or a Live Photo from any frame.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Can Trimly find the good parts for me?</summary>
-                <div class="faq-answer"><p>Find Clips searches the recording on your device: what was said, sounds such as laughter or music, people and animals, text on screen, highlights, and the beat of the music. GoPro HiLight and DJI highlight marks appear too. You look through what it found and choose what to keep.</p></div>
+                <summary>What can Find Clips find?</summary>
+                <div class="faq-answer"><p>What was said (and, once transcribed, what was talked about), sounds like laughter and music, people and animals, text on screen, highlights, and the beats in music. Markers you added while recording on GoPro and DJI cameras show up too. Everything runs on your device; some features need a device that supports Apple Intelligence.</p></div>
             </details>
         </section>
 
         <section class="faq-group" id="export">
-            <h2>Exporting and Photos</h2>
+            <h2>Export and Photos</h2>
             <details class="faq-item">
-                <summary>Why do my clips show up on the right day in Photos?</summary>
-                <div class="faq-answer"><p>Trimly works out when each clip was really filmed from the original&rsquo;s capture time, and saves it with that time, along with the location, camera and lens details when the original has them.</p></div>
+                <summary>Why do my clips show up on the right date in Photos?</summary>
+                <div class="faq-answer"><p>Trimly works out when each clip was really shot from the original’s capture time and where the clip sits in it. If the original has location, camera and lens information, that’s saved too.</p></div>
             </details>
             <details class="faq-item">
-                <summary>My travel clips show the wrong time. What can I do?</summary>
-                <div class="faq-answer"><p>Set a time zone shift in Settings, and exported clips are saved with the local time where you filmed. If the camera&rsquo;s own clock was wrong, set the correct capture time for that file, and every clip from it is corrected.</p></div>
+                <summary>The times on my trip clips are wrong. What do I do?</summary>
+                <div class="faq-answer"><p>Set a time zone in Settings and clips are saved in the local time where you shot them. If the camera’s own clock was off, set the correct capture time for that file once, and every clip from it follows.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Does exporting reduce quality?</summary>
-                <div class="faq-answer"><p>With transcoding set to <b>Off</b>, Trimly keeps the original picture and sound, and export is almost instant. A LUT, a crop or some rotations need the video to be re-encoded; choose <b>Quality</b>, <b>Balance</b> or <b>Efficiency</b> to trade quality against file size.</p></div>
+                <summary>Does exporting lose quality?</summary>
+                <div class="faq-answer"><p>With transcoding set to <b>Off</b>, Trimly copies the original picture and sound as they are, so quality doesn’t change and export is almost instant. LUTs, cropping, 360 views and some rotations need re-encoding; then you choose <b>Quality</b>, <b>Balanced</b> or <b>Efficient</b>.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Can I take my selects into Final Cut Pro or another editor?</summary>
-                <div class="faq-answer"><p>Yes. Export FCPXML or EDL for your editor, and SRT for subtitles.</p></div>
+                <summary>Can I take my picks into Final Cut Pro or another editor?</summary>
+                <div class="faq-answer"><p>Yes. Export FCPXML or EDL for your editor, and transcripts as SRT subtitles.</p></div>
             </details>
         </section>
 
@@ -136,51 +146,87 @@
             <h2>LUTs and Log</h2>
             <details class="faq-item">
                 <summary>Which LUTs are built in?</summary>
-                <div class="faq-answer"><p>Rec.&nbsp;709 conversions for Apple Log&nbsp;2, DJI D-Log and D-Log&nbsp;M, GoPro GP-Log and Insta360 I-Log. You can also import your own .cube files, and they sync to your other devices through iCloud.</p></div>
+                <div class="faq-answer"><p>Rec.&nbsp;709 conversions for Apple Log&nbsp;2, DJI D-Log and D-Log&nbsp;M, GoPro GP-Log and Insta360 I-Log. You can import your own .cube files too, and they sync to your other devices through iCloud.</p></div>
             </details>
             <details class="faq-item">
-                <summary>How do I see my graded Log footage in Photos?</summary>
-                <div class="faq-answer"><p>Open the video from Photos and choose a LUT. With <b>Settings&nbsp;▸ Save LUT to Photos</b> turned on (it is by default), Trimly saves the graded look to that video in Photos. The original Log is kept.</p></div>
+                <summary>How do I make Log videos look right in Photos?</summary>
+                <div class="faq-answer"><p>Open the video from Photos in Trimly and pick a LUT. <b>Settings&nbsp;▸ Save LUT to Photos</b> is on by default, so Trimly writes the grade back to that video in Photos. The original Log is kept.</p></div>
             </details>
             <details class="faq-item">
-                <summary>How do I remove the look again?</summary>
-                <div class="faq-answer"><p>Choose <b>No LUT</b> for that video in Trimly. On a Mac you can also use <b>Revert to Original</b> in Photos.</p></div>
+                <summary>How do I remove the grade?</summary>
+                <div class="faq-answer"><p>Choose <b>No LUT</b> for the video in Trimly. On a Mac you can also use <b>Revert to Original</b> in Photos.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Can I grade many videos at once?</summary>
-                <div class="faq-answer"><p>Select several videos on Trimly&rsquo;s home screen and apply a LUT to all of them. To grade a whole album, use the <b>Save LUT to Photos</b> action in Shortcuts.</p></div>
+                <summary>Can I grade lots of videos at once?</summary>
+                <div class="faq-answer"><p>Select several videos on Trimly’s home screen and apply a LUT to all of them. For a whole album, use the <b>Save LUT to Photos</b> action in Shortcuts. On iPhone and iPad, Photos asks you to confirm each batch of changes; that’s a system requirement.</p></div>
+            </details>
+        </section>
+
+        <section class="faq-group" id="spherical">
+            <h2>360° video</h2>
+            <details class="faq-item">
+                <summary>Which 360 cameras are supported?</summary>
+                <div class="faq-answer"><p>Raw files from DJI Osmo 360 (.osv), Insta360 X3, X4 and X5 (.insv), and GoPro MAX and MAX&nbsp;2 (.360). Copy them off the camera and open them; there’s no need to export from the camera maker’s app first.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Can I apply a LUT inside the Photos app?</summary>
-                <div class="faq-answer"><p>Yes. On iPhone, iPad and Mac, Trimly adds a Photos editing extension that applies a LUT to a video right in Photos, for videos Photos lets you edit. For Log footage, use Save LUT to Photos instead.</p></div>
+                <summary>What can I export from a 360 video?</summary>
+                <div class="faq-answer"><p>A chosen view as a regular video, with a different angle per clip or following a camera move you drag out, or the full 360° video.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>Why does the picture shake, or why can I see a seam?</summary>
+                <div class="faq-answer"><p>Trimly stabilises and locks the horizon using the camera’s own gyro data. It only rotates the picture and never crops, so with fast motion it won’t match the camera makers’ apps. Stitching uses the calibration in the file, and on some models a faint seam is visible. I’m still improving both.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>Can I open 360 videos without paying?</summary>
+                <div class="faq-answer"><p>Raw 360 files, MKV/WebM and PCM are full-version formats. Without paying they stay in your library but don’t open in the editor. They all work during the trial.</p></div>
             </details>
         </section>
 
         <section class="faq-group" id="sync">
-            <h2>Sync and privacy</h2>
+            <h2>Sync, sharing and privacy</h2>
             <details class="faq-item">
                 <summary>What does iCloud sync?</summary>
-                <div class="faq-answer"><p>Your clips, labels and other edits, and your LUT library. The videos themselves are never uploaded.</p></div>
+                <div class="faq-answer"><p>Your clips, labels and other edits, and your LUT library. Videos are never uploaded.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Can I start on one device and finish on another?</summary>
-                <div class="faq-answer"><p>Yes. Your edits sync through iCloud, and Handoff lets you carry on from the next device. If the other device can reach the same file, through Photos, iCloud Drive or the same NAS, it opens where you left off.</p></div>
+                <summary>Can I start on one device and continue on another?</summary>
+                <div class="faq-answer"><p>Yes. Edits sync through iCloud, and Handoff lets you carry on on the next device. As long as that device can reach the same file, through the same Photos library, iCloud Drive or the same NAS, it opens where you left off.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>How do I edit together with friends?</summary>
+                <div class="faq-answer"><p>In the workspace manager, share a workspace with other Trimly users. Once they accept, everyone can mark clips and change labels. Only edits are shared, never the video, so each person needs the same footage; Trimly matches files by their contents, even if the names differ. Footage in Photos and the default library can’t be shared.</p></div>
             </details>
             <details class="faq-item">
                 <summary>Is my footage analysed in the cloud?</summary>
-                <div class="faq-answer"><p>No. Find Clips and every other analysis runs on your device using Apple&rsquo;s built-in frameworks. See the <a href="privacy.html">Privacy Policy</a>.</p></div>
+                <div class="faq-answer"><p>No. Find Clips and every other analysis run on your device using Apple’s built-in frameworks. See the <a href="privacy.html">privacy policy</a>.</p></div>
             </details>
         </section>
 
         <section class="faq-group" id="network">
             <h2>NAS and network shares</h2>
             <details class="faq-item">
-                <summary>Can I edit videos stored on my NAS?</summary>
+                <summary>Can I edit videos on my NAS?</summary>
                 <div class="faq-answer"><p>Yes, over SMB or WebDAV. Trimly plays and cuts straight from the share, without downloading the whole file first.</p></div>
             </details>
             <details class="faq-item">
-                <summary>Where are my NAS passwords stored?</summary>
-                <div class="faq-answer"><p>In your device&rsquo;s Keychain.</p></div>
+                <summary>Where is my NAS password stored?</summary>
+                <div class="faq-answer"><p>In your device’s keychain.</p></div>
+            </details>
+        </section>
+
+        <section class="faq-group" id="automation">
+            <h2>Automation</h2>
+            <details class="faq-item">
+                <summary>How do I use the command line on the Mac?</summary>
+                <div class="faq-answer"><p>The trimly command-line tool ships inside the app. Click <b>Install</b> in Trimly’s <b>Settings&nbsp;▸ General</b>; no terminal commands or admin password needed, and the man page is installed with it. Every feature in the app has a command, and output is JSON, so it suits scripts and AI agents alike.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>What can I do with Shortcuts?</summary>
+                <div class="faq-answer"><p>Everything you can do in the app: open videos, add clips, apply LUTs, save to Photos, set 360 views, transcribe and analyse, export and more. Long operations finish in the background before handing off to the next step.</p></div>
+            </details>
+            <details class="faq-item">
+                <summary>What is AppleScript good for?</summary>
+                <div class="faq-answer"><p>It also covers the whole app, and it’s best for things that involve the window in front of you, like marking a clip at the playhead or exporting the selected clips, bound to a Stream Deck or Keyboard Maestro. AppleScript and the command line share the same IDs, so you can mix them.</p></div>
             </details>
         </section>
     </main>
@@ -198,7 +244,7 @@
                     <img src="../assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
                     <span>Trimly</span>
                 </a>
-                <p class="foot-tagline">Memories within reach.</p>
+                <p class="foot-tagline">The life you record, within reach.</p>
                 <a class="btn-store btn-small" href="https://apps.apple.com/app/id6773276396"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>Download on the App Store</span></a>
                 <p class="foot-platforms">iPhone · iPad · Mac · Apple TV</p>
             </div>

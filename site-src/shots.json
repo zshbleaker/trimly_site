@@ -1,0 +1,61 @@
+{
+    "flow-import": {
+        "kind": "phone",
+        "ratio": "9/19.5",
+        "spec": "iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源"
+    },
+    "flow-timeline": {
+        "kind": "phone",
+        "ratio": "9/19.5",
+        "spec": "iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段"
+    },
+    "flow-export": {
+        "kind": "phone",
+        "ratio": "9/19.5",
+        "spec": "iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭"
+    },
+    "photos-day": {
+        "ratio": "16/10",
+        "spec": "Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）"
+    },
+    "find-transcript": {
+        "ratio": "16/10",
+        "spec": "Mac · 找片段窗口，侧栏选中「转录文本」，阅读器里搜「生日快乐」高亮出几处（最好再开一个按话题找或翻译）"
+    },
+    "find-sound": {
+        "ratio": "16/10",
+        "spec": "Mac · 找片段窗口，侧栏选中「声音」，结果列表里是几处笑声 / 掌声 / 狗叫"
+    },
+    "find-subject": {
+        "ratio": "16/10",
+        "spec": "Mac · 找片段窗口，侧栏选中「主体」，选中了一只猫或一个人，列出它出现的每一段"
+    },
+    "find-text": {
+        "ratio": "16/10",
+        "spec": "Mac · 找片段窗口，侧栏选中「文字」，列出画面里的路牌 / 站名 / 菜单文字"
+    },
+    "find-highlight": {
+        "ratio": "16/10",
+        "spec": "Mac · 找片段窗口，侧栏选中「精彩片段」，按精彩程度排好的候选"
+    },
+    "find-music": {
+        "ratio": "16/10",
+        "spec": "Mac · 找片段窗口，侧栏选中「音乐」，音乐段落图和节拍，片段边缘吸附在节拍上"
+    },
+    "log-compare": {
+        "ratio": "16/9",
+        "spec": "Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比"
+    },
+    "spherical-editor": {
+        "ratio": "16/10",
+        "spec": "Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角，时间线上有片段"
+    },
+    "bay-mac": {
+        "ratio": "16/10",
+        "spec": "Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材"
+    },
+    "collab-share": {
+        "ratio": "4/3",
+        "spec": "Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行"
+    }
+}

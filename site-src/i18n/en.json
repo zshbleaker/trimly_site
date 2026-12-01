@@ -9,110 +9,319 @@
     "getTrimly": "Get Trimly",
     "downloadOnAppStore": "Download on the App Store",
     "language": "Language",
-    "purchaseNote": "One purchase for iPhone, iPad, Mac and Apple&nbsp;TV. No subscription."
+    "purchaseNote": "Free to download, with everything unlocked for the first 3 days. After that, pay once to unlock it for good. No subscription, and it covers iPhone, iPad, Mac and Apple&nbsp;TV."
   },
   "home": {
-    "title": "Trimly | Memories within Reach",
-    "description": "Trimly finds the moments worth keeping in long recordings, cuts them out, and saves them back to Photos on the day and in the place they happened.",
+    "title": "Trimly | Shoot first. Sort it out later.",
+    "description": "Trimly handles what comes after you stop recording: cut clips out of long videos, grade Log footage with a LUT right in Photos, open raw 360° files, and save everything back to Photos at the time it was shot. Free to download, pay once to unlock.",
     "hero": {
-      "eyebrow": "A highlight editor for long recordings",
-      "h1": "Memories<br>within reach.",
-      "lede": "Your best moments are buried in hour-long recordings. Trimly helps you find them, cut them out, and put them back in Photos, on the day and in the place they happened.",
-      "deskLabel": "Three moments from one long recording, saved to Photos with their own date and place"
+      "eyebrow": "Trimly 2.0 · Getting your footage into Photos",
+      "h1": "Shoot first.<br>Sort it out later.",
+      "lede": "Long takes, Log, HDR, 360°. Today’s cameras can shoot all of it; the trouble starts once you stop recording. Wherever the footage is, in Photos, on a drive, a NAS or the camera’s card, Trimly opens it as it is, turns it into something you’ll actually go back and watch, and saves it to the Photos app you already open every day.",
+      "deskLabel": "Three clips cut from one long recording, each saved to Photos with the date and place it was shot"
     },
     "prints": [
-      { "tag": "Summit", "date": "Apr 5, 2026 · 06:40", "detail": "DJI · 4K" },
-      { "tag": "Crossing", "date": "Oct 1, 2025 · 14:21", "detail": "Serengeti, Tanzania" },
-      { "tag": "First dance", "date": "Apr 26, 2026 · 20:43", "detail": "iPhone · Apple Log" }
+      {
+        "tag": "Summit",
+        "date": "5 Apr 2026 · 06:40",
+        "detail": "DJI · 4K"
+      },
+      {
+        "tag": "Crossing",
+        "date": "1 Oct 2025 · 14:21",
+        "detail": "Serengeti, Tanzania"
+      },
+      {
+        "tag": "First dance",
+        "date": "26 Apr 2026 · 20:43",
+        "detail": "iPhone · Apple Log"
+      }
     ],
     "recorder": {
       "scrubbing": "Scrubbing",
-      "markStart": "Mark Start",
-      "markEnd": "Mark End",
+      "markStart": "Mark start",
+      "markEnd": "Mark end",
       "saved": "Saved to Photos",
-      "clipsCount": "<b data-count>0</b> clips",
-      "replay": "Replay"
+      "clipsCount": "<b data-count>0</b> clips · <b data-live>0</b> Live Photo",
+      "replay": "Replay",
+      "live": "Live Photo captured"
+    },
+    "why": {
+      "label": "Shooting is step one",
+      "h2": "Your cameras are ready.<br>It’s what comes after.",
+      "p": [
+        "An iPhone shoots Apple Log. A Pocket will record for two hours straight. A 360 camera catches everything around you at once. We all know the theory: long takes don’t miss things, Log leaves room for grading, and with 360 you don’t have to frame the shot.",
+        "Then you get home. Log looks washed out in Photos, and fixing it means a computer, an import and an editing app. Nobody watches an hour-long recording from start to finish. Photos can’t even open a 360 camera’s raw files. After a few trips like that, Log gets switched off, recordings get shorter, and the 360 camera stays at home.",
+        "Trimly is my attempt to make that part easy enough that you can go back to using everything your cameras can do."
+      ],
+      "canTitle": "What your cameras can do",
+      "can": [
+        "Apple Log, D-Log M, GP-Log, I-Log",
+        "An hour or two of continuous recording",
+        "HDR video and Live Photos",
+        "8K 360° video"
+      ],
+      "endTitle": "What usually happens",
+      "end": [
+        "Log stays off because grading is a chore",
+        "You hit record only when something seems about to happen",
+        "Long recordings go to a drive and never come back out",
+        "The 360 camera gathers dust in a drawer"
+      ]
+    },
+    "flow": {
+      "label": "How it works",
+      "h2": "Open it from anywhere.<br>End up in Photos.",
+      "copy": "Open footage wherever it lives, with no import step and no copying it onto your phone first. Photos is the one app I open every day to look at what I’ve shot, so that’s where everything ends up.",
+      "steps": [
+        {
+          "h": "Open the original",
+          "p": "From Photos, the Files app, an external drive or card reader, or a NAS over SMB or WebDAV. Trimly reads the original where it is, so a long recording doesn’t get copied and fill up your phone."
+        },
+        {
+          "h": "Mark what to keep",
+          "p": "Drag the in and out points and nudge them frame by frame. Mark as many clips as you like, or grab a still or a Live Photo. Don’t feel like looking? Let Find Clips go through it first."
+        },
+        {
+          "h": "Fix it on the way",
+          "p": "Put a LUT on Log, turn a 360 clip to the angle you want, keep HDR as HDR. Clips that don’t need re-encoding are copied straight out, at full quality and almost instantly."
+        },
+        {
+          "h": "Back to the day",
+          "p": "Clips go back into Photos next to the photos you took at the same moment, with the location, camera and lens from the original."
+        }
+      ]
+    },
+    "photos": {
+      "label": "In Photos",
+      "h2": "Every clip goes back<br>to the day it was shot.",
+      "p": [
+        "Most editing apps save clips as if you shot them today, with no location and no camera. Do that for a while and your library stops making sense.",
+        "Trimly works out when each clip was really shot from where it sits in the original recording. Say you leave a Pocket recording through a whole concert and take a few photos on your phone along the way. The clips you export land right between those photos."
+      ],
+      "typical": "A typical export",
+      "typicalDesc": "The clip sits under <b>Today</b>, months away from the photos it belongs with. No location or camera in the Info panel.",
+      "trimly": "Exported with Trimly",
+      "trimlyDesc": "The same clip sits under <b>Wednesday, 1 October 2025, 14:21</b>, among that afternoon’s photos. The Info panel shows the Serengeti on the map, iPhone 17 Pro, telephoto 100&nbsp;mm ƒ2.8.",
+      "tidyTitle": "A library that stays tidy",
+      "tidyCopy": "Here’s what I do: long originals live on a drive or a NAS, and Photos keeps only the few minutes I’ll actually watch again. Trimly opens originals straight from the drive or NAS, so whenever I remember something, I can go back and cut another clip.",
+      "points": [
+        "Pick a time zone on trips so clips are saved in local time",
+        "Camera clock was off? Fix the original’s date once and every clip follows",
+        "GPS, camera and lens metadata stay as close to the original as possible",
+        "On a Mac you can call up Trimly right inside Photos"
+      ]
     },
     "rolling": {
-      "label": "Keep rolling",
-      "h2": "Stop guessing when<br>to press record.",
-      "copy": "By the time you reach for the camera, the moment is already half over, so the best ones are the ones you missed. With Trimly you start recording when you arrive and stop when you leave. Keeping only the good parts takes minutes, not an evening.",
+      "label": "Long takes",
+      "h2": "Keep rolling.<br>Pick later.",
+      "copy": "By the time you reach for record, half the moment is gone. It’s easier to start recording when you arrive and stop when you leave. Picking the good few minutes out of an hour in Trimly takes about as long as the ride home.",
       "before": "Before",
-      "beforeSub": "Press record when something happens",
-      "after": "With Trimly",
-      "afterSub": "Record it all, keep the best",
-      "scenes": ["Travel days", "Live shows", "Parties", "Outdoors", "Family"]
-    },
-    "how": {
-      "label": "How it works",
-      "h2": "Open. Mark. Keep.",
-      "steps": [
-        { "h": "Open it where it lives", "p": "Photos, Files, an external drive, or your NAS over SMB and WebDAV. Trimly reads the original in place, without making a copy." },
-        { "h": "Mark what matters", "p": "Drag in and out points, step frame by frame, follow the waveform. Make as many clips as you like, grab a still or a Live Photo, and give each one a label." },
-        { "h": "Pick up camera marks", "p": "Trimly also reads the marks you added by hand while recording on DJI and GoPro." },
-        { "h": "Keep it in Photos", "p": "Each clip goes back to your library at the original quality, ready to share." }
+      "beforeSub": "Hit record when something seems about to happen",
+      "after": "Now",
+      "afterSub": "Record all of it, pick the good parts later",
+      "scenes": [
+        "Around town",
+        "Days out with the kids",
+        "Concerts",
+        "Weekend trips",
+        "Long holidays"
       ]
     },
     "find": {
-      "label": "Find moments",
-      "h2": "An hour of footage.<br>The good parts, found.",
-      "copy": "On-device intelligence listens and looks through the recording for you: what was said, a laugh, an animal, words on screen, the beat of the music. You pick what to keep.",
-      "chips": ["“Trust yourself.”", "Laughter", "Animal", "Text on screen", "Highlights", "On the beat"]
-    },
-    "photos": {
-      "label": "Signature · In Photos",
-      "h2": "It lands on the day it happened.",
-      "copy": "Most editors save a clip as if it were shot today. Trimly works out the real moment of every frame, so each clip shows up next to the photos from that afternoon, with its place, camera and lens.",
-      "typical": "A typical export",
-      "typicalDesc": "Photos grid, the clip sits under <b>Today</b>. Info panel shows no place, no camera.",
-      "trimly": "Exported by Trimly",
-      "trimlyDesc": "Same clip sits under <b>Wednesday, Oct 1, 2025 · 14:21</b>, among that day&rsquo;s photos. Info panel: map pin in the Serengeti, iPhone 17 Pro, Telephoto 100&nbsp;mm ƒ2.8.",
+      "label": "On-device intelligence",
+      "h2": "An hour of footage?<br>Let it take a first pass.",
+      "copy": "Find Clips puts six kinds of analysis in one window: transcript, sound, subject, text, highlights and music. It all runs on your device and only lines up candidates; what you keep is up to you, and picks from different analyses go onto the timeline together. Tap an example below to see what each one looks for.",
       "points": [
-        "Choose the time zone for travel footage"
+        "Labels clips and picks a good cover frame for each",
+        "Writes a one-line summary of the whole recording, searchable in Spotlight",
+        "Reads the markers you added while recording on GoPro and DJI cameras",
+        "On Apple TV, jump straight to moments from sound, music and camera markers"
+      ],
+      "aside": "All of this runs on your device using Apple’s built-in frameworks. Nothing is uploaded and there’s no third-party AI. Some features need a device that supports Apple Intelligence.",
+      "tabsLabel": "The six analyses in Find Clips",
+      "tabs": [
+        {
+          "chip": "“Happy birthday”",
+          "name": "Transcript",
+          "p": "Turns the whole recording into text; tap a line to jump there. Search by keyword or by topic, like “the bit where we argued about dinner”, and translate footage in another language to read along."
+        },
+        {
+          "chip": "Laughter",
+          "name": "Sound",
+          "p": "Recognises hundreds of sounds: laughter, applause, barking, cheering, music. Recorded a whole afternoon of a birthday party? Go straight to where everyone laughed hardest."
+        },
+        {
+          "chip": "The cat",
+          "name": "Subject",
+          "p": "Tap your cat in the frame and Trimly finds every stretch it appears in. Whatever it lifts out can go straight into Messages as a sticker."
+        },
+        {
+          "chip": "Street signs",
+          "name": "Text",
+          "p": "Reads the text that shows up on screen: street signs, menus, posters, screens. To find the moment you got to the station, search for the station’s name."
+        },
+        {
+          "chip": "Highlights",
+          "name": "Highlights",
+          "p": "Watches the whole recording and ranks candidates by how engaging they look. When you don’t know where to start, start here."
+        },
+        {
+          "chip": "On the beat",
+          "name": "Music",
+          "p": "Finds the beats and sections in the music and marks good places to cut. Clip edges can snap to the beat, so what you cut flows better."
+        }
       ]
     },
     "log": {
-      "label": "Shoot Log",
-      "h2": "Leave Log on.<br>Your library still looks right.",
-      "copy": "Log keeps the most from every scene, but it comes out of the camera grey and flat. Grading it used to be an evening&rsquo;s work, so many people simply stopped shooting Log. With Trimly you pick a LUT once and the graded look is saved straight back to the video in Photos. Scroll your library and it already looks like the day you had.",
+      "label": "Log",
+      "h2": "You can leave Log on now.",
+      "p": [
+        "Log is great until you look at it in Photos, where it’s flat and grey. Getting normal colour back means opening an editor, grading, exporting and saving it again. After a few rounds of that, most people stop shooting Log.",
+        "In Trimly, pick a LUT for a video and the grade is written straight back to that video in Photos. The original Log is kept, so you can revert any time. Select a batch of videos on the home screen and grade them all at once."
+      ],
       "libraryHead": "Photos · Recents",
       "libraryAction": "Apply LUT · Apple Log 2 → Rec.&nbsp;709 · 6 videos",
       "points": [
-        "The original Log is kept; remove the look any time",
-        "Select a batch on the home screen and grade them together",
-        "Clips you export have the look baked in",
-        "Built-in LUTs for Apple Log 2 and other popular camera brands"
+        "Built-in conversion LUTs for Apple Log 2, DJI D-Log / D-Log M, GoPro GP-Log and Insta360 I-Log",
+        "Import your own .cube files; iCloud syncs them to your other devices",
+        "Clips cut from a Log video come out already graded",
+        "For other videos, apply a LUT right from the Edit view in Photos"
+      ]
+    },
+    "spherical": {
+      "label": "360°",
+      "h2": "This time,<br>bring the 360 camera.",
+      "p": [
+        "360 video is the worst of it. Photos can’t open the raw files, so everything goes through the camera maker’s app first, often tens of gigabytes per recording, and you still have to edit it afterwards.",
+        "Trimly reads the raw files straight off the camera. Drag to look around. When you find a good angle, export that view as a regular video into Photos, or export the full 360° video if you want to keep the whole sphere."
+      ],
+      "points": [
+        "Each clip can have its own angle, or follow a camera move you drag out",
+        "Stabilisation and horizon lock from the camera’s own gyro data",
+        "LUTs, HDR and export settings work the same as for any other video",
+        "On a Mac, press Space in Finder to look around a raw 360 file, and thumbnails show up properly"
+      ],
+      "aside": "To be upfront: stitching uses the calibration stored in the camera’s files, so on some models you can see a faint seam, and stabilisation only rotates the picture without cropping, so it isn’t as smooth as the camera makers’ apps yet. I’m still working on both."
+    },
+    "bay": {
+      "label": "Quality and formats",
+      "h2": "What you shot<br>is what you keep.",
+      "copy": "I don’t want anyone re-encoding footage just to save a clip. Wherever Trimly doesn’t have to touch the picture, it doesn’t. And if you do want to cut a vlog in a real editor, your picks can go straight there.",
+      "items": [
+        {
+          "h": "HDR stays HDR",
+          "p": "HDR footage stays HDR from the moment you open it to export."
+        },
+        {
+          "h": "No re-encode",
+          "p": "When nothing needs re-encoding, the original picture and sound are copied as they are (passthrough), almost instantly."
+        },
+        {
+          "h": "Frame-accurate",
+          "p": "Clip edges snap to frames and audio samples."
+        },
+        {
+          "h": "More formats",
+          "p": "Opens MKV and WebM, and raw PCM audio recordings."
+        },
+        {
+          "h": "Straight from the NAS",
+          "p": "Play and cut over SMB or WebDAV without downloading the whole file first."
+        },
+        {
+          "h": "Hand off to an editor",
+          "p": "Export FCPXML and EDL, and transcripts as SRT subtitles."
+        }
       ]
     },
     "devices": {
-      "label": "Every device",
-      "h2": "Start on iPhone. Finish on Mac.<br>Watch it on TV.",
-      "copy": "Mark clips on the way home, pick them up at your desk, then play the highlights for everyone in the living room. iCloud carries your edits, never your footage.",
-      "where": ["on the train", "on the sofa", "at the desk", "with everyone"],
+      "label": "Every device, and friends",
+      "h2": "Pick on your iPhone on the way home.<br>Finish on the Mac.",
+      "copy": "Mark a few clips on your phone on the way home, carry on at your desk, then play the good bits on the Apple TV in the living room. iCloud syncs your edits, never the video itself, so the other device needs access to the same file: the same Photos library, iCloud Drive, or the same NAS.",
+      "where": [
+        "On the go",
+        "On the sofa",
+        "At the desk",
+        "With the family"
+      ],
       "points": [
-        "Handoff and a Continue Editing widget",
-        "Shortcuts actions for trimming and exporting"
-      ]
+        "Handoff and the Continue Editing widget pick up where you left off",
+        "Keep separate workspaces, say one per trip"
+      ],
+      "shareTitle": "Pick clips together with the people you travelled with",
+      "shareCopy": "Share a workspace with other Trimly users. When someone marks a clip or changes a label, everyone else sees it shortly after. Each person keeps their own copy of the footage; Trimly recognises the same video by its contents, even if the file names differ.",
+      "shareAside": "Worth knowing: only edits are shared, never the video. Footage that lives in Photos can’t be shared, so put the files somewhere everyone can reach first, like a shared NAS or cloud folder."
     },
-    "bay": {
-      "label": "For enthusiasts · the edit bay",
-      "h2": "For the footage you shot on purpose.",
-      "copy": "HDR, lossless audio, a NAS full of originals, an editor waiting for your selects. The quick tool goes deeper when you need it to.",
-      "items": [
-        { "h": "HDR all the way", "p": "HDR footage stays HDR from import to export." },
-        { "h": "Lossless audio", "p": "Keep the original sound, PCM included." },
-        { "h": "Frame-accurate", "p": "Clip edges snap to frames and audio samples." },
-        { "h": "Hand off to your editor", "p": "FCPXML, EDL and SRT export." }
+    "automation": {
+      "label": "Automation",
+      "h2": "Every feature in the app,<br>from the command line.",
+      "p": [
+        "Trimly for Mac comes with a command-line tool, trimly. Import, mark clips, apply LUTs, write grades back to Photos, set 360° views, run any of the Find Clips analyses, export, manage workspaces and NAS locations: everything you can do in the app has a command. Output is JSON with proper exit codes, and long tasks run in the background as jobs you can check on, wait for or cancel. It’s easy to put in a script that runs on a schedule, or to hand straight to an AI agent.",
+        "Shortcuts and AppleScript are just as complete. They cover the whole app, not a handful of common actions. Use Shortcuts on iPhone and iPad. On the Mac, AppleScript is handy for things that involve the window in front of you, like dropping a marker at the playhead while you watch. All three use the same document and clip IDs, so you can mix them freely."
+      ],
+      "cards": [
+        "Command line · Mac",
+        "Shortcuts · iPhone, iPad, Mac",
+        "AppleScript · Mac"
+      ],
+      "cli": {
+        "comment": "Back from a trip: get the NAS footage into Photos",
+        "language": "en-US",
+        "query": "happy birthday",
+        "label": "Candles",
+        "album": "Trips"
+      },
+      "shortcutName": "Back from a trip",
+      "actions": [
+        "Find Photos Videos · Last 7 days",
+        "Save LUT to Photos · Apple Log 2 → Rec.&nbsp;709",
+        "Export Clips · To Photos"
+      ],
+      "scriptComment": "One key while watching: keep the last 10 seconds as a clip",
+      "points": [
+        "The command line, Shortcuts and AppleScript each cover the whole app",
+        "JSON output, and long tasks you can check on, wait for or cancel",
+        "All three share the same document and clip IDs, so you can mix them",
+        "Install the CLI from Settings in one click; it comes with a man page and can generate shell completions"
       ]
     },
     "privacy": {
       "label": "Privacy",
-      "h2": "Your footage never leaves your device.",
-      "copy": "Trimly has no servers of its own. It reaches out only to the network shares you add and to Apple&rsquo;s iCloud, and its smart features use frameworks built into Apple&rsquo;s systems, never a third-party AI. It asks for Photos access only to open what you pick and save what you export, and keeps share passwords in your Keychain."
+      "h2": "No account.<br>No server.",
+      "copy": "There’s nothing to sign up for. Apart from iCloud and any NAS you add yourself, Trimly doesn’t connect to anything. The smart features run on your device using Apple’s built-in frameworks, and there are no third-party analytics, ads or AI services."
+    },
+    "pricing": {
+      "label": "Pricing",
+      "h2": "Pay once, keep it for good.<br>No subscription.",
+      "copy": "Starting with 2.0, Trimly is free to download. You get 3 days with everything unlocked, and nothing is charged when they end. If you like it, pay once and everything stays unlocked for good, no monthly renewals to keep track of. One purchase covers iPhone, iPad, Mac and Apple TV.",
+      "tiers": [
+        {
+          "name": "Without paying",
+          "price": "Free",
+          "p": "Open footage, mark clips, try LUTs and 360 angles. You just can’t take the results out of Trimly."
+        },
+        {
+          "name": "Trial",
+          "price": "3 days",
+          "p": "Everything, including the smart features, NAS, shared workspaces and automation. Nothing is charged when it ends."
+        },
+        {
+          "name": "Full version",
+          "price": "[price TBD]",
+          "p": "Pay once, unlocked for good. Export, save to Photos and everything else, on every platform."
+        }
+      ],
+      "legacy": "If you bought Trimly before 2.0, you already have the full version. There’s nothing more to pay."
+    },
+    "closing": {
+      "h2": "Next time you head out,<br>just leave it recording.",
+      "p": "When you get back, what you’ll find in Photos is the few minutes you wanted to keep.",
+      "fine": "Free download · 3-day full trial · Pay once, keep it for good"
     }
   },
   "footer": {
-    "tagline": "Memories within reach.",
+    "tagline": "The life you record, within reach.",
     "platforms": "iPhone · iPad · Mac · Apple TV",
     "help": "Help",
     "support": "Support",
@@ -126,77 +335,194 @@
   },
   "support": {
     "title": "Trimly | Support",
-    "description": "Answers to common questions about Trimly, and how to contact us.",
+    "description": "Answers to common Trimly questions, and how to reach me.",
     "eyebrow": "Support",
-    "h1": "How can we help?",
-    "lede": "Answers to the questions people ask most. If yours isn&rsquo;t here, write to us.",
-    "contactTitle": "Contact",
-    "contactBody": "Send feedback from <b>Settings</b> in Trimly: it attaches the app&rsquo;s log, which helps us see what happened. Or email us directly.",
+    "h1": "Something not working?",
+    "lede": "These are the questions people ask most. If yours isn’t here, just write to me and I’ll get back to you as soon as I can.",
+    "contactTitle": "Write to me",
+    "contactBody": "The easiest way is <b>Settings</b> in Trimly: feedback sent from there includes the app’s logs, which makes problems much faster to track down. Plain email works too.",
     "topicsLabel": "Topics",
     "groups": [
       {
         "id": "start",
-        "title": "Getting started",
+        "title": "Purchase and devices",
         "items": [
-          { "q": "Which devices does Trimly work on?", "a": "<p>iPhone and iPad with iOS 18 or later, Mac with macOS 15 or later, and Apple TV with tvOS 18 or later. One purchase covers all of them.</p>" },
-          { "q": "Is there a subscription?", "a": "<p>No. Trimly is a one-time purchase on the App Store.</p>" },
-          { "q": "Do I need an account?", "a": "<p>No. There is no sign-in. If you use iCloud, your edits sync through your own iCloud account.</p>" }
+          {
+            "q": "Which devices does Trimly run on?",
+            "a": "<p>iPhone with iOS&nbsp;26 or later, iPad with iPadOS&nbsp;26 or later, Mac with Apple silicon and macOS&nbsp;26 or later, and Apple&nbsp;TV with tvOS&nbsp;26 or later.</p>"
+          },
+          {
+            "q": "How much does Trimly cost?",
+            "a": "<p>From 2.0, Trimly is free to download. You get a 3-day trial with everything unlocked, and nothing is charged when it ends. After that, pay once to unlock the full version for good. There’s no subscription, and one purchase covers iPhone, iPad, Mac and Apple&nbsp;TV.</p>"
+          },
+          {
+            "q": "What can I do without paying?",
+            "a": "<p>Open footage, play it, mark clips, try LUTs and 360 angles, and see the results live. Exporting, saving to Photos, sharing, the smart features, NAS, multiple and shared workspaces, and features outside the app such as Shortcuts and the command line need the full version.</p>"
+          },
+          {
+            "q": "I bought Trimly before 2.0. Do I need to pay again?",
+            "a": "<p>No. After updating to 2.0, Trimly checks your App Store purchase and gives you the full version. If it doesn’t pick it up, tap <b>Restore Purchases</b> on the purchase page.</p>"
+          },
+          {
+            "q": "Do I need an account?",
+            "a": "<p>No. Purchases go through your Apple Account and edits sync through your own iCloud. Trimly has no account system.</p>"
+          }
         ]
       },
       {
         "id": "open",
         "title": "Opening videos",
         "items": [
-          { "q": "Where can I open videos from?", "a": "<p>Your Photos library, the Files app, external drives, and network shares over SMB or WebDAV. You can also share a video to Trimly from another app, or drag files onto Trimly on Mac and iPad.</p>" },
-          { "q": "Does Trimly make a copy of my video?", "a": "<p>No. Trimly reads the original where it already is, so a long recording never takes up space twice.</p><p>The one exception is a video shared to Trimly from another app on iPhone or iPad. That one is copied, and you can review and delete those copies in <b>Settings&nbsp;▸ Imported Copies</b>.</p>" },
-          { "q": "Which formats can Trimly open?", "a": "<p>Most video and audio files your Apple device can play, such as MOV and MP4 video and common audio formats. Trimly also opens raw PCM recordings; it asks you for the sample format when you open one.</p>" },
-          { "q": "Why is a video from Photos slow to open?", "a": "<p>If the original is stored in iCloud, it has to download first; you can cancel the download at any time. Videos you have edited in Photos can also take a little longer, because Photos prepares the edited version before Trimly can read it.</p>" }
+          {
+            "q": "Where can I open videos from?",
+            "a": "<p>Photos, the Files app, external drives, and a NAS over SMB or WebDAV. You can also share a video to Trimly from another app, or drag files in on Mac and iPad.</p>"
+          },
+          {
+            "q": "Does Trimly copy my videos?",
+            "a": "<p>No. Trimly reads the original where it is, so a long recording doesn’t take up space twice.</p><p>The one exception is videos shared into Trimly from another app on iPhone or iPad. Those are copied; you can see and delete the copies in <b>Settings&nbsp;▸ Imported Copies</b>.</p>"
+          },
+          {
+            "q": "Which formats can it open?",
+            "a": "<p>Most video and audio your Apple device can play, such as MOV and MP4. It also opens MKV and WebM, raw PCM recordings (you’re asked for the sample format), and raw files from DJI, Insta360 and GoPro 360 cameras.</p>"
+          },
+          {
+            "q": "Why is opening from Photos sometimes slow?",
+            "a": "<p>If the original is in iCloud it has to download first, and you can cancel at any time. Videos edited in Photos also take a little longer, because Photos has to prepare the edited version first.</p>"
+          }
         ]
       },
       {
         "id": "edit",
-        "title": "Editing",
+        "title": "Editing and Find Clips",
         "items": [
-          { "q": "Can I cut several clips from one video?", "a": "<p>Yes, as many as you like. Give each clip a label, and capture stills or Live Photos at any frame.</p>" },
-          { "q": "Can Trimly find the good parts for me?", "a": "<p>Find Clips searches the recording on your device: what was said, sounds such as laughter or music, people and animals, text on screen, highlights, and the beat of the music. GoPro HiLight and DJI highlight marks appear too. You look through what it found and choose what to keep.</p>" }
+          {
+            "q": "Can I cut several clips from one video?",
+            "a": "<p>Yes, as many as you like. Each clip can have a label, and you can grab a still or a Live Photo from any frame.</p>"
+          },
+          {
+            "q": "What can Find Clips find?",
+            "a": "<p>What was said (and, once transcribed, what was talked about), sounds like laughter and music, people and animals, text on screen, highlights, and the beats in music. Markers you added while recording on GoPro and DJI cameras show up too. Everything runs on your device; some features need a device that supports Apple Intelligence.</p>"
+          }
         ]
       },
       {
         "id": "export",
-        "title": "Exporting and Photos",
+        "title": "Export and Photos",
         "items": [
-          { "q": "Why do my clips show up on the right day in Photos?", "a": "<p>Trimly works out when each clip was really filmed from the original&rsquo;s capture time, and saves it with that time, along with the location, camera and lens details when the original has them.</p>" },
-          { "q": "My travel clips show the wrong time. What can I do?", "a": "<p>Set a time zone shift in Settings, and exported clips are saved with the local time where you filmed. If the camera&rsquo;s own clock was wrong, set the correct capture time for that file, and every clip from it is corrected.</p>" },
-          { "q": "Does exporting reduce quality?", "a": "<p>With transcoding set to <b>Off</b>, Trimly keeps the original picture and sound, and export is almost instant. A LUT, a crop or some rotations need the video to be re-encoded; choose <b>Quality</b>, <b>Balance</b> or <b>Efficiency</b> to trade quality against file size.</p>" },
-          { "q": "Can I take my selects into Final Cut Pro or another editor?", "a": "<p>Yes. Export FCPXML or EDL for your editor, and SRT for subtitles.</p>" }
+          {
+            "q": "Why do my clips show up on the right date in Photos?",
+            "a": "<p>Trimly works out when each clip was really shot from the original’s capture time and where the clip sits in it. If the original has location, camera and lens information, that’s saved too.</p>"
+          },
+          {
+            "q": "The times on my trip clips are wrong. What do I do?",
+            "a": "<p>Set a time zone in Settings and clips are saved in the local time where you shot them. If the camera’s own clock was off, set the correct capture time for that file once, and every clip from it follows.</p>"
+          },
+          {
+            "q": "Does exporting lose quality?",
+            "a": "<p>With transcoding set to <b>Off</b>, Trimly copies the original picture and sound as they are, so quality doesn’t change and export is almost instant. LUTs, cropping, 360 views and some rotations need re-encoding; then you choose <b>Quality</b>, <b>Balanced</b> or <b>Efficient</b>.</p>"
+          },
+          {
+            "q": "Can I take my picks into Final Cut Pro or another editor?",
+            "a": "<p>Yes. Export FCPXML or EDL for your editor, and transcripts as SRT subtitles.</p>"
+          }
         ]
       },
       {
         "id": "log",
         "title": "LUTs and Log",
         "items": [
-          { "q": "Which LUTs are built in?", "a": "<p>Rec.&nbsp;709 conversions for Apple Log&nbsp;2, DJI D-Log and D-Log&nbsp;M, GoPro GP-Log and Insta360 I-Log. You can also import your own .cube files, and they sync to your other devices through iCloud.</p>" },
-          { "q": "How do I see my graded Log footage in Photos?", "a": "<p>Open the video from Photos and choose a LUT. With <b>Settings&nbsp;▸ Save LUT to Photos</b> turned on (it is by default), Trimly saves the graded look to that video in Photos. The original Log is kept.</p>" },
-          { "q": "How do I remove the look again?", "a": "<p>Choose <b>No LUT</b> for that video in Trimly. On a Mac you can also use <b>Revert to Original</b> in Photos.</p>" },
-          { "q": "Can I grade many videos at once?", "a": "<p>Select several videos on Trimly&rsquo;s home screen and apply a LUT to all of them. To grade a whole album, use the <b>Save LUT to Photos</b> action in Shortcuts.</p>" },
-          { "q": "Can I apply a LUT inside the Photos app?", "a": "<p>Yes. On iPhone, iPad and Mac, Trimly adds a Photos editing extension that applies a LUT to a video right in Photos, for videos Photos lets you edit. For Log footage, use Save LUT to Photos instead.</p>" }
+          {
+            "q": "Which LUTs are built in?",
+            "a": "<p>Rec.&nbsp;709 conversions for Apple Log&nbsp;2, DJI D-Log and D-Log&nbsp;M, GoPro GP-Log and Insta360 I-Log. You can import your own .cube files too, and they sync to your other devices through iCloud.</p>"
+          },
+          {
+            "q": "How do I make Log videos look right in Photos?",
+            "a": "<p>Open the video from Photos in Trimly and pick a LUT. <b>Settings&nbsp;▸ Save LUT to Photos</b> is on by default, so Trimly writes the grade back to that video in Photos. The original Log is kept.</p>"
+          },
+          {
+            "q": "How do I remove the grade?",
+            "a": "<p>Choose <b>No LUT</b> for the video in Trimly. On a Mac you can also use <b>Revert to Original</b> in Photos.</p>"
+          },
+          {
+            "q": "Can I grade lots of videos at once?",
+            "a": "<p>Select several videos on Trimly’s home screen and apply a LUT to all of them. For a whole album, use the <b>Save LUT to Photos</b> action in Shortcuts. On iPhone and iPad, Photos asks you to confirm each batch of changes; that’s a system requirement.</p>"
+          }
+        ]
+      },
+      {
+        "id": "spherical",
+        "title": "360° video",
+        "items": [
+          {
+            "q": "Which 360 cameras are supported?",
+            "a": "<p>Raw files from DJI Osmo 360 (.osv), Insta360 X3, X4 and X5 (.insv), and GoPro MAX and MAX&nbsp;2 (.360). Copy them off the camera and open them; there’s no need to export from the camera maker’s app first.</p>"
+          },
+          {
+            "q": "What can I export from a 360 video?",
+            "a": "<p>A chosen view as a regular video, with a different angle per clip or following a camera move you drag out, or the full 360° video.</p>"
+          },
+          {
+            "q": "Why does the picture shake, or why can I see a seam?",
+            "a": "<p>Trimly stabilises and locks the horizon using the camera’s own gyro data. It only rotates the picture and never crops, so with fast motion it won’t match the camera makers’ apps. Stitching uses the calibration in the file, and on some models a faint seam is visible. I’m still improving both.</p>"
+          },
+          {
+            "q": "Can I open 360 videos without paying?",
+            "a": "<p>Raw 360 files, MKV/WebM and PCM are full-version formats. Without paying they stay in your library but don’t open in the editor. They all work during the trial.</p>"
+          }
         ]
       },
       {
         "id": "sync",
-        "title": "Sync and privacy",
+        "title": "Sync, sharing and privacy",
         "items": [
-          { "q": "What does iCloud sync?", "a": "<p>Your clips, labels and other edits, and your LUT library. The videos themselves are never uploaded.</p>" },
-          { "q": "Can I start on one device and finish on another?", "a": "<p>Yes. Your edits sync through iCloud, and Handoff lets you carry on from the next device. If the other device can reach the same file, through Photos, iCloud Drive or the same NAS, it opens where you left off.</p>" },
-          { "q": "Is my footage analysed in the cloud?", "a": "<p>No. Find Clips and every other analysis runs on your device using Apple&rsquo;s built-in frameworks. See the <a href=\"privacy.html\">Privacy Policy</a>.</p>" }
+          {
+            "q": "What does iCloud sync?",
+            "a": "<p>Your clips, labels and other edits, and your LUT library. Videos are never uploaded.</p>"
+          },
+          {
+            "q": "Can I start on one device and continue on another?",
+            "a": "<p>Yes. Edits sync through iCloud, and Handoff lets you carry on on the next device. As long as that device can reach the same file, through the same Photos library, iCloud Drive or the same NAS, it opens where you left off.</p>"
+          },
+          {
+            "q": "How do I edit together with friends?",
+            "a": "<p>In the workspace manager, share a workspace with other Trimly users. Once they accept, everyone can mark clips and change labels. Only edits are shared, never the video, so each person needs the same footage; Trimly matches files by their contents, even if the names differ. Footage in Photos and the default library can’t be shared.</p>"
+          },
+          {
+            "q": "Is my footage analysed in the cloud?",
+            "a": "<p>No. Find Clips and every other analysis run on your device using Apple’s built-in frameworks. See the <a href=\"privacy.html\">privacy policy</a>.</p>"
+          }
         ]
       },
       {
         "id": "network",
         "title": "NAS and network shares",
         "items": [
-          { "q": "Can I edit videos stored on my NAS?", "a": "<p>Yes, over SMB or WebDAV. Trimly plays and cuts straight from the share, without downloading the whole file first.</p>" },
-          { "q": "Where are my NAS passwords stored?", "a": "<p>In your device&rsquo;s Keychain.</p>" }
+          {
+            "q": "Can I edit videos on my NAS?",
+            "a": "<p>Yes, over SMB or WebDAV. Trimly plays and cuts straight from the share, without downloading the whole file first.</p>"
+          },
+          {
+            "q": "Where is my NAS password stored?",
+            "a": "<p>In your device’s keychain.</p>"
+          }
+        ]
+      },
+      {
+        "id": "automation",
+        "title": "Automation",
+        "items": [
+          {
+            "q": "How do I use the command line on the Mac?",
+            "a": "<p>The trimly command-line tool ships inside the app. Click <b>Install</b> in Trimly’s <b>Settings&nbsp;▸ General</b>; no terminal commands or admin password needed, and the man page is installed with it. Every feature in the app has a command, and output is JSON, so it suits scripts and AI agents alike.</p>"
+          },
+          {
+            "q": "What can I do with Shortcuts?",
+            "a": "<p>Everything you can do in the app: open videos, add clips, apply LUTs, save to Photos, set 360 views, transcribe and analyse, export and more. Long operations finish in the background before handing off to the next step.</p>"
+          },
+          {
+            "q": "What is AppleScript good for?",
+            "a": "<p>It also covers the whole app, and it’s best for things that involve the window in front of you, like marking a clip at the playhead or exporting the selected clips, bound to a Stream Deck or Keyboard Maestro. AppleScript and the command line share the same IDs, so you can mix them.</p>"
+          }
         ]
       }
     ]
@@ -210,6 +536,24 @@
     "whatsNew": "What&rsquo;s new",
     "bugFixes": "Bug fixes",
     "releases": [
+      {
+        "version": "2.0",
+        "date": "[release date TBD]",
+        "headline": "360° video, shared workspaces, and a new way to buy",
+        "new": [
+          "Free to download with a 3-day full trial; pay once to unlock for good, no subscription",
+          "Anyone who bought Trimly before 2.0 gets the full version automatically",
+          "Open raw files from DJI Osmo 360, Insta360 X3 / X4 / X5 and GoPro MAX: look around, stabilise, and export a view or the full sphere",
+          "Quick Look and Finder thumbnails for raw 360 files on the Mac",
+          "Share a workspace with other Trimly users and mark clips together",
+          "Picking a LUT for a Photos video writes the grade back automatically; Shortcuts can do it in batches",
+          "Call up Trimly right inside Photos on the Mac",
+          "New trimly command-line tool and AppleScript support on the Mac",
+          "Opens MKV and WebM",
+          "Redesigned main screens on Mac and iPad"
+        ],
+        "fixes": []
+      },
       {
         "version": "1.8.1",
         "date": "Oct 2026",
@@ -353,27 +697,83 @@
   },
   "privacyPage": {
     "title": "Trimly | Privacy Policy",
-    "description": "Trimly collects no data. Your footage stays on your device.",
+    "description": "Trimly collects no data. Your footage stays on your devices.",
     "eyebrow": "Legal",
     "h1": "Privacy Policy",
-    "updated": "Last updated: July 10, 2026",
+    "updated": "Last updated: December 2026",
     "facts": [
-      { "h": "No account", "p": "Nothing to sign up for." },
-      { "h": "No tracking", "p": "No analytics, ads or telemetry." },
-      { "h": "On device", "p": "Your footage never leaves it." },
-      { "h": "iCloud: edits only", "p": "Never your videos." }
+      {
+        "h": "No sign-up",
+        "p": "No account, no login."
+      },
+      {
+        "h": "No tracking",
+        "p": "No analytics, ads or telemetry."
+      },
+      {
+        "h": "Footage stays put",
+        "p": "Processing and analysis happen on your device."
+      },
+      {
+        "h": "iCloud syncs edits only",
+        "p": "Videos are never uploaded."
+      }
     ],
-    "intro": "Trimly processes your media entirely on your device, and your footage stays on your iPhone, iPad, Mac or Apple&nbsp;TV. Edits and LUTs can sync across your Apple devices through iCloud, but video files are never uploaded. This policy explains, in plain terms, what that means for your privacy.",
+    "intro": "Trimly processes all media on your device, and your footage stays on your iPhone, iPad, Mac or Apple&nbsp;TV. Edits and LUTs can sync between your devices through iCloud; video files are never uploaded. Here’s what that means for your privacy, in plain language.",
     "sections": [
-      { "h": "No data collection", "p": "Trimly does not collect, store, or transmit any personal information. There is no analytics, no tracking, no advertising identifiers, and no telemetry of any kind." },
-      { "h": "iCloud sync", "p": "Trimly has no servers of its own, and it does not connect to any third-party service. The only network activity is iCloud sync: when you turn it on, Apple&rsquo;s iCloud keeps your edits and LUTs in sync across your devices, under Apple&rsquo;s iCloud terms and privacy policy. Video and audio files are never uploaded or synced." },
-      { "h": "Files and Photos access", "p": "When you open media from the Files app, external storage, a network share, or your Photos library, Trimly reads it only so you can trim and export it. All processing happens on your device, and exported clips are saved where you choose. Trimly accesses your Photos library only with your permission: to open the media you select, to save the clips you export, and, when you ask it to, to save a LUT look to a video in your library." },
-      { "h": "Network shares", "p": "When you add an SMB or WebDAV share, Trimly connects only to the address you enter. The password is stored in your device&rsquo;s Keychain." },
-      { "h": "No account, no third-party network access", "p": "Trimly has no account system and no sign-in. Apart from Apple&rsquo;s built-in iCloud sync and the network shares you add, it makes no network connections, and it does not use any analytics service or cloud processing." },
-      { "h": "AI features", "p": "All of Trimly&rsquo;s AI features run on frameworks built into Apple&rsquo;s systems. Trimly doesn&rsquo;t include any third-party AI models, and never will. It doesn&rsquo;t share your data with any third-party AI provider. Everything runs locally on your device, under the same privacy rules that apply to AI features across Apple&rsquo;s systems." },
-      { "h": "Children&rsquo;s privacy", "p": "Because Trimly collects no data at all, it does not knowingly collect information from anyone, including children." },
-      { "h": "Changes to this policy", "p": "If this policy changes, the updated version will be posted on this page with a new date." }
+      {
+        "h": "No data collection",
+        "p": "Trimly doesn’t collect, store or transmit any personal information. No analytics, no tracking, no advertising identifiers, and no telemetry of any kind."
+      },
+      {
+        "h": "iCloud sync",
+        "p": "Trimly has no server of its own. With iCloud on, your edits and LUTs sync between your devices through your own iCloud, under Apple’s iCloud terms and privacy policy. Video and audio files are never uploaded or synced through iCloud."
+      },
+      {
+        "h": "Shared workspaces",
+        "p": "If you share a workspace, its edit records (which files were imported, their names and durations, clips, labels and so on) are shared through iCloud with the people you invite, and their changes sync back to you. The videos themselves are never shared. You can stop sharing at any time, and the default library can’t be shared."
+      },
+      {
+        "h": "Files and Photos access",
+        "p": "When you open media from the Files app, external storage, a network share or Photos, Trimly only reads it to cut and export. Trimly accesses Photos only with your permission, to open the media you choose, save the clips you export, and, when you ask, write a LUT grade back to a video in Photos."
+      },
+      {
+        "h": "Network shares",
+        "p": "When you add an SMB or WebDAV share, Trimly connects only to the address you enter. Passwords are stored in your device’s keychain."
+      },
+      {
+        "h": "Purchases",
+        "p": "Purchases and the trial go through the App Store and are handled by Apple. Trimly reads the Apple-signed purchase record on your device to decide whether the full version is unlocked, and never sends that information to me or anyone else."
+      },
+      {
+        "h": "AI features",
+        "p": "All of Trimly’s AI features run on your device using frameworks built into Apple’s operating systems. Trimly contains no third-party AI models, and never will, and doesn’t hand your data to any third-party AI provider."
+      },
+      {
+        "h": "Children’s privacy",
+        "p": "Because Trimly collects no data at all, it doesn’t collect information from anyone, including children."
+      },
+      {
+        "h": "Changes",
+        "p": "If this policy changes, the new version will be posted on this page with its date."
+      }
     ],
     "contact": "Questions about privacy? Write to"
+  },
+  "shots": {
+    "flow-import": "The import sheet on iPhone, opening from Photos, Files, an external drive and a NAS",
+    "flow-timeline": "The editor on iPhone with three clips marked on the timeline",
+    "flow-export": "The export sheet on iPhone, saving to Photos without re-encoding",
+    "photos-day": "The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing place and camera",
+    "log-compare": "Log footage before and after a LUT",
+    "spherical-editor": "A raw 360° file open in the Trimly editor while the view is turned",
+    "bay-mac": "The dark editor on the Mac with HDR footage from a NAS",
+    "collab-share": "A trip workspace shared with travel companions",
+    "find-transcript": "Find Clips showing the transcript and matches for “happy birthday”",
+    "find-sound": "Find Clips showing laughter and applause found by sound",
+    "find-subject": "Find Clips with a cat selected, listing every stretch it appears in",
+    "find-text": "Find Clips showing street signs and station names found on screen",
+    "find-highlight": "Find Clips showing candidates ranked by highlights",
+    "find-music": "Find Clips showing music sections and beats"
   }
 }

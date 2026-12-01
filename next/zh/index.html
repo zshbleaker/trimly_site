@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="light dark">
-    <title>Trimly | 美好回忆，触手可及</title>
-    <meta name="description" content="Trimly 能在长视频中找出值得留下的时刻，将它们剪出来，并按拍摄当天和当地的信息存回相册。">
+    <title>Trimly | 尽情拍，拍完再说</title>
+    <meta name="description" content="Trimly 处理拍完之后的那一段：从长视频里剪出片段，给 Log 视频套 LUT 写回「照片」，直接打开 360° 全景原片，再按拍摄时间放回「照片」。免费下载，一次付费永久解锁。">
     <link rel="canonical" href="https://trimly.zshbleaker.me/next/zh/">
     <link rel="alternate" hreflang="en" href="https://trimly.zshbleaker.me/next/">
     <link rel="alternate" hreflang="zh-Hans" href="https://trimly.zshbleaker.me/next/zh/">
@@ -15,9 +15,9 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css">
-    <script defer src="../hero.js"></script>
-    <script defer src="../sections.js"></script>
+    <link rel="stylesheet" href="../next.css?v=d5006e982d">
+    <script defer src="../hero.js?v=650ec43d3b"></script>
+    <script defer src="../sections.js?v=2ad9b85bc3"></script>
 </head>
 <body>
     <header class="nav">
@@ -42,23 +42,23 @@
     </header>
 
     <main>
-        <!-- 01 · HERO (high fidelity prototype) -->
+        <!-- 01 · HERO -->
         <section class="hero" id="top">
             <div class="hero-grid">
                 <div class="hero-copy">
-                    <p class="eyebrow"><span class="eyebrow-dot"></span>面向长视频的精彩时刻剪辑工具</p>
-                    <h1>美好回忆，<br>触手可及。</h1>
-                    <p class="lede">精彩时刻往往藏在长达一小时的录像里。Trimly 帮你找到它们、剪出来，并按照拍摄的日期和地点放回相册。</p>
+                    <p class="eyebrow"><span class="eyebrow-dot"></span>Trimly 2.0 · 把拍的视频整理进「照片」</p>
+                    <h1>尽情拍，<br>拍完再说。</h1>
+                    <p class="lede">长视频、Log、HDR、360° 全景，现在的设备什么都能拍，麻烦都在拍完之后。素材在「照片」、硬盘、NAS 还是相机的存储卡里都行，Trimly 直接打开，整理成你以后真的会去看的样子，最后放进每天都会打开的「照片」里。</p>
                     <div class="cta-row">
                         <a class="btn-store" href="https://apps.apple.com/app/id6773276396">
                             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                             <span>在 App Store 下载</span>
                         </a>
                     </div>
-                    <p class="fine">一次购买，iPhone、iPad、Mac 和 Apple&nbsp;TV 全平台通用，无需订阅。</p>
+                    <p class="fine">免费下载，前 3 天所有功能都能用。之后一次付费永久解锁，没有订阅，iPhone、iPad、Mac 和 Apple&nbsp;TV 通用。</p>
                 </div>
 
-                <div class="desk" role="img" aria-label="从一段长录像中剪出的三个时刻，各自带着拍摄日期和地点保存到相册">
+                <div class="desk" role="img" aria-label="从一段长录像里剪出的三个片段，各自带着拍摄日期和地点存回「照片」">
                     <div class="slot" style="--x:0%;--y:20%">
                         <figure class="print" style="--c:var(--clip-1)" data-moment="0" data-r="-5">
                             <img src="../img/moment-summit.webp" alt="" width="600" height="400">
@@ -96,7 +96,8 @@
                 data-t-scrubbing="拖动中"
                 data-t-mark-start="设置起点"
                 data-t-mark-end="设置终点"
-                data-t-saved="已保存到相册">
+                data-t-saved="已存到「照片」"
+                data-t-live="已截取 Live Photo">
                 <div class="rec-head">
                     <div class="rec-file">
                         <span class="rec-name">TRIP_DAY_01.MOV</span>
@@ -105,7 +106,7 @@
                     <div class="rec-tc" data-tc>0:00:00.00</div>
                     <div class="rec-status">
                         <span class="rec-pill" data-pill>拖动中</span>
-                        <span class="rec-count"><b data-count>0</b> 个片段</span>
+                        <span class="rec-count"><b data-count>0</b> 个片段 · <b data-live>0</b> 张 Live Photo</span>
                         <button class="rec-replay" type="button" data-replay hidden tabindex="-1">重播</button>
                     </div>
                 </div>
@@ -117,6 +118,7 @@
                         <div class="band" data-range="1" style="--a:.47;--b:.56;--c:var(--clip-2)"></div>
                         <div class="band" data-range="2" style="--a:.80;--b:.88;--c:var(--clip-3)"></div>
                     </div>
+                    <div class="still" data-still style="--p:.70"><span class="still-frame"></span><span class="still-badge"><i></i>LIVE</span></div>
                     <div class="playhead" data-playhead><span class="playhead-head"></span></div>
                 </div>
                 <div class="ruler">
@@ -130,19 +132,129 @@
             </div>
         </section>
 
-        <!-- STRUCTURE DRAFT (wireframes). Design notes stay in English: they are for review, not visitors. -->
-        <div class="draft-banner" lang="en" dir="ltr">
-            <p><b>Structure draft</b> — everything below is a wireframe. Headlines and body copy are a first pass; the dashed boxes describe the planned visual and the asset it needs.</p>
-        </div>
-
         <div class="story">
+            <!-- 02 · WHY: the devices are ready; the trouble starts after you stop recording -->
+            <section class="wf" id="why">
+                <div class="wf-label">拍完只是第一步</div>
+                <h2>设备早就够强了，<br>麻烦的是拍完之后。</h2>
+                <div class="wf-prose">
+                    <p>手里的 iPhone 能拍 Apple Log，Pocket 一录就是两个小时，全景相机一次把四面八方都拍下来。道理大家都懂：长视频不容易错过东西，Log 后期空间大，全景不用操心构图。</p>
+                    <p>可拍完之后呢？Log 在「照片」里灰蒙蒙一片，想看正常颜色就得开电脑、导素材、开剪辑软件；一小时的录像谁也不会从头看到尾；全景原片「照片」连打开都打不开。几次下来，Log 关了，录像只敢录几十秒，全景相机留在家里。</p>
+                    <p>Trimly 想做的，就是把拍完之后这一段变得足够省事，让你可以放心把设备的本事用足。</p>
+                </div>
+                <div class="wf-visual wf-compare">
+                    <div class="wf-side">
+                        <span class="wf-chip">你的设备能拍的</span>
+                        <ul class="wf-list">
+                            <li>Apple Log、D-Log M、GP-Log、I-Log</li>
+                            <li>一两个小时不停的连续录像</li>
+                            <li>HDR 视频和 Live Photo</li>
+                            <li>8K 的 360° 全景</li>
+                        </ul>
+                    </div>
+                    <div class="wf-side wf-side-bad">
+                        <span class="wf-chip wf-chip-bad">最后常常变成</span>
+                        <ul class="wf-list">
+                            <li>Log 关了，因为懒得调色</li>
+                            <li>觉得有事要发生，才按下录制</li>
+                            <li>长视频扔进硬盘，再也没打开过</li>
+                            <li>全景相机在抽屉里吃灰</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 03 · FLOW: from Photos, back to Photos -->
+            <section class="wf" id="flow">
+                <div class="wf-label">怎么用</div>
+                <h2>在哪儿都能打开，<br>最后回到「照片」里。</h2>
+                <p class="wf-copy">素材在哪儿，就在哪儿打开，不用先导入，也不用先拷到手机上。我自己日常只会打开「照片」看拍过的东西，所以最后都放回「照片」。</p>
+                <div class="wf-steps">
+                    <div>
+                        <h3>打开原片</h3>
+                        <p>「照片」、文件 App、外接硬盘和读卡器，或者 SMB、WebDAV 上的 NAS 都行。Trimly 直接读原文件，不会先复制一份把手机空间撑爆。</p>
+                    </div>
+                    <div>
+                        <h3>标出想留的</h3>
+                        <p>拖动入点出点，逐帧微调，想标多少段都行，也可以截一张静态图或 Live Photo。懒得自己找，就先让「找片段」过一遍。</p>
+                    </div>
+                    <div>
+                        <h3>顺手调好</h3>
+                        <p>Log 套上 LUT，全景转到想要的视角，HDR 原样保留。不需要重新编码的片段直接拷贝出来，画质不变，几乎不用等。</p>
+                    </div>
+                    <div>
+                        <h3>回到那一天</h3>
+                        <p>片段存回「照片」，排在拍摄当时的照片旁边，地点、设备、镜头信息都跟着原片走。</p>
+                    </div>
+                </div>
+                <div class="shot-row shot-row-phones">
+                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的导入面板，可以从「照片」、文件、外接硬盘和 NAS 打开">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/flow-import.webp</code>
+                        <p>iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源</p>
+                    </div>
+                </figure>
+                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的编辑器，时间线上标好了三个片段">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/flow-timeline.webp</code>
+                        <p>iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段</p>
+                    </div>
+                </figure>
+                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的导出面板，导出到「照片」，不转码">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/flow-export.webp</code>
+                        <p>iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭</p>
+                    </div>
+                </figure>
+                </div>
+            </section>
+
+            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot -->
+            <section class="wf wf-signature" id="photos">
+                <div class="wf-label">在「照片」里</div>
+                <h2>片段会回到<br>它被拍下的那一天。</h2>
+                <div class="wf-prose">
+                    <p>大部分剪辑软件导出的片段，在「照片」里都排在「今天」，地点和机型也丢了。这样存上一阵子，图库就乱了。</p>
+                    <p>Trimly 会用片段在原视频里的位置，推算出它真正的拍摄时间。比如在演唱会上用 Pocket 一直录着，中间又用手机拍了几张照片，导出来的片段会正好插在那几张照片之间。</p>
+                </div>
+                <div class="wf-visual wf-compare">
+                    <div class="wf-side">
+                        <span class="wf-chip">一般的导出</span>
+                        <p>片段排在<b>今天</b>，和当天拍的照片隔着几个月。信息面板里没有地点，也没有相机信息。</p>
+                    </div>
+                    <div class="wf-side wf-side-good">
+                        <span class="wf-chip wf-chip-good">Trimly 导出</span>
+                        <p>同一个片段排在<b>2025年10月1日 星期三 14:21</b>，就在当天的照片中间。信息面板里有塞伦盖蒂的地图，iPhone 17 Pro，长焦 100&nbsp;mm ƒ2.8。</p>
+                    </div>
+                </div>
+                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「照片」里拍摄当天的网格，导出的片段排在当天的照片之间，信息面板显示地点和相机">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-day.webp</code>
+                        <p>Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）</p>
+                    </div>
+                </figure>
+                <h3 class="wf-sub">让图库一直井井有条</h3>
+                <p class="wf-copy">我的做法是：长视频原片放到硬盘或 NAS 里存着，「照片」里只留下以后真的会看的那几分钟。Trimly 能直接打开硬盘和 NAS 上的原片，哪天想起来，随时回去再剪一段。</p>
+                <ul class="wf-points">
+                    <li>旅行时可以指定时区，按当地时间保存</li>
+                    <li>相机时钟不准，改一次原片的拍摄时间，所有片段都跟着改</li>
+                    <li>GPS、设备、镜头等元数据尽量和原片一致</li>
+                    <li>Mac 上的「照片」里也能直接调出 Trimly 来剪</li>
+                </ul>
+            </section>
+
+            <!-- 05 · LONG VIDEO: keep rolling -->
             <section class="wf" id="rolling">
-                <div class="wf-label">持续录制</div>
-                <h2>别再猜什么时候<br>按下录制。</h2>
-                <p class="wf-copy">等你伸手去拿相机，时刻往往已经过去一半，所以最好的那些，恰恰是你错过的。用 Trimly，到达时开始录，离开时停下。只留下精彩部分，只需几分钟，不必耗掉一个晚上。</p>
+                <div class="wf-label">长视频</div>
+                <h2>一直开着录，<br>回头再挑。</h2>
+                <p class="wf-copy">等你反应过来去按录制，事情往往已经过去一半了。不如到了就开始录，走的时候再停。一小时的录像在 Trimly 里挑出那几分钟，也就是坐车回家的工夫。</p>
                 <div class="wf-visual wf-shift">
                     <div class="wf-shift-row">
-                        <p><b>以前</b>有事发生时，再去按下录制</p>
+                        <p><b>以前</b>觉得有事要发生，才按下录制</p>
                         <div class="wf-shift-track" dir="ltr">
                             <span class="seg" style="--a:.04;--b:.1"></span>
                             <span class="seg" style="--a:.35;--b:.41"></span>
@@ -154,7 +266,7 @@
                         </div>
                     </div>
                     <div class="wf-shift-row">
-                        <p><b>用 Trimly 之后</b>全部录下，留下最好的</p>
+                        <p><b>现在</b>全程录下来，回头再挑</p>
                         <div class="wf-shift-track" dir="ltr">
                             <span class="seg seg-full" style="--a:0;--b:1"><img src="../img/strip-01.webp" alt=""><img src="../img/strip-02.webp" alt=""><img src="../img/strip-03.webp" alt=""><img src="../img/strip-04.webp" alt=""><img src="../img/strip-05.webp" alt=""><img src="../img/strip-06.webp" alt=""><img src="../img/strip-07.webp" alt=""><img src="../img/strip-08.webp" alt=""><img src="../img/strip-09.webp" alt=""><img src="../img/strip-10.webp" alt=""><img src="../img/strip-11.webp" alt=""><img src="../img/strip-12.webp" alt=""><img src="../img/strip-13.webp" alt=""><img src="../img/strip-14.webp" alt=""><img src="../img/strip-15.webp" alt=""><img src="../img/strip-16.webp" alt=""><img src="../img/strip-17.webp" alt=""><img src="../img/strip-18.webp" alt=""></span>
                             <i style="--a:.15;--b:.22;--c:var(--clip-1)"></i>
@@ -164,136 +276,315 @@
                     </div>
                 </div>
                 <div class="wf-scenes">
-                    <span>旅行日</span><span>现场演出</span><span>聚会</span><span>户外</span><span>家庭</span>
+                    <span>逛街</span><span>遛娃</span><span>演唱会</span><span>周末短途</span><span>长假</span>
                 </div>
-                <p class="wf-note" lang="en" dir="ltr"><b>Visual:</b> the two tracks play side by side as the section scrolls in. Moments glow on both; on the top one the record dot turns on too late and they fade away, on the bottom one each moment gets its clip band. The scene names below become five small prints with 3-second loops.<br><b>Asset:</b> nothing new for the tracks (reuses the hero footage). Optional: five 3–4&nbsp;s loops, one per scene.</p>
             </section>
 
-            <section class="wf" id="how">
-                <div class="wf-label">使用方法</div>
-                <h2>打开、标记、保存。</h2>
-                <div class="wf-steps">
-                    <div>
-                        <h3>在原处直接打开</h3>
-                        <p>相册、文件、外接硬盘，或通过 SMB 和 WebDAV 访问的 NAS。Trimly 直接读取原片，不会复制一份。</p>
-                    </div>
-                    <div>
-                        <h3>标出重要时刻</h3>
-                        <p>拖动入点和出点，逐帧微调，跟着波形走。想剪多少个片段都行，还能截取静态图或 Live Photo，并为每个片段加上标签。</p>
-                    </div>
-                    <div>
-                        <h3>读取相机标记</h3>
-                        <p>Trimly 还能解析你在 DJI 和 GoPro 录制时手动添加的标记。</p>
-                    </div>
-                    <div>
-                        <h3>保存到相册</h3>
-                        <p>每个片段都会以原始画质回到相册，随时可以分享。</p>
-                    </div>
-                </div>
-                <p class="wf-note" lang="en" dir="ltr"><b>Visual:</b> a sticky-scroll sequence. The green playhead from the hero becomes the rail on the left of the page; each step is one clip on it. The step's screen shows the real iPhone UI at that moment.<br><b>Asset:</b> three iPhone screen recordings (or stills): import sheet with sources, timeline with clips marked, export sheet.</p>
-            </section>
-
+            <!-- 06 · ON-DEVICE INTELLIGENCE: Find Clips -->
             <section class="wf" id="find">
-                <div class="wf-label">发现精彩时刻</div>
-                <h2>一小时的素材，<br>精彩部分已找出。</h2>
-                <p class="wf-copy">设备端智能会替你聆听、观看整段录像：说了什么、笑声、动物、画面上的文字，还有音乐的节拍。留下什么，由你决定。</p>
-                <div class="wf-visual wf-demo">
-                    <div class="wf-chips">
-                        <span>“相信自己。”</span><span>笑声</span><span>动物</span><span>画面文字</span><span>精彩片段</span><span>踩准节拍</span>
+                <div class="wf-label">本地智能</div>
+                <h2>一小时的录像，<br>先让它帮你过一遍。</h2>
+                <p class="wf-copy">「找片段」把六种分析放在一个窗口里：转录文本、声音、主体、文字、精彩片段和音乐。全部在设备上跑，它只负责把候选列出来，留哪段还是你说了算；从不同分析里勾选的片段，可以一次加进时间线。点下面的例子看看每种分析在找什么。</p>
+                <div class="wf-visual wf-demo" data-tabs>
+                    <div class="wf-chips" role="tablist" aria-label="找片段的六种分析">
+                        <button type="button" role="tab" id="find-tab-transcript" aria-controls="find-panel-transcript" aria-selected="true">“生日快乐”</button>
+                        <button type="button" role="tab" id="find-tab-sound" aria-controls="find-panel-sound" aria-selected="false" tabindex="-1">笑声</button>
+                        <button type="button" role="tab" id="find-tab-subject" aria-controls="find-panel-subject" aria-selected="false" tabindex="-1">猫</button>
+                        <button type="button" role="tab" id="find-tab-text" aria-controls="find-panel-text" aria-selected="false" tabindex="-1">路牌</button>
+                        <button type="button" role="tab" id="find-tab-highlight" aria-controls="find-panel-highlight" aria-selected="false" tabindex="-1">精彩片段</button>
+                        <button type="button" role="tab" id="find-tab-music" aria-controls="find-panel-music" aria-selected="false" tabindex="-1">踩点</button>
                     </div>
-                    <div class="wf-mini-track" dir="ltr"><i style="--a:.08;--b:.12;--c:var(--clip-1)"></i><i style="--a:.33;--b:.4;--c:var(--clip-2)"></i><i style="--a:.71;--b:.76;--c:var(--clip-3)"></i></div>
-                </div>
-                <p class="wf-note" lang="en" dir="ltr"><b>Visual:</b> interactive. Tapping a chip lights up matching segments on a recorder like the hero's; the transcript chip shows translated subtitles. Small print: runs on Apple's on-device frameworks; nothing is uploaded.<br><b>Asset:</b> one 5–15&nbsp;min recording with speech, a laugh, an animal and on-screen text, plus Find Clips screenshots for each search.</p>
-            </section>
-
-            <section class="wf wf-signature" id="photos">
-                <div class="wf-label">招牌功能 · 在相册中</div>
-                <h2>回到它真正发生的那一天。</h2>
-                <p class="wf-copy">大多数剪辑工具保存片段时，都像是今天拍的。Trimly 会算出每一帧真正的拍摄时刻，于是每个片段都会出现在那个下午的照片旁边，并带上地点、相机和镜头信息。</p>
-                <div class="wf-visual wf-compare">
-                    <div class="wf-side">
-                        <span class="wf-chip">常见的导出结果</span>
-                        <p>相册网格中，片段排在<b>今天</b>之下。信息面板没有地点，也没有相机信息。</p>
+                    <div class="find-panel" role="tabpanel" id="find-panel-transcript" aria-labelledby="find-tab-transcript">
+                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.08;--b:0.12;--c:var(--clip-1)"></i><i style="--a:0.44;--b:0.47;--c:var(--clip-2)"></i><i style="--a:0.81;--b:0.86;--c:var(--clip-3)"></i></div>
+                        <p class="find-about"><b>转录文本</b>把整段录像转成文字，点一句话就跳到那里。可以按关键词搜，也可以按话题找，比如「聊晚饭吃什么的那段」；外语的录像还能翻译过来对着看。</p>
+                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「找片段」里的转录文本，搜索「生日快乐」的结果">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/find-transcript.webp</code>
+                        <p>Mac · 找片段窗口，侧栏选中「转录文本」，阅读器里搜「生日快乐」高亮出几处（最好再开一个按话题找或翻译）</p>
                     </div>
-                    <div class="wf-side wf-side-good">
-                        <span class="wf-chip wf-chip-good">由 Trimly 导出</span>
-                        <p>同一个片段排在<b>2025年10月1日 星期三 · 14:21</b>之下，和当天的照片放在一起。信息面板：地图标记在塞伦盖蒂，iPhone 17 Pro，长焦 100&nbsp;mm ƒ2.8。</p>
+                </figure>
+                    </div>
+                    <div class="find-panel" role="tabpanel" id="find-panel-sound" aria-labelledby="find-tab-sound" hidden>
+                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.22;--b:0.26;--c:var(--clip-1)"></i><i style="--a:0.3;--b:0.33;--c:var(--clip-2)"></i><i style="--a:0.67;--b:0.71;--c:var(--clip-3)"></i></div>
+                        <p class="find-about"><b>声音</b>笑声、掌声、狗叫、欢呼、音乐，几百种声音都能认出来。录了一下午的生日会，直接看哪几段大家笑得最厉害。</p>
+                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「找片段」里按声音找到的笑声和掌声">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/find-sound.webp</code>
+                        <p>Mac · 找片段窗口，侧栏选中「声音」，结果列表里是几处笑声 / 掌声 / 狗叫</p>
+                    </div>
+                </figure>
+                    </div>
+                    <div class="find-panel" role="tabpanel" id="find-panel-subject" aria-labelledby="find-tab-subject" hidden>
+                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.05;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.52;--b:0.63;--c:var(--clip-2)"></i></div>
+                        <p class="find-about"><b>主体</b>在画面里点一下你家的猫，Trimly 会找出它出现的每一段。抠出来的主体还能直接当成「信息」里的贴纸发出去。</p>
+                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「找片段」里选中一只猫，列出它出现的每一段">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/find-subject.webp</code>
+                        <p>Mac · 找片段窗口，侧栏选中「主体」，选中了一只猫或一个人，列出它出现的每一段</p>
+                    </div>
+                </figure>
+                    </div>
+                    <div class="find-panel" role="tabpanel" id="find-panel-text" aria-labelledby="find-tab-text" hidden>
+                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.37;--b:0.4;--c:var(--clip-1)"></i><i style="--a:0.9;--b:0.93;--c:var(--clip-2)"></i></div>
+                        <p class="find-about"><b>文字</b>读出画面里出现的字，路牌、菜单、展板、屏幕都算。想找刚进站的那一段，搜站名就行。</p>
+                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「找片段」里按画面文字找到的路牌和站名">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/find-text.webp</code>
+                        <p>Mac · 找片段窗口，侧栏选中「文字」，列出画面里的路牌 / 站名 / 菜单文字</p>
+                    </div>
+                </figure>
+                    </div>
+                    <div class="find-panel" role="tabpanel" id="find-panel-highlight" aria-labelledby="find-tab-highlight" hidden>
+                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.14;--b:0.22;--c:var(--clip-1)"></i><i style="--a:0.47;--b:0.56;--c:var(--clip-2)"></i><i style="--a:0.8;--b:0.88;--c:var(--clip-3)"></i></div>
+                        <p class="find-about"><b>精彩片段</b>把整段画面看一遍，按精彩程度排出候选。不知道从哪儿下手的时候，先从这里挑。</p>
+                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「找片段」里按精彩程度排好的候选片段">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/find-highlight.webp</code>
+                        <p>Mac · 找片段窗口，侧栏选中「精彩片段」，按精彩程度排好的候选</p>
+                    </div>
+                </figure>
+                    </div>
+                    <div class="find-panel" role="tabpanel" id="find-panel-music" aria-labelledby="find-tab-music" hidden>
+                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.1;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.26;--b:0.34;--c:var(--clip-2)"></i><i style="--a:0.42;--b:0.5;--c:var(--clip-3)"></i><i style="--a:0.58;--b:0.66;--c:var(--clip-1)"></i></div>
+                        <p class="find-about"><b>音乐</b>分析背景音乐的节拍和段落，标出适合下刀的位置。片段的入点出点可以吸附到节拍上，剪出来更顺。</p>
+                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「找片段」里的音乐段落和节拍">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/find-music.webp</code>
+                        <p>Mac · 找片段窗口，侧栏选中「音乐」，音乐段落图和节拍，片段边缘吸附在节拍上</p>
+                    </div>
+                </figure>
                     </div>
                 </div>
                 <ul class="wf-points">
-                    <li>旅行素材可以选择时区</li>
+                    <li>自动给片段起标签，挑一张好看的封面</li>
+                    <li>给整段录像写一句摘要，Spotlight 里也搜得到</li>
+                    <li>GoPro 和 DJI 录制时打的标记也能读出来</li>
+                    <li>Apple TV 上也能直接跳到声音、音乐和相机标记里的精彩时刻</li>
                 </ul>
-                <p class="wf-note" lang="en" dir="ltr"><b>Visual:</b> the hero's prints drop into a Photos-style day grid. A toggle switches between "typical export" and "Trimly". This is the section to spend the most effort on.<br><b>Asset:</b> one clip's real Photos grid (the day it was shot, 8–12 neighbouring photos) and its Info panel, on iPhone or Mac. Plus the same view for a "typical" export for comparison.</p>
+                <p class="wf-aside">这些功能全部基于 Apple 系统自带的框架，在设备上跑完，素材不会上传，也没有第三方 AI。部分功能需要设备支持 Apple 智能。</p>
             </section>
 
+            <!-- 07 · LOG: LUT written back to Photos -->
             <section class="wf" id="log">
-                <div class="wf-label">拍摄 Log</div>
-                <h2>放心拍 Log，<br>相册里依然好看。</h2>
-                <p class="wf-copy">Log 能为每个场景保留最多细节，但它从相机里出来时灰暗、平淡。调色以前要花一整晚，所以很多人索性不再拍 Log。用 Trimly，只需选一次 LUT，调色效果就会直接保存回相册里的视频。在相册中滑动浏览，它看起来就像你当时的那一天。</p>
+                <div class="wf-label">Log</div>
+                <h2>Log 可以一直开着了。</h2>
+                <div class="wf-prose">
+                    <p>Log 的好处不用多说，坏处是在「照片」里看起来灰蒙蒙的。想看正常的颜色，就得开剪辑软件调色、导出、再存回去，一来二去，干脆就不拍 Log 了。</p>
+                    <p>在 Trimly 里给视频选一个 LUT，它会直接把调色写回「照片」里的那个视频。原片还在，随时可以复原。在主页选中一堆视频，一次就能全部套上。</p>
+                </div>
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
-                        <span>相册 · 最近项目</span>
+                        <span>照片 · 最近项目</span>
                         <span class="wf-library-action">应用 LUT · Apple Log 2 → Rec.&nbsp;709 · 6 个视频</span>
                     </div>
                     <div class="wf-library-grid"><img src="../img/strip-01.webp" alt="" style="--i:0"><img src="../img/strip-08.webp" alt="" style="--i:1"><img src="../img/strip-14.webp" alt="" style="--i:2"><img src="../img/strip-03.webp" alt="" style="--i:3"><img src="../img/strip-10.webp" alt="" style="--i:4"><img src="../img/strip-16.webp" alt="" style="--i:5"></div>
                 </div>
                 <ul class="wf-points">
-                    <li>原始 Log 会保留，随时可以去掉效果</li>
-                    <li>在主屏幕上选中多个视频，一起调色</li>
-                    <li>导出的片段已带有调好的效果</li>
-                    <li>内置 Apple Log 2 及其他热门品牌设备的还原 LUT</li>
+                    <li>内置 Apple Log 2、DJI D-Log / D-Log M、GoPro GP-Log、Insta360 I-Log 的还原 LUT</li>
+                    <li>也可以导入自己的 .cube 文件，iCloud 会同步到其他设备</li>
+                    <li>从 Log 视频里剪出来的片段，导出时就带着颜色</li>
+                    <li>其他视频也可以在「照片」的编辑界面里直接套 LUT</li>
                 </ul>
-                <p class="wf-note" lang="en" dir="ltr"><b>Visual:</b> as the section scrolls in, flat Log thumbnails in a Photos grid turn graded one by one (working sketch above, with a simulated Log look). Then a before/after slider with a tab per camera.<br><b>Asset:</b> (1) a real Photos grid before and after a batch apply, on iPhone and Mac; (2) a Log frame and its graded version for each camera brand, 2400&nbsp;px wide; (3) a screen recording: Home → select videos → Apply LUT → open Photos.</p>
+                <figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="Log 原片和套上 LUT 之后的对比">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-compare.webp</code>
+                        <p>Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比</p>
+                    </div>
+                </figure>
             </section>
 
-            <section class="wf" id="devices">
-                <div class="wf-label">全部设备</div>
-                <h2>在 iPhone 上开始，在 Mac 上完成。<br>在电视上观看。</h2>
-                <p class="wf-copy">在回家的路上标记片段，回到书桌前接着剪，再到客厅里为大家播放精彩部分。iCloud 同步的是你的编辑，从不包括素材。</p>
-                <div class="wf-visual wf-devices">
-                    <div>iPhone<small>在通勤路上</small></div>
-                    <div>iPad<small>在沙发上</small></div>
-                    <div>Mac<small>在书桌前</small></div>
-                    <div>Apple TV<small>和大家一起</small></div>
+            <!-- 08 · 360°: raw files from the camera, no vendor app -->
+            <section class="wf" id="spherical">
+                <div class="wf-label">360° 全景</div>
+                <h2>这次，<br>把全景相机也带上。</h2>
+                <div class="wf-prose">
+                    <p>全景视频是最麻烦的。「照片」打不开原始文件，只能先在厂商 App 里导出一遍，一段动辄几十 G，导完还得再剪。</p>
+                    <p>Trimly 直接读相机里拷出来的原始文件，拖一拖就能转视角。觉得哪个角度好看，就把这个视角导出成普通视频存进「照片」；想保留全景，也可以导出完整的 360° 视频。</p>
                 </div>
+                <div class="wf-cams" dir="ltr">
+                    <span><b>.osv</b>DJI Osmo 360</span>
+                    <span><b>.insv</b>Insta360 X3 · X4 · X5</span>
+                    <span><b>.360</b>GoPro MAX · MAX 2</span>
+                </div>
+                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Trimly 编辑器里打开的 360° 原始文件，正在转动视角">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-editor.webp</code>
+                        <p>Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角，时间线上有片段</p>
+                    </div>
+                </figure>
                 <ul class="wf-points">
-                    <li>接力与「继续剪辑」小组件</li>
-                    <li>用于裁剪与导出的快捷指令操作</li>
+                    <li>每个片段可以有自己的视角，也可以跟着你拖出来的运镜走</li>
+                    <li>用相机记录的陀螺仪数据防抖、锁定地平线</li>
+                    <li>LUT、HDR 和导出设置都和普通视频一样</li>
+                    <li>Mac 上在 Finder 里按空格就能预览全景原片，缩略图也正常显示</li>
                 </ul>
-                <p class="wf-note" lang="en" dir="ltr"><b>Visual:</b> the same project on four screens in a row, with a progress line passing through them like a clip moving along a timeline.<br><b>Asset:</b> matching screenshots of the same project on each device (the App Store set nearly covers this; the Apple TV editor shot needs real footage instead of a slide).</p>
+                <p class="wf-aside">说在前面：拼接用的是相机文件里的标定数据，个别机型上能看出一点接缝；防抖只旋转画面、不裁切，效果和厂商 App 还有差距。这两块我还在继续改。</p>
             </section>
         </div>
 
+        <!-- 09 · QUALITY & FORMATS: the dark edit bay -->
         <section class="wf-bay" id="bay">
             <div class="story">
                 <section class="wf">
-                    <div class="wf-label">面向发烧友 · 剪辑工作间</div>
-                    <h2>为你有意拍摄的素材而生。</h2>
-                    <p class="wf-copy">HDR、无损音频、存满原片的 NAS，还有一位等着你挑选素材的剪辑师。需要时，这款快速工具也能深入到更细的层面。</p>
-                    <div class="wf-grid">
-                        <div><b>全程 HDR</b>HDR 素材从导入到导出都保持 HDR。</div>
-                        <div><b>无损音频</b>保留原始声音，包括 PCM。</div>
-                        <div><b>逐帧精准</b>片段边缘会对齐到帧和音频采样。</div>
-                        <div><b>交给你的剪辑师</b>导出 FCPXML、EDL 和 SRT。</div>
+                    <div class="wf-label">画质与格式</div>
+                    <h2>拍的是什么，<br>存下来还是什么。</h2>
+                    <p class="wf-copy">我不希望大家再为了存一个片段转一遍码。能不动的地方 Trimly 就不动；真要进剪辑软件做 vlog，挑好的片段也可以直接交过去。</p>
+                    <div class="wf-grid wf-grid-3">
+                        <div><b>HDR 保持 HDR</b>HDR 素材从打开到导出都保持 HDR。</div>
+                        <div><b>不转码</b>不需要重新编码时，原始画面和声音直接拷出来（passthrough），几乎瞬间完成。</div>
+                        <div><b>逐帧精准</b>片段边缘对齐到帧和音频采样。</div>
+                        <div><b>更多格式</b>MKV、WebM 也能打开，还有原始 PCM 录音。</div>
+                        <div><b>NAS 不用先下载</b>通过 SMB 或 WebDAV 直接播放和剪辑，不用把整个文件拉下来。</div>
+                        <div><b>交给剪辑软件</b>导出 FCPXML、EDL，转写可以导出成 SRT 字幕。</div>
                     </div>
-                    <p class="wf-note" lang="en" dir="ltr"><b>Visual:</b> the page turns dark like the app's editor, with the Mac editor full-bleed behind the grid.<br><b>Asset:</b> a clean Mac editor screenshot with a file open from an SMB share, ideally HDR footage.</p>
+                    <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Mac 上的深色编辑器，打开的是 NAS 上的 HDR 素材">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/bay-mac.webp</code>
+                        <p>Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材</p>
+                    </div>
+                </figure>
                 </section>
             </div>
         </section>
 
         <div class="story">
-            <section class="wf">
-                <div class="wf-label">隐私</div>
-                <h2>你的素材，从不离开你的设备。</h2>
-                <p class="wf-copy">Trimly 没有自己的服务器，只会连接你添加的网络共享和 Apple 的 iCloud。智能功能全部基于 Apple 系统内置的框架，绝不使用第三方 AI。只有在打开你选择的媒体、保存你导出的片段时，才会请求访问相册；网络共享的密码保存在你的钥匙串中。</p>
-                <div class="wf-grid wf-grid-3">
-                    <div><b>无需账号</b>无需注册。</div>
-                    <div><b>无追踪</b>没有分析、广告或遥测。</div>
-                    <div><b>仅在设备上</b>你的素材从不离开设备。</div>
+            <!-- 10 · DEVICES, SYNC & SHARED WORKSPACES -->
+            <section class="wf" id="devices">
+                <div class="wf-label">多设备与协作</div>
+                <h2>路上用 iPhone 挑，<br>回家在 Mac 上接着弄。</h2>
+                <p class="wf-copy">回家路上用手机标几段，到家坐到电脑前接着做，晚上在客厅的 Apple TV 上放给家里人看。iCloud 只同步编辑记录，视频本身不上传，所以另一台设备需要能访问到同一个文件，比如同一个「照片」图库、iCloud 云盘或者同一台 NAS。</p>
+                <div class="wf-visual wf-devices">
+                    <div>iPhone<small>在路上</small></div>
+                    <div>iPad<small>在沙发上</small></div>
+                    <div>Mac<small>在书桌前</small></div>
+                    <div>Apple TV<small>和家里人一起</small></div>
                 </div>
-                <p class="wf-note" lang="en" dir="ltr"><b>Visual:</b> quiet, type-only band; one line icon.</p>
+                <ul class="wf-points">
+                    <li>接力和「继续剪辑」小组件，换台设备从上次停下的地方开始</li>
+                    <li>可以建多个工作区，比如每次旅行单独放一个</li>
+                </ul>
+
+                <div class="wf-collab">
+                    <div>
+                        <h3 class="wf-sub">一起出去玩的朋友，也可以一起挑</h3>
+                        <p class="wf-copy">把一个工作区共享给其他 Trimly 用户，谁标了片段、改了标签，其他人那边很快就能看到。素材各自保存，Trimly 按文件内容认出是不是同一个视频，文件名不一样也没关系。</p>
+                        <p class="wf-aside">需要注意：共享的只是编辑记录，视频本身不会传给对方。「照片」里的素材没法共享，共享之前得先把文件放到大家都拿得到的地方，比如共享的 NAS 或网盘。</p>
+                    </div>
+                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="共享给同行朋友的旅行工作区">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/collab-share.webp</code>
+                        <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
+                    </div>
+                </figure>
+                </div>
+            </section>
+
+            <!-- 11 · AUTOMATION: the CLI first, then Shortcuts and AppleScript; all three cover the whole app -->
+            <section class="wf" id="automation">
+                <div class="wf-label">自动化</div>
+                <h2>App 里的每个功能，<br>命令行都能调。</h2>
+                <div class="wf-prose">
+                    <p>Mac 版 Trimly 自带一个 trimly 命令行工具。导入、标片段、套 LUT、写回「照片」、调全景视角、跑「找片段」的各项分析、导出、管理工作区和 NAS，App 里能做的事都有对应的命令。输出是 JSON，有明确的退出码，耗时的任务会以 job 的形式在后台跑，可以查询、等待或取消。写成脚本定时跑，或者直接交给 AI agent 去操作，都很顺手。</p>
+                    <p>快捷指令和 AppleScript 也一样，覆盖 App 的全部功能，不是只挑了几个常用操作。iPhone 和 iPad 上用快捷指令；Mac 上需要盯着窗口做的事，比如看片时在播放头这里打个点，用 AppleScript 更方便。三种方式用的是同一套文档和片段 id，混着用也没问题。</p>
+                </div>
+                <div class="wf-auto">
+                    <figure class="wf-auto-card wf-auto-cli">
+                        <figcaption>命令行 · Mac</figcaption>
+                        <pre class="wf-term" dir="ltr"><code><span class="c"># 旅行回来，把 NAS 上的录像整理进「照片」</span>
+<span class="p">$</span> trimly import network NAS Trip/day1.mov
+<span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language zh-CN
+<span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query '生日快乐'
+<span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label '吹蜡烛'
+<span class="p">$</span> trimly export file-a1b2c3d4 --photos --album '旅行' --json</code></pre>
+                    </figure>
+                    <figure class="wf-auto-card">
+                        <figcaption>快捷指令 · iPhone、iPad、Mac</figcaption>
+                        <div class="wf-shortcut">
+                            <p class="wf-shortcut-name">旅行回来</p>
+                            <div class="wf-action"><i style="--c:#f2a33a"></i><span>查找系统相册视频 · 最近 7 天</span></div>
+                            <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>将 LUT 保存到系统相册 · Apple Log 2 → Rec.&nbsp;709</span></div>
+                            <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>导出片段 · 到「照片」</span></div>
+                        </div>
+                    </figure>
+                    <figure class="wf-auto-card">
+                        <figcaption>AppleScript · Mac</figcaption>
+                        <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 看片时按一下，把前 10 秒存成片段</span>
+<span class="k">tell</span> application "Trimly"
+    <span class="k">tell</span> front window
+        <span class="k">set</span> t <span class="k">to</span> playhead
+        <span class="k">make</span> new clip at end of clips ¬
+            of current document with properties ¬
+            {start time:(t - 10), end time:t}
+    <span class="k">end tell</span>
+<span class="k">end tell</span></code></pre>
+                    </figure>
+                </div>
+                <ul class="wf-points">
+                    <li>命令行、快捷指令、AppleScript 都覆盖 App 的全部功能</li>
+                    <li>命令行输出 JSON，耗时任务可以查询、等待、取消</li>
+                    <li>三种方式共用同一套文档和片段 id，可以混着用</li>
+                    <li>命令行在设置里一键安装，自带 man 手册，也能生成 shell 补全</li>
+                </ul>
+            </section>
+
+            <!-- 12 · PRIVACY -->
+            <section class="wf" id="privacy">
+                <div class="wf-label">隐私</div>
+                <h2>没有账号，<br>也没有服务器。</h2>
+                <p class="wf-copy">Trimly 不用注册，除了 iCloud 和你自己添加的 NAS，哪儿也不连。智能功能全部用 Apple 系统自带的框架在设备上跑，没有接入任何第三方的统计、广告或 AI 服务。</p>
+                <div class="wf-grid wf-grid-3">
+                    <div><b>不用注册</b>没有账号，也没有登录。</div>
+                    <div><b>不追踪</b>没有统计、广告或遥测。</div>
+                    <div><b>素材不离开设备</b>处理和分析都在本机完成。</div>
+                </div>
+            </section>
+
+            <!-- 13 · PRICING: free download, 3-day trial, one-time purchase -->
+            <section class="wf" id="pricing">
+                <div class="wf-label">价格</div>
+                <h2>一次付费，永久解锁。<br>没有订阅。</h2>
+                <p class="wf-copy">从 2.0 开始，Trimly 改成免费下载。下载后可以完整试用 3 天，到期不会自动扣费。觉得好用，付一次钱就永久解锁全部功能，不用每个月惦记着续费。iPhone、iPad、Mac、Apple TV 买一次都能用。</p>
+                <div class="wf-tickets">
+                    <div class="wf-ticket">
+                        <p class="wf-ticket-name">不付费</p>
+                        <p class="wf-ticket-price">免费</p>
+                        <p>打开素材、标片段、试 LUT 和全景视角都可以，只是成果带不出 Trimly。</p>
+                    </div>
+                    <div class="wf-ticket">
+                        <p class="wf-ticket-name">试用</p>
+                        <p class="wf-ticket-price">3 天</p>
+                        <p>所有功能都能用，包括智能功能、NAS、共享工作区和自动化。到期不扣费。</p>
+                    </div>
+                    <div class="wf-ticket wf-ticket-full">
+                        <p class="wf-ticket-name">完整版</p>
+                        <p class="wf-ticket-price">[价格待定]</p>
+                        <p>一次付费，永久解锁。导出、写回「照片」和全部功能都可以用，全平台通用。</p>
+                    </div>
+                </div>
+                <p class="wf-aside">1.x 时期买过 Trimly 的朋友，升级到 2.0 直接就是完整版，不用再花钱。</p>
             </section>
         </div>
+
+        <!-- 14 · CLOSING -->
+        <section class="closing">
+            <h2>下次出门，<br>记得一直开着录。</h2>
+            <p>回来以后，「照片」里看到的就是你想留下的那几分钟。</p>
+            <a class="btn-store" href="https://apps.apple.com/app/id6773276396">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                <span>在 App Store 下载</span>
+            </a>
+            <p class="fine">免费下载 · 3 天完整试用 · 一次付费永久解锁</p>
+        </section>
     </main>
 
     <footer class="site-foot">
@@ -309,7 +600,7 @@
                     <img src="../../assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
                     <span>Trimly</span>
                 </a>
-                <p class="foot-tagline">美好回忆，触手可及。</p>
+                <p class="foot-tagline">让你记录的美好生活，触手可及。</p>
                 <a class="btn-store btn-small" href="https://apps.apple.com/app/id6773276396"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>在 App Store 下载</span></a>
                 <p class="foot-platforms">iPhone · iPad · Mac · Apple TV</p>
             </div>

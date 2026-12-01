@@ -1,5 +1,6 @@
 // Hero: a playhead scrubs one long recording, marks three clips, and each clip
-// lifts off the timeline and lands on the desk as a print.
+// lifts off the timeline and lands on the desk as a print. On the way it also
+// grabs one Live Photo: a short pause, a flash on the film, a LIVE badge.
 
 (() => {
     const hero = document.querySelector('.hero');
@@ -14,6 +15,7 @@
     const SPEED_IDLE = 0.17; // timeline fraction per second outside a clip
     const SPEED_MARKING = 0.085; // slower while a clip is being marked
     const HOLD_AFTER_MARK_MS = 260;
+    const HOLD_FOR_STILL_MS = 650; // the shutter press
 
     const recorder = hero.querySelector('.recorder');
     const track = hero.querySelector('[data-track]');
@@ -24,6 +26,9 @@
     const pill = hero.querySelector('[data-pill]');
     const count = hero.querySelector('[data-count]');
     const replay = hero.querySelector('[data-replay]');
+    const live = hero.querySelector('[data-live]');
+    const still = hero.querySelector('[data-still]');
+    const stillP = still ? parseFloat(still.style.getPropertyValue('--p')) : 2;
     const ranges = [...hero.querySelectorAll('[data-range]')].map(el => ({
         el,
         a: parseFloat(el.style.getPropertyValue('--a')),
@@ -37,6 +42,7 @@
         markStart: recorder.dataset.tMarkStart,
         markEnd: recorder.dataset.tMarkEnd,
         saved: recorder.dataset.tSaved,
+        live: recorder.dataset.tLive,
     };
 
     prints.forEach(p => p.style.setProperty('--r', p.dataset.r || '0'));
@@ -56,7 +62,7 @@
         seed = (seed * 16807) % 2147483647;
         return seed / 2147483647;
     };
-    const centers = ranges.map(r => (r.a + r.b) / 2);
+    const centers = [...ranges.map(r => (r.a + r.b) / 2), ...(still ? [stillP] : [])];
     for (let i = 0; i < WAVE_BARS; i++) {
         const x = i / (WAVE_BARS - 1);
         let h = 0.12 + rand() * 0.28;
@@ -96,8 +102,12 @@
             r.el.classList.add('is-marked');
         });
         prints.forEach(p => p.classList.add('is-landed'));
+        still?.classList.add('is-taken');
         setPlayhead(END_P);
         count.textContent = String(ranges.length);
+        if (live) {
+            live.textContent = still ? '1' : '0';
+        }
         setPill(label.saved, 'saved');
     };
 
@@ -141,12 +151,17 @@
             p.classList.remove('is-landed');
         });
         count.textContent = '0';
+        if (live) {
+            live.textContent = '0';
+        }
+        still?.classList.remove('is-taken', 'is-flash');
         setPill(label.scrubbing, null);
 
         let p = 0;
         let last = performance.now();
         let holdUntil = 0;
         let landed = 0;
+        let stillTaken = !still;
 
         const tick = now => {
             const dt = Math.min(0.05, (now - last) / 1000);
@@ -157,6 +172,22 @@
                 p = Math.min(END_P, p + dt * (active ? SPEED_MARKING : SPEED_IDLE));
             }
             setPlayhead(p);
+
+            if (!stillTaken && p >= stillP) {
+                stillTaken = true;
+                still.classList.add('is-taken', 'is-flash');
+                setTimeout(() => still.classList.remove('is-flash'), 700);
+                if (live) {
+                    live.textContent = '1';
+                }
+                setPill(label.live, 'marking');
+                holdUntil = now + HOLD_FOR_STILL_MS;
+                setTimeout(() => {
+                    if (p < END_P && !ranges.some(r => r.el.classList.contains('is-marking'))) {
+                        setPill(label.scrubbing, null);
+                    }
+                }, 1100);
+            }
 
             ranges.forEach((r, i) => {
                 if (p >= r.a && !r.el.classList.contains('is-marking') && !r.el.classList.contains('is-marked')) {

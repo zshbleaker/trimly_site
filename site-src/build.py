@@ -13,6 +13,7 @@ every other language at OUT/<lang>/.
 Translations may contain inline HTML, but must keep exactly the same tags, in the same
 order, as the English string; the build checks this.
 """
+import hashlib
 import html
 import json
 import re
@@ -41,6 +42,15 @@ APPLE_LOGO = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><p
 
 TAG = re.compile(r"<[^>]+>")
 PLACEHOLDER = re.compile(r"\{\{([\w.]+)\}\}")
+SHOT = re.compile(r"\{\{shot:([\w-]+)\}\}")
+SHOTS = json.loads((SRC / "shots.json").read_text())
+SHOT_DIR = OUT / "img" / "shots"
+
+
+def versioned(name):
+    """Asset URL with a short content hash, so browsers never pair new HTML with an old cached script or stylesheet."""
+    digest = hashlib.sha256((OUT / name).read_bytes()).hexdigest()[:10]
+    return f"{name}?v={digest}"
 
 
 # ---------- Strings ----------
@@ -108,7 +118,7 @@ def head(s, folder, page, title, description, root, scripts=""):
 {alternates}
     <link rel="alternate" hreflang="x-default" href="{absolute("", page)}">
     <link rel="icon" type="image/png" sizes="32x32" href="{root}../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="{root}next.css">{scripts}
+    <link rel="stylesheet" href="{root}{versioned("next.css")}">{scripts}
 </head>'''
 
 
@@ -206,8 +216,27 @@ def document(s, folder, page, title, description, body, scripts=""):
 
 # ---------- Pages ----------
 
+def shot(name, s, root):
+    """A screenshot slot. Drop next/img/shots/<name>.webp in and the next build uses it;
+    until then the slot renders a placeholder that says what to capture."""
+    spec = SHOTS[name]
+    alt = html.escape(s["shots"].get(name, ""), quote=True)
+    kind = f' shot-{spec["kind"]}' if spec.get("kind") else ""
+    style = f'style="--ratio:{spec["ratio"]}"'
+    if (SHOT_DIR / f"{name}.webp").exists():
+        return f'<figure class="shot{kind}" {style}><img src="{root}img/shots/{name}.webp" alt="{alt}" loading="lazy"></figure>'
+    return f'''<figure class="shot shot-empty{kind}" {style} role="img" aria-label="{alt}">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/{name}.webp</code>
+                        <p>{html.escape(spec["spec"])}</p>
+                    </div>
+                </figure>'''
+
+
 def home_body(s, root):
     template = (SRC / "templates" / "index.html").read_text()
+    template = SHOT.sub(lambda m: shot(m.group(1), s, root), template)
     extra = {"root": root, "store": STORE, "appleLogo": APPLE_LOGO, "supportHref": "support.html"}
 
     def value(key):
@@ -284,7 +313,7 @@ def changelog_body(s):
         </header>
 
         <div class="draft-banner draft-banner-page" lang="en" dir="ltr">
-            <p><b>Draft</b> — 1.8.1 is the published App Store text. Earlier entries are drafted from the commit history; please review before publishing.</p>
+            <p><b>Draft</b> — 2.0 is drafted from the app’s commit history and design docs (release date TBD). 1.8.1 is the published App Store text; earlier entries are drafted from the commit history. Please review before publishing.</p>
         </div>
 
         <div class="releases">
@@ -347,7 +376,7 @@ def main():
         root = "../" if folder else ""
         out = OUT / folder if folder else OUT
         out.mkdir(parents=True, exist_ok=True)
-        scripts = f'\n    <script defer src="{root}hero.js"></script>\n    <script defer src="{root}sections.js"></script>'
+        scripts = f'\n    <script defer src="{root}{versioned("hero.js")}"></script>\n    <script defer src="{root}{versioned("sections.js")}"></script>'
         pages = {
             "index.html": (s["home"]["title"], s["home"]["description"], home_body(s, root), scripts),
             "support.html": (s["support"]["title"], s["support"]["description"], support_body(s), ""),
