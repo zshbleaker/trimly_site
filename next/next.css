@@ -370,6 +370,17 @@ a { color: inherit; }
 }
 
 .nav-end { display: flex; align-items: center; gap: 10px; margin-inline-start: auto; }
+.nav-end .lang,
+.nav-end .btn-small {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 34px;
+    padding-block: 0;
+    font-size: 13px;
+    line-height: 1;
+}
 
 .lang-menu { position: relative; }
 .lang-menu summary { list-style: none; }
@@ -404,12 +415,13 @@ a { color: inherit; }
 .lang-list a[aria-current]:hover { color: #fff; }
 
 .lang {
-    font: 700 12px/1 var(--font);
+    font-weight: 700;
+    font-family: var(--font);
     color: var(--ink-2);
     background: linear-gradient(180deg, var(--pill-top), var(--pill-low));
     border: 1px solid var(--pill-edge);
     border-radius: 999px;
-    padding: 7px 11px;
+    padding-inline: 15px;
     cursor: pointer;
     text-shadow: var(--emboss);
     box-shadow: 0 1px 2px rgba(40, 30, 15, 0.12);
@@ -1801,7 +1813,6 @@ a { color: inherit; }
 .wf-collab .shot { margin: 0; }
 .wf-collab .wf-sub { margin-block-start: 0; }
 
-/* Automation: a shortcut and a terminal, side by side */
 /* Automation: the CLI across the top, Shortcuts and AppleScript side by side below */
 .wf-auto {
     display: grid;
@@ -1809,8 +1820,14 @@ a { color: inherit; }
     gap: 22px;
     margin-block-start: 30px;
     align-items: start;
+    min-width: 0;
+    max-width: 100%;
 }
 .wf-auto-cli { grid-column: 1 / -1; }
+.wf-auto-card {
+    min-width: 0;
+    max-width: 100%;
+}
 .wf-auto-card figcaption {
     margin-block-end: 10px;
     font: 700 12px/1.4 var(--label);
@@ -1822,6 +1839,8 @@ a { color: inherit; }
 .wf-term .k { color: #ff8c7a; }
 .wf-script { line-height: 1.65; }
 .wf-shortcut {
+    min-width: 0;
+    max-width: 100%;
     padding: 16px;
     border-radius: 16px;
     background: linear-gradient(160deg, #5b7cf0, #8a5be0);
@@ -1832,6 +1851,7 @@ a { color: inherit; }
     display: flex;
     align-items: center;
     gap: 10px;
+    min-width: 0;
     padding: 10px 12px;
     border-radius: 10px;
     background: rgba(255, 255, 255, 0.94);
@@ -1848,16 +1868,27 @@ a { color: inherit; }
     background: var(--c);
     box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) inset;
 }
+.wf-action span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
 .wf-term {
     margin: 0;
+    max-width: 100%;
     padding: 16px 18px;
     border-radius: 12px;
     overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
     background: linear-gradient(180deg, #24272c, #1b1d21);
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), 0 18px 40px rgba(20, 20, 20, 0.25);
     color: #e8e6e1;
     font: 12.5px/1.8 var(--mono);
     text-align: left;
+}
+.wf-term code {
+    display: block;
+    min-width: max-content;
 }
 .wf-term .c { color: #8a8a8e; }
 .wf-term .p { color: var(--playhead); }
@@ -1913,6 +1944,12 @@ a { color: inherit; }
     .wf-collab, .wf-auto, .wf-tickets { grid-template-columns: 1fr; }
     .wf-auto-cli { grid-column: auto; }
     .shot-row-phones { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 2fr); gap: 12px; }
+}
+@media (max-width: 520px) {
+    .wf-auto-cli .wf-term,
+    .wf-term { font-size: 12px; padding: 14px 14px; }
+    .wf-shortcut { padding: 14px; }
+    .wf-action { font-size: 12.5px; padding: 9px 10px; }
 }
 
 /* ---------- Footer ---------- */
@@ -2014,15 +2051,14 @@ a { color: inherit; }
     text-shadow: var(--emboss);
 }
 @media (prefers-color-scheme: dark) { .page-chips a { --sheen: rgba(255, 255, 255, 0.12); } }
-.foot-legal { max-width: 72em; font-size: 11.5px; line-height: 1.6; color: var(--ink-3); }
-.foot-copy { margin-block-start: 12px; font-size: 11.5px; color: var(--ink-3); }
+.foot-copy { font-size: 11.5px; color: var(--ink-3); }
 .foot-copy a { color: var(--ink-2); }
 
 @media (max-width: 860px) {
     .foot-inner { grid-template-columns: 1fr; }
 }
 
-/* ---------- Subpages: support, changelog, privacy ---------- */
+/* ---------- Subpages: support, changelog, privacy, trademarks ---------- */
 
 .page {
     max-width: 860px;
@@ -2209,6 +2245,12 @@ a { color: inherit; }
     line-height: 1.2;
 }
 :is(:lang(zh), :lang(ja), :lang(ko)) .hero h1 { line-height: 1.12; }
+/* Japanese kinsoku: don't leave particles/punctuation alone at the start of a line. */
+:lang(ja) :is(h1, h2) {
+    line-break: strict;
+    word-break: keep-all;
+    overflow-wrap: normal;
+}
 :lang(ar) :is(.wf-label, .page-eyebrow, .foot-cols h2, .release h3, .wf-scenes span, .wf-chip) { letter-spacing: 0; }
 /* Handwriting in CJK reads better a touch larger */
 :is(:lang(zh), :lang(ja), :lang(ko)) :is(.tag, .wf-devices small, .foot-tagline) { font-size: 1.12em; }

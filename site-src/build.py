@@ -10,7 +10,7 @@ and {{root}} by the path back to the shared assets. A list of strings or objects
 with {{#each home.some.list}} … {{/each}} (each on its own line); inside, {{this}} is the item,
 {{this.key}} a field of it and {{@index}} its position (from 0). Lists render at the length of
 each language's own list, so adding, removing or reordering items needs no template change.
-Support, changelog and privacy are
+Support, changelog, privacy and trademarks are
 generated from their string arrays below. Output is plain HTML: English at OUT/,
 every other language at OUT/<lang>/.
 
@@ -40,7 +40,7 @@ LANGS = [
     ("es", "es", "es", "Español"),
     ("ar", "ar", "ar", "العربية"),
 ]
-PAGES = ["index.html", "support.html", "changelog.html", "privacy.html"]
+PAGES = ["index.html", "support.html", "changelog.html", "privacy.html", "trademarks.html"]
 CLIP_COLORS = ["var(--clip-1)", "var(--clip-2)", "var(--clip-3)"]
 
 APPLE_LOGO = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>'
@@ -238,13 +238,12 @@ def footer(s, folder, page, root):
                     <h2>{f["legal"]}</h2>
                     <ul>
                         {link("privacy.html", f["privacy"], "privacy.html")}
-                        {link("#notices", f["trademarks"], None)}
+                        {link("trademarks.html", f["trademarks"], "trademarks.html")}
                     </ul>
                 </div>
             </nav>
         </div>
         <div class="foot-bottom">
-            <p class="foot-legal" id="notices">{f["notices"]}</p>
             <p class="foot-copy">&copy; 2026 Trimly · {f["crafted"]} <a href="https://zshbleaker.me" rel="noopener">@zshbleaker</a></p>
         </div>
     </footer>'''
@@ -347,7 +346,14 @@ def changelog_body(s):
     c = s["changelog"]
     entries = []
     for i, r in enumerate(c["releases"]):
-        new = "\n".join(f"                <li>{x}</li>" for x in r["new"])
+        new = ""
+        if r["new"]:
+            added = "\n".join(f"                <li>{x}</li>" for x in r["new"])
+            new = f'''
+            <h3>{c["whatsNew"]}</h3>
+            <ul>
+{added}
+            </ul>'''
         fixes = ""
         if r["fixes"]:
             fixed = "\n".join(f"                <li>{x}</li>" for x in r["fixes"])
@@ -358,11 +364,7 @@ def changelog_body(s):
             </ul>'''
         entries.append(f'''        <article class="release" id="v{r["version"]}" style="--c:{CLIP_COLORS[i % 3]}">
             <p class="release-meta"><span class="release-version">{r["version"]}</span><span>{r["date"]}</span></p>
-            <h2>{r["headline"]}</h2>
-            <h3>{c["whatsNew"]}</h3>
-            <ul>
-{new}
-            </ul>{fixes}
+            <h2>{r["headline"]}</h2>{new}{fixes}
         </article>''')
     entries = "\n\n".join(entries)
     return f'''        <header class="page-head">
@@ -372,7 +374,7 @@ def changelog_body(s):
         </header>
 
         <div class="draft-banner draft-banner-page" lang="en" dir="ltr">
-            <p><b>Draft</b> — 2.0 is drafted from the app’s commit history and design docs (release date TBD). 1.8.1 is the published App Store text; earlier entries are drafted from the commit history. Please review before publishing.</p>
+            <p><b>Draft</b> — 2.0 is drafted from design docs (release date TBD). 1.9.1–1.3.1 follow published App Store notes plus local release notes; 1.3.0 and earlier follow git tags and local notes. Please review before publishing.</p>
         </div>
 
         <div class="releases">
@@ -408,6 +410,25 @@ def privacy_body(s):
         <p class="prose-contact">{p["contact"]} <a href="mailto:{MAIL}">{MAIL}</a>.</p>'''
 
 
+def trademarks_body(s):
+    p = s["trademarksPage"]
+    sections = "\n".join(
+        f'''            <section>
+                <h2>{x["h"]}</h2>
+                <p>{x["p"]}</p>
+            </section>''' for x in p["sections"]
+    )
+    return f'''        <header class="page-head">
+            <p class="page-eyebrow">{p["eyebrow"]}</p>
+            <h1>{p["h1"]}</h1>
+            <p class="page-lede">{p["lede"]}</p>
+        </header>
+
+        <div class="prose">
+{sections}
+        </div>'''
+
+
 # ---------- Build ----------
 
 def main():
@@ -435,12 +456,14 @@ def main():
         root = "../" if folder else ""
         out = OUT / folder if folder else OUT
         out.mkdir(parents=True, exist_ok=True)
-        scripts = f'\n    <script defer src="{root}{versioned("hero.js")}"></script>\n    <script defer src="{root}{versioned("sections.js")}"></script>'
+        site_js = f'\n    <script defer src="{root}{versioned("sections.js")}"></script>'
+        home_js = f'\n    <script defer src="{root}{versioned("hero.js")}"></script>{site_js}'
         pages = {
-            "index.html": (s["home"]["title"], s["home"]["description"], home_body(s, root), scripts),
-            "support.html": (s["support"]["title"], s["support"]["description"], support_body(s), ""),
-            "changelog.html": (s["changelog"]["title"], s["changelog"]["description"], changelog_body(s), ""),
-            "privacy.html": (s["privacyPage"]["title"], s["privacyPage"]["description"], privacy_body(s), ""),
+            "index.html": (s["home"]["title"], s["home"]["description"], home_body(s, root), home_js),
+            "support.html": (s["support"]["title"], s["support"]["description"], support_body(s), site_js),
+            "changelog.html": (s["changelog"]["title"], s["changelog"]["description"], changelog_body(s), site_js),
+            "privacy.html": (s["privacyPage"]["title"], s["privacyPage"]["description"], privacy_body(s), site_js),
+            "trademarks.html": (s["trademarksPage"]["title"], s["trademarksPage"]["description"], trademarks_body(s), site_js),
         }
         for page, (title, description, body, page_scripts) in pages.items():
             (out / page).write_text(document(s, folder, page, title, description, body, page_scripts))

@@ -1,4 +1,24 @@
-// Structure-draft demos below the hero.
+// Shared site chrome + structure-draft demos below the hero.
+
+(() => {
+    // Language menu: close when clicking outside or pressing Escape.
+    const menus = () => document.querySelectorAll("details.lang-menu[open]");
+    document.addEventListener("click", e => {
+        for (const menu of menus()) {
+            if (!menu.contains(e.target)) {
+                menu.removeAttribute("open");
+            }
+        }
+    });
+    document.addEventListener("keydown", e => {
+        if (e.key !== "Escape") {
+            return;
+        }
+        for (const menu of menus()) {
+            menu.removeAttribute("open");
+        }
+    });
+})();
 
 (() => {
     // 06 Shoot Log: grade the Photos grid once it scrolls into view.

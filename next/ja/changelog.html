@@ -15,7 +15,8 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/changelog.html">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/changelog.html">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css?v=17cf516c48">
+    <link rel="stylesheet" href="../next.css?v=7bfa81ff53">
+    <script defer src="../sections.js?v=44972fee06"></script>
 </head>
 <body>
     <header class="nav">
@@ -47,25 +48,118 @@
         </header>
 
         <div class="draft-banner draft-banner-page" lang="en" dir="ltr">
-            <p><b>Draft</b> — 2.0 is drafted from the app’s commit history and design docs (release date TBD). 1.8.1 is the published App Store text; earlier entries are drafted from the commit history. Please review before publishing.</p>
+            <p><b>Draft</b> — 2.0 is drafted from design docs (release date TBD). 1.9.1–1.3.1 follow published App Store notes plus local release notes; 1.3.0 and earlier follow git tags and local notes. Please review before publishing.</p>
         </div>
 
         <div class="releases">
         <article class="release" id="v2.0" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">2.0</span><span>[release date TBD]</span></p>
-            <h2>360° video, shared workspaces, and a new way to buy</h2>
+            <p class="release-meta"><span class="release-version">2.0</span><span>[リリース日未定]</span></p>
+            <h2>360° 動画、共有ワークスペース、新しい購入方法</h2>
             <h3>新機能</h3>
             <ul>
-                <li>Free to download with a 3-day full trial; pay once to unlock for good, no subscription</li>
-                <li>Anyone who bought Trimly before 2.0 gets the full version automatically</li>
-                <li>Open raw files from DJI Osmo 360, Insta360 X3 / X4 / X5 and GoPro MAX: look around, stabilise, and export a view or the full sphere</li>
-                <li>Quick Look and Finder thumbnails for raw 360 files on the Mac</li>
-                <li>Share a workspace with other Trimly users and mark clips together</li>
-                <li>Picking a LUT for a Photos video writes the grade back automatically; Shortcuts can do it in batches</li>
-                <li>Call up Trimly right inside Photos on the Mac</li>
-                <li>New trimly command-line tool and AppleScript support on the Mac</li>
-                <li>Opens MKV and WebM</li>
-                <li>Redesigned main screens on Mac and iPad</li>
+                <li>無料ダウンロードと 3 日間のフル試用。その後は買い切りで永久アンロック、サブスクリプションなし</li>
+                <li>1.x 期間中に購入した方はフル版へ自動アップグレード</li>
+                <li>DJI、Insta360、GoPro の 360° 動画を開き、見回し、手ブレ補正し、視点や球体全体を書き出し</li>
+                <li>Mac の Quick Look と Finder サムネイルが 360° 原片に対応</li>
+                <li>Mac の Photos Project 拡張で、写真 App から LUT の一括適用や静止画 / Live Photo の切り出し</li>
+                <li>iCloud 経由で他の Trimly ユーザーとワークスペースを共有し、リアルタイム共同編集</li>
+                <li>Mac と iPad のメイン画面を再設計</li>
+                <li>対応 OS の最低バージョンを 26 に引き上げ</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>UI の改善、不具合修正、安定性の向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.9.1" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.9.1</span><span>2026年11月</span></p>
+            <h2>AppleScript 対応とインデックス高速化</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>AppleScript サポートを追加</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>ファイルのインデックス作成を高速化</li>
+                <li>インターフェースを改良し、不具合の修正と全体的な安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.9.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.9.0</span><span>2026年11月</span></p>
+            <h2>Automation II：CLI ツールと LUT プレビュー</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>CLI ツールを追加。スクリプトを書いたり、お好みの AI エージェントから Trimly の全機能を自動化できるように</li>
+                <li>LUTマネージャー内で色調整の効果をプレビューできるように</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>近くの Windows SMB サーバーが表示されない問題を修正</li>
+                <li>インターフェースを改良し、不具合の修正と全体的な安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.5" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.8.5</span><span>2026年11月</span></p>
+            <h2>複数ワークスペースの切り替えとタッチ対応 Mac への最適化</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>複数のワークスペースを切り替えられるように</li>
+                <li>タッチ対応の Mac デバイス向けに操作性を最適化</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改良し、不具合の修正と全体的な安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.4" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.8.4</span><span>2026年10月</span></p>
+            <h2>MKV・WebM と Quick Look による LUT プレビュー</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>一般的な MKV および WebM 形式のファイルを開けるように</li>
+                <li>LUT を素早くプレビューできる Quick Look 機能拡張を追加</li>
+                <li>ショートカットのバックグラウンド実行に対応（OS 27 以降が必要）</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改良し、不具合の修正と全体的な安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.3" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.8.3</span><span>2026年10月</span></p>
+            <h2>ワークスペース共有と tvOS の大幅改善</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>現在のワークスペースを他のデバイスへ共有できるように</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>tvOS 版アプリの使い勝手を大幅に改善</li>
+                <li>インターフェースを改良し、不具合の修正と全体的な安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.2" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.8.2</span><span>2026年10月</span></p>
+            <h2>自然言語検索、一括 LUT、写真への書き戻し</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>macOS の共有機能拡張を追加</li>
+                <li>読み込んだ複数の動画に LUT を一括適用できるように</li>
+                <li>写真から読み込んだ動画に LUT を設定すると、色調整を自動で写真へ書き戻すように</li>
+                <li>読み込んだファイルを自然言語で検索できるように</li>
+                <li>文字起こしの結果を自然言語で検索できるように</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>LUT を削除するときにまれにクラッシュする問題を修正</li>
+                <li>文字起こしの改行位置が不正確な問題を修正</li>
+                <li>インターフェースを改良し、不具合の修正と全体的な安定性を向上</li>
             </ul>
         </article>
 
@@ -87,116 +181,323 @@
             </ul>
         </article>
 
-        <article class="release" id="v1.8" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.8</span><span>2026年10月</span></p>
-            <h2>カメラのハイライトマークと画面上の文字</h2>
+        <article class="release" id="v1.8.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.8.0</span><span>2026年10月</span></p>
+            <h2>Foundation II：iPhone Duo、HiLight、画面上の文字</h2>
             <h3>新機能</h3>
             <ul>
-                <li>GoPro HiLight と DJI のハイライトマークが、クリップを検索とタイムラインに表示されるように</li>
-                <li>クリップを検索で、画面に表示された文字を検索できるように</li>
-                <li>書き出した動画に、文字起こしが字幕トラックとして埋め込まれるように</li>
-                <li>回転と書き出しの間も空間オーディオを保持。書き出しで平坦化される場合は警告を表示</li>
-                <li>撮影時刻と場所が、写真で行った変更に追従するように</li>
-                <li>フィルムストリップにカーソルを合わせると、動画を先送りして確認できるように</li>
-                <li>ファイルの詳細に、ファイルの取得元と書き出し履歴を表示</li>
+                <li>iPhone Duo に全面対応</li>
+                <li>DJI と GoPro が記録したハイライト / HiLight を解析</li>
+                <li>空間オーディオに対応</li>
+                <li>元の撮影日時を調整できるように</li>
+                <li>動画内に映る文字をスマート検索</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>一部の状況で HDR LUT の色が正しく表示されない問題を修正</li>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.7" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.7</span><span>2026年9月</span></p>
-            <h2>Spotlight</h2>
+        <article class="release" id="v1.7.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.7.0</span><span>2026年9月</span></p>
+            <h2>Intelligence II：端末内ハイライトと音楽分析</h2>
             <h3>新機能</h3>
             <ul>
-                <li>Spotlight で Trimly のファイルを見つけられるように</li>
-                <li>Trimly のアクションが Siri の候補に表示されるように</li>
+                <li>ローカル動画から見どころを自動検出し、クリップ化</li>
+                <li>ハイライトクリップの説明文を自動生成</li>
+                <li>動画フレーム内の被写体を手動で選択</li>
+                <li>本格的な音楽分析</li>
+                <li>Spotlight インデックスに対応し、Spotlight や Siri の候補から見つけやすく</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.6" style="--c:var(--clip-2)">
-            <p class="release-meta"><span class="release-version">1.6</span><span>2026年7月～9月</span></p>
-            <h2>Apple TV、ネットワーク共有、クリップを検索</h2>
+        <article class="release" id="v1.6.8" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.8</span><span>2026年9月</span></p>
+            <h2>グローバル検索</h2>
             <h3>新機能</h3>
             <ul>
-                <li>Apple TV で Trimly を利用可能に</li>
-                <li>SMB や WebDAV の共有にある動画を開いて編集できるように</li>
-                <li>ホーム画面のグリッドを一新。音声はカセット、ロスレスファイルはレコードで表示</li>
-                <li>編集ソフト向けに FCPXML と EDL を書き出し</li>
-                <li>クリップを検索で、ハイライト、音楽分析、被写体、文字起こし、サウンドをひとつにまとめて表示</li>
-                <li>スマートサムネイルと自動クリップラベル</li>
-                <li>選択したクリップだけを書き出し</li>
-                <li>クロップ、傾き補正、遠近補正</li>
-                <li>トリム位置が発話、無音、ビートに吸着</li>
-                <li>メッセージのステッカー</li>
+                <li>ファイル名、パス、クリップメモ、文字起こしを横断するグローバル検索</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+                <li>Intel Mac のサポートを終了</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.5" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.5</span><span>2026年7月</span></p>
-            <h2>端末内での文字起こし</h2>
+        <article class="release" id="v1.6.7" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.7</span><span>2026年9月</span></p>
+            <h2>被写体検出とクロップ</h2>
             <h3>新機能</h3>
             <ul>
-                <li>音声を端末内で文字起こしして翻訳</li>
-                <li>文字起こしから直接クリップを追加し、SRT として保存</li>
-                <li>音を認識し、被写体を見つける</li>
-                <li>クリップのラベルが写真のキャプションに書き込まれるように</li>
-                <li>長押しで再生を速め、スワイプで音量を変更</li>
+                <li>動画全体から視覚的な被写体を検出</li>
+                <li>動画フレームのクロップと傾き補正</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.4" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.4</span><span>2026年7月</span></p>
-            <h2>ショートカット</h2>
+        <article class="release" id="v1.6.6" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.6</span><span>2026年8月</span></p>
+            <h2>AI ワークスペースと写真の LUT</h2>
             <h3>新機能</h3>
             <ul>
-                <li>トリミングと書き出しのためのショートカット アクション</li>
-                <li>ファイル一覧からそのまま書き出し</li>
-                <li>Max と Ultra チップ搭載の Mac で書き出しが高速に</li>
-                <li>iPhone と iPad では、書き出したファイルをファイル App で表示</li>
+                <li>複数の端末内 AI 機能で見どころを探す新しい AI ワークスペース</li>
+                <li>写真 App の拡張機能で動画に LUT を適用</li>
+                <li>クリップの書き出しと削除で複数選択に対応</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.3" style="--c:var(--clip-2)">
-            <p class="release-meta"><span class="release-version">1.3</span><span>2026年6月</span></p>
-            <h2>iCloud 同期と Handoff</h2>
+        <article class="release" id="v1.6.5" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.5</span><span>2026年8月</span></p>
+            <h2>ショートカットですべてを自動化</h2>
             <h3>新機能</h3>
             <ul>
-                <li>編集と LUT が iCloud を通じて複数のデバイス間で同期</li>
-                <li>Handoff で別のデバイスでも続けて作業</li>
-                <li>テレビや Mac への AirPlay</li>
-                <li>すべての LUT をまとめて管理する LUT マネージャー</li>
-                <li>iPhone の横向きレイアウト</li>
-                <li>DJI を含む内蔵 LUT を追加</li>
-                <li>長い動画の中をドラッグして移動できるタイムラインの概要</li>
+                <li>端末内 AI を含む App 内のすべての機能をショートカットで自動化</li>
+                <li>クリップを作らずに、元動画へ一括でミュート、回転、LUT 適用、トランスコード</li>
+                <li>ファイルに既にあるクリップを読み取り</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.2" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.2</span><span>2026年6月</span></p>
-            <h2>フィルムストリップのタイムライン</h2>
+        <article class="release" id="v1.6.4" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.4</span><span>2026年8月</span></p>
+            <h2>より賢いサムネイル</h2>
             <h3>新機能</h3>
             <ul>
-                <li>タイムラインにフィルムストリップを表示し、サイズも変更可能に</li>
-                <li>すべてのクリップに色付きバー</li>
-                <li>編集中の触覚フィードバック</li>
-                <li>音なしでクリップを書き出し</li>
+                <li>各クリップにより代表的なフレームを選ぶスマートサムネイル</li>
+                <li>フィルムストリップで主な被写体を強調表示</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>グリッド表示のホーム画面でスクロールがカクつく問題を修正</li>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.1" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.1</span><span>2026年6月</span></p>
-            <h2>カメラ LUT と HDR</h2>
+        <article class="release" id="v1.6.3" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.3</span><span>2026年7月</span></p>
+            <h2>FCPXML と EDL の書き出し</h2>
             <h3>新機能</h3>
             <ul>
-                <li>GoPro、DJI、Insta360 向けの内蔵 LUT</li>
-                <li>HDR の LUT と、HDR の静止画・Live Photo</li>
-                <li>クリップが元の動画のメタデータを保持</li>
-                <li>書き出しを写真のアルバムに保存</li>
-                <li>コピーせずに写真から動画を開く</li>
-                <li>再生速度の調整と共有シート</li>
+                <li>マーカーを FCPXML と EDL として書き出し、編集ソフトへ渡せます</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.0" style="--c:var(--clip-2)">
+        <article class="release" id="v1.6.2" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.2</span><span>2026年7月</span></p>
+            <h2>グリッド表示と HDR コントロール</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>iPhone と iPad のホーム画面がデフォルトでグリッド表示に</li>
+                <li>インターフェースの HDR 効果をオフにするオプション</li>
+                <li>メディアを開くとそのフォルダへのアクセスを自動で許可</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.6.1" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.1</span><span>2026年7月</span></p>
+            <h2>Apple TV とグリッド閲覧</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>tvOS 対応。テレビで写真やネットワーク上のファイルを開き、クリップを追加</li>
+                <li>新しいグリッド表示</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>特定の状況で SMB ブラウザに動画サムネイルが生成されない問題を修正</li>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.6.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.0</span><span>2026年7月</span></p>
+            <h2>Connection：ネットワーク共有とステッカー</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>SMB / WebDAV のネットワーク位置からファイルを追加</li>
+                <li>検出した被写体をステッカーとして保存できる iMessage 拡張</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.5.0" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.5.0</span><span>2026年7月</span></p>
+            <h2>Intelligence：被写体、音、文字起こし</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>画面の被写体とさまざまな音を認識し、関連クリップをワンタップで追加</li>
+                <li>端末内の音声文字起こしと翻訳。テキストから該当位置へジャンプし、字幕ファイルも書き出し（OS 26 以降）</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>遅い SMB 上の高ビットレート動画の再生体験を大幅に改善</li>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.2" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.4.2</span><span>2026年7月</span></p>
+            <h2>安定性の向上</h2>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.1" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.4.1</span><span>2026年7月</span></p>
+            <h2>新しい App アイコン</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>新しい App アイコン。気に入ってもらえたら嬉しいです</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.0" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.4.0</span><span>2026年7月</span></p>
+            <h2>Automation：ショートカット</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>ショートカットで Trimly を自動化</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.3" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.3.3</span><span>2026年6月</span></p>
+            <h2>iPhone レイアウトと LUT の拡充</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>iPhone 向けにレイアウトを最適化</li>
+                <li>内蔵 LUT がより多くの機器に対応</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>音楽ファイル向けのオーディオグラムアルゴリズムを改善</li>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.2" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.3.2</span><span>2026年6月</span></p>
+            <h2>安定性の向上</h2>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>インターフェースを改善し、既知の問題を修正して全体の安定性を向上</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.1" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.3.1</span><span>2026年6月</span></p>
+            <h2>インポート一覧の同期と iOS 設定</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>インポートしたファイル一覧を自動保存</li>
+                <li>インポート一覧を iCloud で同期</li>
+                <li>iOS に設定ページを追加</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>細かな不具合を修正</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.3.0</span><span>2026年6月</span></p>
+            <h2>Connectivity：iCloud 同期、AirPlay、Handoff</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>編集内容を自動保存</li>
+                <li>編集内容を iCloud で同期</li>
+                <li>LUT マネージャー</li>
+                <li>LUT ファイルを iCloud で同期</li>
+                <li>AirPlay モード</li>
+                <li>Handoff</li>
+                <li>iPhone の横向きモード</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>音声のみのファイルが再生できない問題を修正</li>
+                <li>細かな不具合を修正</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.2.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.2.0</span><span>2026年6月</span></p>
+            <h2>Vision：フィルムストリップのタイムライン</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>全体の UI スタイルを刷新</li>
+                <li>タイムラインの拡大縮小</li>
+                <li>タイムラインにフィルムストリップを追加</li>
+                <li>タイムライン上のクリップに色マーク</li>
+                <li>動画と Live Photo を無音で書き出し</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>Mac でウィンドウを閉じても再生が止まらない問題を修正</li>
+                <li>HDR 動画を一時停止したときに稀に過露光になる問題を修正</li>
+                <li>静止画と Live Photo を写真へ書き出す際のファイル名の乱れを修正</li>
+                <li>細かな不具合を修正</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.1.2" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.1.2</span><span>2026年6月</span></p>
+            <h2>Foundation：プレーヤー、LUT、書き出し</h2>
+            <h3>新機能</h3>
+            <ul>
+                <li>縦向き動画により優しい新しいプレーヤー</li>
+                <li>複数のトランスコード品質での書き出し</li>
+                <li>Live Photo とトランスコードのデフォルト設定</li>
+                <li>一覧のクリップをタップして再生</li>
+                <li>内蔵 LUT がより多くの機器に対応</li>
+                <li>HDR LUT に対応</li>
+            </ul>
+            <h3>バグ修正</h3>
+            <ul>
+                <li>Live Photo 書き出しで HDR が失われる問題を修正</li>
+                <li>Live Photo 書き出しの進捗表示が不正確な問題を修正</li>
+                <li>書き出しキャンセルに伴う問題を修正</li>
+                <li>クリップラベル入力時のカクつきを修正</li>
+                <li>多数の UI 改善と不具合修正</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.0" style="--c:var(--clip-3)">
             <p class="release-meta"><span class="release-version">1.0</span><span>2026年6月3日</span></p>
             <h2>初回リリース</h2>
             <h3>新機能</h3>
@@ -225,7 +526,7 @@
                     <img src="../../assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
                     <span>Trimly</span>
                 </a>
-                <p class="foot-tagline">The life you record, within reach.</p>
+                <p class="foot-tagline">記録した大切な暮らしを、いつでも手の届くところに。</p>
                 <a class="btn-store btn-small" href="https://apps.apple.com/app/id6773276396"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>App Storeからダウンロード</span></a>
                 <p class="foot-platforms">iPhone · iPad · Mac · Apple TV</p>
             </div>
@@ -242,13 +543,12 @@
                     <h2>法的情報</h2>
                     <ul>
                         <li><a href="privacy.html">プライバシーポリシー</a></li>
-                        <li><a href="#notices">商標</a></li>
+                        <li><a href="trademarks.html">商標</a></li>
                     </ul>
                 </div>
             </nav>
         </div>
         <div class="foot-bottom">
-            <p class="foot-legal" id="notices">Apple、Apple Log、iPhone、iPad、Mac、Apple TV は Apple Inc. の商標です。GoPro は GoPro, Inc. の商標です。DJI は SZ DJI Technology Co., Ltd. の商標です。Insta360 は Arashi Vision Inc. の商標です。Trimly は独立して開発されたアプリで、これらの企業とは提携、後援、推奨の関係にありません。内蔵 LUT ファイルは、個人的かつ非商用目的で、ご自身の映像を処理するためだけに提供されています。すべての商標は、それぞれの所有者に帰属します。</p>
             <p class="foot-copy">&copy; 2026 Trimly · 制作 <a href="https://zshbleaker.me" rel="noopener">@zshbleaker</a></p>
         </div>
     </footer>

@@ -15,7 +15,8 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/changelog.html">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/changelog.html">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css?v=17cf516c48">
+    <link rel="stylesheet" href="../next.css?v=7bfa81ff53">
+    <script defer src="../sections.js?v=44972fee06"></script>
 </head>
 <body>
     <header class="nav">
@@ -47,25 +48,118 @@
         </header>
 
         <div class="draft-banner draft-banner-page" lang="en" dir="ltr">
-            <p><b>Draft</b> — 2.0 is drafted from the app’s commit history and design docs (release date TBD). 1.8.1 is the published App Store text; earlier entries are drafted from the commit history. Please review before publishing.</p>
+            <p><b>Draft</b> — 2.0 is drafted from design docs (release date TBD). 1.9.1–1.3.1 follow published App Store notes plus local release notes; 1.3.0 and earlier follow git tags and local notes. Please review before publishing.</p>
         </div>
 
         <div class="releases">
         <article class="release" id="v2.0" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">2.0</span><span>[release date TBD]</span></p>
-            <h2>360° video, shared workspaces, and a new way to buy</h2>
+            <p class="release-meta"><span class="release-version">2.0</span><span>[تاريخ الإصدار غير محدد]</span></p>
+            <h2>فيديو 360° ومساحات عمل مشتركة وطريقة شراء جديدة</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>Free to download with a 3-day full trial; pay once to unlock for good, no subscription</li>
-                <li>Anyone who bought Trimly before 2.0 gets the full version automatically</li>
-                <li>Open raw files from DJI Osmo 360, Insta360 X3 / X4 / X5 and GoPro MAX: look around, stabilise, and export a view or the full sphere</li>
-                <li>Quick Look and Finder thumbnails for raw 360 files on the Mac</li>
-                <li>Share a workspace with other Trimly users and mark clips together</li>
-                <li>Picking a LUT for a Photos video writes the grade back automatically; Shortcuts can do it in batches</li>
-                <li>Call up Trimly right inside Photos on the Mac</li>
-                <li>New trimly command-line tool and AppleScript support on the Mac</li>
-                <li>Opens MKV and WebM</li>
-                <li>Redesigned main screens on Mac and iPad</li>
+                <li>تنزيل مجاني مع تجربة كاملة لمدة 3 أيام؛ بعدها شراء لمرة واحدة لفتح التطبيق نهائيًا، بلا اشتراك</li>
+                <li>من اشترى Trimly خلال حقبة 1.x يحصل على النسخة الكاملة تلقائيًا</li>
+                <li>افتح فيديو 360° من DJI وInsta360 وGoPro: أدر المنظور وثبّت الصورة وصدّر منظورًا أو الكرة كاملة</li>
+                <li>Quick Look ومصغّرات Finder لملفات 360° الخام على Mac</li>
+                <li>امتداد Photos Project على Mac لتطبيق LUT دفعة واحدة والتقاط صور ثابتة / Live Photo</li>
+                <li>شارك مساحات العمل مع مستخدمي Trimly الآخرين عبر iCloud للتحرير التعاوني في الوقت الفعلي</li>
+                <li>إعادة تصميم الواجهة الرئيسية على Mac وiPad</li>
+                <li>رفع الحد الأدنى لإصدار النظام المدعوم إلى 26</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسينات للواجهة وإصلاحات وتعزيز للاستقرار</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.9.1" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.9.1</span><span>نوفمبر 2026</span></p>
+            <h2>دعم AppleScript وفهرسة أسرع للملفات</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>إضافة دعم AppleScript</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تسريع فهرسة الملفات</li>
+                <li>تحسينات على الواجهة وإصلاح المشكلات ورفع الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.9.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.9.0</span><span>نوفمبر 2026</span></p>
+            <h2>Automation II: أداة سطر الأوامر ومعاينة LUT</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>أداة سطر أوامر (CLI) جديدة تتيح لك كتابة السكربتات أو تمكين وكيل الذكاء الاصطناعي المفضل لديك من أتمتة جميع ميزات Trimly</li>
+                <li>دعم معاينة تأثير التعديل اللوني داخل مدير LUT</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>أُصلحت مشكلة عدم ظهور خوادم Windows SMB القريبة</li>
+                <li>تحسينات على الواجهة وإصلاح المشكلات ورفع الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.5" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.8.5</span><span>نوفمبر 2026</span></p>
+            <h2>التبديل بين مساحات العمل وتحسينات Mac باللمس</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>دعم التبديل بين مساحات عمل متعددة</li>
+                <li>تحسينات مخصّصة لأجهزة Mac العاملة باللمس</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسينات على الواجهة وإصلاح المشكلات ورفع الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.4" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.8.4</span><span>أكتوبر 2026</span></p>
+            <h2>دعم MKV وWebM ومعاينة LUT عبر Quick Look</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>دعم فتح ملفات MKV وWebM الشائعة</li>
+                <li>إضافة ملحق Quick Look لمعاينة LUT بسرعة</li>
+                <li>دعم تشغيل الاختصارات في الخلفية (يتطلب OS 27+)</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسينات على الواجهة وإصلاح المشكلات ورفع الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.3" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.8.3</span><span>أكتوبر 2026</span></p>
+            <h2>مشاركة مساحة العمل وتحسينات tvOS</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>مشاركة مساحة العمل الحالية مع أجهزتك الأخرى</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسينات كبيرة على تطبيق tvOS</li>
+                <li>تحسينات على الواجهة وإصلاح المشكلات ورفع الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.2" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.8.2</span><span>أكتوبر 2026</span></p>
+            <h2>البحث باللغة الطبيعية وتطبيق LUT الجماعي والحفظ في الصور</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>إضافة ملحق المشاركة لنظام macOS</li>
+                <li>دعم تطبيق LUT على الفيديوهات المستوردة دفعة واحدة</li>
+                <li>عند اختيار LUT لفيديو مستورد من الصور، يُحفظ التعديل اللوني تلقائياً في الصور</li>
+                <li>البحث في الملفات المستوردة باستخدام اللغة الطبيعية</li>
+                <li>البحث في نتائج النص المكتوب باستخدام اللغة الطبيعية</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>أُصلح عطل نادر عند حذف ملف LUT</li>
+                <li>أُصلح عدم دقة تقسيم الأسطر في النسخ النصي</li>
+                <li>تحسينات على الواجهة وإصلاح المشكلات ورفع الاستقرار العام</li>
             </ul>
         </article>
 
@@ -87,124 +181,331 @@
             </ul>
         </article>
 
-        <article class="release" id="v1.8" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.8</span><span>أكتوبر 2026</span></p>
-            <h2>علامات الكاميرا لأبرز اللقطات والنص على الشاشة</h2>
+        <article class="release" id="v1.8.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.8.0</span><span>أكتوبر 2026</span></p>
+            <h2>Foundation II: iPhone Duo وHiLight والنص على الشاشة</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>تظهر علامات GoPro HiLight وDJI لأبرز اللقطات في «اعثر على المقاطع» وعلى الخط الزمني</li>
-                <li>يستطيع «اعثر على المقاطع» البحث عن النصوص الظاهرة على الشاشة</li>
-                <li>تُدمج النصوص المكتوبة كمسارات ترجمة في الفيديوهات المُصدَّرة</li>
-                <li>يُحفظ الصوت المكاني عند التدوير والتصدير، مع تحذير عندما يسطّح التصدير الصوت المكاني</li>
-                <li>يتبع وقت التصوير والمكان التعديلات التي أجريتها في الصور</li>
-                <li>تصفّح الفيديو بتمرير المؤشر فوق شريط اللقطات</li>
-                <li>تُظهر تفاصيل الملف مصدره وما تم تصديره منه</li>
+                <li>تحسين كامل لـ iPhone Duo</li>
+                <li>تحليل علامات التمييز / HiLight التي تسجلها أجهزة DJI وGoPro</li>
+                <li>دعم الصوت المكاني</li>
+                <li>ضبط وقت التصوير الأصلي</li>
+                <li>بحث ذكي عن النص الظاهر في الفيديو</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>إصلاح عرض ألوان LUT بتقنية HDR غير الدقيق في بعض الحالات</li>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.7" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.7</span><span>سبتمبر 2026</span></p>
-            <h2>Spotlight</h2>
+        <article class="release" id="v1.7.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.7.0</span><span>سبتمبر 2026</span></p>
+            <h2>Intelligence II: اللقطات المميزة وتحليل الموسيقى على الجهاز</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>اعثر على ملفات Trimly في Spotlight</li>
-                <li>تظهر إجراءات Trimly في اقتراحات Siri</li>
+                <li>اكتشاف اللحظات المميزة تلقائيًا في الفيديوهات المحلية وتحويلها إلى مقاطع</li>
+                <li>إنشاء أوصاف تلقائية لمقاطع التمييز</li>
+                <li>تحديد الموضوعات يدويًا داخل إطارات الفيديو</li>
+                <li>تحليل موسيقي احترافي</li>
+                <li>فهرسة Spotlight لتظهر ملفات Trimly وإجراءاتها في Spotlight واقتراحات Siri</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.6" style="--c:var(--clip-2)">
-            <p class="release-meta"><span class="release-version">1.6</span><span>يوليو–سبتمبر 2026</span></p>
-            <h2>Apple TV ومشاركات الشبكة و«اعثر على المقاطع»</h2>
+        <article class="release" id="v1.6.8" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.8</span><span>سبتمبر 2026</span></p>
+            <h2>بحث شامل</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>Trimly على Apple TV</li>
-                <li>افتح الفيديوهات واقتطعها من مشاركات SMB وWebDAV</li>
-                <li>شبكة جديدة للشاشة الرئيسية، مع الكاسيتات للصوت والأقراص الفينيل للملفات بلا فقد</li>
-                <li>صدّر FCPXML وEDL لمحررك</li>
-                <li>يجمع «اعثر على المقاطع» أبرز اللقطات وتحليل الموسيقى والموضوعات والنصوص المكتوبة والأصوات في مكان واحد</li>
-                <li>صور مصغّرة ذكية وعناوين مقاطع تلقائية</li>
-                <li>صدّر المقاطع التي تختارها فقط</li>
-                <li>قصّ وعدّل الاستقامة وصحّح المنظور</li>
-                <li>تلتصق نقاط القص بالكلام والصمت والإيقاع</li>
-                <li>ملصقات في الرسائل</li>
+                <li>بحث شامل في أسماء الملفات والمسارات وملاحظات المقاطع والنصوص المكتوبة</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+                <li>لم يعد دعم أجهزة Intel Mac متاحًا</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.5" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.5</span><span>يوليو 2026</span></p>
-            <h2>النسخ النصي على الجهاز</h2>
+        <article class="release" id="v1.6.7" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.7</span><span>سبتمبر 2026</span></p>
+            <h2>الموضوعات وأدوات القص</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>حوّل الكلام إلى نص وترجمه، على الجهاز</li>
-                <li>أضف المقاطع مباشرة من النص المكتوب، واحفظه بصيغة SRT</li>
-                <li>تعرّف على الأصوات واعثر على الموضوعات</li>
-                <li>تُكتب عناوين المقاطع كتعليقات في الصور</li>
-                <li>اضغط مطولاً لتسريع التشغيل، واسحب لتغيير مستوى الصوت</li>
+                <li>البحث عن الموضوعات المرئية عبر الفيديو بالكامل</li>
+                <li>قص وتصحيح إطار الفيديو</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.4" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.4</span><span>يوليو 2026</span></p>
-            <h2>الاختصارات</h2>
+        <article class="release" id="v1.6.6" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.6</span><span>أغسطس 2026</span></p>
+            <h2>مساحة عمل الذكاء الاصطناعي وLUT في الصور</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>إجراءات الاختصارات للقص والتصدير</li>
-                <li>صدّر مباشرة من قائمة الملفات</li>
-                <li>تصدير أسرع على أجهزة Mac المزودة بشريحتي Max وUltra</li>
-                <li>اعرض الملفات المصدَّرة في تطبيق الملفات على iPhone وiPad</li>
+                <li>مساحة عمل ذكاء اصطناعي جديدة تستخدم عدة قدرات محلية للعثور على أفضل اللحظات</li>
+                <li>امتداد تطبيق الصور لتطبيق LUT على الفيديوهات</li>
+                <li>تحديد متعدد عند تصدير المقاطع أو حذفها</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.3" style="--c:var(--clip-2)">
-            <p class="release-meta"><span class="release-version">1.3</span><span>يونيو 2026</span></p>
-            <h2>مزامنة iCloud وHandoff</h2>
+        <article class="release" id="v1.6.5" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.5</span><span>أغسطس 2026</span></p>
+            <h2>الاختصارات تغطي كل شيء</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>تتزامن التعديلات وملفات LUT بين أجهزتك عبر iCloud</li>
-                <li>تابع على جهاز آخر باستخدام Handoff</li>
-                <li>AirPlay إلى التلفزيون أو Mac</li>
-                <li>مدير LUT لجميع ملفات LUT لديك</li>
-                <li>تخطيط أفقي على iPhone</li>
-                <li>المزيد من ملفات LUT المدمجة، بما فيها DJI</li>
-                <li>نظرة عامة على الخط الزمني يمكنك سحبها للتنقل في فيديو طويل</li>
+                <li>يمكن أتمتة كل ميزات التطبيق، بما فيها الذكاء الاصطناعي على الجهاز، عبر الاختصارات</li>
+                <li>كتم الصوت أو التدوير أو تطبيق LUT أو إعادة الترميز على الفيديوهات الأصلية دفعة واحدة دون إنشاء مقاطع</li>
+                <li>قراءة المقاطع المضافة مسبقًا إلى الملف</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.2" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.2</span><span>يونيو 2026</span></p>
-            <h2>خط زمني بشريط اللقطات</h2>
+        <article class="release" id="v1.6.4" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.4</span><span>أغسطس 2026</span></p>
+            <h2>صور مصغّرة أذكى</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>شريط لقطات على الخط الزمني، وخط زمني يمكن تغيير حجمه</li>
-                <li>أشرطة ملونة لكل مقطع</li>
-                <li>اهتزاز لمسي أثناء التحرير</li>
-                <li>تصدير المقاطع بلا صوت</li>
+                <li>اختيار ذكي لإطار أكثر تمثيلًا لكل مقطع</li>
+                <li>شريط الإطارات يبرز الموضوع الرئيسي</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>إصلاح التقطّع عند التمرير في الشاشة الرئيسية بوضع الشبكة</li>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.1" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.1</span><span>يونيو 2026</span></p>
-            <h2>LUT الكاميرات وHDR</h2>
+        <article class="release" id="v1.6.3" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.3</span><span>يوليو 2026</span></p>
+            <h2>تصدير FCPXML وEDL</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>LUT مدمجة لـ GoPro وDJI وInsta360</li>
-                <li>LUT لـ HDR، وصور ثابتة وLive Photos بتقنية HDR</li>
-                <li>تحتفظ المقاطع ببيانات الفيديو الأصلي الوصفية</li>
-                <li>حفظ الملفات المُصدَّرة في ألبوم في الصور</li>
-                <li>فتح الفيديوهات من الصور دون إنشاء نسخة</li>
-                <li>عناصر تحكم في سرعة التشغيل وورقة المشاركة</li>
+                <li>تصدير العلامات كملفات FCPXML وEDL لمتابعة التحرير</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.0" style="--c:var(--clip-2)">
+        <article class="release" id="v1.6.2" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.2</span><span>يوليو 2026</span></p>
+            <h2>عرض الشبكة والتحكم بـ HDR</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>الشاشة الرئيسية على iPhone وiPad تستخدم عرض الشبكة افتراضيًا</li>
+                <li>خيار لإيقاف تأثيرات HDR في الواجهة</li>
+                <li>فتح ملف وسائط يمنح الوصول تلقائيًا إلى مجلده</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.6.1" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.1</span><span>يوليو 2026</span></p>
+            <h2>Apple TV وتصفح الشبكة</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>Trimly على tvOS — افتح ملفات من الصور أو مواقع الشبكة على التلفاز وأضف مقاطع</li>
+                <li>عرض شبكة جديد</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>إصلاح عدم إنشاء صور مصغّرة للفيديو في متصفح SMB في بعض الحالات</li>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.6.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.0</span><span>يوليو 2026</span></p>
+            <h2>Connection: مواقع الشبكة والملصقات</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>إضافة ملفات من مواقع شبكة SMB / WebDAV</li>
+                <li>امتداد iMessage لحفظ الموضوعات المكتشفة كملصقات</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.5.0" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.5.0</span><span>يوليو 2026</span></p>
+            <h2>Intelligence: الموضوعات والأصوات والنسخ النصي</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>تعرّف على الجهاز على موضوعات المشهد وأنواع الأصوات، مع إضافة المقاطع ذات الصلة بنقرة واحدة</li>
+                <li>نسخ صوتي وترجمة على الجهاز؛ انتقل من النص إلى الموضع المطابق وصَدِّر ملفات الترجمة (يتطلب OS 26 فأعلى)</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين كبير لتشغيل فيديوهات معدل البت العالي على أجهزة SMB البطيئة</li>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.2" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.4.2</span><span>يوليو 2026</span></p>
+            <h2>تحسين الاستقرار</h2>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.1" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.4.1</span><span>يوليو 2026</span></p>
+            <h2>أيقونة تطبيق جديدة</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>أيقونة تطبيق جديدة — نأمل أن تعجبك</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.0" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.4.0</span><span>يوليو 2026</span></p>
+            <h2>Automation: الاختصارات</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>أتمتة Trimly عبر الاختصارات</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.3" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.3.3</span><span>يونيو 2026</span></p>
+            <h2>تخطيط iPhone والمزيد من LUT</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>تخطيط محسّن لـ iPhone</li>
+                <li>LUT مدمجة لمزيد من الأجهزة</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين خوارزمية مخطط الصوت لملفات الموسيقى</li>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.2" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.3.2</span><span>يونيو 2026</span></p>
+            <h2>تحسين الاستقرار</h2>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>تحسين الواجهة وإصلاح المشكلات وتعزيز الاستقرار العام</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.1" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.3.1</span><span>يونيو 2026</span></p>
+            <h2>مزامنة قائمة الاستيراد وإعدادات iOS</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>حفظ قائمة الملفات المستوردة تلقائيًا</li>
+                <li>مزامنة قائمة الاستيراد عبر iCloud</li>
+                <li>صفحة إعدادات على iOS</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>إصلاحات تفصيلية</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.3.0</span><span>يونيو 2026</span></p>
+            <h2>Connectivity: مزامنة iCloud وAirPlay وHandoff</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>حفظ التعديلات تلقائيًا</li>
+                <li>مزامنة التعديلات عبر iCloud</li>
+                <li>مدير LUT</li>
+                <li>مزامنة ملفات LUT عبر iCloud</li>
+                <li>وضع AirPlay</li>
+                <li>Handoff</li>
+                <li>وضع أفقي على iPhone</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>إصلاح عدم تشغيل الملفات الصوتية فقط</li>
+                <li>إصلاحات تفصيلية</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.2.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.2.0</span><span>يونيو 2026</span></p>
+            <h2>Vision: خط زمني بشريط الإطارات</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>تحديث أسلوب الواجهة ككل</li>
+                <li>خط زمني قابل لتغيير الحجم</li>
+                <li>شريط إطارات على الخط الزمني</li>
+                <li>علامات لونية للمقاطع على الخط الزمني</li>
+                <li>تصدير الفيديو وLive Photo بدون صوت</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>إغلاق نافذة على Mac لم يعد يترك التشغيل مستمرًا</li>
+                <li>إصلاح تعرّض مفرط عرضي عند إيقاف فيديو HDR مؤقتًا</li>
+                <li>إصلاح اختلاط أسماء الملفات عند تصدير الصور وLive Photo إلى الصور</li>
+                <li>إصلاحات تفصيلية</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.1.2" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.1.2</span><span>يونيو 2026</span></p>
+            <h2>Foundation: المشغّل وLUT والتصدير</h2>
+            <h3>الجديد</h3>
+            <ul>
+                <li>مشغّل جديد أكثر ملاءمة للفيديو العمودي</li>
+                <li>عدة مستويات لجودة إعادة الترميز عند التصدير</li>
+                <li>إعدادات لتفعيل Live Photo وإعادة الترميز افتراضيًا</li>
+                <li>النقر على مقطع في القائمة يشغّله</li>
+                <li>LUT مدمجة لمزيد من الأجهزة</li>
+                <li>دعم LUT بتقنية HDR</li>
+            </ul>
+            <h3>إصلاحات الأخطاء</h3>
+            <ul>
+                <li>إصلاح فقدان HDR عند تصدير Live Photo</li>
+                <li>إصلاح تقدّم غير دقيق أثناء تصدير Live Photo</li>
+                <li>إصلاح مشكلات ناتجة عن إلغاء التصدير</li>
+                <li>إصلاح تقطّع الإدخال عند إضافة تسمية مقطع</li>
+                <li>تحسينات كثيرة للواجهة وإصلاحات</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.0" style="--c:var(--clip-3)">
             <p class="release-meta"><span class="release-version">1.0</span><span>3 يونيو 2026</span></p>
             <h2>الإصدار الأول</h2>
             <h3>الجديد</h3>
             <ul>
-                <li>اقتطع أي عدد تشاء من المقاطع من فيديو واحد</li>
-                <li>التقاط الصور الثابتة وLive Photos</li>
+                <li>اقتطع أي عدد تريده من المقاطع من فيديو واحد</li>
+                <li>التقاط صور ثابتة وLive Photo</li>
                 <li>الحفظ في الصور أو الملفات</li>
-                <li>خط زمني بالموجات الصوتية مع التنقل إطاراً إطاراً والتراجع</li>
+                <li>خط زمني بموجة صوتية مع التنقّل إطارًا بإطار والتراجع</li>
                 <li>LUT لـ Apple Log وملفات .cube الخاصة بك</li>
                 <li>التدوير وملفات الصوت وتسجيلات PCM الخام</li>
             </ul>
@@ -225,7 +526,7 @@
                     <img src="../../assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
                     <span>Trimly</span>
                 </a>
-                <p class="foot-tagline">The life you record, within reach.</p>
+                <p class="foot-tagline">حياتك التي توثقها، دائماً في متناول يدك.</p>
                 <a class="btn-store btn-small" href="https://apps.apple.com/app/id6773276396"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span>تنزيل من App Store</span></a>
                 <p class="foot-platforms">iPhone · iPad · Mac · Apple TV</p>
             </div>
@@ -242,13 +543,12 @@
                     <h2>قانوني</h2>
                     <ul>
                         <li><a href="privacy.html">سياسة الخصوصية</a></li>
-                        <li><a href="#notices">العلامات التجارية</a></li>
+                        <li><a href="trademarks.html">العلامات التجارية</a></li>
                     </ul>
                 </div>
             </nav>
         </div>
         <div class="foot-bottom">
-            <p class="foot-legal" id="notices">Apple وApple Log وiPhone وiPad وMac وApple TV علامات تجارية لشركة Apple Inc. GoPro علامة تجارية لشركة GoPro, Inc. DJI علامة تجارية لشركة SZ DJI Technology Co., Ltd. Insta360 علامة تجارية لشركة Arashi Vision Inc. تطبيق Trimly مستقل التطوير، ولا يرتبط بأي من هذه الشركات ولا تدعمه أو تعتمده. ملفات LUT المدمجة مقدَّمة لمساعدتك في معالجة لقطاتك الخاصة للاستخدام الشخصي غير التجاري فقط. جميع العلامات التجارية ملك لأصحابها.</p>
             <p class="foot-copy">&copy; 2026 Trimly · صنعه <a href="https://zshbleaker.me" rel="noopener">@zshbleaker</a></p>
         </div>
     </footer>

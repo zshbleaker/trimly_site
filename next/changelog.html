@@ -15,7 +15,8 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/changelog.html">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/changelog.html">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="next.css?v=17cf516c48">
+    <link rel="stylesheet" href="next.css?v=7bfa81ff53">
+    <script defer src="sections.js?v=44972fee06"></script>
 </head>
 <body>
     <header class="nav">
@@ -47,166 +48,466 @@
         </header>
 
         <div class="draft-banner draft-banner-page" lang="en" dir="ltr">
-            <p><b>Draft</b> — 2.0 is drafted from the app’s commit history and design docs (release date TBD). 1.8.1 is the published App Store text; earlier entries are drafted from the commit history. Please review before publishing.</p>
+            <p><b>Draft</b> — 2.0 is drafted from design docs (release date TBD). 1.9.1–1.3.1 follow published App Store notes plus local release notes; 1.3.0 and earlier follow git tags and local notes. Please review before publishing.</p>
         </div>
 
         <div class="releases">
         <article class="release" id="v2.0" style="--c:var(--clip-1)">
             <p class="release-meta"><span class="release-version">2.0</span><span>[release date TBD]</span></p>
             <h2>360° video, shared workspaces, and a new way to buy</h2>
-            <h3>What&rsquo;s new</h3>
+            <h3>What&rsquo;s New</h3>
             <ul>
                 <li>Free to download with a 3-day full trial; pay once to unlock for good, no subscription</li>
-                <li>Anyone who bought Trimly before 2.0 gets the full version automatically</li>
-                <li>Open raw files from DJI Osmo 360, Insta360 X3 / X4 / X5 and GoPro MAX: look around, stabilise, and export a view or the full sphere</li>
-                <li>Quick Look and Finder thumbnails for raw 360 files on the Mac</li>
-                <li>Share a workspace with other Trimly users and mark clips together</li>
-                <li>Picking a LUT for a Photos video writes the grade back automatically; Shortcuts can do it in batches</li>
-                <li>Call up Trimly right inside Photos on the Mac</li>
-                <li>New trimly command-line tool and AppleScript support on the Mac</li>
-                <li>Opens MKV and WebM</li>
-                <li>Redesigned main screens on Mac and iPad</li>
+                <li>Anyone who bought Trimly during 1.x gets the full version automatically</li>
+                <li>Open raw 360° video from DJI, Insta360, and GoPro cameras: look around, stabilise, and export a view or the full sphere</li>
+                <li>Quick Look and Finder thumbnails for raw 360° files on Mac</li>
+                <li>Photos Project extension on Mac for batch LUT application and still / Live Photo capture</li>
+                <li>Share workspaces with other Trimly users over iCloud for real-time collaborative editing</li>
+                <li>Redesigned main interface on Mac and iPad</li>
+                <li>Minimum supported system version raised to 26</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>UI refinements, bug fixes, and stability improvements</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.9.1" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.9.1</span><span>Nov 2026</span></p>
+            <h2>AppleScript and faster indexing</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Added AppleScript support</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Faster file indexing</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.9.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.9.0</span><span>Nov 2026</span></p>
+            <h2>Automation II: CLI tool and LUT previews</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>New CLI tool so you can write scripts or let your favourite AI agent automate everything Trimly can do</li>
+                <li>Preview LUT looks right inside LUT Manager</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Fixed an issue where nearby Windows SMB servers failed to appear</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.5" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.8.5</span><span>Nov 2026</span></p>
+            <h2>Multiple workspaces and Touch on Mac</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Switch between multiple workspaces</li>
+                <li>Optimised for touch-capable Mac devices</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.4" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.8.4</span><span>Oct 2026</span></p>
+            <h2>MKV, WebM, and Quick Look LUT previews</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Open common MKV and WebM video files</li>
+                <li>Added a Quick Look extension for previewing LUTs quickly</li>
+                <li>Background Shortcuts execution (requires OS 27+)</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.3" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.8.3</span><span>Oct 2026</span></p>
+            <h2>Workspace sharing and tvOS improvements</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Share the current workspace with your other devices</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Major improvements to the tvOS app</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.8.2" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.8.2</span><span>Oct 2026</span></p>
+            <h2>Natural-language search, batch LUTs, and Photos write-back</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Added a Share extension for macOS</li>
+                <li>Batch-apply LUTs to imported videos</li>
+                <li>Picking a LUT for a video imported from Photos automatically writes the grade back</li>
+                <li>Search imported files using natural language</li>
+                <li>Search transcripts using natural language</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Fixed an occasional crash when deleting a LUT</li>
+                <li>Fixed inaccurate line breaks in transcripts</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
             </ul>
         </article>
 
         <article class="release" id="v1.8.1" style="--c:var(--clip-2)">
             <p class="release-meta"><span class="release-version">1.8.1</span><span>Oct 2026</span></p>
-            <h2>Widgets, time zones and multi-select</h2>
-            <h3>What&rsquo;s new</h3>
+            <h2>Widgets, time zones, and multi-select</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
                 <li>Adjust the time zone used for exported files</li>
                 <li>Added desktop widgets</li>
                 <li>Improved Shortcuts support</li>
                 <li>Select multiple files and sort the file list</li>
             </ul>
-            <h3>Bug fixes</h3>
+            <h3>Bug Fixes</h3>
             <ul>
                 <li>Fixed an issue where videos imported from Photos could disappear from the library after restarting</li>
-                <li>Fixed a crash that could occur when opening PCM audio from a network location</li>
+                <li>Fixed a crash when opening PCM audio from a network location</li>
                 <li>Refined the interface and improved overall stability</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.8" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.8</span><span>Oct 2026</span></p>
-            <h2>Camera highlight marks and on-screen text</h2>
-            <h3>What&rsquo;s new</h3>
+        <article class="release" id="v1.8.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.8.0</span><span>Oct 2026</span></p>
+            <h2>Foundation II: iPhone Duo, HiLight, and on-screen text</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
-                <li>GoPro HiLight and DJI highlight marks appear in Find Clips and on the timeline</li>
-                <li>Find Clips can search text that appears on screen</li>
-                <li>Transcripts are embedded as subtitle tracks in exported videos</li>
-                <li>Spatial audio is kept through rotation and export, with a warning when an export would flatten it</li>
-                <li>Capture time and place follow the changes you made in Photos</li>
-                <li>Skim through a video by hovering over its filmstrip</li>
-                <li>File details show where the file came from and what was exported</li>
+                <li>Fully optimised for iPhone Duo</li>
+                <li>Parse highlight marks / HiLight recorded by DJI and GoPro cameras</li>
+                <li>Spatial Audio support</li>
+                <li>Adjust the original capture date and time</li>
+                <li>Search for text that appears on screen in your videos</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Fixed inaccurate HDR LUT colour rendering in some cases</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.7" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.7</span><span>Sep 2026</span></p>
-            <h2>Spotlight</h2>
-            <h3>What&rsquo;s new</h3>
+        <article class="release" id="v1.7.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.7.0</span><span>Sep 2026</span></p>
+            <h2>Intelligence II: on-device highlights and music analysis</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
-                <li>Find your Trimly files in Spotlight</li>
-                <li>Trimly actions appear in Siri suggestions</li>
+                <li>Automatically find highlight moments in local videos and turn them into clips</li>
+                <li>Automatically generate descriptions for highlight clips</li>
+                <li>Manually select subjects in video frames</li>
+                <li>Professional-grade music analysis</li>
+                <li>Spotlight indexing so Trimly files and actions show up in Spotlight and Siri suggestions</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.6" style="--c:var(--clip-2)">
-            <p class="release-meta"><span class="release-version">1.6</span><span>Jul–Sep 2026</span></p>
-            <h2>Apple TV, network shares and Find Clips</h2>
-            <h3>What&rsquo;s new</h3>
+        <article class="release" id="v1.6.8" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.8</span><span>Sep 2026</span></p>
+            <h2>Global search</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
-                <li>Trimly on Apple TV</li>
-                <li>Open and cut videos on SMB and WebDAV shares</li>
-                <li>A new home screen grid, with cassettes for audio and vinyl for lossless files</li>
-                <li>Export FCPXML and EDL for your editor</li>
-                <li>Find Clips brings together highlights, music analysis, subjects, transcripts and sounds in one place</li>
-                <li>Smart thumbnails and automatic clip labels</li>
-                <li>Export only the clips you select</li>
-                <li>Crop, straighten and correct perspective</li>
-                <li>Trim points snap to speech, silence and the beat</li>
-                <li>Stickers in Messages</li>
+                <li>Global search across file names, paths, clip notes, and transcripts</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+                <li>Intel Macs are no longer supported</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.5" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.5</span><span>Jul 2026</span></p>
-            <h2>On-device transcription</h2>
-            <h3>What&rsquo;s new</h3>
+        <article class="release" id="v1.6.7" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.7</span><span>Sep 2026</span></p>
+            <h2>Subjects and crop tools</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
-                <li>Transcribe speech and translate it, on device</li>
-                <li>Add clips straight from the transcript, and save it as SRT</li>
-                <li>Recognise sounds and find subjects</li>
-                <li>Clip labels are written to Photos captions</li>
-                <li>Long-press to speed up playback, and swipe to change the volume</li>
+                <li>Find visual subjects across an entire video</li>
+                <li>Crop and straighten video frames</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.4" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.4</span><span>Jul 2026</span></p>
-            <h2>Shortcuts</h2>
-            <h3>What&rsquo;s new</h3>
+        <article class="release" id="v1.6.6" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.6</span><span>Aug 2026</span></p>
+            <h2>AI Workspace and Photos LUTs</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
-                <li>Shortcuts actions for trimming and exporting</li>
-                <li>Export straight from the file list</li>
-                <li>Faster exports on Macs with Max and Ultra chips</li>
-                <li>Reveal exported files in Files on iPhone and iPad</li>
+                <li>New AI Workspace that uses multiple on-device AI features to find the best moments</li>
+                <li>Apple Photos extension for applying LUTs to videos in Photos</li>
+                <li>Multi-select when exporting or deleting clips</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.3" style="--c:var(--clip-2)">
-            <p class="release-meta"><span class="release-version">1.3</span><span>Jun 2026</span></p>
-            <h2>iCloud sync and Handoff</h2>
-            <h3>What&rsquo;s new</h3>
+        <article class="release" id="v1.6.5" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.5</span><span>Aug 2026</span></p>
+            <h2>Shortcuts can do everything</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
-                <li>Edits and LUTs sync across your devices through iCloud</li>
-                <li>Continue on another device with Handoff</li>
-                <li>AirPlay to your TV or Mac</li>
-                <li>A LUT Manager for all your LUTs</li>
-                <li>iPhone landscape layout</li>
-                <li>More built-in LUTs, including DJI</li>
-                <li>A timeline overview you can drag to move around a long video</li>
+                <li>Every feature in the app, including on-device AI, can be automated with Shortcuts</li>
+                <li>Batch mute, rotate, apply LUTs, or transcode original videos without creating clips</li>
+                <li>Read clips that are already attached to a file</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.2" style="--c:var(--clip-3)">
-            <p class="release-meta"><span class="release-version">1.2</span><span>Jun 2026</span></p>
-            <h2>Filmstrip timeline</h2>
-            <h3>What&rsquo;s new</h3>
+        <article class="release" id="v1.6.4" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.4</span><span>Aug 2026</span></p>
+            <h2>Smarter thumbnails</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
-                <li>A filmstrip on the timeline, and a timeline you can resize</li>
-                <li>Colour bars for every clip</li>
-                <li>Haptic feedback while you edit</li>
-                <li>Export clips without sound</li>
+                <li>Smart thumbnail selection picks a more representative frame for each clip</li>
+                <li>Filmstrip previews highlight the main subject in each frame</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Fixed stuttering when scrolling the home screen in grid view</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.1" style="--c:var(--clip-1)">
-            <p class="release-meta"><span class="release-version">1.1</span><span>Jun 2026</span></p>
-            <h2>Camera LUTs and HDR</h2>
-            <h3>What&rsquo;s new</h3>
+        <article class="release" id="v1.6.3" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.3</span><span>Jul 2026</span></p>
+            <h2>FCPXML and EDL export</h2>
+            <h3>What&rsquo;s New</h3>
             <ul>
-                <li>Built-in LUTs for GoPro, DJI and Insta360</li>
-                <li>HDR LUTs, and HDR stills and Live Photos</li>
-                <li>Clips keep the original video&rsquo;s metadata</li>
-                <li>Save exports to an album in Photos</li>
-                <li>Open videos from Photos without making a copy</li>
-                <li>Playback speed controls and the share sheet</li>
+                <li>Export markers as FCPXML and EDL for use in your editing software</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
             </ul>
         </article>
 
-        <article class="release" id="v1.0" style="--c:var(--clip-2)">
+        <article class="release" id="v1.6.2" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.6.2</span><span>Jul 2026</span></p>
+            <h2>Grid view and HDR controls</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Home screen on iPhone and iPad uses grid view by default</li>
+                <li>Option to turn off HDR effects in the interface</li>
+                <li>Opening a media file now automatically grants access to its folder</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.6.1" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.6.1</span><span>Jul 2026</span></p>
+            <h2>Apple TV and grid browsing</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Trimly on tvOS — open files from Photos or network locations on your TV and mark clips</li>
+                <li>New grid view for browsing your library</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Fixed missing video thumbnails in the SMB browser in some cases</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.6.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.6.0</span><span>Jul 2026</span></p>
+            <h2>Connection: network shares and stickers</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Open files from SMB and WebDAV network locations</li>
+                <li>iMessage extension to save detected subjects as stickers</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.5.0" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.5.0</span><span>Jul 2026</span></p>
+            <h2>Intelligence: subjects, sounds, and transcripts</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>On-device recognition of subjects and sounds, with one-tap clips for what it finds</li>
+                <li>On-device speech transcription and translation; jump from text to the matching moment and export subtitles (requires OS 26+)</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Much smoother playback of high-bitrate videos on slow SMB locations</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.2" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.4.2</span><span>Jul 2026</span></p>
+            <h2>Stability</h2>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.1" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.4.1</span><span>Jul 2026</span></p>
+            <h2>New app icon</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>A new app icon — hope you like it</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.4.0" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.4.0</span><span>Jul 2026</span></p>
+            <h2>Automation: Shortcuts</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Automate Trimly with Shortcuts</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.3" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.3.3</span><span>Jun 2026</span></p>
+            <h2>iPhone layout and more LUTs</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Layout optimised for iPhone</li>
+                <li>Built-in LUTs for more cameras</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Improved audiogram algorithm for music files</li>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.2" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.3.2</span><span>Jun 2026</span></p>
+            <h2>Stability</h2>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Refined the interface, fixed bugs, and improved overall stability</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.1" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.3.1</span><span>Jun 2026</span></p>
+            <h2>Imported list sync and iOS Settings</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Imported file list is saved automatically</li>
+                <li>Imported file list syncs via iCloud</li>
+                <li>Settings page on iOS</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Minor bug fixes</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.3.0" style="--c:var(--clip-3)">
+            <p class="release-meta"><span class="release-version">1.3.0</span><span>Jun 2026</span></p>
+            <h2>Connectivity: iCloud sync, AirPlay, and Handoff</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Edits are saved automatically</li>
+                <li>Edits sync across devices via iCloud</li>
+                <li>LUT Manager</li>
+                <li>LUT files sync via iCloud</li>
+                <li>AirPlay mode</li>
+                <li>Handoff</li>
+                <li>iPhone landscape mode</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Fixed audio-only files that would not play</li>
+                <li>Minor bug fixes</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.2.0" style="--c:var(--clip-1)">
+            <p class="release-meta"><span class="release-version">1.2.0</span><span>Jun 2026</span></p>
+            <h2>Vision: filmstrip timeline</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>Refreshed overall UI style</li>
+                <li>Resizable timeline</li>
+                <li>Filmstrip on the timeline</li>
+                <li>Colour marks for clips on the timeline</li>
+                <li>Export video and Live Photo without audio</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Closing a window on Mac no longer leaves playback running</li>
+                <li>Fixed occasional overexposure when pausing HDR video</li>
+                <li>Fixed scrambled filenames when exporting stills and Live Photos to Photos</li>
+                <li>Minor bug fixes</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.1.2" style="--c:var(--clip-2)">
+            <p class="release-meta"><span class="release-version">1.1.2</span><span>Jun 2026</span></p>
+            <h2>Foundation: player, LUTs, and export</h2>
+            <h3>What&rsquo;s New</h3>
+            <ul>
+                <li>New player layout that is friendlier to portrait video</li>
+                <li>Multiple transcode quality presets for export</li>
+                <li>Settings for whether Live Photo and transcoding are on by default</li>
+                <li>Tap a clip in the list to play it</li>
+                <li>Built-in LUTs for more cameras</li>
+                <li>HDR LUT support</li>
+            </ul>
+            <h3>Bug Fixes</h3>
+            <ul>
+                <li>Fixed HDR being dropped from Live Photo exports</li>
+                <li>Fixed inaccurate progress while exporting Live Photos</li>
+                <li>Fixed issues caused by cancelling an export</li>
+                <li>Fixed input lag when adding a clip label</li>
+                <li>Many UI refinements and bug fixes</li>
+            </ul>
+        </article>
+
+        <article class="release" id="v1.0" style="--c:var(--clip-3)">
             <p class="release-meta"><span class="release-version">1.0</span><span>Jun 3, 2026</span></p>
             <h2>First release</h2>
-            <h3>What&rsquo;s new</h3>
+            <h3>What&rsquo;s New</h3>
             <ul>
                 <li>Cut as many clips as you like from one video</li>
                 <li>Capture stills and Live Photos</li>
                 <li>Save to Photos or Files</li>
                 <li>Waveform timeline with frame-by-frame stepping and undo</li>
                 <li>Apple Log LUT and your own .cube files</li>
-                <li>Rotation, audio files and raw PCM recordings</li>
+                <li>Rotation, audio files, and raw PCM recordings</li>
             </ul>
         </article>
         </div>
@@ -234,7 +535,7 @@
                     <h2>Help</h2>
                     <ul>
                         <li><a href="support.html">Support</a></li>
-                        <li><a href="changelog.html" aria-current="page">What&rsquo;s new</a></li>
+                        <li><a href="changelog.html" aria-current="page">What&rsquo;s New</a></li>
                         <li><a href="mailto:hi@zshbleaker.me">Contact</a></li>
                     </ul>
                 </div>
@@ -242,13 +543,12 @@
                     <h2>Legal</h2>
                     <ul>
                         <li><a href="privacy.html">Privacy Policy</a></li>
-                        <li><a href="#notices">Trademarks</a></li>
+                        <li><a href="trademarks.html">Trademarks</a></li>
                     </ul>
                 </div>
             </nav>
         </div>
         <div class="foot-bottom">
-            <p class="foot-legal" id="notices">Apple, Apple Log, iPhone, iPad, Mac and Apple TV are trademarks of Apple Inc. GoPro is a trademark of GoPro, Inc. DJI is a trademark of SZ DJI Technology Co., Ltd. Insta360 is a trademark of Arashi Vision Inc. Trimly is developed independently and is not affiliated with, sponsored by, or endorsed by any of these companies. Built-in LUT files are provided to help you process your own footage for personal, non-commercial use only. All trademarks are the property of their respective owners.</p>
             <p class="foot-copy">&copy; 2026 Trimly · Crafted by <a href="https://zshbleaker.me" rel="noopener">@zshbleaker</a></p>
         </div>
     </footer>

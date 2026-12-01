@@ -8,9 +8,320 @@
   "common": {
     "getTrimly": "Obtener Trimly",
     "downloadOnAppStore": "Descargar en el App Store",
-    "language": "Idioma"
+    "language": "Idioma",
+    "purchaseNote": "Descarga y prueba gratis. Un solo pago para siempre, sin suscripciones y compatible con todas las plataformas."
+  },
+  "home": {
+    "title": "Trimly | Más recuerdos, a tu alcance",
+    "description": "Trimly se encarga de todo lo que viene después de grabar: saca los mejores momentos de videos largos, aplica LUTs a tu material Log, edita archivos 360° originales directamente y guárdalo todo en Fotos con su fecha original. Descarga gratis, pago único.",
+    "hero": {
+      "eyebrow": "Trimly 2.0 · Graba sin miedo, guarda los recuerdos en Fotos",
+      "h1": "Más recuerdos,<br>a tu alcance",
+      "lede": "Los teléfonos y cámaras de hoy lo graban todo, pero el problema llega justo al pulsar detener. Archivos desperdigados y una posproducción tediosa nos quitan las ganas de capturar la vida tal como pasa.<br>Trimly replantea cómo organizas tu material para llevar de vuelta a Fotos solo esos momentos que de verdad volverás a ver.",
+      "deskLabel": "Tres clips cortados de una sola grabación larga, cada uno guardado en Fotos con su fecha y lugar originales"
+    },
+    "prints": [
+      {
+        "tag": "Cima",
+        "date": "5 abr 2026 · 06:40",
+        "detail": "DJI · 4K"
+      },
+      {
+        "tag": "Cruce del río",
+        "date": "1 oct 2025 · 14:21",
+        "detail": "Serengueti, Tanzania"
+      },
+      {
+        "tag": "Primer baile",
+        "date": "26 abr 2026 · 20:43",
+        "detail": "iPhone · Apple Log"
+      }
+    ],
+    "recorder": {
+      "scrubbing": "Desplazando",
+      "markStart": "Marcar Inicio",
+      "markEnd": "Marcar Fin",
+      "saved": "Guardado en Fotos",
+      "clipsCount": "<b data-count>0</b> clips · <b data-live>0</b> Live Photo",
+      "replay": "Repetir",
+      "live": "Live Photo capturada"
+    },
+    "why": {
+      "label": "Grabar es solo el principio",
+      "h2": "Tu equipo da para mucho.<br>Faltaba el resto.",
+      "p": [
+        "Tu iPhone puede grabar en Apple Log, pero el resultado se ve lavado y gris; para recuperar los colores normales toca abrir un editor y pelearse con él.",
+        "Una Pocket aguanta una o dos horas seguidas grabando, pero nadie se sienta a ver decenas de gigabytes de principio a fin después de pasarlos al disco.",
+        "Una cámara 360° lo captura todo a tu alrededor, aunque solo exportar el archivo original para echarle un vistazo ya da pereza.",
+        "Trimly resuelve justo esa parte pesada que viene después de grabar: para que aproveches al máximo tu cámara sabiendo que luego sí volverás a ver lo que grabaste."
+      ],
+      "canTitle": "Lo que tu equipo puede grabar",
+      "can": [
+        "Apple Log, D-Log M, GP-Log, I-Log",
+        "Grabaciones continuas de una o dos horas",
+        "Video HDR y Live Photos",
+        "Video panorámico 360° en 8K"
+      ],
+      "endTitle": "Lo que suele pasar",
+      "end": [
+        "Apagas Log por no complicarte con el color",
+        "Solo pulsas grabar cuando parece que va a pasar algo",
+        "Los videos largos acaban en un disco y no se vuelven a abrir",
+        "La cámara 360° coge polvo en un cajón"
+      ]
+    },
+    "flow": {
+      "label": "Cómo funciona",
+      "h2": "Todo tu material,<br>reunido en un solo lugar",
+      "copy": "Sin importaciones previas ni tener que copiar decenas de gigabytes al teléfono. Cuando quiero repasar mis recuerdos del día a día, la única app que abro es Fotos, así que ahí es donde acaba cada clip terminado.",
+      "steps": [
+        {
+          "h": "Abre el original donde esté",
+          "p": "Desde Fotos, la app Archivos, un disco externo o lector de tarjetas, o un NAS por SMB o WebDAV. Trimly lee el archivo original directamente sin duplicarlo ni llenar la memoria del teléfono."
+        },
+        {
+          "h": "Quédate con lo mejor",
+          "p": "Arrastra los puntos de entrada y salida, ajusta fotograma a fotograma, marca tantos clips como quieras y saca una foto fija o una Live Photo al vuelo. ¿Sin ganas de revisar un video eterno? Deja que Encontrar clips haga la primera pasada."
+        },
+        {
+          "h": "Déjalo listo sobre la marcha",
+          "p": "Aplica un LUT al material Log, encuadra el ángulo en tus videos 360° y mantén el HDR intacto. Los clips que no necesitan recodificación se copian sin pérdida y casi al instante."
+        },
+        {
+          "h": "Sin salir de Fotos",
+          "p": "Desde la vista de edición de Fotos puedes invocar Trimly para aplicar un LUT y revertirlo cuando quieras. En el Mac, incluso puedes aplicar LUTs por lotes, sacar fotogramas o crear Live Photos dentro de Fotos sin cambiar de app."
+        }
+      ],
+      "tidyTitle": "Originales archivados, recuerdos a mano",
+      "tidyCopy": "Así es como lo hago yo: los originales largos van a un disco duro o NAS, y en Fotos solo dejo esos pocos minutos que de verdad volveré a ver. Como Trimly abre los originales directamente desde el disco o el NAS, si un día me acuerdo de otra escena, siempre puedo volver y sacar otro clip."
+    },
+    "photos": {
+      "label": "De vuelta a Fotos",
+      "h2": "Todo en orden,<br>sin desordenar tu fototeca",
+      "p": [
+        "La mayoría de editores guardan los clips exportados con la fecha de «Hoy», perdiendo la ubicación y los datos de la cámara. Haz eso un par de veces y tu fototeca acaba hecha un caos.",
+        "Trimly calcula el instante exacto en que se grabó cada clip según su posición dentro del video original. Si dejaste la Pocket grabando todo un concierto mientras hacías algunas fotos con el móvil, los clips exportados caerán justo entre esas fotos."
+      ],
+      "typical": "Exportación habitual",
+      "typicalDesc": "El clip aparece aislado en <b>Hoy</b>, a meses de distancia de las fotos de aquel día. Sin ubicación ni cámara en el panel de información.",
+      "trimly": "Exportado con Trimly",
+      "trimlyDesc": "El mismo clip aparece el <b>miércoles, 1 de octubre de 2025, 14:21</b>, justo entre las fotos de esa tarde. El panel de información conserva el mapa del Serengueti, iPhone 17 Pro, teleobjetivo 100&nbsp;mm ƒ2.8.",
+      "points": [
+        "Guarda los videos de viaje con la hora local del lugar donde los grabaste",
+        "¿El reloj de la cámara estaba mal? Corrige la hora del original una vez y todos sus clips la heredan",
+        "Los metadatos de GPS, modelo de cámara y lente se conservan lo más fieles posible al original"
+      ]
+    },
+    "rolling": {
+      "label": "Tomas largas",
+      "h2": "Deja la cámara grabando.<br>Elige después.",
+      "copy": "Para cuando reaccionas y pulsas grabar, medio momento ya se ha esfumado. Es mucho más fácil empezar a grabar al llegar y parar al irte. Sacar los mejores minutos de una hora entera en Trimly no lleva más que el trayecto de vuelta a casa.",
+      "before": "Antes",
+      "beforeSub": "Esperar a que parezca que va a pasar algo para grabar",
+      "after": "Ahora",
+      "afterSub": "Grábalo todo de corrido y elige lo bueno después",
+      "scenes": [
+        "De paseo",
+        "Con los peques",
+        "Conciertos",
+        "Escapadas de fin de semana",
+        "Vacaciones largas"
+      ]
+    },
+    "find": {
+      "label": "Inteligencia en el dispositivo",
+      "h2": "La IA filtra.<br>Tú decides.",
+      "copy": "Trimly aprovecha la IA local integrada en el sistema de Apple para ayudarte a encontrar al instante esos momentos que tienes en mente. Solo selecciona los candidatos que merecen la pena; qué se queda lo decides tú.",
+      "points": [
+        "Etiqueta los clips automáticamente y elige un fotograma nítido como portada",
+        "Genera un resumen de una línea de todo el video, buscable desde Spotlight",
+        "Lee directamente las marcas de momentos destacados que pusiste al grabar en GoPro y DJI"
+      ],
+      "aside": "Todo se procesa de forma local en tu dispositivo con los frameworks integrados de Apple, sin subir material ni usar IA de terceros. Algunas funciones requieren un dispositivo compatible con Apple Intelligence.",
+      "tabsLabel": "Seis funciones de inteligencia local en Encontrar clips",
+      "tabs": [
+        {
+          "chip": "Transcripción",
+          "name": "Transcripción",
+          "p": "Convierte en texto todos los diálogos y voces en off del video; toca cualquier frase para saltar al fotograma exacto o selecciona clips directamente desde el texto. Busca por palabra clave, tema o sentido, y traduce videos en otro idioma de forma local para leerlos a la par. Al exportar puedes incrustar los subtítulos o guardarlos en SRT, ajustando los cortes al habla y las pausas."
+        },
+        {
+          "chip": "Sonido",
+          "name": "Sonido",
+          "p": "Reconoce cientos de sonidos cotidianos como risas, aplausos, vítores, canto, instrumentos, mascotas, agua corriendo o ruido ambiente, y marca cada tramo en la línea de tiempo. Aunque hayas grabado toda la tarde en una fiesta, concierto o excursión, olvídate de arrastrar el cursor y ve directo a los instantes más animados."
+        },
+        {
+          "chip": "Sujeto",
+          "name": "Sujeto",
+          "p": "Toca a una persona, mascota u objeto en pantalla y Trimly localizará cada aparición suya en todo el video largo. Ideal para reunir todas las tomas del protagonista de un viaje o reunión; además, cualquier sujeto recortado se puede guardar en un toque o enviarse directo como sticker en Mensajes."
+        },
+        {
+          "chip": "Texto en pantalla",
+          "name": "Texto en pantalla",
+          "p": "Detecta automáticamente el texto que aparece en la imagen: señales de tráfico, nombres de estaciones, rótulos de tiendas, menús, carteles, diapositivas o incluso pantallas de móvil. Si grabaste horas de viaje o una feria y buscas ese lugar, plato o diapositiva concreta, busca el texto y salta al segundo exacto."
+        },
+        {
+          "chip": "Momentos destacados",
+          "name": "Momentos destacados",
+          "p": "Un modelo local recorre toda la grabación y ordena los tramos más llamativos según el movimiento y el contenido, sumando también las marcas GoPro HiLight y de cámaras DJI. Cuando tienes una o dos horas de video y no sabes por dónde empezar, este es el mejor atajo."
+        },
+        {
+          "chip": "Música y ritmo",
+          "name": "Música y ritmo",
+          "p": "Analiza la estructura y los golpes de ritmo de la música en directo o de fondo, marcando intros, estribillos y buenos puntos de corte. Al arrastrar los bordes de un clip se ajustan al compás automáticamente, logrando transiciones naturales y con ritmo sin abrir un editor profesional."
+        }
+      ]
+    },
+    "log": {
+      "label": "Log",
+      "h2": "Grabar en Log nunca fue<br>tan cómodo",
+      "p": [
+        "El rango dinámico del formato Log habla por sí solo; lo pesado es verlo plano y gris en Fotos. Para recuperar un color normal tocaba abrir un editor, etalonar, exportar y volver a guardarlo. Tras hacerlo un par de veces, la mayoría acaba desactivando Log.",
+        "Elige un LUT en Trimly y el ajuste de color se guarda directamente sobre ese video en Fotos. El original permanece intacto para volver atrás cuando quieras. Selecciona varios videos en la pantalla inicial para aplicarles el LUT a todos de una vez."
+      ],
+      "libraryHead": "Fotos · Recientes",
+      "libraryAction": "Aplicar LUT · Apple Log 2 → Rec.&nbsp;709 · 3 videos",
+      "points": [
+        "LUTs de conversión integrados para Apple, DJI, Insta360 y GoPro",
+        "Importa tus propios archivos .cube y sincronízalos por iCloud con tus demás dispositivos",
+        "Los clips cortados de un video Log largo ya salen exportados con el color aplicado",
+        "Aplica LUTs directamente desde la vista de edición de Fotos, sin tener que abrir Trimly"
+      ]
+    },
+    "spherical": {
+      "label": "360°",
+      "h2": "En tu próxima salida,<br>llévate también la cámara 360°.",
+      "p": [
+        "El video 360° suele ser el mayor dolor de cabeza. Fotos no abre los archivos originales, así que toca pasar primero por la app del fabricante, esperar exportaciones de decenas de gigabytes y volver a entrar en otro editor para recortar.",
+        "Trimly abre directamente los archivos originales copiados de la tarjeta de la cámara y te deja girar la vista con solo arrastrar. Elige el encuadre que te gusta y expórtalo como un video normal a Fotos, o exporta el video 360° completo si quieres conservar toda la esfera."
+      ],
+      "points": [
+        "Cada clip puede mantener un ángulo fijo o seguir el movimiento de cámara que traces arrastrando",
+        "Estabilización y bloqueo del horizonte a partir de los datos del giroscopio de la cámara",
+        "El color con LUTs, el HDR y las opciones de exportación funcionan igual que en cualquier video normal",
+        "En el Mac, pulsa Espacio en el Finder para previsualizar archivos 360° originales con sus miniaturas"
+      ]
+    },
+    "bay": {
+      "label": "Calidad y formatos",
+      "h2": "Tal como lo grabaste,<br>tal como se queda.",
+      "items": [
+        {
+          "h": "HDR de principio a fin",
+          "p": "El material HDR conserva todo su rango dinámico desde que lo abres y previsualizas hasta la exportación."
+        },
+        {
+          "h": "Sin pérdida ni recodificación",
+          "p": "Cuando no hace falta recodificar, el video y el audio originales se copian intactos y casi al instante."
+        },
+        {
+          "h": "Precisión al fotograma",
+          "p": "Los puntos de inicio y fin se alinean con exactitud a cada fotograma de video y muestra de audio."
+        },
+        {
+          "h": "Más formatos",
+          "p": "Además de los formatos habituales, abre MKV, WebM y grabaciones de audio PCM sin procesar."
+        },
+        {
+          "h": "Edita directo desde el NAS",
+          "p": "Reproduce y recorta por SMB o WebDAV sin tener que descargar decenas de gigabytes a tu dispositivo."
+        },
+        {
+          "h": "Listo para editores pro",
+          "p": "Exporta proyectos FCPXML y EDL, y guarda las transcripciones como subtítulos SRT."
+        }
+      ]
+    },
+    "devices": {
+      "label": "Multidispositivo",
+      "h2": "Elige en el iPhone de vuelta a casa.<br>Remata en el Mac.",
+      "copy": "Marca unos cuantos clips en el móvil durante el camino de regreso, afínalos en tu escritorio al llegar y ponlos por la noche en el Apple TV del salón para verlos en familia. iCloud solo sincroniza tu historial de edición y nunca sube los videos, así que cualquier dispositivo con acceso al mismo archivo puede continuar al instante.",
+      "points": [
+        "Compatible con Handoff y el widget Seguir editando para retomar justo donde lo dejaste",
+        "Crea varios espacios de trabajo, por ejemplo uno distinto para cada viaje"
+      ]
+    },
+    "collab": {
+      "label": "Edición colaborativa",
+      "h2": "Viajad juntos,<br>elegid juntos",
+      "copy": "Al volver de un viaje cada uno trae un montón de videos y seleccionarlos a solas agota. Comparte el espacio de trabajo del viaje en Trimly con tus compañeros de ruta para revisar juntos el mismo material; en cuanto alguien marca un clip o cambia una etiqueta, los demás lo ven enseguida.",
+      "points": [
+        "Cada persona conserva su propia copia del material; Trimly empareja los videos por su contenido aunque los nombres de archivo sean distintos",
+        "Las ediciones de todos se sincronizan por iCloud y puedes dejar de compartir en cualquier momento",
+        "Tu biblioteca predeterminada sigue siendo privada; solo los espacios de trabajo que decidas compartir serán visibles para tus amigos"
+      ],
+      "aside": "Ten en cuenta: solo se comparten los registros de edición, nunca los archivos de video. El material que vive en Fotos no se puede compartir por ahora, así que coloca primero los archivos donde todos puedan acceder, como un NAS compartido o una carpeta en la nube."
+    },
+    "automation": {
+      "label": "Automatización",
+      "h2": "Cómodo para ti.<br>Cómodo también para tus bots.",
+      "p": [
+        "Trimly para Mac incluye la herramienta de línea de comandos trimly. Importar material, marcar clips, aplicar LUTs, guardar en Fotos, ajustar vistas 360°, lanzar cualquier análisis de Encontrar clips, exportar o gestionar espacios de trabajo y ubicaciones NAS: todo lo que hace la app tiene su comando. Ideal tanto para tus propios scripts como para dejar que un agente de IA organice tus videos.",
+        "Atajos y AppleScript son igual de completos y cubren toda la aplicación, no solo cuatro acciones sueltas. Usa Atajos en iPhone y iPad; en el Mac, AppleScript brilla cuando necesitas actuar sobre la ventana que tienes delante.",
+        "Las tres opciones comparten exactamente la misma arquitectura, así que puedes combinarlas sin problema."
+      ],
+      "cards": [
+        "Línea de comandos · Mac",
+        "Atajos · iPhone, iPad, Mac",
+        "AppleScript · Mac"
+      ],
+      "cli": {
+        "comment": "De vuelta del viaje: organiza en Fotos el material del NAS",
+        "language": "es-ES",
+        "query": "feliz cumpleaños",
+        "label": "Soplar las velas",
+        "album": "Viajes"
+      },
+      "shortcutName": "De vuelta del viaje",
+      "actions": [
+        "Buscar videos de Fotos · Últimos 7 días",
+        "Guardar LUT en Fotos · Apple Log 2 → Rec.&nbsp;709",
+        "Exportar clips · A Fotos"
+      ],
+      "scriptComment": "Pulsa un atajo mientras ves un video para guardar los últimos 10 segundos como clip",
+      "points": [
+        "La línea de comandos, Atajos y AppleScript cubren toda la app",
+        "Salida JSON estándar en la CLI, con tareas en segundo plano que puedes consultar, esperar o cancelar",
+        "Los tres comparten los mismos IDs de documentos y clips para mezclarlos cuando quieras",
+        "Instala la CLI desde Ajustes con un clic, con página man y autocompletado para tu shell incluidos"
+      ]
+    },
+    "privacy": {
+      "label": "Privacidad",
+      "h2": "Todo ocurre en tu dispositivo",
+      "copy": "Trimly no requiere registro ni inicio de sesión, y no se conecta a ningún sitio salvo tu propio iCloud y los NAS que tú añadas. Todas las funciones inteligentes corren en local con los frameworks del sistema de Apple, sin analíticas de terceros, anuncios ni IA en la nube."
+    },
+    "pricing": {
+      "label": "Precio",
+      "h2": "Paga una vez.<br>Disfrútalo para siempre.",
+      "copy": "Trimly se descarga gratis e incluye una prueba completa sin cobros automáticos al terminar. Si te encaja, un único pago desbloquea todas las funciones de forma permanente, sin renovaciones mensuales que vigilar. Una sola compra cubre iPhone, iPad, Mac y Apple TV.",
+      "tiers": [
+        {
+          "name": "Vista previa gratuita",
+          "price": "Gratis",
+          "p": "Abre material, marca clips y prueba LUTs o ángulos 360°; solo están restringidos la exportación y el guardado en Fotos."
+        },
+        {
+          "name": "Prueba completa",
+          "price": "3 días",
+          "p": "Todas las funciones abiertas, incluida la inteligencia local, NAS, espacios compartidos y automatización. Sin cobro automático."
+        },
+        {
+          "name": "Versión completa",
+          "price": "[precio por confirmar]",
+          "p": "Pago único, desbloqueo permanente. Exportación, guardado en Fotos y todas las funciones en todas las plataformas."
+        }
+      ],
+      "legacy": "¿Compraste Trimly durante la versión 1.x? Al actualizar a 2.0 obtienes la versión completa automáticamente, sin pagar ni un céntimo más."
+    },
+    "closing": {
+      "h2": "La próxima vez que salgas,<br>déjalo grabando sin miedo.",
+      "p": "Al volver, abre Fotos y encuentra solo esos pocos minutos que de verdad querías guardar.",
+      "fine": "Descarga gratis · Pago único · Sin suscripciones"
+    }
   },
   "footer": {
+    "tagline": "La vida que grabas, siempre a tu alcance.",
     "platforms": "iPhone · iPad · Mac · Apple TV",
     "help": "Ayuda",
     "support": "Soporte",
@@ -19,8 +330,201 @@
     "legal": "Legal",
     "privacy": "Política de privacidad",
     "trademarks": "Marcas comerciales",
-    "notices": "Apple, Apple Log, iPhone, iPad, Mac y Apple TV son marcas comerciales de Apple Inc. GoPro es una marca comercial de GoPro, Inc. DJI es una marca comercial de SZ DJI Technology Co., Ltd. Insta360 es una marca comercial de Arashi Vision Inc. Trimly se desarrolla de forma independiente y no está afiliada, patrocinada ni respaldada por ninguna de estas empresas. Los archivos LUT incluidos sirven para que proceses tu propio metraje, solo para uso personal y no comercial. Todas las marcas pertenecen a sus respectivos propietarios.",
     "crafted": "Creado por"
+  },
+  "support": {
+    "title": "Trimly | Soporte",
+    "description": "Preguntas frecuentes sobre Trimly y cómo escribirme.",
+    "eyebrow": "Soporte",
+    "h1": "¿Algo no va bien?",
+    "lede": "Aquí tienes las dudas más habituales. Si no encuentras tu respuesta, escríbeme directamente y te contestaré lo antes posible.",
+    "contactTitle": "Escríbeme",
+    "contactBody": "Lo más práctico es enviar tus comentarios desde <b>Ajustes</b> en Trimly, ya que adjunta automáticamente los registros de la app y me ayuda a localizar el fallo mucho más rápido. También puedes escribirme por correo normal.",
+    "topicsLabel": "Temas",
+    "groups": [
+      {
+        "id": "start",
+        "title": "Compra y dispositivos",
+        "items": [
+          {
+            "q": "¿En qué dispositivos funciona Trimly?",
+            "a": "<p>En iPhone con iOS&nbsp;26 o posterior, iPad con iPadOS&nbsp;26 o posterior, Mac con chip de Apple y macOS&nbsp;26 o posterior, y Apple&nbsp;TV con tvOS&nbsp;26 o posterior.</p>"
+          },
+          {
+            "q": "¿Cuánto cuesta Trimly?",
+            "a": "<p>A partir de la versión 2.0, Trimly se descarga gratis. Tienes 3 días de prueba completa sin cobros automáticos al terminar. Después, un pago único desbloquea la versión completa para siempre, sin suscripciones. Una compra cubre iPhone, iPad, Mac y Apple&nbsp;TV.</p>"
+          },
+          {
+            "q": "¿Qué puedo hacer sin pagar?",
+            "a": "<p>Puedes abrir videos, reproducirlos, marcar clips y probar LUTs o ángulos 360° viendo el resultado en tiempo real. Exportar, guardar en Fotos, compartir, la inteligencia local, NAS, espacios múltiples y compartidos, y funciones de automatización como Atajos o la línea de comandos requieren la versión completa.</p>"
+          },
+          {
+            "q": "Compré Trimly en la versión 1.x. ¿Tengo que volver a pagar?",
+            "a": "<p>No. Al actualizar a 2.0, Trimly detecta tu compra previa en el App Store y activa la versión completa automáticamente. Si no la reconoce, pulsa <b>Restaurar compras</b> en la pantalla de compra.</p>"
+          },
+          {
+            "q": "¿Hace falta crear una cuenta?",
+            "a": "<p>No. Las compras pasan por tu Cuenta de Apple y las ediciones se sincronizan con tu propio iCloud. Trimly no tiene sistema de cuentas.</p>"
+          }
+        ]
+      },
+      {
+        "id": "open",
+        "title": "Abrir videos",
+        "items": [
+          {
+            "q": "¿Desde dónde puedo abrir videos?",
+            "a": "<p>Desde Fotos, la app Archivos, discos externos y un NAS por SMB o WebDAV. También puedes compartir un video a Trimly desde otra app, o arrastrar archivos directamente en Mac y iPad.</p>"
+          },
+          {
+            "q": "¿Trimly copia mis videos?",
+            "a": "<p>No. Trimly lee el original donde está guardado, así que los videos pesados nunca ocupan el doble de espacio.</p><p>La única excepción son los videos compartidos a Trimly desde otra app en iPhone o iPad, que sí se copian; puedes verlos y borrarlos en <b>Ajustes&nbsp;▸ Copias importadas</b>.</p>"
+          },
+          {
+            "q": "¿Qué formatos puede abrir?",
+            "a": "<p>La mayoría de formatos de video y audio que reproduce tu dispositivo Apple, como MOV y MP4. También abre MKV y WebM, grabaciones de audio PCM sin procesar (te pedirá el formato de muestra al abrirlas) y archivos originales de cámaras 360° DJI, Insta360 y GoPro.</p>"
+          },
+          {
+            "q": "¿Por qué a veces tarda en abrir desde Fotos?",
+            "a": "<p>Si el original está en iCloud, primero debe descargarse (puedes cancelar en cualquier momento). Los videos editados en Fotos también tardan un poco más mientras Fotos prepara la versión editada.</p>"
+          }
+        ]
+      },
+      {
+        "id": "edit",
+        "title": "Edición y Encontrar clips",
+        "items": [
+          {
+            "q": "¿Puedo cortar varios clips de un mismo video?",
+            "a": "<p>Sí, todos los que quieras. Cada clip puede llevar su propia etiqueta y puedes capturar una imagen fija o una Live Photo desde cualquier fotograma.</p>"
+          },
+          {
+            "q": "¿Qué puede buscar Encontrar clips?",
+            "a": "<p>Lo que se dijo (y, una vez transcrito, buscar por tema), sonidos como risas o música, personas y animales, texto en pantalla, momentos destacados y el ritmo de la música. También aparecen las marcas que pusiste al grabar en cámaras GoPro y DJI. Todo el análisis se hace en el dispositivo; algunas funciones requieren un dispositivo compatible con Apple Intelligence.</p>"
+          }
+        ]
+      },
+      {
+        "id": "export",
+        "title": "Exportación y Fotos",
+        "items": [
+          {
+            "q": "¿Por qué mis clips salen en la fecha correcta dentro de Fotos?",
+            "a": "<p>Trimly calcula el momento exacto en que se grabó cada clip a partir de la hora de captura del original y de su posición dentro del video. Si el original incluye ubicación, cámara y lente, también se conservan.</p>"
+          },
+          {
+            "q": "La hora de mis clips de viaje está mal. ¿Qué hago?",
+            "a": "<p>Indica una zona horaria en Ajustes y los clips se guardarán con la hora local del lugar donde grabaste. Si el reloj de la cámara estaba desajustado, corrige una sola vez la hora de grabación de ese archivo y todos sus clips exportados seguirán ese cambio.</p>"
+          },
+          {
+            "q": "¿Exportar reduce la calidad?",
+            "a": "<p>Con Transcodificación en <b>Desactivado</b>, Trimly copia el video y el audio originales tal cual, sin perder calidad y casi al instante. Aplicar LUTs, recortar, encuadrar en 360° o ciertas rotaciones requieren recodificar, y ahí puedes elegir entre <b>Calidad</b>, <b>Equilibrio</b> y <b>Eficiencia</b>.</p>"
+          },
+          {
+            "q": "¿Puedo llevar mis clips a Final Cut Pro u otro editor?",
+            "a": "<p>Sí. Exporta FCPXML o EDL para tu programa de edición, y guarda las transcripciones como subtítulos SRT.</p>"
+          }
+        ]
+      },
+      {
+        "id": "log",
+        "title": "LUTs y Log",
+        "items": [
+          {
+            "q": "¿Qué LUTs vienen incluidos?",
+            "a": "<p>LUTs de conversión a Rec.&nbsp;709 para Apple Log&nbsp;2, DJI D-Log y D-Log&nbsp;M, GoPro GP-Log e Insta360 I-Log. También puedes importar tus propios archivos .cube y se sincronizan con tus otros dispositivos mediante iCloud.</p>"
+          },
+          {
+            "q": "¿Cómo hago que los videos Log se vean con color normal en Fotos?",
+            "a": "<p>Abre el video de Fotos en Trimly y elige un LUT. La opción <b>Ajustes&nbsp;▸ Guardar LUT en Fotos</b> viene activada por defecto, así que Trimly guarda el ajuste de color sobre ese video en Fotos manteniendo intacto el Log original.</p>"
+          },
+          {
+            "q": "¿Cómo quito el ajuste de color?",
+            "a": "<p>Elige <b>Sin LUT</b> para ese video en Trimly. En el Mac también puedes usar <b>Volver al original</b> dentro de Fotos.</p>"
+          },
+          {
+            "q": "¿Puedo ajustar el color de muchos videos a la vez?",
+            "a": "<p>Selecciona varios videos en la pantalla principal de Trimly para aplicarles un LUT a todos de golpe. Para un álbum entero, usa la acción <b>Guardar LUT en Fotos</b> en Atajos. En iPhone y iPad, Fotos te pedirá confirmar cada lote de cambios por requisito del sistema.</p>"
+          }
+        ]
+      },
+      {
+        "id": "spherical",
+        "title": "Video 360°",
+        "items": [
+          {
+            "q": "¿Qué cámaras 360° son compatibles?",
+            "a": "<p>Archivos originales de DJI Osmo 360 (.osv), Insta360 X3, X4 y X5 (.insv), y GoPro MAX y MAX&nbsp;2 (.360). Cópialos directamente de la cámara y ábrelos sin tener que exportarlos antes desde la app del fabricante.</p>"
+          },
+          {
+            "q": "¿Qué puedo exportar de un video 360°?",
+            "a": "<p>Un encuadre concreto como video normal (con un ángulo distinto por clip o siguiendo el movimiento de cámara que traces arrastrando), o bien el video 360° completo.</p>"
+          },
+          {
+            "q": "¿Por qué tiembla la imagen o se nota una línea de unión?",
+            "a": "<p>Trimly estabiliza y bloquea el horizonte con los datos del giroscopio de la cámara, rotando la imagen sin recortarla, por lo que en movimientos muy bruscos no iguala a la app oficial del fabricante. La unión usa los datos de calibración del propio archivo y en algunos modelos puede verse una costura sutil. Sigo mejorando ambos aspectos.</p>"
+          },
+          {
+            "q": "¿Puedo abrir videos 360° sin pagar?",
+            "a": "<p>Los archivos 360° originales, MKV/WebM y PCM son formatos de la versión completa. Sin pagar aparecen en tu biblioteca, pero no se abren en el editor. Durante la prueba de 3 días funcionan todos.</p>"
+          }
+        ]
+      },
+      {
+        "id": "sync",
+        "title": "Sincronización, compartir y privacidad",
+        "items": [
+          {
+            "q": "¿Qué sincroniza iCloud?",
+            "a": "<p>Tus clips, etiquetas, demás registros de edición y tu biblioteca de LUTs. Los videos no se suben nunca.</p>"
+          },
+          {
+            "q": "¿Puedo empezar en un dispositivo y seguir en otro?",
+            "a": "<p>Sí. Las ediciones se sincronizan con iCloud y Handoff te permite continuar en otro dispositivo. Mientras ese otro dispositivo tenga acceso al mismo archivo (por la misma fototeca de Fotos, iCloud Drive o el mismo NAS), se abrirá justo donde lo dejaste.</p>"
+          },
+          {
+            "q": "¿Cómo edito junto con amigos?",
+            "a": "<p>En el gestor de espacios de trabajo, comparte uno con otros usuarios de Trimly. Cuando acepten, todos podrán marcar clips y editar etiquetas. Solo se comparten los registros de edición, nunca los videos, así que cada uno necesita su copia del material; Trimly empareja los archivos por su contenido aunque los nombres sean diferentes. El material en Fotos y la biblioteca predeterminada no se pueden compartir.</p>"
+          },
+          {
+            "q": "¿Se analiza mi material en la nube?",
+            "a": "<p>No. Encontrar clips y todos los análisis se ejecutan en tu propio dispositivo usando los frameworks integrados de Apple. Consulta la <a href=\"privacy.html\">política de privacidad</a>.</p>"
+          }
+        ]
+      },
+      {
+        "id": "network",
+        "title": "NAS y recursos compartidos",
+        "items": [
+          {
+            "q": "¿Puedo editar videos que están en mi NAS?",
+            "a": "<p>Sí, por SMB o WebDAV. Trimly reproduce y recorta directamente desde el recurso compartido sin descargar antes el archivo entero.</p>"
+          },
+          {
+            "q": "¿Dónde se guarda la contraseña de mi NAS?",
+            "a": "<p>En el llavero de tu dispositivo.</p>"
+          }
+        ]
+      },
+      {
+        "id": "automation",
+        "title": "Automatización",
+        "items": [
+          {
+            "q": "¿Cómo uso la línea de comandos en el Mac?",
+            "a": "<p>La herramienta trimly viene incluida dentro de la app. Pulsa <b>Instalar</b> en <b>Ajustes&nbsp;▸ General</b> dentro de Trimly; no hacen falta comandos en Terminal ni contraseña de administrador, y también instala su página man. Cada función de la app tiene su comando con salida JSON estándar, ideal para scripts y agentes de IA.</p>"
+          },
+          {
+            "q": "¿Qué puedo hacer con Atajos?",
+            "a": "<p>Todo lo que puedes hacer en la app: abrir videos, añadir clips, aplicar LUTs, guardar en Fotos, ajustar vistas 360°, transcribir y analizar, exportar y más. Las tareas largas terminan en segundo plano antes de pasar al siguiente paso.</p>"
+          },
+          {
+            "q": "¿Para qué sirve mejor AppleScript?",
+            "a": "<p>También cubre toda la app y resulta especialmente útil para interactuar con la ventana activa, como poner una marca en el cabezal o exportar los clips seleccionados desde un Stream Deck o Keyboard Maestro. AppleScript y la línea de comandos comparten los mismos IDs, así que puedes combinarlos.</p>"
+          }
+        ]
+      }
+    ]
   },
   "changelog": {
     "title": "Trimly | Novedades",
@@ -33,21 +537,100 @@
     "releases": [
       {
         "version": "2.0",
-        "date": "[release date TBD]",
-        "headline": "360° video, shared workspaces, and a new way to buy",
+        "date": "[fecha de lanzamiento por definir]",
+        "headline": "Vídeo 360°, espacios compartidos y una nueva forma de comprar",
         "new": [
-          "Free to download with a 3-day full trial; pay once to unlock for good, no subscription",
-          "Anyone who bought Trimly before 2.0 gets the full version automatically",
-          "Open raw files from DJI Osmo 360, Insta360 X3 / X4 / X5 and GoPro MAX: look around, stabilise, and export a view or the full sphere",
-          "Quick Look and Finder thumbnails for raw 360 files on the Mac",
-          "Share a workspace with other Trimly users and mark clips together",
-          "Picking a LUT for a Photos video writes the grade back automatically; Shortcuts can do it in batches",
-          "Call up Trimly right inside Photos on the Mac",
-          "New trimly command-line tool and AppleScript support on the Mac",
-          "Opens MKV and WebM",
-          "Redesigned main screens on Mac and iPad"
+          "Descarga gratuita con 3 días de prueba completa; después, un solo pago para desbloquearlo para siempre, sin suscripción",
+          "Quien compró Trimly en la era 1.x obtiene la versión completa automáticamente",
+          "Abre vídeo 360° de DJI, Insta360 y GoPro: mira alrededor, estabiliza y exporta una vista o la esfera completa",
+          "Quick Look y miniaturas del Finder para archivos 360° en bruto en Mac",
+          "Extensión Photos Project en Mac para aplicar LUT por lotes y capturar fotogramas / Live Photos",
+          "Comparte espacios de trabajo con otros usuarios de Trimly por iCloud para editar juntos en tiempo real",
+          "Interfaz principal rediseñada en Mac y iPad",
+          "La versión mínima del sistema sube a 26"
         ],
-        "fixes": []
+        "fixes": [
+          "Mejoras de interfaz, correcciones y mayor estabilidad"
+        ]
+      },
+      {
+        "version": "1.9.1",
+        "date": "nov 2026",
+        "headline": "Compatibilidad con AppleScript e indexación más rápida",
+        "new": [
+          "Compatibilidad con AppleScript"
+        ],
+        "fixes": [
+          "Indexación de archivos más rápida",
+          "Mejoras en la interfaz, corrección de errores y mayor estabilidad general"
+        ]
+      },
+      {
+        "version": "1.9.0",
+        "date": "nov 2026",
+        "headline": "Automation II: herramienta CLI y vista previa de LUT",
+        "new": [
+          "Nueva herramienta CLI para escribir scripts o dejar que tu agente de IA favorito automatice todas las funciones de Trimly",
+          "Previsualiza el ajuste de color directamente dentro del Gestor de LUT"
+        ],
+        "fixes": [
+          "Se corrigió un problema por el que no aparecían los servidores SMB de Windows cercanos",
+          "Mejoras en la interfaz, corrección de errores y mayor estabilidad general"
+        ]
+      },
+      {
+        "version": "1.8.5",
+        "date": "nov 2026",
+        "headline": "Cambio entre espacios de trabajo y Mac táctil",
+        "new": [
+          "Cambia entre varios espacios de trabajo",
+          "Optimizado para dispositivos Mac con pantalla táctil"
+        ],
+        "fixes": [
+          "Mejoras en la interfaz, corrección de errores y mayor estabilidad general"
+        ]
+      },
+      {
+        "version": "1.8.4",
+        "date": "oct 2026",
+        "headline": "MKV, WebM y vista previa de LUT en Quick Look",
+        "new": [
+          "Abre archivos comunes en formato MKV y WebM",
+          "Nueva extensión de Quick Look para previsualizar LUTs al instante",
+          "Ejecución de Atajos en segundo plano (requiere OS 27+)"
+        ],
+        "fixes": [
+          "Mejoras en la interfaz, corrección de errores y mayor estabilidad general"
+        ]
+      },
+      {
+        "version": "1.8.3",
+        "date": "oct 2026",
+        "headline": "Compartir espacios de trabajo y mejoras en tvOS",
+        "new": [
+          "Comparte el espacio de trabajo actual con otros dispositivos"
+        ],
+        "fixes": [
+          "Mejoras importantes en el cliente de tvOS",
+          "Mejoras en la interfaz, corrección de errores y mayor estabilidad general"
+        ]
+      },
+      {
+        "version": "1.8.2",
+        "date": "oct 2026",
+        "headline": "Búsqueda en lenguaje natural, LUTs por lotes y guardado en Fotos",
+        "new": [
+          "Extensión de compartir para macOS",
+          "Aplicación de LUTs por lotes a los videos importados",
+          "Al elegir un LUT para un video importado desde Fotos, el ajuste de color se guarda de vuelta automáticamente",
+          "Busca archivos importados usando lenguaje natural",
+          "Busca resultados de transcripción usando lenguaje natural"
+        ],
+        "fixes": [
+          "Se corrigió un fallo ocasional al eliminar un LUT",
+          "Se corrigieron saltos de línea imprecisos en la transcripción",
+          "Mejoras en la interfaz, corrección de errores y mayor estabilidad general"
+        ]
       },
       {
         "version": "1.8.1",
@@ -66,125 +649,294 @@
         ]
       },
       {
-        "version": "1.8",
+        "version": "1.8.0",
         "date": "oct 2026",
-        "headline": "Marcas de momentos destacados de cámara y texto en pantalla",
+        "headline": "Foundation II: iPhone Duo, HiLight y texto en pantalla",
         "new": [
-          "Las marcas de momentos destacados de GoPro HiLight y DJI aparecen en Encontrar clips y en la línea de tiempo",
-          "Encontrar clips puede buscar texto que aparece en pantalla",
-          "Las transcripciones se incluyen como pistas de subtítulos en los videos exportados",
-          "El audio espacial se conserva al rotar y exportar, con una advertencia cuando una exportación lo aplanaría",
-          "La hora y el lugar de captura siguen los cambios que hagas en Fotos",
-          "Explora un video pasando el cursor sobre su tira de fotogramas",
-          "Los detalles del archivo muestran de dónde vino y qué se exportó"
+          "Optimización completa para iPhone Duo",
+          "Lectura de marcas destacadas / HiLight de DJI y GoPro",
+          "Compatibilidad con audio espacial",
+          "Ajuste de la fecha y hora de captura originales",
+          "Búsqueda inteligente del texto que aparece en el vídeo"
         ],
-        "fixes": []
+        "fixes": [
+          "Corrección del color impreciso de LUT HDR en algunos casos",
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
       },
       {
-        "version": "1.7",
+        "version": "1.7.0",
         "date": "sep 2026",
-        "headline": "Spotlight",
+        "headline": "Intelligence II: momentos destacados y análisis musical",
         "new": [
-          "Encuentra tus archivos de Trimly en Spotlight",
-          "Las acciones de Trimly aparecen en las sugerencias de Siri"
+          "Detección automática de momentos destacados en vídeos locales y conversión en clips",
+          "Generación automática de descripciones para esos clips",
+          "Selección manual de sujetos en fotogramas",
+          "Análisis musical de nivel profesional",
+          "Indexación de Spotlight para encontrar archivos y acciones de Trimly en Spotlight y Siri"
         ],
-        "fixes": []
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
       },
       {
-        "version": "1.6",
-        "date": "jul–sep 2026",
-        "headline": "Apple TV, recursos compartidos de red y Encontrar clips",
+        "version": "1.6.8",
+        "date": "sep 2026",
+        "headline": "Búsqueda global",
         "new": [
-          "Trimly en Apple TV",
-          "Abre y corta videos en recursos compartidos SMB y WebDAV",
-          "Nueva cuadrícula de inicio, con casetes para el audio y discos de vinilo para los archivos sin pérdida",
-          "Exporta FCPXML y EDL para tu editor",
-          "Encontrar clips reúne en un solo lugar los momentos destacados, el análisis musical, los sujetos, las transcripciones y los sonidos",
-          "Miniaturas inteligentes y etiquetas automáticas de clips",
-          "Exporta solo los clips que selecciones",
-          "Recorte, enderezado y corrección de perspectiva",
-          "Los puntos de corte se ajustan al habla, al silencio y al ritmo",
-          "Adhesivos en Mensajes"
+          "Búsqueda global por nombre, ruta, notas de clip y transcripciones"
         ],
-        "fixes": []
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general",
+          "Ya no se admiten Mac con Intel"
+        ]
       },
       {
-        "version": "1.5",
+        "version": "1.6.7",
+        "date": "sep 2026",
+        "headline": "Sujetos y herramientas de recorte",
+        "new": [
+          "Buscar sujetos visuales en todo el vídeo",
+          "Recortar y enderezar el encuadre"
+        ],
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.6.6",
+        "date": "ago 2026",
+        "headline": "Espacio de trabajo de IA y LUT en Fotos",
+        "new": [
+          "Nuevo espacio de trabajo de IA con varias funciones locales para encontrar los mejores momentos",
+          "Extensión de Fotos de Apple para aplicar LUT a vídeos",
+          "Selección múltiple al exportar o eliminar clips"
+        ],
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.6.5",
+        "date": "ago 2026",
+        "headline": "Atajos puede hacerlo todo",
+        "new": [
+          "Todas las funciones de la app, incluida la IA en el dispositivo, se pueden automatizar con Atajos",
+          "Silenciar, rotar, aplicar LUT o transcodificar originales por lotes sin crear clips",
+          "Leer clips que ya están en un archivo"
+        ],
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.6.4",
+        "date": "ago 2026",
+        "headline": "Miniaturas más inteligentes",
+        "new": [
+          "Selección inteligente de la miniatura más representativa de cada clip",
+          "La tira de fotogramas resalta el sujeto principal"
+        ],
+        "fixes": [
+          "Corrección del tartamudeo al desplazarse por la pantalla de inicio en vista de cuadrícula",
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.6.3",
         "date": "jul 2026",
-        "headline": "Transcripción en el dispositivo",
+        "headline": "Exportación FCPXML y EDL",
         "new": [
-          "Transcribe el habla y tradúcela, en el dispositivo",
-          "Añade clips directamente desde la transcripción y guárdala como SRT",
-          "Reconoce sonidos y encuentra sujetos",
-          "Las etiquetas de los clips se escriben como descripciones en Fotos",
-          "Mantén pulsado para acelerar la reproducción y desliza para cambiar el volumen"
+          "Exportar marcadores como FCPXML y EDL para seguir editando"
         ],
-        "fixes": []
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
       },
       {
-        "version": "1.4",
+        "version": "1.6.2",
         "date": "jul 2026",
-        "headline": "Atajos",
+        "headline": "Vista de cuadrícula y control HDR",
         "new": [
-          "Acciones de Atajos para recortar y exportar",
-          "Exporta directamente desde la lista de archivos",
-          "Exportaciones más rápidas en Mac con chips Max y Ultra",
-          "Muestra los archivos exportados en Archivos en iPhone y iPad"
+          "La pantalla de inicio en iPhone y iPad usa la vista de cuadrícula por defecto",
+          "Opción para desactivar efectos HDR en la interfaz",
+          "Al abrir un archivo multimedia se concede acceso automáticamente a su carpeta"
         ],
-        "fixes": []
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
       },
       {
-        "version": "1.3",
-        "date": "jun 2026",
-        "headline": "Sincronización con iCloud y Handoff",
+        "version": "1.6.1",
+        "date": "jul 2026",
+        "headline": "Apple TV y navegación en cuadrícula",
         "new": [
-          "Las ediciones y los LUTs se sincronizan entre tus dispositivos con iCloud",
-          "Continúa en otro dispositivo con Handoff",
-          "AirPlay a tu TV o Mac",
-          "Un gestor de LUT para todos tus LUTs",
-          "Diseño horizontal en iPhone",
-          "Más LUTs integrados, incluidos los de DJI",
-          "Una vista general de la línea de tiempo que puedes arrastrar para moverte por un video largo"
+          "Trimly en tvOS: abre archivos de Fotos o de la red en el televisor y marca clips",
+          "Nueva vista de cuadrícula"
         ],
-        "fixes": []
+        "fixes": [
+          "Corrección de miniaturas de vídeo ausentes en el explorador SMB en algunos casos",
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
       },
       {
-        "version": "1.2",
-        "date": "jun 2026",
-        "headline": "Línea de tiempo con tira de fotogramas",
+        "version": "1.6.0",
+        "date": "jul 2026",
+        "headline": "Connection: ubicaciones de red y stickers",
         "new": [
-          "Una tira de fotogramas en la línea de tiempo, y una línea de tiempo que puedes redimensionar",
-          "Barras de color para cada clip",
-          "Respuesta háptica mientras editas",
-          "Exporta clips sin sonido"
+          "Abrir archivos en ubicaciones SMB / WebDAV",
+          "Extensión de iMessage para guardar sujetos detectados como stickers"
         ],
-        "fixes": []
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
       },
       {
-        "version": "1.1",
-        "date": "jun 2026",
-        "headline": "LUTs de cámara y HDR",
+        "version": "1.5.0",
+        "date": "jul 2026",
+        "headline": "Intelligence: sujetos, sonidos y transcripciones",
         "new": [
-          "LUTs integrados para GoPro, DJI e Insta360",
-          "LUTs HDR, y fotos fijas y Live Photos en HDR",
-          "Los clips conservan los metadatos del video original",
-          "Guarda las exportaciones en un álbum de Fotos",
-          "Abre videos desde Fotos sin hacer una copia",
-          "Controles de velocidad de reproducción y la hoja de compartir"
+          "Reconocimiento en el dispositivo de sujetos y sonidos, con clips de un toque",
+          "Transcripción y traducción de voz en el dispositivo; salta del texto al momento y exporta subtítulos (requiere OS 26+)"
         ],
-        "fixes": []
+        "fixes": [
+          "Reproducción mucho más fluida de vídeos de alta tasa de bits en SMB lentos",
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.4.2",
+        "date": "jul 2026",
+        "headline": "Estabilidad",
+        "new": [],
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.4.1",
+        "date": "jul 2026",
+        "headline": "Nuevo icono de la app",
+        "new": [
+          "Un nuevo icono de la app; esperamos que te guste"
+        ],
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.4.0",
+        "date": "jul 2026",
+        "headline": "Automation: Atajos",
+        "new": [
+          "Automatiza Trimly con Atajos"
+        ],
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.3.3",
+        "date": "jun 2026",
+        "headline": "Diseño para iPhone y más LUT",
+        "new": [
+          "Diseño optimizado para iPhone",
+          "LUT integradas para más cámaras"
+        ],
+        "fixes": [
+          "Mejora del algoritmo de audiograma para archivos de música",
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.3.2",
+        "date": "jun 2026",
+        "headline": "Estabilidad",
+        "new": [],
+        "fixes": [
+          "Se refinó la interfaz, se corrigieron errores y se mejoró la estabilidad general"
+        ]
+      },
+      {
+        "version": "1.3.1",
+        "date": "jun 2026",
+        "headline": "Sincronización de importados y Ajustes en iOS",
+        "new": [
+          "La lista de archivos importados se guarda automáticamente",
+          "La lista de importados se sincroniza con iCloud",
+          "Página de ajustes en iOS"
+        ],
+        "fixes": [
+          "Correcciones menores"
+        ]
+      },
+      {
+        "version": "1.3.0",
+        "date": "jun 2026",
+        "headline": "Connectivity: iCloud, AirPlay y Handoff",
+        "new": [
+          "Guardado automático de ediciones",
+          "Sincronización de ediciones por iCloud",
+          "Gestor de LUT",
+          "Sincronización de LUT por iCloud",
+          "Modo AirPlay",
+          "Handoff",
+          "Modo horizontal en iPhone"
+        ],
+        "fixes": [
+          "Corrección de archivos solo de audio que no se reproducían",
+          "Correcciones menores"
+        ]
+      },
+      {
+        "version": "1.2.0",
+        "date": "jun 2026",
+        "headline": "Vision: línea de tiempo con tira de fotogramas",
+        "new": [
+          "Estilo general de la interfaz renovado",
+          "Línea de tiempo redimensionable",
+          "Tira de fotogramas en la línea de tiempo",
+          "Marcas de color para clips en la línea de tiempo",
+          "Exportar vídeo y Live Photo sin audio"
+        ],
+        "fixes": [
+          "Cerrar una ventana en Mac ya no deja la reproducción en marcha",
+          "Corrección de sobreexposición ocasional al pausar vídeo HDR",
+          "Corrección de nombres de archivo confusos al exportar fotos y Live Photos a Fotos",
+          "Correcciones menores"
+        ]
+      },
+      {
+        "version": "1.1.2",
+        "date": "jun 2026",
+        "headline": "Foundation: reproductor, LUT y exportación",
+        "new": [
+          "Nuevo reproductor más amable con el vídeo vertical",
+          "Varios ajustes de calidad de transcodificación al exportar",
+          "Ajustes para activar Live Photo y transcodificación por defecto",
+          "Tocar un clip de la lista lo reproduce",
+          "LUT integradas para más cámaras",
+          "Compatibilidad con LUT HDR"
+        ],
+        "fixes": [
+          "Corrección de la pérdida de HDR al exportar Live Photos",
+          "Corrección del progreso impreciso al exportar Live Photos",
+          "Corrección de problemas al cancelar una exportación",
+          "Corrección del retraso al escribir etiquetas de clip",
+          "Muchas mejoras de interfaz y correcciones"
+        ]
       },
       {
         "version": "1.0",
         "date": "3 jun 2026",
         "headline": "Primera versión",
         "new": [
-          "Corta todos los clips que quieras de un mismo video",
-          "Captura imágenes fijas y Live Photos",
-          "Guarda en Fotos o en Archivos",
+          "Corta tantos clips como quieras de un mismo vídeo",
+          "Captura fotogramas y Live Photos",
+          "Guarda en Fotos o Archivos",
           "Línea de tiempo con forma de onda, avance fotograma a fotograma y deshacer",
           "LUT de Apple Log y tus propios archivos .cube",
-          "Rotación, archivos de audio y grabaciones PCM sin procesar"
+          "Rotación, archivos de audio y grabaciones PCM en bruto"
         ],
         "fixes": []
       }
@@ -192,8 +944,105 @@
   },
   "privacyPage": {
     "title": "Trimly | Política de privacidad",
+    "description": "Trimly no recopila ningún dato. Tu material permanece siempre en tus dispositivos.",
     "eyebrow": "Legal",
     "h1": "Política de privacidad",
+    "updated": "Última actualización: diciembre de 2026",
+    "facts": [
+      {
+        "h": "Sin registro",
+        "p": "Sin cuentas ni inicio de sesión."
+      },
+      {
+        "h": "Sin rastreo",
+        "p": "Sin analíticas, anuncios ni telemetría."
+      },
+      {
+        "h": "Tu material no sale del dispositivo",
+        "p": "El procesado y el análisis ocurren en local."
+      },
+      {
+        "h": "iCloud solo sincroniza ediciones",
+        "p": "Los videos nunca se suben."
+      }
+    ],
+    "intro": "Trimly procesa todo tu material en el propio dispositivo, por lo que tus archivos permanecen en tu iPhone, iPad, Mac o Apple&nbsp;TV. Las ediciones y los LUTs pueden sincronizarse entre tus dispositivos mediante iCloud, pero los archivos de video nunca se suben. Aquí tienes, en palabras claras, qué significa esto para tu privacidad.",
+    "sections": [
+      {
+        "h": "Sin recopilación de datos",
+        "p": "Trimly no recopila, almacena ni transmite ningún dato personal. No hay analíticas, ni rastreo, ni identificadores publicitarios, ni telemetría de ningún tipo."
+      },
+      {
+        "h": "Sincronización con iCloud",
+        "p": "Trimly no tiene servidores propios. Al activar iCloud, tus ediciones y LUTs se sincronizan entre tus dispositivos a través de tu propio iCloud, sujetos a los términos y la política de privacidad de iCloud de Apple. Los archivos de video y audio nunca se suben ni se sincronizan mediante iCloud."
+      },
+      {
+        "h": "Espacios de trabajo compartidos",
+        "p": "Si compartes un espacio de trabajo con otras personas, los registros de edición de ese espacio (archivos importados, nombres y duraciones, clips, etiquetas, etc.) se comparten mediante iCloud con quienes invites, y sus cambios se sincronizan contigo. Los videos en sí nunca se comparten. Puedes dejar de compartir en cualquier momento, y la biblioteca predeterminada no se puede compartir."
+      },
+      {
+        "h": "Acceso a Archivos y Fotos",
+        "p": "Cuando abres contenido desde la app Archivos, almacenamiento externo, un recurso de red o Fotos, Trimly solo lo lee para editar y exportar. Trimly accede a Fotos únicamente con tu permiso para abrir el contenido que elijas, guardar los clips que exportes y escribir ajustes LUT de vuelta en los videos de Fotos cuando tú lo solicites."
+      },
+      {
+        "h": "Recursos compartidos de red",
+        "p": "Al añadir un recurso SMB o WebDAV, Trimly se conecta únicamente a la dirección que introduzcas y guarda las contraseñas en el llavero de tu dispositivo."
+      },
+      {
+        "h": "Compras",
+        "p": "Las compras y la prueba se gestionan a través del App Store y son procesadas por Apple. Trimly solo lee localmente el registro de compra firmado por Apple para comprobar si la versión completa está desbloqueada, y nunca envía esa información ni a mí ni a terceros."
+      },
+      {
+        "h": "Funciones de IA",
+        "p": "Todas las funciones de IA de Trimly se ejecutan en tu dispositivo mediante los frameworks integrados de Apple. Trimly no incluye ningún modelo de IA de terceros, ni lo incluirá nunca, ni entrega tus datos a ningún proveedor externo de IA."
+      },
+      {
+        "h": "Privacidad infantil",
+        "p": "Dado que Trimly no recopila dato alguno, tampoco recopila información de ninguna persona, incluidos los menores."
+      },
+      {
+        "h": "Cambios en esta política",
+        "p": "Si esta política cambia, la nueva versión se publicará en esta página indicando la fecha de actualización."
+      }
+    ],
     "contact": "¿Preguntas sobre privacidad? Escribe a"
+  },
+  "trademarksPage": {
+    "title": "Trimly | Marcas comerciales",
+    "description": "Avisos sobre marcas comerciales de terceros, desarrollo independiente y uso de los archivos LUT incluidos.",
+    "eyebrow": "Legal",
+    "h1": "Marcas comerciales",
+    "lede": "Titularidad de marcas de terceros, aviso de desarrollo independiente y condiciones de uso de los LUT incluidos.",
+    "sections": [
+      {
+        "h": "Marcas comerciales de terceros",
+        "p": "Apple, Apple Log, iPhone, iPad, Mac y Apple TV son marcas comerciales de Apple Inc. GoPro es una marca comercial de GoPro, Inc. DJI es una marca comercial de SZ DJI Technology Co., Ltd. Insta360 es una marca comercial de Arashi Vision Inc. Todas las marcas pertenecen a sus respectivos propietarios."
+      },
+      {
+        "h": "Desarrollo independiente",
+        "p": "Trimly se desarrolla de forma independiente y no está afiliada, patrocinada ni respaldada por ninguna de estas empresas."
+      },
+      {
+        "h": "Archivos LUT incluidos",
+        "p": "Los archivos LUT incluidos sirven para que proceses tu propio metraje, solo para uso personal y no comercial."
+      }
+    ]
+  },
+  "shots": {
+    "flow-import": "La hoja de importación en iPhone, lista para abrir desde Fotos, Archivos, un disco externo y un NAS",
+    "flow-timeline": "El editor en iPhone con tres clips marcados en la línea de tiempo",
+    "flow-export": "La hoja de exportación en iPhone, exportando a Fotos sin transcodificación",
+    "photos-day": "La cuadrícula de aquel día en Fotos con el clip exportado entre las fotos de la jornada y el panel de información mostrando lugar y cámara",
+    "photos-project": "La extensión de Proyectos de Trimly dentro de Fotos en el Mac, con varios videos seleccionados para aplicar un LUT por lotes",
+    "log-compare": "Comparativa del metraje Log original antes y después de aplicar el LUT",
+    "spherical-editor": "Un archivo 360° original abierto en el editor de Trimly mientras se gira la vista",
+    "bay-mac": "El editor en modo oscuro en el Mac con material HDR abierto desde un NAS",
+    "collab-share": "Un espacio de trabajo de viaje compartido con los compañeros de ruta",
+    "find-transcript": "Transcripción en Encontrar clips mostrando los resultados de búsqueda para «feliz cumpleaños»",
+    "find-sound": "Risas y aplausos encontrados por Sonido en Encontrar clips",
+    "find-subject": "Un gato seleccionado en Encontrar clips, listando cada tramo en el que aparece",
+    "find-text": "Señales de tráfico y nombres de estación encontrados por Texto en pantalla en Encontrar clips",
+    "find-highlight": "Clips candidatos ordenados por Momentos destacados en Encontrar clips",
+    "find-music": "Secciones musicales y compases en Encontrar clips"
   }
 }
