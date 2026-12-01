@@ -18,6 +18,11 @@
         "ratio": "16/10",
         "spec": "Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）"
     },
+    "photos-project": {
+        "kind": "mac",
+        "ratio": "12/13",
+        "spec": "Mac · 系统「照片」里的 Trimly 项目扩展（Projects），多选了几段 Log 视频，选好 LUT 准备批量写回；也可以是抽帧 / Live Photo 的界面。接近正方形，比 iPhone 竖图略宽"
+    },
     "find-transcript": {
         "ratio": "16/10",
         "spec": "Mac · 找片段窗口，侧栏选中「转录文本」，阅读器里搜「生日快乐」高亮出几处（最好再开一个按话题找或翻译）"

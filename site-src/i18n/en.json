@@ -50,8 +50,9 @@
       "label": "Shooting is step one",
       "h2": "Your cameras are ready.<br>It’s what comes after.",
       "p": [
-        "An iPhone shoots Apple Log. A Pocket will record for two hours straight. A 360 camera catches everything around you at once. We all know the theory: long takes don’t miss things, Log leaves room for grading, and with 360 you don’t have to frame the shot.",
-        "Then you get home. Log looks washed out in Photos, and fixing it means a computer, an import and an editing app. Nobody watches an hour-long recording from start to finish. Photos can’t even open a 360 camera’s raw files. After a few trips like that, Log gets switched off, recordings get shorter, and the 360 camera stays at home.",
+        "An iPhone can shoot Apple Log, but it looks washed out in Photos, and getting normal color means a whole chore.",
+        "A Pocket will record for forty minutes straight, but nobody watches an hour-long recording from start to finish.",
+        "A 360 camera catches everything around you at once, but even opening the file to play it is a hassle.",
         "Trimly is my attempt to make that part easy enough that you can go back to using everything your cameras can do."
       ],
       "canTitle": "What your cameras can do",
@@ -87,10 +88,12 @@
           "p": "Put a LUT on Log, turn a 360 clip to the angle you want, keep HDR as HDR. Clips that don’t need re-encoding are copied straight out, at full quality and almost instantly."
         },
         {
-          "h": "Back to the day",
-          "p": "Clips go back into Photos next to the photos you took at the same moment, with the location, camera and lens from the original."
+          "h": "Stay in Photos",
+          "p": "Trimly’s Photo Editing extension puts a LUT on a video right inside Photos, and you can revert it any time. On a Mac, the Projects extension also applies LUTs in batch and makes stills or Live Photos, without switching back to Trimly."
         }
-      ]
+      ],
+      "tidyTitle": "A library that stays tidy",
+      "tidyCopy": "Here’s what I do: long originals live on a drive or a NAS, and Photos keeps only the few minutes I’ll actually watch again. Trimly opens originals straight from the drive or NAS, so whenever I remember something, I can go back and cut another clip."
     },
     "photos": {
       "label": "In Photos",
@@ -103,13 +106,10 @@
       "typicalDesc": "The clip sits under <b>Today</b>, months away from the photos it belongs with. No location or camera in the Info panel.",
       "trimly": "Exported with Trimly",
       "trimlyDesc": "The same clip sits under <b>Wednesday, 1 October 2025, 14:21</b>, among that afternoon’s photos. The Info panel shows the Serengeti on the map, iPhone 17 Pro, telephoto 100&nbsp;mm ƒ2.8.",
-      "tidyTitle": "A library that stays tidy",
-      "tidyCopy": "Here’s what I do: long originals live on a drive or a NAS, and Photos keeps only the few minutes I’ll actually watch again. Trimly opens originals straight from the drive or NAS, so whenever I remember something, I can go back and cut another clip.",
       "points": [
         "Pick a time zone on trips so clips are saved in local time",
         "Camera clock was off? Fix the original’s date once and every clip follows",
-        "GPS, camera and lens metadata stay as close to the original as possible",
-        "On a Mac you can call up Trimly right inside Photos"
+        "GPS, camera and lens metadata stay as close to the original as possible"
       ]
     },
     "rolling": {
@@ -181,7 +181,7 @@
         "In Trimly, pick a LUT for a video and the grade is written straight back to that video in Photos. The original Log is kept, so you can revert any time. Select a batch of videos on the home screen and grade them all at once."
       ],
       "libraryHead": "Photos · Recents",
-      "libraryAction": "Apply LUT · Apple Log 2 → Rec.&nbsp;709 · 6 videos",
+      "libraryAction": "Apply LUT · Apple Log 2 → Rec.&nbsp;709 · 3 videos",
       "points": [
         "Built-in conversion LUTs for Apple Log 2, DJI D-Log / D-Log M, GoPro GP-Log and Insta360 I-Log",
         "Import your own .cube files; iCloud syncs them to your other devices",
@@ -201,13 +201,11 @@
         "Stabilisation and horizon lock from the camera’s own gyro data",
         "LUTs, HDR and export settings work the same as for any other video",
         "On a Mac, press Space in Finder to look around a raw 360 file, and thumbnails show up properly"
-      ],
-      "aside": "To be upfront: stitching uses the calibration stored in the camera’s files, so on some models you can see a faint seam, and stabilisation only rotates the picture without cropping, so it isn’t as smooth as the camera makers’ apps yet. I’m still working on both."
+      ]
     },
     "bay": {
       "label": "Quality and formats",
       "h2": "What you shot<br>is what you keep.",
-      "copy": "I don’t want anyone re-encoding footage just to save a clip. Wherever Trimly doesn’t have to touch the picture, it doesn’t. And if you do want to cut a vlog in a real editor, your picks can go straight there.",
       "items": [
         {
           "h": "HDR stays HDR",
@@ -236,22 +234,24 @@
       ]
     },
     "devices": {
-      "label": "Every device, and friends",
+      "label": "Every device",
       "h2": "Pick on your iPhone on the way home.<br>Finish on the Mac.",
       "copy": "Mark a few clips on your phone on the way home, carry on at your desk, then play the good bits on the Apple TV in the living room. iCloud syncs your edits, never the video itself, so the other device needs access to the same file: the same Photos library, iCloud Drive, or the same NAS.",
-      "where": [
-        "On the go",
-        "On the sofa",
-        "At the desk",
-        "With the family"
-      ],
       "points": [
         "Handoff and the Continue Editing widget pick up where you left off",
         "Keep separate workspaces, say one per trip"
+      ]
+    },
+    "collab": {
+      "label": "Shared workspaces",
+      "h2": "Pick clips together<br>with the people you travelled with.",
+      "copy": "After a trip, nobody wants to sort through hours of footage alone. Share a workspace with other Trimly users and go through the same footage together. When someone marks a clip or changes a label, everyone else sees it shortly after.",
+      "points": [
+        "Each person keeps their own copy of the footage; Trimly matches files by contents, even if the file names differ",
+        "Edits sync through iCloud in near real time, and you can stop sharing at any time",
+        "Your default library stays private; only the workspaces you choose to share are visible to others"
       ],
-      "shareTitle": "Pick clips together with the people you travelled with",
-      "shareCopy": "Share a workspace with other Trimly users. When someone marks a clip or changes a label, everyone else sees it shortly after. Each person keeps their own copy of the footage; Trimly recognises the same video by its contents, even if the file names differ.",
-      "shareAside": "Worth knowing: only edits are shared, never the video. Footage that lives in Photos can’t be shared, so put the files somewhere everyone can reach first, like a shared NAS or cloud folder."
+      "aside": "Worth knowing: only edits are shared, never the video. Footage that lives in Photos can’t be shared, so put the files somewhere everyone can reach first, like a shared NAS or cloud folder."
     },
     "automation": {
       "label": "Automation",
@@ -765,6 +765,7 @@
     "flow-timeline": "The editor on iPhone with three clips marked on the timeline",
     "flow-export": "The export sheet on iPhone, saving to Photos without re-encoding",
     "photos-day": "The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing place and camera",
+    "photos-project": "Trimly’s Projects extension inside Photos on a Mac, with several videos selected to apply a LUT in batch",
     "log-compare": "Log footage before and after a LUT",
     "spherical-editor": "A raw 360° file open in the Trimly editor while the view is turned",
     "bay-mac": "The dark editor on the Mac with HDR footage from a NAS",

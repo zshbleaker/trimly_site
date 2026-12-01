@@ -6,12 +6,17 @@
 
 Strings live in site-src/i18n/<lang>.json (en.json is the source). The homepage body
 comes from site-src/templates/index.html, where {{dotted.key}} is replaced by a string
-and {{root}} by the path back to the shared assets. Support, changelog and privacy are
+and {{root}} by the path back to the shared assets. A list of strings or objects is repeated
+with {{#each home.some.list}} … {{/each}} (each on its own line); inside, {{this}} is the item,
+{{this.key}} a field of it and {{@index}} its position (from 0). Lists render at the length of
+each language's own list, so adding, removing or reordering items needs no template change.
+Support, changelog and privacy are
 generated from their string arrays below. Output is plain HTML: English at OUT/,
 every other language at OUT/<lang>/.
 
-Translations may contain inline HTML, but must keep exactly the same tags, in the same
-order, as the English string; the build checks this.
+Translations may contain inline HTML. Tags must appear in the same order as in English;
+omitting a tag (e.g. a single-line title without <br>) is fine, but adding or reordering
+tags is not.
 """
 import hashlib
 import html
@@ -57,7 +62,12 @@ def versioned(name):
 
 def load(code):
     path = SRC / "i18n" / f"{code}.json"
-    return json.loads(path.read_text()) if path.exists() else None
+    if not path.exists():
+        return None
+    try:
+        return json.loads(path.read_text())
+    except json.JSONDecodeError as e:
+        sys.exit(f"{path.relative_to(SRC.parent)}: line {e.lineno}, column {e.colno}: {e.msg}")
 
 
 def merge(source, translated, path, problems):
@@ -67,15 +77,27 @@ def merge(source, translated, path, problems):
         return {k: merge(v, translated.get(k), f"{path}.{k}" if path else k, problems) for k, v in source.items()}
     if isinstance(source, list):
         translated = translated if isinstance(translated, list) else []
-        if translated and len(translated) != len(source):
-            problems.append(f"{path}: {len(translated)} items, English has {len(source)}")
-        return [merge(v, translated[i] if i < len(translated) else None, f"{path}.{i}", problems) for i, v in enumerate(source)]
+        if not translated:
+            return [merge(v, None, f"{path}.{i}", problems) for i, v in enumerate(source)]
+        if len(translated) != len(source):
+            # Items can't be paired by position once entries were added, removed or reordered,
+            # so the translation's own list is used as written (and not tag-checked).
+            problems.append(f"{path}: {len(translated)} items, English has {len(source)}; using the {len(translated)}")
+            return translated
+        return [merge(v, translated[i], f"{path}.{i}", problems) for i, v in enumerate(source)]
     if not isinstance(translated, str) or not translated.strip():
         problems.append(f"{path}: missing")
         return source
-    if isinstance(source, str) and TAG.findall(source) != TAG.findall(translated):
-        problems.append(f"{path}: tags differ from English {TAG.findall(source)}")
-        return source
+    if isinstance(source, str):
+        # <br> line breaks are language-specific; ignore them when comparing tags.
+        meaningful = lambda s: [t for t in TAG.findall(s) if not re.fullmatch(r"<br\s*/?>", t, re.I)]
+        src_tags = meaningful(source)
+        dst_tags = meaningful(translated)
+        # Allow omitting tags (shorter titles, etc.); forbid extras or reordering.
+        it = iter(src_tags)
+        if not all(t in it for t in dst_tags):
+            problems.append(f"{path}: tags differ from English {src_tags}")
+            return source
     return translated
 
 
@@ -84,6 +106,36 @@ def get(strings, dotted):
     for part in dotted.split("."):
         node = node[int(part)] if isinstance(node, list) else node[part]
     return node
+
+
+EACH = re.compile(r"^[ \t]*\{\{#each ([\w.]+)\}\}[ \t]*\n(.*?)^[ \t]*\{\{/each\}\}[ \t]*\n?", re.S | re.M)
+_warned = set()
+
+
+def warn_once(message):
+    if message not in _warned:
+        _warned.add(message)
+        print(f"warning: {message}", flush=True)
+
+
+def expand_each(template, strings):
+    """Repeat each {{#each list}} block once per item, rewriting this / this.key / @index to concrete keys."""
+    def block(m):
+        path, body = m.group(1), m.group(2)
+        try:
+            items = get(strings, path)
+        except (KeyError, IndexError, ValueError, TypeError):
+            warn_once(f"template loops over {path}, which doesn't exist")
+            return ""
+        if not isinstance(items, list):
+            warn_once(f"template loops over {path}, which isn't a list")
+            return ""
+        out = []
+        for i in range(len(items)):
+            item = re.sub(r"\{\{this((?:\.\w+)*)\}\}", lambda t: "{{" + f"{path}.{i}{t.group(1)}" + "}}", body)
+            out.append(item.replace("{{@index}}", str(i)))
+        return "".join(out)
+    return EACH.sub(block, template)
 
 
 # ---------- Paths ----------
@@ -236,11 +288,18 @@ def shot(name, s, root):
 
 def home_body(s, root):
     template = (SRC / "templates" / "index.html").read_text()
+    template = expand_each(template, s)
     template = SHOT.sub(lambda m: shot(m.group(1), s, root), template)
     extra = {"root": root, "store": STORE, "appleLogo": APPLE_LOGO, "supportHref": "support.html"}
 
     def value(key):
-        return extra[key] if key in extra else get(s, key)
+        if key in extra:
+            return extra[key]
+        try:
+            return get(s, key)
+        except (KeyError, IndexError, ValueError, TypeError):
+            warn_once(f"template uses {key}, which doesn't exist; left blank")
+            return ""
 
     # Placeholders used as attribute values are escaped; everything else is inserted as HTML.
     template = re.sub(r'="\{\{([\w.]+)\}\}"', lambda m: '="' + html.escape(value(m.group(1)), quote=True) + '"', template)

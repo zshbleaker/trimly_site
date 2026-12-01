@@ -10,6 +10,7 @@
 | `flow-timeline` | 9:19.5 | 怎么用 | iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段 |
 | `flow-export` | 9:19.5 | 怎么用 | iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭 |
 | `photos-day` | 16:10 | 在「照片」里 | Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）。**最值得花功夫的一张** |
+| `photos-project` | 12:13（接近正方形） | 怎么用（和三张 iPhone 图并排，占第 4 格，宽度是手机图的 2 倍） | Mac · 系统「照片」里的 Trimly 项目扩展（Projects），多选几段 Log 视频，选好 LUT 准备批量写回；也可以是抽帧 / Live Photo 的界面 |
 | `find-workbench` | 16:10 | 本地智能 | Mac · 找片段窗口，一段 5–15 分钟、有人声 / 笑声 / 动物 / 画面文字的录像 |
 | `log-compare` | 16:9 | Log | Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比 |
 | `spherical-editor` | 16:10 | 360° 全景 | Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角 |

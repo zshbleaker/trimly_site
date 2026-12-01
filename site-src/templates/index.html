@@ -93,27 +93,25 @@
                 <div class="wf-label">{{home.why.label}}</div>
                 <h2>{{home.why.h2}}</h2>
                 <div class="wf-prose">
-                    <p>{{home.why.p.0}}</p>
-                    <p>{{home.why.p.1}}</p>
-                    <p>{{home.why.p.2}}</p>
+                    {{#each home.why.p}}
+                    <p>{{this}}</p>
+                    {{/each}}
                 </div>
                 <div class="wf-visual wf-compare">
                     <div class="wf-side">
                         <span class="wf-chip">{{home.why.canTitle}}</span>
                         <ul class="wf-list">
-                            <li>{{home.why.can.0}}</li>
-                            <li>{{home.why.can.1}}</li>
-                            <li>{{home.why.can.2}}</li>
-                            <li>{{home.why.can.3}}</li>
+                            {{#each home.why.can}}
+                            <li>{{this}}</li>
+                            {{/each}}
                         </ul>
                     </div>
                     <div class="wf-side wf-side-bad">
                         <span class="wf-chip wf-chip-bad">{{home.why.endTitle}}</span>
                         <ul class="wf-list">
-                            <li>{{home.why.end.0}}</li>
-                            <li>{{home.why.end.1}}</li>
-                            <li>{{home.why.end.2}}</li>
-                            <li>{{home.why.end.3}}</li>
+                            {{#each home.why.end}}
+                            <li>{{this}}</li>
+                            {{/each}}
                         </ul>
                     </div>
                 </div>
@@ -125,28 +123,21 @@
                 <h2>{{home.flow.h2}}</h2>
                 <p class="wf-copy">{{home.flow.copy}}</p>
                 <div class="wf-steps">
+                    {{#each home.flow.steps}}
                     <div>
-                        <h3>{{home.flow.steps.0.h}}</h3>
-                        <p>{{home.flow.steps.0.p}}</p>
+                        <h3>{{this.h}}</h3>
+                        <p>{{this.p}}</p>
                     </div>
-                    <div>
-                        <h3>{{home.flow.steps.1.h}}</h3>
-                        <p>{{home.flow.steps.1.p}}</p>
-                    </div>
-                    <div>
-                        <h3>{{home.flow.steps.2.h}}</h3>
-                        <p>{{home.flow.steps.2.p}}</p>
-                    </div>
-                    <div>
-                        <h3>{{home.flow.steps.3.h}}</h3>
-                        <p>{{home.flow.steps.3.p}}</p>
-                    </div>
+                    {{/each}}
                 </div>
                 <div class="shot-row shot-row-phones">
                     {{shot:flow-import}}
                     {{shot:flow-timeline}}
                     {{shot:flow-export}}
+                    {{shot:photos-project}}
                 </div>
+                <h3 class="wf-sub">{{home.flow.tidyTitle}}</h3>
+                <p class="wf-copy">{{home.flow.tidyCopy}}</p>
             </section>
 
             <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot -->
@@ -154,8 +145,9 @@
                 <div class="wf-label">{{home.photos.label}}</div>
                 <h2>{{home.photos.h2}}</h2>
                 <div class="wf-prose">
-                    <p>{{home.photos.p.0}}</p>
-                    <p>{{home.photos.p.1}}</p>
+                    {{#each home.photos.p}}
+                    <p>{{this}}</p>
+                    {{/each}}
                 </div>
                 <div class="wf-visual wf-compare">
                     <div class="wf-side">
@@ -168,13 +160,10 @@
                     </div>
                 </div>
                 {{shot:photos-day}}
-                <h3 class="wf-sub">{{home.photos.tidyTitle}}</h3>
-                <p class="wf-copy">{{home.photos.tidyCopy}}</p>
                 <ul class="wf-points">
-                    <li>{{home.photos.points.0}}</li>
-                    <li>{{home.photos.points.1}}</li>
-                    <li>{{home.photos.points.2}}</li>
-                    <li>{{home.photos.points.3}}</li>
+                    {{#each home.photos.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
                 </ul>
             </section>
 
@@ -224,10 +213,9 @@
                     </div>
                 </div>
                 <ul class="wf-points">
-                    <li>{{home.find.points.0}}</li>
-                    <li>{{home.find.points.1}}</li>
-                    <li>{{home.find.points.2}}</li>
-                    <li>{{home.find.points.3}}</li>
+                    {{#each home.find.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
                 </ul>
                 <p class="wf-aside">{{home.find.aside}}</p>
             </section>
@@ -237,21 +225,21 @@
                 <div class="wf-label">{{home.log.label}}</div>
                 <h2>{{home.log.h2}}</h2>
                 <div class="wf-prose">
-                    <p>{{home.log.p.0}}</p>
-                    <p>{{home.log.p.1}}</p>
+                    {{#each home.log.p}}
+                    <p>{{this}}</p>
+                    {{/each}}
                 </div>
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
                         <span>{{home.log.libraryHead}}</span>
                         <span class="wf-library-action">{{home.log.libraryAction}}</span>
                     </div>
-                    <div class="wf-library-grid"><img src="{{root}}img/strip-01.webp" alt="" style="--i:0"><img src="{{root}}img/strip-08.webp" alt="" style="--i:1"><img src="{{root}}img/strip-14.webp" alt="" style="--i:2"><img src="{{root}}img/strip-03.webp" alt="" style="--i:3"><img src="{{root}}img/strip-10.webp" alt="" style="--i:4"><img src="{{root}}img/strip-16.webp" alt="" style="--i:5"></div>
+                    <div class="wf-library-grid"><img src="{{root}}img/moment-summit.webp" alt="" style="--i:0"><img src="{{root}}img/moment-zebra.webp" alt="" style="--i:1"><img src="{{root}}img/moment-dance.webp" alt="" style="--i:2"></div>
                 </div>
                 <ul class="wf-points">
-                    <li>{{home.log.points.0}}</li>
-                    <li>{{home.log.points.1}}</li>
-                    <li>{{home.log.points.2}}</li>
-                    <li>{{home.log.points.3}}</li>
+                    {{#each home.log.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
                 </ul>
                 {{shot:log-compare}}
             </section>
@@ -261,8 +249,9 @@
                 <div class="wf-label">{{home.spherical.label}}</div>
                 <h2>{{home.spherical.h2}}</h2>
                 <div class="wf-prose">
-                    <p>{{home.spherical.p.0}}</p>
-                    <p>{{home.spherical.p.1}}</p>
+                    {{#each home.spherical.p}}
+                    <p>{{this}}</p>
+                    {{/each}}
                 </div>
                 <div class="wf-cams" dir="ltr">
                     <span><b>.osv</b>DJI Osmo 360</span>
@@ -271,12 +260,10 @@
                 </div>
                 {{shot:spherical-editor}}
                 <ul class="wf-points">
-                    <li>{{home.spherical.points.0}}</li>
-                    <li>{{home.spherical.points.1}}</li>
-                    <li>{{home.spherical.points.2}}</li>
-                    <li>{{home.spherical.points.3}}</li>
+                    {{#each home.spherical.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
                 </ul>
-                <p class="wf-aside">{{home.spherical.aside}}</p>
             </section>
         </div>
 
@@ -286,14 +273,10 @@
                 <section class="wf">
                     <div class="wf-label">{{home.bay.label}}</div>
                     <h2>{{home.bay.h2}}</h2>
-                    <p class="wf-copy">{{home.bay.copy}}</p>
                     <div class="wf-grid wf-grid-3">
-                        <div><b>{{home.bay.items.0.h}}</b>{{home.bay.items.0.p}}</div>
-                        <div><b>{{home.bay.items.1.h}}</b>{{home.bay.items.1.p}}</div>
-                        <div><b>{{home.bay.items.2.h}}</b>{{home.bay.items.2.p}}</div>
-                        <div><b>{{home.bay.items.3.h}}</b>{{home.bay.items.3.p}}</div>
-                        <div><b>{{home.bay.items.4.h}}</b>{{home.bay.items.4.p}}</div>
-                        <div><b>{{home.bay.items.5.h}}</b>{{home.bay.items.5.p}}</div>
+                        {{#each home.bay.items}}
+                        <div><b>{{this.h}}</b>{{this.p}}</div>
+                        {{/each}}
                     </div>
                     {{shot:bay-mac}}
                 </section>
@@ -307,21 +290,31 @@
                 <h2>{{home.devices.h2}}</h2>
                 <p class="wf-copy">{{home.devices.copy}}</p>
                 <div class="wf-visual wf-devices">
-                    <div>iPhone<small>{{home.devices.where.0}}</small></div>
-                    <div>iPad<small>{{home.devices.where.1}}</small></div>
-                    <div>Mac<small>{{home.devices.where.2}}</small></div>
-                    <div>Apple TV<small>{{home.devices.where.3}}</small></div>
+                    <div>iPhone</div>
+                    <div>iPad</div>
+                    <div>Mac</div>
+                    <div>Apple TV</div>
                 </div>
                 <ul class="wf-points">
-                    <li>{{home.devices.points.0}}</li>
-                    <li>{{home.devices.points.1}}</li>
+                    {{#each home.devices.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
                 </ul>
+            </section>
 
+            <!-- 11 · COLLABORATION: shared workspaces -->
+            <section class="wf" id="collab">
+                <div class="wf-label">{{home.collab.label}}</div>
+                <h2>{{home.collab.h2}}</h2>
                 <div class="wf-collab">
                     <div>
-                        <h3 class="wf-sub">{{home.devices.shareTitle}}</h3>
-                        <p class="wf-copy">{{home.devices.shareCopy}}</p>
-                        <p class="wf-aside">{{home.devices.shareAside}}</p>
+                        <p class="wf-copy">{{home.collab.copy}}</p>
+                        <ul class="wf-points">
+                            {{#each home.collab.points}}
+                            <li>{{this}}</li>
+                            {{/each}}
+                        </ul>
+                        <p class="wf-aside">{{home.collab.aside}}</p>
                     </div>
                     {{shot:collab-share}}
                 </div>
@@ -332,8 +325,9 @@
                 <div class="wf-label">{{home.automation.label}}</div>
                 <h2>{{home.automation.h2}}</h2>
                 <div class="wf-prose">
-                    <p>{{home.automation.p.0}}</p>
-                    <p>{{home.automation.p.1}}</p>
+                    {{#each home.automation.p}}
+                    <p>{{this}}</p>
+                    {{/each}}
                 </div>
                 <div class="wf-auto">
                     <figure class="wf-auto-card wf-auto-cli">
@@ -368,10 +362,9 @@
                     </figure>
                 </div>
                 <ul class="wf-points">
-                    <li>{{home.automation.points.0}}</li>
-                    <li>{{home.automation.points.1}}</li>
-                    <li>{{home.automation.points.2}}</li>
-                    <li>{{home.automation.points.3}}</li>
+                    {{#each home.automation.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
                 </ul>
             </section>
 
