@@ -92,11 +92,8 @@
             <section class="wf" id="why">
                 <div class="wf-label">{{home.why.label}}</div>
                 <h2>{{home.why.h2}}</h2>
-                <div class="wf-prose">
-                    {{#each home.why.p}}
-                    <p>{{this}}</p>
-                    {{/each}}
-                </div>
+                <p class="wf-copy wf-summary">{{home.why.summary}}</p>
+                <button type="button" class="more-btn" data-more="why-more">{{common.readMore}}</button>
                 <div class="wf-visual wf-compare">
                     <div class="wf-side">
                         <span class="wf-chip">{{home.why.canTitle}}</span>
@@ -115,120 +112,166 @@
                         </ul>
                     </div>
                 </div>
+                <dialog class="more" id="why-more" aria-labelledby="why-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
+                        <div class="wf-label">{{home.why.label}}</div>
+                        <h3 id="why-more-h">{{home.why.h2}}</h3>
+                        <div class="wf-prose">
+                            {{#each home.why.p}}
+                            <p>{{this}}</p>
+                            {{/each}}
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 03 · FLOW: from Photos, back to Photos -->
+            <!-- 03 · FLOW: from Photos, back to Photos — one step per slide -->
             <section class="wf" id="flow">
                 <div class="wf-label">{{home.flow.label}}</div>
                 <h2>{{home.flow.h2}}</h2>
                 <p class="wf-copy">{{home.flow.copy}}</p>
-                <div class="wf-steps">
-                    {{#each home.flow.steps}}
-                    <div>
-                        <h3>{{this.h}}</h3>
-                        <p>{{this.p}}</p>
+                <div class="gal gal-steps" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:flow-import}}</div>
+                            <p class="gal-cap"><b>{{home.flow.steps.0.h}}</b> {{home.flow.steps.0.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:flow-timeline}}</div>
+                            <p class="gal-cap"><b>{{home.flow.steps.1.h}}</b> {{home.flow.steps.1.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:flow-export}}</div>
+                            <p class="gal-cap"><b>{{home.flow.steps.2.h}}</b> {{home.flow.steps.2.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:photos-project}}</div>
+                            <p class="gal-cap"><b>{{home.flow.steps.3.h}}</b> {{home.flow.steps.3.p}}</p>
+                        </article>
                     </div>
-                    {{/each}}
+                    {{galleryNav}}
                 </div>
-                <div class="shot-row shot-row-phones">
-                    {{shot:flow-import}}
-                    {{shot:flow-timeline}}
-                    {{shot:flow-export}}
-                    {{shot:photos-project}}
-                </div>
-                <h3 class="wf-sub">{{home.flow.tidyTitle}}</h3>
-                <p class="wf-copy">{{home.flow.tidyCopy}}</p>
+                <button type="button" class="more-btn" data-more="flow-more">{{home.flow.tidyTitle}}</button>
+                <dialog class="more" id="flow-more" aria-labelledby="flow-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
+                        <div class="wf-label">{{home.flow.label}}</div>
+                        <h3 id="flow-more-h">{{home.flow.tidyTitle}}</h3>
+                        <div class="wf-prose"><p>{{home.flow.tidyCopy}}</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot -->
+            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot — before, after, then the details -->
             <section class="wf wf-signature" id="photos">
                 <div class="wf-label">{{home.photos.label}}</div>
                 <h2>{{home.photos.h2}}</h2>
-                <div class="wf-prose">
-                    {{#each home.photos.p}}
-                    <p>{{this}}</p>
-                    {{/each}}
-                </div>
-                <div class="wf-visual wf-compare">
-                    <div class="wf-side">
-                        <span class="wf-chip">{{home.photos.typical}}</span>
-                        <p>{{home.photos.typicalDesc}}</p>
+                <p class="wf-copy wf-summary">{{home.photos.summary}}</p>
+                <button type="button" class="more-btn" data-more="photos-more">{{common.readMore}}</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:photos-typical}}</div>
+                            <p class="gal-cap"><span class="wf-chip">{{home.photos.typical}}</span> {{home.photos.typicalDesc}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:photos-day}}</div>
+                            <p class="gal-cap"><span class="wf-chip wf-chip-good">{{home.photos.trimly}}</span> {{home.photos.trimlyDesc}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:photos-timezone}}</div>
+                            <p class="gal-cap">{{home.photos.points.0}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:photos-clock}}</div>
+                            <p class="gal-cap">{{home.photos.points.1}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:photos-info}}</div>
+                            <p class="gal-cap">{{home.photos.points.2}}</p>
+                        </article>
                     </div>
-                    <div class="wf-side wf-side-good">
-                        <span class="wf-chip wf-chip-good">{{home.photos.trimly}}</span>
-                        <p>{{home.photos.trimlyDesc}}</p>
-                    </div>
+                    {{galleryNav}}
                 </div>
-                {{shot:photos-day}}
-                <ul class="wf-points">
-                    {{#each home.photos.points}}
-                    <li>{{this}}</li>
-                    {{/each}}
-                </ul>
+                <dialog class="more" id="photos-more" aria-labelledby="photos-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
+                        <div class="wf-label">{{home.photos.label}}</div>
+                        <h3 id="photos-more-h">{{home.photos.h2}}</h3>
+                        <div class="wf-prose">
+                            {{#each home.photos.p}}
+                            <p>{{this}}</p>
+                            {{/each}}
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips -->
+            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips — the chips are the gallery's dots -->
             <section class="wf" id="find">
                 <div class="wf-label">{{home.find.label}}</div>
                 <h2>{{home.find.h2}}</h2>
                 <p class="wf-copy">{{home.find.copy}}</p>
-                <div class="wf-visual wf-demo" data-tabs>
-                    <div class="wf-chips" role="tablist" aria-label="{{home.find.tabsLabel}}">
-                        <button type="button" role="tab" id="find-tab-transcript" aria-controls="find-panel-transcript" aria-selected="true">{{home.find.tabs.0.chip}}</button>
-                        <button type="button" role="tab" id="find-tab-sound" aria-controls="find-panel-sound" aria-selected="false" tabindex="-1">{{home.find.tabs.1.chip}}</button>
-                        <button type="button" role="tab" id="find-tab-subject" aria-controls="find-panel-subject" aria-selected="false" tabindex="-1">{{home.find.tabs.2.chip}}</button>
-                        <button type="button" role="tab" id="find-tab-text" aria-controls="find-panel-text" aria-selected="false" tabindex="-1">{{home.find.tabs.3.chip}}</button>
-                        <button type="button" role="tab" id="find-tab-highlight" aria-controls="find-panel-highlight" aria-selected="false" tabindex="-1">{{home.find.tabs.4.chip}}</button>
-                        <button type="button" role="tab" id="find-tab-music" aria-controls="find-panel-music" aria-selected="false" tabindex="-1">{{home.find.tabs.5.chip}}</button>
+                <div class="gal" data-gallery>
+                    <div class="wf-chips gal-tabs" data-gal-tabs aria-label="{{home.find.tabsLabel}}">
+                        <button type="button">{{home.find.tabs.0.chip}}</button>
+                        <button type="button">{{home.find.tabs.1.chip}}</button>
+                        <button type="button">{{home.find.tabs.2.chip}}</button>
+                        <button type="button">{{home.find.tabs.3.chip}}</button>
+                        <button type="button">{{home.find.tabs.4.chip}}</button>
+                        <button type="button">{{home.find.tabs.5.chip}}</button>
                     </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-transcript" aria-labelledby="find-tab-transcript">
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.08;--b:0.12;--c:var(--clip-1)"></i><i style="--a:0.44;--b:0.47;--c:var(--clip-2)"></i><i style="--a:0.81;--b:0.86;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>{{home.find.tabs.0.name}}</b>{{home.find.tabs.0.p}}</p>
-                        {{shot:find-transcript}}
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:find-transcript}}</div>
+                            <p class="gal-cap"><b>{{home.find.tabs.0.name}}</b> {{home.find.tabs.0.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:find-sound}}</div>
+                            <p class="gal-cap"><b>{{home.find.tabs.1.name}}</b> {{home.find.tabs.1.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:find-subject}}</div>
+                            <p class="gal-cap"><b>{{home.find.tabs.2.name}}</b> {{home.find.tabs.2.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:find-text}}</div>
+                            <p class="gal-cap"><b>{{home.find.tabs.3.name}}</b> {{home.find.tabs.3.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:find-highlight}}</div>
+                            <p class="gal-cap"><b>{{home.find.tabs.4.name}}</b> {{home.find.tabs.4.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:find-music}}</div>
+                            <p class="gal-cap"><b>{{home.find.tabs.5.name}}</b> {{home.find.tabs.5.p}}</p>
+                        </article>
                     </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-sound" aria-labelledby="find-tab-sound" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.22;--b:0.26;--c:var(--clip-1)"></i><i style="--a:0.3;--b:0.33;--c:var(--clip-2)"></i><i style="--a:0.67;--b:0.71;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>{{home.find.tabs.1.name}}</b>{{home.find.tabs.1.p}}</p>
-                        {{shot:find-sound}}
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-subject" aria-labelledby="find-tab-subject" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.05;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.52;--b:0.63;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>{{home.find.tabs.2.name}}</b>{{home.find.tabs.2.p}}</p>
-                        {{shot:find-subject}}
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-text" aria-labelledby="find-tab-text" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.37;--b:0.4;--c:var(--clip-1)"></i><i style="--a:0.9;--b:0.93;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>{{home.find.tabs.3.name}}</b>{{home.find.tabs.3.p}}</p>
-                        {{shot:find-text}}
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-highlight" aria-labelledby="find-tab-highlight" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.14;--b:0.22;--c:var(--clip-1)"></i><i style="--a:0.47;--b:0.56;--c:var(--clip-2)"></i><i style="--a:0.8;--b:0.88;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>{{home.find.tabs.4.name}}</b>{{home.find.tabs.4.p}}</p>
-                        {{shot:find-highlight}}
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-music" aria-labelledby="find-tab-music" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.1;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.26;--b:0.34;--c:var(--clip-2)"></i><i style="--a:0.42;--b:0.5;--c:var(--clip-3)"></i><i style="--a:0.58;--b:0.66;--c:var(--clip-1)"></i></div>
-                        <p class="find-about"><b>{{home.find.tabs.5.name}}</b>{{home.find.tabs.5.p}}</p>
-                        {{shot:find-music}}
-                    </div>
+                    {{galleryNav}}
                 </div>
                 <ul class="wf-points">
                     {{#each home.find.points}}
                     <li>{{this}}</li>
                     {{/each}}
                 </ul>
-                <p class="wf-aside">{{home.find.aside}}</p>
+                <button type="button" class="more-btn" data-more="find-more">{{home.find.moreLabel}}</button>
+                <dialog class="more" id="find-more" aria-labelledby="find-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
+                        <div class="wf-label">{{home.find.label}}</div>
+                        <h3 id="find-more-h">{{home.find.h2}}</h3>
+                        <div class="wf-prose"><p>{{home.find.aside}}</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 07 · LOG: LUT written back to Photos -->
+            <!-- 07 · LOG: LUT written back to Photos — the library demo up top, then one detail per slide -->
             <section class="wf" id="log">
                 <div class="wf-label">{{home.log.label}}</div>
                 <h2>{{home.log.h2}}</h2>
-                <div class="wf-prose">
-                    {{#each home.log.p}}
-                    <p>{{this}}</p>
-                    {{/each}}
-                </div>
+                <p class="wf-copy wf-summary">{{home.log.summary}}</p>
+                <button type="button" class="more-btn" data-more="log-more">{{common.readMore}}</button>
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
                         <span>{{home.log.libraryHead}}</span>
@@ -236,34 +279,85 @@
                     </div>
                     <div class="wf-library-grid"><img src="{{root}}img/moment-summit.webp" alt="" style="--i:0"><img src="{{root}}img/moment-zebra.webp" alt="" style="--i:1"><img src="{{root}}img/moment-dance.webp" alt="" style="--i:2"></div>
                 </div>
-                <ul class="wf-points">
-                    {{#each home.log.points}}
-                    <li>{{this}}</li>
-                    {{/each}}
-                </ul>
-                {{shot:log-compare}}
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:log-compare}}</div>
+                            <p class="gal-cap">{{home.log.points.0}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:log-cube}}</div>
+                            <p class="gal-cap">{{home.log.points.1}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:log-clips}}</div>
+                            <p class="gal-cap">{{home.log.points.2}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:log-photos-edit}}</div>
+                            <p class="gal-cap">{{home.log.points.3}}</p>
+                        </article>
+                    </div>
+                    {{galleryNav}}
+                </div>
+                <dialog class="more" id="log-more" aria-labelledby="log-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
+                        <div class="wf-label">{{home.log.label}}</div>
+                        <h3 id="log-more-h">{{home.log.h2}}</h3>
+                        <div class="wf-prose">
+                            {{#each home.log.p}}
+                            <p>{{this}}</p>
+                            {{/each}}
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 08 · 360°: raw files from the camera, no vendor app -->
             <section class="wf" id="spherical">
                 <div class="wf-label">{{home.spherical.label}}</div>
                 <h2>{{home.spherical.h2}}</h2>
-                <div class="wf-prose">
-                    {{#each home.spherical.p}}
-                    <p>{{this}}</p>
-                    {{/each}}
-                </div>
                 <div class="wf-cams" dir="ltr">
                     <span><b>.osv</b>DJI Osmo 360</span>
                     <span><b>.insv</b>Insta360 X3 · X4 · X5</span>
                     <span><b>.360</b>GoPro MAX · MAX 2</span>
                 </div>
-                {{shot:spherical-editor}}
-                <ul class="wf-points">
-                    {{#each home.spherical.points}}
-                    <li>{{this}}</li>
-                    {{/each}}
-                </ul>
+                <p class="wf-copy wf-summary">{{home.spherical.summary}}</p>
+                <button type="button" class="more-btn" data-more="spherical-more">{{common.readMore}}</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:spherical-editor}}</div>
+                            <p class="gal-cap">{{home.spherical.points.0}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:spherical-stabilize}}</div>
+                            <p class="gal-cap">{{home.spherical.points.1}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:spherical-grade}}</div>
+                            <p class="gal-cap">{{home.spherical.points.2}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:spherical-quicklook}}</div>
+                            <p class="gal-cap">{{home.spherical.points.3}}</p>
+                        </article>
+                    </div>
+                    {{galleryNav}}
+                </div>
+                <dialog class="more" id="spherical-more" aria-labelledby="spherical-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
+                        <div class="wf-label">{{home.spherical.label}}</div>
+                        <h3 id="spherical-more-h">{{home.spherical.h2}}</h3>
+                        <div class="wf-prose">
+                            {{#each home.spherical.p}}
+                            <p>{{this}}</p>
+                            {{/each}}
+                        </div>
+                    </div>
+                </dialog>
             </section>
         </div>
 
@@ -295,62 +389,84 @@
                     <div>Mac</div>
                     <div>Apple TV</div>
                 </div>
-                <ul class="wf-points">
-                    {{#each home.devices.points}}
-                    <li>{{this}}</li>
-                    {{/each}}
-                </ul>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:devices-duo}}</div>
+                            <p class="gal-cap">{{home.devices.points.0}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:devices-ipad}}</div>
+                            <p class="gal-cap">{{home.devices.points.1}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:devices-tv}}</div>
+                            <p class="gal-cap">{{home.devices.points.2}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:devices-handoff}}</div>
+                            <p class="gal-cap">{{home.devices.points.3}}</p>
+                        </article>
+                    </div>
+                    {{galleryNav}}
+                </div>
             </section>
 
             <!-- 11 · COLLABORATION: shared workspaces -->
             <section class="wf" id="collab">
                 <div class="wf-label">{{home.collab.label}}</div>
                 <h2>{{home.collab.h2}}</h2>
-                <div class="wf-collab">
-                    <div>
-                        <p class="wf-copy">{{home.collab.copy}}</p>
-                        <ul class="wf-points">
-                            {{#each home.collab.points}}
-                            <li>{{this}}</li>
-                            {{/each}}
-                        </ul>
-                        <p class="wf-aside">{{home.collab.aside}}</p>
+                <p class="wf-copy">{{home.collab.copy}}</p>
+                {{shot:collab-share}}
+                <ul class="wf-points">
+                    {{#each home.collab.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
+                </ul>
+                <button type="button" class="more-btn" data-more="collab-more">{{home.collab.moreLabel}}</button>
+                <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
+                        <div class="wf-label">{{home.collab.label}}</div>
+                        <h3 id="collab-more-h">{{home.collab.h2}}</h3>
+                        <div class="wf-prose"><p>{{home.collab.aside}}</p></div>
                     </div>
-                    {{shot:collab-share}}
-                </div>
+                </dialog>
             </section>
 
             <!-- 11 · AUTOMATION: the CLI first, then Shortcuts and AppleScript; all three cover the whole app -->
             <section class="wf" id="automation">
                 <div class="wf-label">{{home.automation.label}}</div>
                 <h2>{{home.automation.h2}}</h2>
-                <div class="wf-prose">
-                    {{#each home.automation.p}}
-                    <p>{{this}}</p>
-                    {{/each}}
-                </div>
-                <div class="wf-auto">
-                    <figure class="wf-auto-card wf-auto-cli">
-                        <figcaption>{{home.automation.cards.0}}</figcaption>
-                        <pre class="wf-term" dir="ltr"><code><span class="c"># {{home.automation.cli.comment}}</span>
+                <p class="wf-copy wf-summary">{{home.automation.summary}}</p>
+                <button type="button" class="more-btn" data-more="automation-more">{{common.readMore}}</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term" dir="ltr"><code><span class="c"># {{home.automation.cli.comment}}</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language {{home.automation.cli.language}}
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query '{{home.automation.cli.query}}'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label '{{home.automation.cli.label}}'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album '{{home.automation.cli.album}}' --json</code></pre>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>{{home.automation.cards.1}}</figcaption>
-                        <div class="wf-shortcut">
-                            <p class="wf-shortcut-name">{{home.automation.shortcutName}}</p>
-                            <div class="wf-action"><i style="--c:#f2a33a"></i><span>{{home.automation.actions.0}}</span></div>
-                            <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>{{home.automation.actions.1}}</span></div>
-                            <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>{{home.automation.actions.2}}</span></div>
-                        </div>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>{{home.automation.cards.2}}</figcaption>
-                        <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- {{home.automation.scriptComment}}</span>
+                            </div>
+                            <p class="gal-cap"><b>{{home.automation.cards.0}}</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <div class="wf-shortcut">
+                                    <p class="wf-shortcut-name">{{home.automation.shortcutName}}</p>
+                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>{{home.automation.actions.0}}</span></div>
+                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>{{home.automation.actions.1}}</span></div>
+                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>{{home.automation.actions.2}}</span></div>
+                                </div>
+                            </div>
+                            <p class="gal-cap"><b>{{home.automation.cards.1}}</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- {{home.automation.scriptComment}}</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -359,13 +475,29 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                    </figure>
+                            </div>
+                            <p class="gal-cap"><b>{{home.automation.cards.2}}</b></p>
+                        </article>
+                    </div>
+                    {{galleryNav}}
                 </div>
-                <ul class="wf-points">
-                    {{#each home.automation.points}}
-                    <li>{{this}}</li>
-                    {{/each}}
-                </ul>
+                <dialog class="more" id="automation-more" aria-labelledby="automation-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
+                        <div class="wf-label">{{home.automation.label}}</div>
+                        <h3 id="automation-more-h">{{home.automation.h2}}</h3>
+                        <div class="wf-prose">
+                            {{#each home.automation.p}}
+                            <p>{{this}}</p>
+                            {{/each}}
+                        </div>
+                        <ul class="wf-points">
+                            {{#each home.automation.points}}
+                            <li>{{this}}</li>
+                            {{/each}}
+                        </ul>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 12 · PRIVACY -->

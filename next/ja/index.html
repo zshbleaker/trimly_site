@@ -15,9 +15,9 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css?v=8541da218e">
+    <link rel="stylesheet" href="../next.css?v=42626845f9">
     <script defer src="../hero.js?v=456a5cea92"></script>
-    <script defer src="../sections.js?v=44972fee06"></script>
+    <script defer src="../sections.js?v=d78b9f23a6"></script>
 </head>
 <body>
     <header class="nav">
@@ -136,12 +136,8 @@
             <section class="wf" id="why">
                 <div class="wf-label">撮るのはまだ第一步</div>
                 <h2>せっかくのカメラ、<br>撮ったあとも快適に</h2>
-                <div class="wf-prose">
-                    <p>手元のiPhoneはせっかくApple Logで撮れるのに、そのままでは白っぽく眠い色。普通の色で見るためだけに編集ソフトを開いてひと苦労することになります。</p>
-                    <p>Pocketなら1〜2時間回しっぱなしにできても、ハードディスクに放り込んだ数十GBの長回し動画を最初から最後まで見返す人はいません。</p>
-                    <p>360°カメラは周囲のすべてを収めてくれますが、ちょっと見返すために元データを書き出すだけでもひと仕事です。</p>
-                    <p>Trimlyが解決したいのは、まさにその「撮ったあと」の一番おっくうな部分。カメラの性能を遠慮なくフルに使って、撮った映像をあとからちゃんと見返したくなるようにします。</p>
-                </div>
+                <p class="wf-copy wf-summary">今のデバイスは Log も長時間撮影も 360° も撮れるのに、後処理が面倒で使われないままの機能がたくさんあります。Trimly は、撮り終えたあとのその部分を引き受けます。</p>
+                <button type="button" class="more-btn" data-more="why-more">詳しく見る</button>
                 <div class="wf-visual wf-compare">
                     <div class="wf-side">
                         <span class="wf-chip">手元の機材が撮れるもの</span>
@@ -162,194 +158,256 @@
                         </ul>
                     </div>
                 </div>
+                <dialog class="more" id="why-more" aria-labelledby="why-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
+                        <div class="wf-label">撮るのはまだ第一步</div>
+                        <h3 id="why-more-h">せっかくのカメラ、<br>撮ったあとも快適に</h3>
+                        <div class="wf-prose">
+                            <p>手元のiPhoneはせっかくApple Logで撮れるのに、そのままでは白っぽく眠い色。普通の色で見るためだけに編集ソフトを開いてひと苦労することになります。</p>
+                            <p>Pocketなら1〜2時間回しっぱなしにできても、ハードディスクに放り込んだ数十GBの長回し動画を最初から最後まで見返す人はいません。</p>
+                            <p>360°カメラは周囲のすべてを収めてくれますが、ちょっと見返すために元データを書き出すだけでもひと仕事です。</p>
+                            <p>Trimlyが解決したいのは、まさにその「撮ったあと」の一番おっくうな部分。カメラの性能を遠慮なくフルに使って、撮った映像をあとからちゃんと見返したくなるようにします。</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 03 · FLOW: from Photos, back to Photos -->
+            <!-- 03 · FLOW: from Photos, back to Photos — one step per slide -->
             <section class="wf" id="flow">
                 <div class="wf-label">使い方</div>
                 <h2>どこにある素材も、<br>ひとつの場所へ</h2>
                 <p class="wf-copy">事前の読み込みも、数十GBの大容量ファイルをiPhoneにコピーする必要もありません。私が普段、暮らしの記録を見返すときに開くのは「写真」だけ。だから選び抜いたクリップも、最後はそこへ戻します。</p>
-                <div class="wf-steps">
-                    <div>
-                        <h3>元データをその場で開く</h3>
-                        <p>「写真」、ファイルApp、外付けドライブやカードリーダー、SMB・WebDAV経由のNASまで対応。Trimlyは元ファイルを直接読み込むため、複製して端末の容量を圧迫しません。</p>
-                    </div>
-                    <div>
-                        <h3>残したい場面を選ぶ</h3>
-                        <p>起点と終点をドラッグして1フレーム単位で微調整。クリップはいくつでもマークでき、静止画やLive Photoの切り出しもその場で完結。長い動画を探すのが面倒なら、まず「クリップを検索」に一通り見てもらいましょう。</p>
-                    </div>
-                    <div>
-                        <h3>ついでに整える</h3>
-                        <p>LogにはLUTを当て、360°映像は好みのアングルに回し、HDRはそのままキープ。再エンコードが不要なクリップは無劣化でそのままコピー書き出しされるため、画質も落ちず待ち時間もほぼゼロです。</p>
-                    </div>
-                    <div>
-                        <h3>「写真」から離れずに</h3>
-                        <p>「写真」の編集画面からそのままTrimlyを呼び出してLUTを適用でき、いつでも元に戻せます。Macの「写真」なら、アプリを切り替えずに複数動画への一括LUT適用や静止画・Live Photo作成も可能です。</p>
-                    </div>
-                </div>
-                <div class="shot-row shot-row-phones">
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhoneの読み込みシート。「写真」、ファイル、外付けドライブ、NASから開ける">
+                <div class="gal gal-steps" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhoneの読み込みシート。「写真」、ファイル、外付けドライブ、NASから開ける">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-import.webp</code>
                         <p>iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhoneのエディタ画面。タイムライン上に3つのクリップがマークされている">
+                </figure></div>
+                            <p class="gal-cap"><b>元データをその場で開く</b> 「写真」、ファイルApp、外付けドライブやカードリーダー、SMB・WebDAV経由のNASまで対応。Trimlyは元ファイルを直接読み込むため、複製して端末の容量を圧迫しません。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhoneのエディタ画面。タイムライン上に3つのクリップがマークされている">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-timeline.webp</code>
                         <p>iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhoneの書き出しシート。再エンコードなしで「写真」へ書き出し">
+                </figure></div>
+                            <p class="gal-cap"><b>残したい場面を選ぶ</b> 起点と終点をドラッグして1フレーム単位で微調整。クリップはいくつでもマークでき、静止画やLive Photoの切り出しもその場で完結。長い動画を探すのが面倒なら、まず「クリップを検索」に一通り見てもらいましょう。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhoneの書き出しシート。再エンコードなしで「写真」へ書き出し">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-export.webp</code>
                         <p>iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-mac" style="--ratio:12/13" role="img" aria-label="Macの「写真」内にあるTrimlyプロジェクト拡張機能。複数の動画を選んで一括でLUTを適用">
+                </figure></div>
+                            <p class="gal-cap"><b>ついでに整える</b> LogにはLUTを当て、360°映像は好みのアングルに回し、HDRはそのままキープ。再エンコードが不要なクリップは無劣化でそのままコピー書き出しされるため、画質も落ちず待ち時間もほぼゼロです。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-mac" style="--ratio:12/13" role="img" aria-label="Macの「写真」内にあるTrimlyプロジェクト拡張機能。複数の動画を選んで一括でLUTを適用">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/photos-project.webp</code>
                         <p>Mac · 系统「照片」里的 Trimly 项目扩展（Projects），多选了几段 Log 视频，选好 LUT 准备批量写回；也可以是抽帧 / Live Photo 的界面。接近正方形，比 iPhone 竖图略宽</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap"><b>「写真」から離れずに</b> 「写真」の編集画面からそのままTrimlyを呼び出してLUTを適用でき、いつでも元に戻せます。Macの「写真」なら、アプリを切り替えずに複数動画への一括LUT適用や静止画・Live Photo作成も可能です。</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="前へ"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="次へ"></button></div></div>
                 </div>
-                <h3 class="wf-sub">元データは保管、見たい場面だけ手元に</h3>
-                <p class="wf-copy">私自身のやり方はこうです。長い元データは外付けドライブやNASにしまっておき、「写真」にはあとから本当に見返す数分間だけを残す。TrimlyならドライブやNAS上の元データを直接開けるので、ふと思い出したシーンがあっても、いつでも戻って別のクリップを切り出せます。</p>
+                <button type="button" class="more-btn" data-more="flow-more">元データは保管、見たい場面だけ手元に</button>
+                <dialog class="more" id="flow-more" aria-labelledby="flow-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
+                        <div class="wf-label">使い方</div>
+                        <h3 id="flow-more-h">元データは保管、見たい場面だけ手元に</h3>
+                        <div class="wf-prose"><p>私自身のやり方はこうです。長い元データは外付けドライブやNASにしまっておき、「写真」にはあとから本当に見返す数分間だけを残す。TrimlyならドライブやNAS上の元データを直接開けるので、ふと思い出したシーンがあっても、いつでも戻って別のクリップを切り出せます。</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot -->
+            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot — before, after, then the details -->
             <section class="wf wf-signature" id="photos">
                 <div class="wf-label">「写真」へ戻す</div>
                 <h2>すっきり整頓、<br>ライブラリを散らかさない</h2>
-                <div class="wf-prose">
-                    <p>多くの編集アプリは、書き出したクリップを「今日」の日付で保存し、撮影場所やカメラ情報も消えてしまいます。これを続けるうちに、ライブラリはあっという間にぐちゃぐちゃに。</p>
-                    <p>Trimlyは元動画のどの位置を切り出したかから、そのクリップの本来の撮影時刻を計算します。たとえばコンサート中にPocketでずっと録画しながら、合間にiPhoneで数枚写真を撮ったなら、書き出したクリップはちょうどその写真たちの間にきれいに並びます。</p>
-                </div>
-                <div class="wf-visual wf-compare">
-                    <div class="wf-side">
-                        <span class="wf-chip">一般的な書き出し</span>
-                        <p>クリップは<b>今日</b>のところにぽつんと置かれ、当日の写真とは何ヶ月も離れてしまいます。情報パネルにも場所やカメラの記録がありません。</p>
+                <p class="wf-copy wf-summary">多くのアプリは書き出したクリップを「今日」に置き、位置情報や機種も消してしまいます。Trimly は元動画の中の位置から本当の撮影時刻を割り出し、その日の写真の間に戻します。</p>
+                <button type="button" class="more-btn" data-more="photos-more">詳しく見る</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-typical.webp</code>
+                        <p>对照组 · 系统相册「最近项目」，一段用别的 App 导出的片段孤零零排在「今天」，信息面板里没有地点和机型</p>
                     </div>
-                    <div class="wf-side wf-side-good">
-                        <span class="wf-chip wf-chip-good">Trimlyで書き出し</span>
-                        <p>同じクリップが<b>2025年10月1日 水曜日 14:21</b>、その日の午後に撮った写真の中に並びます。情報パネルにはセレンゲティの地図、iPhone 17 Pro、望遠 100&nbsp;mm ƒ2.8 もそのまま。</p>
-                    </div>
-                </div>
-                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「写真」の撮影日当日のグリッド。書き出したクリップがその日の写真の中に並び、情報パネルには場所とカメラを表示">
+                </figure></div>
+                            <p class="gal-cap"><span class="wf-chip">一般的な書き出し</span> クリップは<b>今日</b>のところにぽつんと置かれ、当日の写真とは何ヶ月も離れてしまいます。情報パネルにも場所やカメラの記録がありません。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「写真」の撮影日当日のグリッド。書き出したクリップがその日の写真の中に並び、情報パネルには場所とカメラを表示">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/photos-day.webp</code>
                         <p>Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）</p>
                     </div>
-                </figure>
-                <ul class="wf-points">
-                    <li>時差のある旅先で撮った素材も、現地の時刻で保存可能</li>
-                    <li>カメラの時計設定を間違えても、元ファイルの撮影日時を一度直せば書き出すクリップもすべて連動</li>
-                    <li>GPS位置情報、カメラ機種、レンズなどのメタデータもできる限り元のまま引き継ぎ</li>
-                </ul>
+                </figure></div>
+                            <p class="gal-cap"><span class="wf-chip wf-chip-good">Trimlyで書き出し</span> 同じクリップが<b>2025年10月1日 水曜日 14:21</b>、その日の午後に撮った写真の中に並びます。情報パネルにはセレンゲティの地図、iPhone 17 Pro、望遠 100&nbsp;mm ƒ2.8 もそのまま。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-timezone.webp</code>
+                        <p>系统相册信息面板 · 一段在外地拍的片段，时间显示为当地时区（带时区标注）</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">時差のある旅先で撮った素材も、現地の時刻で保存可能</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-clock.webp</code>
+                        <p>Trimly · 修改原片拍摄时间的面板（相机时钟不准时校正一次），旁边是跟着变的片段</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">カメラの時計設定を間違えても、元ファイルの撮影日時を一度直せば書き出すクリップもすべて連動</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-info.webp</code>
+                        <p>系统相册信息面板特写 · GPS 地图、相机型号、镜头参数都在</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">GPS位置情報、カメラ機種、レンズなどのメタデータもできる限り元のまま引き継ぎ</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="前へ"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="次へ"></button></div></div>
+                </div>
+                <dialog class="more" id="photos-more" aria-labelledby="photos-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
+                        <div class="wf-label">「写真」へ戻す</div>
+                        <h3 id="photos-more-h">すっきり整頓、<br>ライブラリを散らかさない</h3>
+                        <div class="wf-prose">
+                            <p>多くの編集アプリは、書き出したクリップを「今日」の日付で保存し、撮影場所やカメラ情報も消えてしまいます。これを続けるうちに、ライブラリはあっという間にぐちゃぐちゃに。</p>
+                            <p>Trimlyは元動画のどの位置を切り出したかから、そのクリップの本来の撮影時刻を計算します。たとえばコンサート中にPocketでずっと録画しながら、合間にiPhoneで数枚写真を撮ったなら、書き出したクリップはちょうどその写真たちの間にきれいに並びます。</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips -->
+            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips — the chips are the gallery's dots -->
             <section class="wf" id="find">
                 <div class="wf-label">オンデバイスAI</div>
                 <h2>AIが下見して、<br>あなたの目で決める</h2>
                 <p class="wf-copy">TrimlyはAppleのOSに組み込まれたローカルAIをフル活用し、頭の中に浮かぶ「あの瞬間」を動画から素早く見つけ出します。AIがやるのは残す価値のありそうな候補の絞り込みまで。どれを残すかを決めるのは、あくまであなたです。</p>
-                <div class="wf-visual wf-demo" data-tabs>
-                    <div class="wf-chips" role="tablist" aria-label="「クリップを検索」の6つのオンデバイス機能">
-                        <button type="button" role="tab" id="find-tab-transcript" aria-controls="find-panel-transcript" aria-selected="true">文字起こし</button>
-                        <button type="button" role="tab" id="find-tab-sound" aria-controls="find-panel-sound" aria-selected="false" tabindex="-1">サウンド認識</button>
-                        <button type="button" role="tab" id="find-tab-subject" aria-controls="find-panel-subject" aria-selected="false" tabindex="-1">被写体</button>
-                        <button type="button" role="tab" id="find-tab-text" aria-controls="find-panel-text" aria-selected="false" tabindex="-1">画面内の文字</button>
-                        <button type="button" role="tab" id="find-tab-highlight" aria-controls="find-panel-highlight" aria-selected="false" tabindex="-1">ハイライト</button>
-                        <button type="button" role="tab" id="find-tab-music" aria-controls="find-panel-music" aria-selected="false" tabindex="-1">音楽とビート</button>
+                <div class="gal" data-gallery>
+                    <div class="wf-chips gal-tabs" data-gal-tabs aria-label="「クリップを検索」の6つのオンデバイス機能">
+                        <button type="button">文字起こし</button>
+                        <button type="button">サウンド認識</button>
+                        <button type="button">被写体</button>
+                        <button type="button">画面内の文字</button>
+                        <button type="button">ハイライト</button>
+                        <button type="button">音楽とビート</button>
                     </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-transcript" aria-labelledby="find-tab-transcript">
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.08;--b:0.12;--c:var(--clip-1)"></i><i style="--a:0.44;--b:0.47;--c:var(--clip-2)"></i><i style="--a:0.81;--b:0.86;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>文字起こし</b>動画内の会話やナレーションをすべてテキスト化し、気になる行をタップするだけでそのフレームへジャンプ。文章からそのままクリップを選ぶこともできます。キーワードだけでなく話題や意味での検索にも対応し、外国語の動画もデバイス内で翻訳して並べて確認可能。書き出し時に字幕トラックとして埋め込んだりSRTファイルで保存したりでき、クリップの前後も話し声や無音に合わせてスナップします。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」の文字起こしタブ。「お誕生日おめでとう」の検索結果">
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」の文字起こしタブ。「お誕生日おめでとう」の検索結果">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-transcript.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「转录文本」，阅读器里搜「生日快乐」高亮出几处（最好再开一个按话题找或翻译）</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-sound" aria-labelledby="find-tab-sound" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.22;--b:0.26;--c:var(--clip-1)"></i><i style="--a:0.3;--b:0.33;--c:var(--clip-2)"></i><i style="--a:0.67;--b:0.71;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>サウンド認識</b>笑い声、拍手、歓声、歌声、楽器、ペットの鳴き声、水の音や環境音まで、何百種類もの音を聞き分けてタイムライン上に区間をマークします。午後のパーティーやライブ、アウトドアを丸ごと撮った長い動画でも、シークバーを端から探らずに一番盛り上がった場面へ一直線。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」のサウンド認識で見つかった笑い声と拍手">
+                </figure></div>
+                            <p class="gal-cap"><b>文字起こし</b> 動画内の会話やナレーションをすべてテキスト化し、気になる行をタップするだけでそのフレームへジャンプ。文章からそのままクリップを選ぶこともできます。キーワードだけでなく話題や意味での検索にも対応し、外国語の動画もデバイス内で翻訳して並べて確認可能。書き出し時に字幕トラックとして埋め込んだりSRTファイルで保存したりでき、クリップの前後も話し声や無音に合わせてスナップします。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」のサウンド認識で見つかった笑い声と拍手">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-sound.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「声音」，结果列表里是几处笑声 / 掌声 / 狗叫</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-subject" aria-labelledby="find-tab-subject" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.05;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.52;--b:0.63;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>被写体</b>画面に映った人物やペット、モノをひとつタップするだけで、長い動画の中からそれが登場するすべての区間を洗い出します。旅行や集まりの映像から主役ごとのカットをまとめるのにぴったり。切り抜いた被写体はワンタップで保存したり、そのまま「メッセージ」のステッカーとして送ったりできます。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」で猫を選択し、登場するすべての区間を一覧表示">
+                </figure></div>
+                            <p class="gal-cap"><b>サウンド認識</b> 笑い声、拍手、歓声、歌声、楽器、ペットの鳴き声、水の音や環境音まで、何百種類もの音を聞き分けてタイムライン上に区間をマークします。午後のパーティーやライブ、アウトドアを丸ごと撮った長い動画でも、シークバーを端から探らずに一番盛り上がった場面へ一直線。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」で猫を選択し、登場するすべての区間を一覧表示">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-subject.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「主体」，选中了一只猫或一个人，列出它出现的每一段</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-text" aria-labelledby="find-tab-text" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.37;--b:0.4;--c:var(--clip-1)"></i><i style="--a:0.9;--b:0.93;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>画面内の文字</b>道路標識、駅名、お店の看板、メニュー、展示パネル、スライド、スマホの画面まで、映像に映り込んだ文字を自動認識。旅先や展示会でたくさん撮った素材の中から、あの地名やあの料理、あのスライドが出てきた数秒間を文字検索でピンポイントに呼び出せます。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」の画面内の文字で見つかった道路標識と駅名">
+                </figure></div>
+                            <p class="gal-cap"><b>被写体</b> 画面に映った人物やペット、モノをひとつタップするだけで、長い動画の中からそれが登場するすべての区間を洗い出します。旅行や集まりの映像から主役ごとのカットをまとめるのにぴったり。切り抜いた被写体はワンタップで保存したり、そのまま「メッセージ」のステッカーとして送ったりできます。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」の画面内の文字で見つかった道路標識と駅名">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-text.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「文字」，列出画面里的路牌 / 站名 / 菜单文字</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-highlight" aria-labelledby="find-tab-highlight" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.14;--b:0.22;--c:var(--clip-1)"></i><i style="--a:0.47;--b:0.56;--c:var(--clip-2)"></i><i style="--a:0.8;--b:0.88;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>ハイライト</b>ローカルモデルが動画全体を通しでチェックし、動きや内容から見どころの多い区間を盛り上がり順にピックアップ。GoPro HiLightやDJIのカメラマーカーもまとめて一覧できます。1〜2時間の長尺を前に「どこから見ようか」と迷ったら、まずここから覗くのが一番の時短です。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」で盛り上がり順に並んだ候補クリップ">
+                </figure></div>
+                            <p class="gal-cap"><b>画面内の文字</b> 道路標識、駅名、お店の看板、メニュー、展示パネル、スライド、スマホの画面まで、映像に映り込んだ文字を自動認識。旅先や展示会でたくさん撮った素材の中から、あの地名やあの料理、あのスライドが出てきた数秒間を文字検索でピンポイントに呼び出せます。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」で盛り上がり順に並んだ候補クリップ">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-highlight.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「精彩片段」，按精彩程度排好的候选</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-music" aria-labelledby="find-tab-music" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.1;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.26;--b:0.34;--c:var(--clip-2)"></i><i style="--a:0.42;--b:0.5;--c:var(--clip-3)"></i><i style="--a:0.58;--b:0.66;--c:var(--clip-1)"></i></div>
-                        <p class="find-about"><b>音楽とビート</b>ライブ演奏やBGMの曲構成とビートを解析し、イントロやサビ、切りやすいポイントをマークします。起点や終点をドラッグするとビートに自動で吸い付くため、本格的な編集ソフトを開かなくても、リズムに合った自然なカットが手軽につくれます。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」の音楽セクションとビート表示">
+                </figure></div>
+                            <p class="gal-cap"><b>ハイライト</b> ローカルモデルが動画全体を通しでチェックし、動きや内容から見どころの多い区間を盛り上がり順にピックアップ。GoPro HiLightやDJIのカメラマーカーもまとめて一覧できます。1〜2時間の長尺を前に「どこから見ようか」と迷ったら、まずここから覗くのが一番の時短です。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「クリップを検索」の音楽セクションとビート表示">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-music.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「音乐」，音乐段落图和节拍，片段边缘吸附在节拍上</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap"><b>音楽とビート</b> ライブ演奏やBGMの曲構成とビートを解析し、イントロやサビ、切りやすいポイントをマークします。起点や終点をドラッグするとビートに自動で吸い付くため、本格的な編集ソフトを開かなくても、リズムに合った自然なカットが手軽につくれます。</p>
+                        </article>
                     </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="前へ"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="次へ"></button></div></div>
                 </div>
                 <ul class="wf-points">
                     <li>クリップに自動でラベルを付け、見栄えのよい鮮明なフレームをカバーに設定</li>
                     <li>動画全体を一言で要約し、Spotlightからも検索可能に</li>
                     <li>GoProやDJIで録画中に手動で打ったハイライトマーカーもそのまま読み込み</li>
                 </ul>
-                <p class="wf-aside">これらはすべてApple標準のフレームワークを使い、お使いのデバイス上だけで完結します。素材が外部にアップロードされることはなく、サードパーティ製AIも使っていません。一部機能にはApple Intelligence対応デバイスが必要です。</p>
+                <button type="button" class="more-btn" data-more="find-more">プライバシーと対応デバイス</button>
+                <dialog class="more" id="find-more" aria-labelledby="find-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
+                        <div class="wf-label">オンデバイスAI</div>
+                        <h3 id="find-more-h">AIが下見して、<br>あなたの目で決める</h3>
+                        <div class="wf-prose"><p>これらはすべてApple標準のフレームワークを使い、お使いのデバイス上だけで完結します。素材が外部にアップロードされることはなく、サードパーティ製AIも使っていません。一部機能にはApple Intelligence対応デバイスが必要です。</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 07 · LOG: LUT written back to Photos -->
+            <!-- 07 · LOG: LUT written back to Photos — the library demo up top, then one detail per slide -->
             <section class="wf" id="log">
                 <div class="wf-label">Log</div>
                 <h2>Log撮影が、<br>かつてないほど手軽に</h2>
-                <div class="wf-prose">
-                    <p>Logの広いダイナミックレンジと後処理の余裕は魅力的ですが、「写真」で見ると白っぽくくすんで見えるのが難点。普通の色に戻すには編集アプリを開いてグレーディングし、書き出して保存し直す手間がかかり、そのうち多くの人がLogを使わなくなってしまいます。</p>
-                    <p>Trimlyで動画にLUTを選ぶと、その色調整が「写真」内の動画へそのまま書き込まれます。元のLog映像は残るため、いつでもオリジナルに戻せます。ホーム画面で複数選んで、まとめて一気に適用することも可能です。</p>
-                </div>
+                <p class="wf-copy wf-summary">LUT を選ぶだけで、Trimly が「写真」のその動画にカラー調整を直接書き込みます。いつでも元に戻せて、まとめて処理することもできます。</p>
+                <button type="button" class="more-btn" data-more="log-more">詳しく見る</button>
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
                         <span>写真 · 最近の項目</span>
@@ -357,49 +415,133 @@
                     </div>
                     <div class="wf-library-grid"><img src="../img/moment-summit.webp" alt="" style="--i:0"><img src="../img/moment-zebra.webp" alt="" style="--i:1"><img src="../img/moment-dance.webp" alt="" style="--i:2"></div>
                 </div>
-                <ul class="wf-points">
-                    <li>Apple、DJI、Insta360、GoPro用の変換LUTを内蔵</li>
-                    <li>自分の .cube ファイルを読み込み、iCloud経由で他のデバイスとも同期</li>
-                    <li>Logの長回し動画から切り出したクリップは、書き出し時点で色調整済み</li>
-                    <li>Trimlyを開かなくても、「写真」の編集画面から直接動画にLUTを適用可能</li>
-                </ul>
-                <figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="Log元映像とLUT適用後の比較">
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="Log元映像とLUT適用後の比較">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/log-compare.webp</code>
                         <p>Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap">Apple、DJI、Insta360、GoPro用の変換LUTを内蔵</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-cube.webp</code>
+                        <p>Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">自分の .cube ファイルを読み込み、iCloud経由で他のデバイスとも同期</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-clips.webp</code>
+                        <p>Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Logの長回し動画から切り出したクリップは、書き出し時点で色調整済み</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-photos-edit.webp</code>
+                        <p>系统相册编辑界面 · 从扩展里调用 Trimly 套 LUT（iPhone 或 Mac 均可）</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Trimlyを開かなくても、「写真」の編集画面から直接動画にLUTを適用可能</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="前へ"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="次へ"></button></div></div>
+                </div>
+                <dialog class="more" id="log-more" aria-labelledby="log-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
+                        <div class="wf-label">Log</div>
+                        <h3 id="log-more-h">Log撮影が、<br>かつてないほど手軽に</h3>
+                        <div class="wf-prose">
+                            <p>Logの広いダイナミックレンジと後処理の余裕は魅力的ですが、「写真」で見ると白っぽくくすんで見えるのが難点。普通の色に戻すには編集アプリを開いてグレーディングし、書き出して保存し直す手間がかかり、そのうち多くの人がLogを使わなくなってしまいます。</p>
+                            <p>Trimlyで動画にLUTを選ぶと、その色調整が「写真」内の動画へそのまま書き込まれます。元のLog映像は残るため、いつでもオリジナルに戻せます。ホーム画面で複数選んで、まとめて一気に適用することも可能です。</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 08 · 360°: raw files from the camera, no vendor app -->
             <section class="wf" id="spherical">
                 <div class="wf-label">360°パノラマ</div>
                 <h2>360°動画を、<br>もっと手軽に</h2>
-                <div class="wf-prose">
-                    <p>360°動画は扱いが大変です。「写真」では元ファイルを開けないため、まずメーカー製アプリを使わざるを得ません。動画は容量が大きいうえ、メーカー製アプリには使わない複雑な機能が詰め込まれていることもよくあります。</p>
-                    <p>Trimlyならカメラのカードからコピーした元ファイルをそのまま開き、ドラッグするだけで視点を動かせます。気に入ったアングルを見つけたら、通常の動画として「写真」に書き出せます。</p>
-                    <p>Apple TVのリモコンを使って、tvOS版Trimlyでネットワーク上の360°動画を再生することもできます。</p>
-                    <p>さらに、各メーカー独自の形式を業界標準の360°パノラマ形式に書き出せます。他社製の動画プレーヤーやVision Proでも再生できます。</p>
-                </div>
                 <div class="wf-cams" dir="ltr">
                     <span><b>.osv</b>DJI Osmo 360</span>
                     <span><b>.insv</b>Insta360 X3 · X4 · X5</span>
                     <span><b>.360</b>GoPro MAX · MAX 2</span>
                 </div>
-                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Trimlyエディタで開いた360°元ファイル。視点を回転させているところ">
+                <p class="wf-copy wf-summary">カードの 360° 元ファイルをそのまま開き、ドラッグで好きなアングルを決めて、普通の動画として「写真」に書き出せます。メーカーのアプリは不要です。</p>
+                <button type="button" class="more-btn" data-more="spherical-more">詳しく見る</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Trimlyエディタで開いた360°元ファイル。視点を回転させているところ">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/spherical-editor.webp</code>
                         <p>Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角，时间线上有片段</p>
                     </div>
-                </figure>
-                <ul class="wf-points">
-                    <li>クリップごとにアングルを固定することも、ドラッグでつけたカメラワークに沿わせることも可能</li>
-                    <li>カメラが記録したジャイロデータを使った手ぶれ補正と水平維持</li>
-                    <li>LUTでの色調整、HDR、書き出し設定も普通の動画と同じ感覚で操作</li>
-                    <li>MacのFinderでスペースキーを押すだけで360°元データをプレビューでき、サムネイルも正常表示</li>
-                </ul>
+                </figure></div>
+                            <p class="gal-cap">クリップごとにアングルを固定することも、ドラッグでつけたカメラワークに沿わせることも可能</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-stabilize.webp</code>
+                        <p>Trimly · 360° 编辑器里打开防抖 / 地平线锁定的设置</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">カメラが記録したジャイロデータを使った手ぶれ補正と水平維持</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-grade.webp</code>
+                        <p>Trimly · 360° 片段套 LUT、HDR 导出设置，和普通视频一样</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">LUTでの色調整、HDR、書き出し設定も普通の動画と同じ感覚で操作</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-quicklook.webp</code>
+                        <p>Mac 访达 · 对 .insv / .osv 原始文件按空格快速查看，图标是正常缩略图</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">MacのFinderでスペースキーを押すだけで360°元データをプレビューでき、サムネイルも正常表示</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="前へ"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="次へ"></button></div></div>
+                </div>
+                <dialog class="more" id="spherical-more" aria-labelledby="spherical-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
+                        <div class="wf-label">360°パノラマ</div>
+                        <h3 id="spherical-more-h">360°動画を、<br>もっと手軽に</h3>
+                        <div class="wf-prose">
+                            <p>360°動画は扱いが大変です。「写真」では元ファイルを開けないため、まずメーカー製アプリを使わざるを得ません。動画は容量が大きいうえ、メーカー製アプリには使わない複雑な機能が詰め込まれていることもよくあります。</p>
+                            <p>Trimlyならカメラのカードからコピーした元ファイルをそのまま開き、ドラッグするだけで視点を動かせます。気に入ったアングルを見つけたら、通常の動画として「写真」に書き出せます。</p>
+                            <p>Apple TVのリモコンを使って、tvOS版Trimlyでネットワーク上の360°動画を再生することもできます。</p>
+                            <p>さらに、各メーカー独自の形式を業界標準の360°パノラマ形式に書き出せます。他社製の動画プレーヤーやVision Proでも再生できます。</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
         </div>
 
@@ -440,69 +582,114 @@
                     <div>Mac</div>
                     <div>Apple TV</div>
                 </div>
-                <ul class="wf-points">
-                    <li>iPhone Duoに合わせてレイアウトを最適化</li>
-                    <li>iPadで外部キーボードやディスプレイを使うことを想定して設計</li>
-                    <li>tvOSにももちろん対応</li>
-                    <li>Handoffと「編集を続ける」ウィジェットで、別の端末でも前回の続きからすぐ再開</li>
-                </ul>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-duo.webp</code>
+                        <p>iPhone Duo · Trimly 编辑器的专属布局</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">iPhone Duoに合わせてレイアウトを最適化</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-ipad.webp</code>
+                        <p>iPad 外接键盘和显示器 · Trimly 编辑器</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">iPadで外部キーボードやディスプレイを使うことを想定して設計</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-tv.webp</code>
+                        <p>Apple TV · Trimly 的 tvOS 界面</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">tvOSにももちろん対応</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-handoff.webp</code>
+                        <p>「继续编辑」小组件 + 接力，在另一台设备上接着剪</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Handoffと「編集を続ける」ウィジェットで、別の端末でも前回の続きからすぐ再開</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="前へ"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="次へ"></button></div></div>
+                </div>
             </section>
 
             <!-- 11 · COLLABORATION: shared workspaces -->
             <section class="wf" id="collab">
                 <div class="wf-label">共同編集</div>
                 <h2>みんなで撮って、<br>みんなで選ぶ</h2>
-                <div class="wf-collab">
-                    <div>
-                        <p class="wf-copy">旅から帰ると各自が大量の素材を抱えていて、ひとりで全部見返すのは大変です。Trimlyで旅行のワークスペースを同行の友人に共有すれば、同じ映像をみんなで一緒にチェック可能。誰かが新しいクリップをマークしたりラベルを変えたりすると、ほかのメンバーにもすぐ反映されます。</p>
-                        <ul class="wf-points">
-                            <li>動画ファイルは各自の手元に置いたまま、Trimlyがファイルの中身から同一動画かを判別（ファイル名が違ってもOK）</li>
-                            <li>全員の編集記録をiCloudで同期し、共有はいつでも停止可能</li>
-                            <li>デフォルトのライブラリは非公開のまま。自分が共有を選んだワークスペースだけが相手に見えます</li>
-                        </ul>
-                        <p class="wf-aside">メモ：共有されるのは編集記録だけで、動画データ自体は送信されません。「写真」内の素材は現在共有できないため、共有NASやクラウドストレージなど、全員がアクセスできる場所にファイルを置いてから共有してください。</p>
-                    </div>
-                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="同行の友人に共有した旅行ワークスペース">
+                <p class="wf-copy">旅から帰ると各自が大量の素材を抱えていて、ひとりで全部見返すのは大変です。Trimlyで旅行のワークスペースを同行の友人に共有すれば、同じ映像をみんなで一緒にチェック可能。誰かが新しいクリップをマークしたりラベルを変えたりすると、ほかのメンバーにもすぐ反映されます。</p>
+                <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="同行の友人に共有した旅行ワークスペース">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/collab-share.webp</code>
                         <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
                     </div>
                 </figure>
-                </div>
+                <ul class="wf-points">
+                    <li>動画ファイルは各自の手元に置いたまま、Trimlyがファイルの中身から同一動画かを判別（ファイル名が違ってもOK）</li>
+                    <li>全員の編集記録をiCloudで同期し、共有はいつでも停止可能</li>
+                    <li>デフォルトのライブラリは非公開のまま。自分が共有を選んだワークスペースだけが相手に見えます</li>
+                </ul>
+                <button type="button" class="more-btn" data-more="collab-more">共有されるもの</button>
+                <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
+                        <div class="wf-label">共同編集</div>
+                        <h3 id="collab-more-h">みんなで撮って、<br>みんなで選ぶ</h3>
+                        <div class="wf-prose"><p>メモ：共有されるのは編集記録だけで、動画データ自体は送信されません。「写真」内の素材は現在共有できないため、共有NASやクラウドストレージなど、全員がアクセスできる場所にファイルを置いてから共有してください。</p></div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 11 · AUTOMATION: the CLI first, then Shortcuts and AppleScript; all three cover the whole app -->
             <section class="wf" id="automation">
                 <div class="wf-label">オートメーション</div>
                 <h2>人にも使いやすく、<br>AIエージェントにも使いやすく</h2>
-                <div class="wf-prose">
-                    <p>Mac版Trimlyには trimly コマンドラインツールが付属しています。素材の読み込み、クリップのマーク、LUT適用、「写真」への書き戻し、360°視点の調整、「クリップを検索」の各解析、書き出し、ワークスペースやNASの管理まで、アプリでできることはすべてコマンドで実行可能。自分でスクリプトを書くのも、AIエージェントに素材整理を丸ごと任せるのも快適です。</p>
-                    <p>「ショートカット」やAppleScriptも同様に、よく使う操作だけをつまみ食いするのではなくアプリの機能をフルカバー。iPhoneやiPadならショートカット、Macでいま開いているウィンドウと連携したいならAppleScriptが便利です。</p>
-                    <p>3つとも同じ技術基盤を共有しているため、自由に組み合わせて使えます。</p>
-                </div>
-                <div class="wf-auto">
-                    <figure class="wf-auto-card wf-auto-cli">
-                        <figcaption>コマンドライン · Mac</figcaption>
-                        <pre class="wf-term" dir="ltr"><code><span class="c"># 旅のあと、NASの映像を「写真」へ整理</span>
+                <p class="wf-copy wf-summary">Mac 版には trimly コマンドラインツールが付属し、アプリでできることはすべてコマンドで操作できます。ショートカットと AppleScript も同じく網羅的で、自作スクリプトにも AI エージェントにも使えます。</p>
+                <button type="button" class="more-btn" data-more="automation-more">詳しく見る</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term" dir="ltr"><code><span class="c"># 旅のあと、NASの映像を「写真」へ整理</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language ja-JP
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query 'お誕生日おめでとう'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label 'ろうそく吹き消し'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album '旅行' --json</code></pre>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>ショートカット · iPhone、iPad、Mac</figcaption>
-                        <div class="wf-shortcut">
-                            <p class="wf-shortcut-name">旅のあと</p>
-                            <div class="wf-action"><i style="--c:#f2a33a"></i><span>「写真」のビデオを検索 · 過去7日間</span></div>
-                            <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>写真にLUTを保存 · Apple Log 2 → Rec.&nbsp;709</span></div>
-                            <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>クリップを書き出し · 「写真」へ</span></div>
-                        </div>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>AppleScript · Mac</figcaption>
-                        <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 再生中にショートカットキー一発で、直前10秒をクリップとして保存</span>
+                            </div>
+                            <p class="gal-cap"><b>コマンドライン · Mac</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <div class="wf-shortcut">
+                                    <p class="wf-shortcut-name">旅のあと</p>
+                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>「写真」のビデオを検索 · 過去7日間</span></div>
+                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>写真にLUTを保存 · Apple Log 2 → Rec.&nbsp;709</span></div>
+                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>クリップを書き出し · 「写真」へ</span></div>
+                                </div>
+                            </div>
+                            <p class="gal-cap"><b>ショートカット · iPhone、iPad、Mac</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 再生中にショートカットキー一発で、直前10秒をクリップとして保存</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -511,14 +698,30 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                    </figure>
+                            </div>
+                            <p class="gal-cap"><b>AppleScript · Mac</b></p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="前へ"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="次へ"></button></div></div>
                 </div>
-                <ul class="wf-points">
-                    <li>CLI、ショートカット、AppleScriptのすべてがアプリ全機能に対応</li>
-                    <li>CLIは標準JSON出力で、バックグラウンドジョブの状態確認・待機・キャンセルに対応</li>
-                    <li>3つとも同じドキュメントIDとクリップIDを共有し、いつでも混在利用が可能</li>
-                    <li>CLIは設定画面からワンクリックでインストールでき、manページとシェル補完も付属</li>
-                </ul>
+                <dialog class="more" id="automation-more" aria-labelledby="automation-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
+                        <div class="wf-label">オートメーション</div>
+                        <h3 id="automation-more-h">人にも使いやすく、<br>AIエージェントにも使いやすく</h3>
+                        <div class="wf-prose">
+                            <p>Mac版Trimlyには trimly コマンドラインツールが付属しています。素材の読み込み、クリップのマーク、LUT適用、「写真」への書き戻し、360°視点の調整、「クリップを検索」の各解析、書き出し、ワークスペースやNASの管理まで、アプリでできることはすべてコマンドで実行可能。自分でスクリプトを書くのも、AIエージェントに素材整理を丸ごと任せるのも快適です。</p>
+                            <p>「ショートカット」やAppleScriptも同様に、よく使う操作だけをつまみ食いするのではなくアプリの機能をフルカバー。iPhoneやiPadならショートカット、Macでいま開いているウィンドウと連携したいならAppleScriptが便利です。</p>
+                            <p>3つとも同じ技術基盤を共有しているため、自由に組み合わせて使えます。</p>
+                        </div>
+                        <ul class="wf-points">
+                            <li>CLI、ショートカット、AppleScriptのすべてがアプリ全機能に対応</li>
+                            <li>CLIは標準JSON出力で、バックグラウンドジョブの状態確認・待機・キャンセルに対応</li>
+                            <li>3つとも同じドキュメントIDとクリップIDを共有し、いつでも混在利用が可能</li>
+                            <li>CLIは設定画面からワンクリックでインストールでき、manページとシェル補完も付属</li>
+                        </ul>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 12 · PRIVACY -->

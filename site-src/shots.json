@@ -62,5 +62,61 @@
     "collab-share": {
         "ratio": "4/3",
         "spec": "Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行"
+    },
+    "photos-typical": {
+        "ratio": "16/10",
+        "spec": "对照组 · 系统相册「最近项目」，一段用别的 App 导出的片段孤零零排在「今天」，信息面板里没有地点和机型"
+    },
+    "photos-timezone": {
+        "ratio": "16/10",
+        "spec": "系统相册信息面板 · 一段在外地拍的片段，时间显示为当地时区（带时区标注）"
+    },
+    "photos-clock": {
+        "ratio": "16/10",
+        "spec": "Trimly · 修改原片拍摄时间的面板（相机时钟不准时校正一次），旁边是跟着变的片段"
+    },
+    "photos-info": {
+        "ratio": "16/10",
+        "spec": "系统相册信息面板特写 · GPS 地图、相机型号、镜头参数都在"
+    },
+    "log-cube": {
+        "ratio": "16/10",
+        "spec": "Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步"
+    },
+    "log-clips": {
+        "ratio": "16/10",
+        "spec": "Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子"
+    },
+    "log-photos-edit": {
+        "ratio": "16/10",
+        "spec": "系统相册编辑界面 · 从扩展里调用 Trimly 套 LUT（iPhone 或 Mac 均可）"
+    },
+    "spherical-stabilize": {
+        "ratio": "16/10",
+        "spec": "Trimly · 360° 编辑器里打开防抖 / 地平线锁定的设置"
+    },
+    "spherical-grade": {
+        "ratio": "16/10",
+        "spec": "Trimly · 360° 片段套 LUT、HDR 导出设置，和普通视频一样"
+    },
+    "spherical-quicklook": {
+        "ratio": "16/10",
+        "spec": "Mac 访达 · 对 .insv / .osv 原始文件按空格快速查看，图标是正常缩略图"
+    },
+    "devices-duo": {
+        "ratio": "16/10",
+        "spec": "iPhone Duo · Trimly 编辑器的专属布局"
+    },
+    "devices-ipad": {
+        "ratio": "16/10",
+        "spec": "iPad 外接键盘和显示器 · Trimly 编辑器"
+    },
+    "devices-tv": {
+        "ratio": "16/9",
+        "spec": "Apple TV · Trimly 的 tvOS 界面"
+    },
+    "devices-handoff": {
+        "ratio": "16/10",
+        "spec": "「继续编辑」小组件 + 接力，在另一台设备上接着剪"
     }
 }

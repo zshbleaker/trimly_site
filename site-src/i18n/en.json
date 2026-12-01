@@ -9,7 +9,11 @@
     "getTrimly": "Get Trimly",
     "downloadOnAppStore": "Download on the App Store",
     "language": "Language",
-    "purchaseNote": "Free to download and try. Pay once to keep it, with no subscription, works across every Apple platform."
+    "purchaseNote": "Free to download and try. Pay once to keep it, with no subscription, works across every Apple platform.",
+    "readMore": "Learn more",
+    "prev": "Previous",
+    "next": "Next",
+    "close": "Close"
   },
   "home": {
     "title": "Trimly | More memories, within reach",
@@ -68,7 +72,8 @@
         "You wait until something’s happening to hit record",
         "Long videos sit on a drive, never opened again",
         "The 360 camera gathers dust in a drawer"
-      ]
+      ],
+      "summary": "Today’s gear can shoot Log, hour-long takes and 360°, but what comes after is so tedious that most of it goes unused. Trimly takes care of that part."
     },
     "flow": {
       "label": "How it works",
@@ -110,7 +115,8 @@
         "Save travel footage in the local time zone where it was shot",
         "Camera clock was wrong? Fix the original’s time once and every exported clip follows",
         "GPS coordinates, camera model, lens, and other metadata stay as faithful to the original as possible"
-      ]
+      ],
+      "summary": "Most apps file exports under “Today” and drop the metadata. Trimly works out when each clip was really shot, so it lands among that day’s photos."
     },
     "rolling": {
       "label": "Long takes",
@@ -170,7 +176,8 @@
           "name": "Music & beats",
           "p": "Analyses live music or background tracks to map out intros, choruses, and clean cut points. Clip edges snap right to the beat, so even quick cuts made outside a pro NLE land on rhythm and flow naturally."
         }
-      ]
+      ],
+      "moreLabel": "Privacy & device requirements"
     },
     "log": {
       "label": "Log",
@@ -186,7 +193,8 @@
         "Import your own .cube files and sync them across devices with iCloud",
         "Clips cut from Log footage export already graded",
         "Apply LUTs right from the Edit view in Photos without even opening Trimly"
-      ]
+      ],
+      "summary": "Pick a LUT and Trimly writes the grade straight back to the video in Photos. It’s reversible, and works in batches too."
     },
     "spherical": {
       "label": "360°",
@@ -202,7 +210,8 @@
         "Stabilisation and horizon lock powered by the camera’s own gyro data",
         "LUTs, HDR, and export settings work just like any regular video",
         "On Mac, press Space in Finder to preview raw 360° files, with proper thumbnails too"
-      ]
+      ],
+      "summary": "Open raw 360° files straight from the card, drag to find your angle, and export a regular video to Photos. No vendor app needed."
     },
     "bay": {
       "label": "Quality & formats",
@@ -254,7 +263,8 @@
         "Edits sync across everyone via iCloud, and you can stop sharing any time",
         "Your default library stays private; only workspaces you explicitly share are visible to friends"
       ],
-      "aside": "Heads up: only edit records are shared, never the video files themselves. Footage in Photos can’t be shared right now, so place files somewhere everyone can reach first, like a shared NAS or cloud drive."
+      "aside": "Heads up: only edit records are shared, never the video files themselves. Footage in Photos can’t be shared right now, so place files somewhere everyone can reach first, like a shared NAS or cloud drive.",
+      "moreLabel": "What gets shared"
     },
     "automation": {
       "label": "Automation",
@@ -288,7 +298,8 @@
         "Standard JSON output, with background jobs you can check, wait on, or cancel",
         "All three share the same document and clip IDs so you can mix them any time",
         "One-click CLI install in Settings, complete with man pages and shell completions"
-      ]
+      ],
+      "summary": "On Mac, the trimly command-line tool covers everything the app does, and Shortcuts and AppleScript are just as complete, ready for your own scripts or an AI agent."
     },
     "privacy": {
       "label": "Privacy",

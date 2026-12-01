@@ -15,9 +15,9 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css?v=8541da218e">
+    <link rel="stylesheet" href="../next.css?v=42626845f9">
     <script defer src="../hero.js?v=456a5cea92"></script>
-    <script defer src="../sections.js?v=44972fee06"></script>
+    <script defer src="../sections.js?v=d78b9f23a6"></script>
 </head>
 <body>
     <header class="nav">
@@ -136,12 +136,8 @@
             <section class="wf" id="why">
                 <div class="wf-label">拍完只是第一步</div>
                 <h2>好马配好鞍</h2>
-                <div class="wf-prose">
-                    <p>手里的 iPhone 明明能拍 Apple Log，可拍出来灰蒙蒙一片，想看正常颜色就得开剪辑软件折腾半天。</p>
-                    <p>Pocket 一场能录一两个小时，可几十 G 的长录像扔进硬盘，谁也不会再从头看到尾。</p>
-                    <p>全景相机能把四面八方都记录下来，但光是把原片导出来看一眼就够费劲了。</p>
-                    <p>Trimly 想解决的，就是拍完之后这最磨人的一段：让你放心把设备的功能开满，拍出来的东西，以后也真的会点开看。</p>
-                </div>
+                <p class="wf-copy wf-summary">如今的设备能拍 Log、能一录几小时、能拍 360°，可后期太麻烦，很多功能最后干脆不用了。Trimly 就是来解决拍完之后这一段的。</p>
+                <button type="button" class="more-btn" data-more="why-more">了解更多</button>
                 <div class="wf-visual wf-compare">
                     <div class="wf-side">
                         <span class="wf-chip">手里的设备能拍的</span>
@@ -162,194 +158,256 @@
                         </ul>
                     </div>
                 </div>
+                <dialog class="more" id="why-more" aria-labelledby="why-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="关闭"></button>
+                        <div class="wf-label">拍完只是第一步</div>
+                        <h3 id="why-more-h">好马配好鞍</h3>
+                        <div class="wf-prose">
+                            <p>手里的 iPhone 明明能拍 Apple Log，可拍出来灰蒙蒙一片，想看正常颜色就得开剪辑软件折腾半天。</p>
+                            <p>Pocket 一场能录一两个小时，可几十 G 的长录像扔进硬盘，谁也不会再从头看到尾。</p>
+                            <p>全景相机能把四面八方都记录下来，但光是把原片导出来看一眼就够费劲了。</p>
+                            <p>Trimly 想解决的，就是拍完之后这最磨人的一段：让你放心把设备的功能开满，拍出来的东西，以后也真的会点开看。</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 03 · FLOW: from Photos, back to Photos -->
+            <!-- 03 · FLOW: from Photos, back to Photos — one step per slide -->
             <section class="wf" id="flow">
                 <div class="wf-label">怎么用</div>
                 <h2>四方素材，尽归一统</h2>
                 <p class="wf-copy">不用先导入，也不用把几十 G 的大文件拷进手机。我自己平时翻看生活记录，只会打开系统相册，所以整理完的片段，最后也都回到那里。</p>
-                <div class="wf-steps">
-                    <div>
-                        <h3>就地打开原片</h3>
-                        <p>系统相册、文件 App、外接硬盘和读卡器，或者通过 SMB、WebDAV 连上的 NAS 都行。Trimly 直接读原文件，不会复制一份把手机空间撑爆。</p>
-                    </div>
-                    <div>
-                        <h3>挑出想留的</h3>
-                        <p>拖动起止点，逐帧微调，想标多少段都行，也能顺手截张静帧或 Live Photo。懒得自己翻长视频，就先让「查找片段」过一遍。</p>
-                    </div>
-                    <div>
-                        <h3>顺手调好</h3>
-                        <p>Log 套上 LUT，全景转好角度，HDR 原样保留。不需要重新编码的片段直接无损拷贝导出，画质不变，几乎不用等。</p>
-                    </div>
-                    <div>
-                        <h3>不离开系统相册</h3>
-                        <p>在系统相册的编辑界面里就能直接调用 Trimly 给视频套 LUT，随时可以复原。Mac 上的系统相册还能批量套 LUT、抽静帧、做 Live Photo，连 App 都不用切。</p>
-                    </div>
-                </div>
-                <div class="shot-row shot-row-phones">
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的导入面板，可以从系统相册、文件、外接硬盘和 NAS 打开">
+                <div class="gal gal-steps" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的导入面板，可以从系统相册、文件、外接硬盘和 NAS 打开">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-import.webp</code>
                         <p>iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的编辑器，时间线上标好了三个片段">
+                </figure></div>
+                            <p class="gal-cap"><b>就地打开原片</b> 系统相册、文件 App、外接硬盘和读卡器，或者通过 SMB、WebDAV 连上的 NAS 都行。Trimly 直接读原文件，不会复制一份把手机空间撑爆。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的编辑器，时间线上标好了三个片段">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-timeline.webp</code>
                         <p>iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的导出面板，导出到系统相册，不转码">
+                </figure></div>
+                            <p class="gal-cap"><b>挑出想留的</b> 拖动起止点，逐帧微调，想标多少段都行，也能顺手截张静帧或 Live Photo。懒得自己翻长视频，就先让「查找片段」过一遍。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="iPhone 上的导出面板，导出到系统相册，不转码">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-export.webp</code>
                         <p>iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-mac" style="--ratio:12/13" role="img" aria-label="Mac 系统相册里的 Trimly 项目扩展，选中多段视频后批量套 LUT">
+                </figure></div>
+                            <p class="gal-cap"><b>顺手调好</b> Log 套上 LUT，全景转好角度，HDR 原样保留。不需要重新编码的片段直接无损拷贝导出，画质不变，几乎不用等。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-mac" style="--ratio:12/13" role="img" aria-label="Mac 系统相册里的 Trimly 项目扩展，选中多段视频后批量套 LUT">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/photos-project.webp</code>
                         <p>Mac · 系统「照片」里的 Trimly 项目扩展（Projects），多选了几段 Log 视频，选好 LUT 准备批量写回；也可以是抽帧 / Live Photo 的界面。接近正方形，比 iPhone 竖图略宽</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap"><b>不离开系统相册</b> 在系统相册的编辑界面里就能直接调用 Trimly 给视频套 LUT，随时可以复原。Mac 上的系统相册还能批量套 LUT、抽静帧、做 Live Photo，连 App 都不用切。</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="上一张"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="下一张"></button></div></div>
                 </div>
-                <h3 class="wf-sub">原片归档，精华常看</h3>
-                <p class="wf-copy">我的做法是：长视频原片放到硬盘或 NAS 里存着，系统相册里只留以后真会再看的那几分钟。Trimly 能直接打开硬盘和 NAS 上的原片，哪天突然想起某段画面，随时回去再剪一段。</p>
+                <button type="button" class="more-btn" data-more="flow-more">原片归档，精华常看</button>
+                <dialog class="more" id="flow-more" aria-labelledby="flow-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="关闭"></button>
+                        <div class="wf-label">怎么用</div>
+                        <h3 id="flow-more-h">原片归档，精华常看</h3>
+                        <div class="wf-prose"><p>我的做法是：长视频原片放到硬盘或 NAS 里存着，系统相册里只留以后真会再看的那几分钟。Trimly 能直接打开硬盘和 NAS 上的原片，哪天突然想起某段画面，随时回去再剪一段。</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot -->
+            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot — before, after, then the details -->
             <section class="wf wf-signature" id="photos">
                 <div class="wf-label">放回系统相册</div>
                 <h2>井井有条，绝不乱搞</h2>
-                <div class="wf-prose">
-                    <p>大多数剪辑软件导出的片段，在系统相册里都会排在「今天」，拍摄地点和机型也全丢了。这样存上一阵子，整个图库就乱套了。</p>
-                    <p>Trimly 会根据片段在原视频里的位置，算出它真正的拍摄时刻。比如看演唱会时用 Pocket 一直录着，中间又拿手机拍了几张照片，导出来的片段会正好插在那几张照片之间。</p>
-                </div>
-                <div class="wf-visual wf-compare">
-                    <div class="wf-side">
-                        <span class="wf-chip">一般的导出</span>
-                        <p>片段孤零零排在<b>今天</b>，和当天拍的照片隔着几个月。信息面板里没有地点，也没有相机记录。</p>
+                <p class="wf-copy wf-summary">大多数 App 导出的片段都堆在「今天」，还丢了地点和机型。Trimly 按片段在原片里的位置算出真实拍摄时间，让它回到当天的照片中间。</p>
+                <button type="button" class="more-btn" data-more="photos-more">了解更多</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-typical.webp</code>
+                        <p>对照组 · 系统相册「最近项目」，一段用别的 App 导出的片段孤零零排在「今天」，信息面板里没有地点和机型</p>
                     </div>
-                    <div class="wf-side wf-side-good">
-                        <span class="wf-chip wf-chip-good">Trimly 导出</span>
-                        <p>同一个片段排在<b>2025年10月1日 星期三 14:21</b>，就在那天下午的照片中间。信息面板里有塞伦盖蒂的地图，iPhone 17 Pro，长焦 100&nbsp;mm ƒ2.8。</p>
-                    </div>
-                </div>
-                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="系统相册里拍摄当天的网格，导出的片段排在当天的照片之间，信息面板显示地点和相机">
+                </figure></div>
+                            <p class="gal-cap"><span class="wf-chip">一般的导出</span> 片段孤零零排在<b>今天</b>，和当天拍的照片隔着几个月。信息面板里没有地点，也没有相机记录。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="系统相册里拍摄当天的网格，导出的片段排在当天的照片之间，信息面板显示地点和相机">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/photos-day.webp</code>
                         <p>Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）</p>
                     </div>
-                </figure>
-                <ul class="wf-points">
-                    <li>跨时区旅行拍的素材，可以按拍摄地的当地时间保存</li>
-                    <li>相机时钟不小心设错了？改一次原片时间，导出的片段跟着一起改</li>
-                    <li>GPS 定位、相机型号、镜头等元数据尽量和原片保持一致</li>
-                </ul>
+                </figure></div>
+                            <p class="gal-cap"><span class="wf-chip wf-chip-good">Trimly 导出</span> 同一个片段排在<b>2025年10月1日 星期三 14:21</b>，就在那天下午的照片中间。信息面板里有塞伦盖蒂的地图，iPhone 17 Pro，长焦 100&nbsp;mm ƒ2.8。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-timezone.webp</code>
+                        <p>系统相册信息面板 · 一段在外地拍的片段，时间显示为当地时区（带时区标注）</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">跨时区旅行拍的素材，可以按拍摄地的当地时间保存</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-clock.webp</code>
+                        <p>Trimly · 修改原片拍摄时间的面板（相机时钟不准时校正一次），旁边是跟着变的片段</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">相机时钟不小心设错了？改一次原片时间，导出的片段跟着一起改</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-info.webp</code>
+                        <p>系统相册信息面板特写 · GPS 地图、相机型号、镜头参数都在</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">GPS 定位、相机型号、镜头等元数据尽量和原片保持一致</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="上一张"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="下一张"></button></div></div>
+                </div>
+                <dialog class="more" id="photos-more" aria-labelledby="photos-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="关闭"></button>
+                        <div class="wf-label">放回系统相册</div>
+                        <h3 id="photos-more-h">井井有条，绝不乱搞</h3>
+                        <div class="wf-prose">
+                            <p>大多数剪辑软件导出的片段，在系统相册里都会排在「今天」，拍摄地点和机型也全丢了。这样存上一阵子，整个图库就乱套了。</p>
+                            <p>Trimly 会根据片段在原视频里的位置，算出它真正的拍摄时刻。比如看演唱会时用 Pocket 一直录着，中间又拿手机拍了几张照片，导出来的片段会正好插在那几张照片之间。</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips -->
+            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips — the chips are the gallery's dots -->
             <section class="wf" id="find">
                 <div class="wf-label">本地智能</div>
                 <h2>AI 挑选，人眼过目</h2>
                 <p class="wf-copy">Trimly 充分使用 Apple 系统提供的本地 AI 功能，帮你从视频中尽快找到脑海里的那一个个精彩瞬间。它只负责把可能值得留的片段筛出来，留哪段还是你说了算。</p>
-                <div class="wf-visual wf-demo" data-tabs>
-                    <div class="wf-chips" role="tablist" aria-label="查找片段的六种本地智能功能">
-                        <button type="button" role="tab" id="find-tab-transcript" aria-controls="find-panel-transcript" aria-selected="true">转录文本</button>
-                        <button type="button" role="tab" id="find-tab-sound" aria-controls="find-panel-sound" aria-selected="false" tabindex="-1">声音识别</button>
-                        <button type="button" role="tab" id="find-tab-subject" aria-controls="find-panel-subject" aria-selected="false" tabindex="-1">主体识别</button>
-                        <button type="button" role="tab" id="find-tab-text" aria-controls="find-panel-text" aria-selected="false" tabindex="-1">画面文字</button>
-                        <button type="button" role="tab" id="find-tab-highlight" aria-controls="find-panel-highlight" aria-selected="false" tabindex="-1">精彩片段</button>
-                        <button type="button" role="tab" id="find-tab-music" aria-controls="find-panel-music" aria-selected="false" tabindex="-1">音乐节拍</button>
+                <div class="gal" data-gallery>
+                    <div class="wf-chips gal-tabs" data-gal-tabs aria-label="查找片段的六种本地智能功能">
+                        <button type="button">转录文本</button>
+                        <button type="button">声音识别</button>
+                        <button type="button">主体识别</button>
+                        <button type="button">画面文字</button>
+                        <button type="button">精彩片段</button>
+                        <button type="button">音乐节拍</button>
                     </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-transcript" aria-labelledby="find-tab-transcript">
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.08;--b:0.12;--c:var(--clip-1)"></i><i style="--a:0.44;--b:0.47;--c:var(--clip-2)"></i><i style="--a:0.81;--b:0.86;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>转录文本</b>把整段录像里的对话和旁白全部转成文字，点哪句话就能直接跳到那一帧，也能顺手从文字里选出片段。除了按关键词搜，还能按话题或意思去搜；遇到外语录像，可以在本地直接翻译成中文对照着看。导出视频时可以顺带把字幕轨嵌进去，或者保存成 SRT 字幕文件，片段边缘还能对齐说话声和静音停顿。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里的转录文本，搜索「生日快乐」的结果">
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里的转录文本，搜索「生日快乐」的结果">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-transcript.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「转录文本」，阅读器里搜「生日快乐」高亮出几处（最好再开一个按话题找或翻译）</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-sound" aria-labelledby="find-tab-sound" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.22;--b:0.26;--c:var(--clip-1)"></i><i style="--a:0.3;--b:0.33;--c:var(--clip-2)"></i><i style="--a:0.67;--b:0.71;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>声音识别</b>能认出几百种常见声音：笑声、掌声、欢呼、歌声、乐器、宠物叫声、流水甚至环境声，都会在时间线上标出对应区间。哪怕拍了一整下午的聚会、演出或户外录像，也不用挨着拖进度条，直接按声音挑出气氛最热烈的几段。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里按声音找到的笑声和掌声">
+                </figure></div>
+                            <p class="gal-cap"><b>转录文本</b> 把整段录像里的对话和旁白全部转成文字，点哪句话就能直接跳到那一帧，也能顺手从文字里选出片段。除了按关键词搜，还能按话题或意思去搜；遇到外语录像，可以在本地直接翻译成中文对照着看。导出视频时可以顺带把字幕轨嵌进去，或者保存成 SRT 字幕文件，片段边缘还能对齐说话声和静音停顿。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里按声音找到的笑声和掌声">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-sound.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「声音」，结果列表里是几处笑声 / 掌声 / 狗叫</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-subject" aria-labelledby="find-tab-subject" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.05;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.52;--b:0.63;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>主体识别</b>在画面里点一下某个人、宠物或某个物体，Trimly 会把整个长视频里它出现的每一段都找出来。适合从出游或聚会录像里快速汇总某个主角的镜头；顺手抠出来的主体，还能一键保存，或者直接当成 iMessage 里的贴纸发出去。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里选中一只猫，列出它出现的每一段">
+                </figure></div>
+                            <p class="gal-cap"><b>声音识别</b> 能认出几百种常见声音：笑声、掌声、欢呼、歌声、乐器、宠物叫声、流水甚至环境声，都会在时间线上标出对应区间。哪怕拍了一整下午的聚会、演出或户外录像，也不用挨着拖进度条，直接按声音挑出气氛最热烈的几段。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里选中一只猫，列出它出现的每一段">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-subject.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「主体」，选中了一只猫或一个人，列出它出现的每一段</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-text" aria-labelledby="find-tab-text" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.37;--b:0.4;--c:var(--clip-1)"></i><i style="--a:0.9;--b:0.93;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>画面文字</b>自动识别视频画面里拍到的各种文字：路牌、站名、店招、菜单、展板、幻灯片甚至手机屏幕上的字都算。旅行或逛展拍了一堆素材，想找某个地名、某道菜或某页内容出现的那几秒，直接搜字就能精准跳过去。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里按画面文字找到的路牌和站名">
+                </figure></div>
+                            <p class="gal-cap"><b>主体识别</b> 在画面里点一下某个人、宠物或某个物体，Trimly 会把整个长视频里它出现的每一段都找出来。适合从出游或聚会录像里快速汇总某个主角的镜头；顺手抠出来的主体，还能一键保存，或者直接当成 iMessage 里的贴纸发出去。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里按画面文字找到的路牌和站名">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-text.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「文字」，列出画面里的路牌 / 站名 / 菜单文字</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-highlight" aria-labelledby="find-tab-highlight" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.14;--b:0.22;--c:var(--clip-1)"></i><i style="--a:0.47;--b:0.56;--c:var(--clip-2)"></i><i style="--a:0.8;--b:0.88;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>精彩片段</b>让本地模型把整段录像通看一遍，综合画面动态和内容把最有看点的区间按精彩程度排出来，GoPro HiLight 和 DJI 的相机高光标记也会一并汇总。面对一两小时的长录像不知从哪儿下手时，先从这里逛起最省时间。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里按精彩程度排好的候选片段">
+                </figure></div>
+                            <p class="gal-cap"><b>画面文字</b> 自动识别视频画面里拍到的各种文字：路牌、站名、店招、菜单、展板、幻灯片甚至手机屏幕上的字都算。旅行或逛展拍了一堆素材，想找某个地名、某道菜或某页内容出现的那几秒，直接搜字就能精准跳过去。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里按精彩程度排好的候选片段">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-highlight.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「精彩片段」，按精彩程度排好的候选</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-music" aria-labelledby="find-tab-music" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.1;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.26;--b:0.34;--c:var(--clip-2)"></i><i style="--a:0.42;--b:0.5;--c:var(--clip-3)"></i><i style="--a:0.58;--b:0.66;--c:var(--clip-1)"></i></div>
-                        <p class="find-about"><b>音乐节拍</b>分析视频里现场音乐或背景配乐的段落结构与鼓点节拍，标出前奏、副歌和适合切分的位置。拖动片段起止点时会自动吸附到节拍上，就算不进专业剪辑软件，顺手截出来的片段也能踩准节奏、衔接自然。</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里的音乐段落和节拍">
+                </figure></div>
+                            <p class="gal-cap"><b>精彩片段</b> 让本地模型把整段录像通看一遍，综合画面动态和内容把最有看点的区间按精彩程度排出来，GoPro HiLight 和 DJI 的相机高光标记也会一并汇总。面对一两小时的长录像不知从哪儿下手时，先从这里逛起最省时间。</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="「查找片段」里的音乐段落和节拍">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-music.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「音乐」，音乐段落图和节拍，片段边缘吸附在节拍上</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap"><b>音乐节拍</b> 分析视频里现场音乐或背景配乐的段落结构与鼓点节拍，标出前奏、副歌和适合切分的位置。拖动片段起止点时会自动吸附到节拍上，就算不进专业剪辑软件，顺手截出来的片段也能踩准节奏、衔接自然。</p>
+                        </article>
                     </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="上一张"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="下一张"></button></div></div>
                 </div>
                 <ul class="wf-points">
                     <li>自动给片段起标签，挑一张清晰好看的帧当封面</li>
                     <li>为整段录像生成一句话摘要，在系统「聚焦」里也能搜到</li>
                     <li>GoPro 和 DJI 录制时手动打的高光标记也能直接读出来</li>
                 </ul>
-                <p class="wf-aside">以上全部基于 Apple 系统自带框架在设备上本地完成，素材不会上传，也没有接入第三方 AI。部分功能需要设备支持 Apple 智能。</p>
+                <button type="button" class="more-btn" data-more="find-more">隐私与设备要求</button>
+                <dialog class="more" id="find-more" aria-labelledby="find-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="关闭"></button>
+                        <div class="wf-label">本地智能</div>
+                        <h3 id="find-more-h">AI 挑选，人眼过目</h3>
+                        <div class="wf-prose"><p>以上全部基于 Apple 系统自带框架在设备上本地完成，素材不会上传，也没有接入第三方 AI。部分功能需要设备支持 Apple 智能。</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 07 · LOG: LUT written back to Photos -->
+            <!-- 07 · LOG: LUT written back to Photos — the library demo up top, then one detail per slide -->
             <section class="wf" id="log">
                 <div class="wf-label">Log</div>
                 <h2>LOG 从未如此便利</h2>
-                <div class="wf-prose">
-                    <p>Log 的宽容度和后期空间不用多说，麻烦的是在系统相册里看灰蒙蒙一片。想看正常的颜色，就得开剪辑软件调色、导出、再存回去。折腾几回，大多数人就直接忽略了这个功能</p>
-                    <p>在 Trimly 里给视频选一个 LUT，它会直接把调色写回系统相册里的那个视频。原片依然留着，随时可以复原。在首页多选几段视频，一次就能全部套上。</p>
-                </div>
+                <p class="wf-copy wf-summary">选一个 LUT，Trimly 就把调色直接写回系统相册里的那段视频。原片不动，随时复原，还能批量处理。</p>
+                <button type="button" class="more-btn" data-more="log-more">了解更多</button>
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
                         <span>照片 · 最近项目</span>
@@ -357,49 +415,133 @@
                     </div>
                     <div class="wf-library-grid"><img src="../img/moment-summit.webp" alt="" style="--i:0"><img src="../img/moment-zebra.webp" alt="" style="--i:1"><img src="../img/moment-dance.webp" alt="" style="--i:2"></div>
                 </div>
-                <ul class="wf-points">
-                    <li>内置 Apple, DJI, Insta360 以及 GoPro 的还原 LUT</li>
-                    <li>支持导入自己的 .cube 文件，并通过 iCloud 同步到其他设备</li>
-                    <li>从 LOG 长视频里剪出来的片段，导出时就已经带好色彩</li>
-                    <li>不用打开 Trimly，也能直接在系统相册的编辑界面里给视频套 LUT</li>
-                </ul>
-                <figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="Log 原片和套上 LUT 之后的对比">
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="Log 原片和套上 LUT 之后的对比">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/log-compare.webp</code>
                         <p>Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap">内置 Apple, DJI, Insta360 以及 GoPro 的还原 LUT</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-cube.webp</code>
+                        <p>Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">支持导入自己的 .cube 文件，并通过 iCloud 同步到其他设备</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-clips.webp</code>
+                        <p>Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">从 LOG 长视频里剪出来的片段，导出时就已经带好色彩</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-photos-edit.webp</code>
+                        <p>系统相册编辑界面 · 从扩展里调用 Trimly 套 LUT（iPhone 或 Mac 均可）</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">不用打开 Trimly，也能直接在系统相册的编辑界面里给视频套 LUT</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="上一张"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="下一张"></button></div></div>
+                </div>
+                <dialog class="more" id="log-more" aria-labelledby="log-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="关闭"></button>
+                        <div class="wf-label">Log</div>
+                        <h3 id="log-more-h">LOG 从未如此便利</h3>
+                        <div class="wf-prose">
+                            <p>Log 的宽容度和后期空间不用多说，麻烦的是在系统相册里看灰蒙蒙一片。想看正常的颜色，就得开剪辑软件调色、导出、再存回去。折腾几回，大多数人就直接忽略了这个功能</p>
+                            <p>在 Trimly 里给视频选一个 LUT，它会直接把调色写回系统相册里的那个视频。原片依然留着，随时可以复原。在首页多选几段视频，一次就能全部套上。</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 08 · 360°: raw files from the camera, no vendor app -->
             <section class="wf" id="spherical">
                 <div class="wf-label">360° 全景</div>
                 <h2>全景视频，全面开花</h2>
-                <div class="wf-prose">
-                    <p>全景视频算是最让人头疼的。系统相册打不开原始文件，只能先在厂商 App 中处理。它们往往又大又重，充满了一堆自己用不上的复杂功能</p>
-                    <p>Trimly 可以直接打开相机卡里拷出来的原始文件，拖一拖就能转视角。挑中哪个角度，就把它导出成普通视频存进系统相册。</p>
-                    <p>你还可以通过 Apple TV 的遥控器，在 tvOS 上通过 Trimly 观看网络位置上的全景视频。</p>
-                    <p>Trimly 还能将各厂商的私有格式导出为业界标准的 360° 全景格式，你可以使用其他第三方视频播放器，以及 Vision Pro 中观赏。</p>
-                </div>
                 <div class="wf-cams" dir="ltr">
                     <span><b>.osv</b>DJI Osmo 360</span>
                     <span><b>.insv</b>Insta360 X3 · X4 · X5</span>
                     <span><b>.360</b>GoPro MAX · MAX 2</span>
                 </div>
-                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Trimly 编辑器里打开的 360° 原始文件，正在转动视角">
+                <p class="wf-copy wf-summary">直接打开存储卡里的 360° 原始文件，拖动找好视角，导出成普通视频存进系统相册，不用再装厂商 App。</p>
+                <button type="button" class="more-btn" data-more="spherical-more">了解更多</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Trimly 编辑器里打开的 360° 原始文件，正在转动视角">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/spherical-editor.webp</code>
                         <p>Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角，时间线上有片段</p>
                     </div>
-                </figure>
-                <ul class="wf-points">
-                    <li>每个片段可以固定各自的角度，也可以跟着你拖出来的运镜轨迹走</li>
-                    <li>利用相机记录的陀螺仪数据防抖、锁定地平线</li>
-                    <li>LUT 调色、HDR 和导出设置，和普通视频一样顺手</li>
-                    <li>Mac 上在访达里按空格就能预览全景原片，缩略图也正常显示</li>
-                </ul>
+                </figure></div>
+                            <p class="gal-cap">每个片段可以固定各自的角度，也可以跟着你拖出来的运镜轨迹走</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-stabilize.webp</code>
+                        <p>Trimly · 360° 编辑器里打开防抖 / 地平线锁定的设置</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">利用相机记录的陀螺仪数据防抖、锁定地平线</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-grade.webp</code>
+                        <p>Trimly · 360° 片段套 LUT、HDR 导出设置，和普通视频一样</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">LUT 调色、HDR 和导出设置，和普通视频一样顺手</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-quicklook.webp</code>
+                        <p>Mac 访达 · 对 .insv / .osv 原始文件按空格快速查看，图标是正常缩略图</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Mac 上在访达里按空格就能预览全景原片，缩略图也正常显示</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="上一张"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="下一张"></button></div></div>
+                </div>
+                <dialog class="more" id="spherical-more" aria-labelledby="spherical-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="关闭"></button>
+                        <div class="wf-label">360° 全景</div>
+                        <h3 id="spherical-more-h">全景视频，全面开花</h3>
+                        <div class="wf-prose">
+                            <p>全景视频算是最让人头疼的。系统相册打不开原始文件，只能先在厂商 App 中处理。它们往往又大又重，充满了一堆自己用不上的复杂功能</p>
+                            <p>Trimly 可以直接打开相机卡里拷出来的原始文件，拖一拖就能转视角。挑中哪个角度，就把它导出成普通视频存进系统相册。</p>
+                            <p>你还可以通过 Apple TV 的遥控器，在 tvOS 上通过 Trimly 观看网络位置上的全景视频。</p>
+                            <p>Trimly 还能将各厂商的私有格式导出为业界标准的 360° 全景格式，你可以使用其他第三方视频播放器，以及 Vision Pro 中观赏。</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
         </div>
 
@@ -440,69 +582,114 @@
                     <div>Mac</div>
                     <div>Apple TV</div>
                 </div>
-                <ul class="wf-points">
-                    <li>针对 iPhone Duo 深度优化布局</li>
-                    <li>为 iPad 外接键盘和显示器专门设计</li>
-                    <li>tvOS 也没有忘记</li>
-                    <li>支持接力和「继续剪辑」小组件，换台设备从上次停下的地方开始</li>
-                </ul>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-duo.webp</code>
+                        <p>iPhone Duo · Trimly 编辑器的专属布局</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">针对 iPhone Duo 深度优化布局</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-ipad.webp</code>
+                        <p>iPad 外接键盘和显示器 · Trimly 编辑器</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">为 iPad 外接键盘和显示器专门设计</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-tv.webp</code>
+                        <p>Apple TV · Trimly 的 tvOS 界面</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">tvOS 也没有忘记</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-handoff.webp</code>
+                        <p>「继续编辑」小组件 + 接力，在另一台设备上接着剪</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">支持接力和「继续剪辑」小组件，换台设备从上次停下的地方开始</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="上一张"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="下一张"></button></div></div>
+                </div>
             </section>
 
             <!-- 11 · COLLABORATION: shared workspaces -->
             <section class="wf" id="collab">
                 <div class="wf-label">协同编辑</div>
                 <h2>一起玩，一起挑</h2>
-                <div class="wf-collab">
-                    <div>
-                        <p class="wf-copy">旅行回来每个人都录了一堆素材，全靠一个人筛实在太累。在 Trimly 里把旅行的工作区共享给同行的朋友，大家就能一起过同一批视频，谁标了新片段、改了什么标签，其他人很快就能看到。</p>
-                        <ul class="wf-points">
-                            <li>素材各自保存在自己手里，Trimly 按文件内容认出是不是同一段视频，文件名不一样也没关系</li>
-                            <li>通过 iCloud 同步所有人的编辑记录，随时都可以停止共享</li>
-                            <li>默认资料库保持私密，只有你主动共享的工作区才会对朋友可见</li>
-                        </ul>
-                        <p class="wf-aside">小提醒：共享的只是编辑记录，视频本身不会传给对方。系统相册里的素材目前没法共享，共享之前得先把文件放到大家都能拿到的位置，比如共享的 NAS 或网盘。</p>
-                    </div>
-                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="共享给同行朋友的旅行工作区">
+                <p class="wf-copy">旅行回来每个人都录了一堆素材，全靠一个人筛实在太累。在 Trimly 里把旅行的工作区共享给同行的朋友，大家就能一起过同一批视频，谁标了新片段、改了什么标签，其他人很快就能看到。</p>
+                <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="共享给同行朋友的旅行工作区">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/collab-share.webp</code>
                         <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
                     </div>
                 </figure>
-                </div>
+                <ul class="wf-points">
+                    <li>素材各自保存在自己手里，Trimly 按文件内容认出是不是同一段视频，文件名不一样也没关系</li>
+                    <li>通过 iCloud 同步所有人的编辑记录，随时都可以停止共享</li>
+                    <li>默认资料库保持私密，只有你主动共享的工作区才会对朋友可见</li>
+                </ul>
+                <button type="button" class="more-btn" data-more="collab-more">共享的是什么</button>
+                <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="关闭"></button>
+                        <div class="wf-label">协同编辑</div>
+                        <h3 id="collab-more-h">一起玩，一起挑</h3>
+                        <div class="wf-prose"><p>小提醒：共享的只是编辑记录，视频本身不会传给对方。系统相册里的素材目前没法共享，共享之前得先把文件放到大家都能拿到的位置，比如共享的 NAS 或网盘。</p></div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 11 · AUTOMATION: the CLI first, then Shortcuts and AppleScript; all three cover the whole app -->
             <section class="wf" id="automation">
                 <div class="wf-label">自动化</div>
                 <h2>用户友好，Agent 友好</h2>
-                <div class="wf-prose">
-                    <p>Mac 版 Trimly 自带一个 trimly 命令行工具。导入素材、标片段、套 LUT、写回系统相册、调全景视角、跑「查找片段」的各项分析、导出、管理工作区和 NAS，App 里能做的事都有对应命令。你可以自己编写脚本，或者直接交给 AI Agent 来帮你整理素材，都很顺手。</p>
-                    <p>快捷指令和 AppleScript 也一样，覆盖 App 的全部功能，不是只敷衍挑几个常用操作。iPhone 和 iPad 上用快捷指令；Mac 上需要配合当前窗口做的事，用 AppleScript 最顺手。</p>
-                    <p>三种方式共用同一套技术架构，混着用也没问题。</p>
-                </div>
-                <div class="wf-auto">
-                    <figure class="wf-auto-card wf-auto-cli">
-                        <figcaption>命令行 · Mac</figcaption>
-                        <pre class="wf-term" dir="ltr"><code><span class="c"># 旅行回来，把 NAS 上的录像整理进系统相册</span>
+                <p class="wf-copy wf-summary">Mac 版自带 trimly 命令行工具，App 里能做的都有对应命令；快捷指令和 AppleScript 同样完整，自己写脚本或交给 AI Agent 都行。</p>
+                <button type="button" class="more-btn" data-more="automation-more">了解更多</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term" dir="ltr"><code><span class="c"># 旅行回来，把 NAS 上的录像整理进系统相册</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language zh-CN
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query '生日快乐'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label '吹蜡烛'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album '旅行' --json</code></pre>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>快捷指令 · iPhone、iPad、Mac</figcaption>
-                        <div class="wf-shortcut">
-                            <p class="wf-shortcut-name">旅行回来</p>
-                            <div class="wf-action"><i style="--c:#f2a33a"></i><span>查找系统相册视频 · 最近 7 天</span></div>
-                            <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>将 LUT 保存到系统相册 · Apple Log 2 → Rec.&nbsp;709</span></div>
-                            <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>导出片段 · 到系统相册</span></div>
-                        </div>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>AppleScript · Mac</figcaption>
-                        <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 看片时按一下快捷键，把前 10 秒存成片段</span>
+                            </div>
+                            <p class="gal-cap"><b>命令行 · Mac</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <div class="wf-shortcut">
+                                    <p class="wf-shortcut-name">旅行回来</p>
+                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>查找系统相册视频 · 最近 7 天</span></div>
+                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>将 LUT 保存到系统相册 · Apple Log 2 → Rec.&nbsp;709</span></div>
+                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>导出片段 · 到系统相册</span></div>
+                                </div>
+                            </div>
+                            <p class="gal-cap"><b>快捷指令 · iPhone、iPad、Mac</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 看片时按一下快捷键，把前 10 秒存成片段</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -511,14 +698,30 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                    </figure>
+                            </div>
+                            <p class="gal-cap"><b>AppleScript · Mac</b></p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="上一张"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="下一张"></button></div></div>
                 </div>
-                <ul class="wf-points">
-                    <li>命令行、快捷指令、AppleScript 都覆盖 App 的全部功能</li>
-                    <li>命令行输出标准 JSON，后台任务支持查询、等待和取消</li>
-                    <li>三种方式共用同一套文档和片段 ID，可以随时混用</li>
-                    <li>命令行可在设置里一键安装，自带 man 手册和 shell 自动补全</li>
-                </ul>
+                <dialog class="more" id="automation-more" aria-labelledby="automation-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="关闭"></button>
+                        <div class="wf-label">自动化</div>
+                        <h3 id="automation-more-h">用户友好，Agent 友好</h3>
+                        <div class="wf-prose">
+                            <p>Mac 版 Trimly 自带一个 trimly 命令行工具。导入素材、标片段、套 LUT、写回系统相册、调全景视角、跑「查找片段」的各项分析、导出、管理工作区和 NAS，App 里能做的事都有对应命令。你可以自己编写脚本，或者直接交给 AI Agent 来帮你整理素材，都很顺手。</p>
+                            <p>快捷指令和 AppleScript 也一样，覆盖 App 的全部功能，不是只敷衍挑几个常用操作。iPhone 和 iPad 上用快捷指令；Mac 上需要配合当前窗口做的事，用 AppleScript 最顺手。</p>
+                            <p>三种方式共用同一套技术架构，混着用也没问题。</p>
+                        </div>
+                        <ul class="wf-points">
+                            <li>命令行、快捷指令、AppleScript 都覆盖 App 的全部功能</li>
+                            <li>命令行输出标准 JSON，后台任务支持查询、等待和取消</li>
+                            <li>三种方式共用同一套文档和片段 ID，可以随时混用</li>
+                            <li>命令行可在设置里一键安装，自带 man 手册和 shell 自动补全</li>
+                        </ul>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 12 · PRIVACY -->

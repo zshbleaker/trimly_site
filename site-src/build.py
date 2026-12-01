@@ -290,6 +290,13 @@ def home_body(s, root):
     template = expand_each(template, s)
     template = SHOT.sub(lambda m: shot(m.group(1), s, root), template)
     extra = {"root": root, "store": STORE, "appleLogo": APPLE_LOGO, "supportHref": "support.html"}
+    c = s["common"]
+    extra["galleryNav"] = (
+        '<div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows">'
+        f'<button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="{html.escape(c["prev"], quote=True)}"></button>'
+        f'<button type="button" class="gal-arrow gal-next" data-gal-next aria-label="{html.escape(c["next"], quote=True)}"></button>'
+        '</div></div>'
+    )
 
     def value(key):
         if key in extra:

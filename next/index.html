@@ -15,9 +15,9 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="next.css?v=8541da218e">
+    <link rel="stylesheet" href="next.css?v=42626845f9">
     <script defer src="hero.js?v=456a5cea92"></script>
-    <script defer src="sections.js?v=44972fee06"></script>
+    <script defer src="sections.js?v=d78b9f23a6"></script>
 </head>
 <body>
     <header class="nav">
@@ -136,12 +136,8 @@
             <section class="wf" id="why">
                 <div class="wf-label">Shooting is only step one</div>
                 <h2>Great gear deserves<br>A better workflow</h2>
-                <div class="wf-prose">
-                    <p>Your iPhone can shoot Apple Log, yet it looks flat and grey, and getting normal colour means opening an editor and fussing with it.</p>
-                    <p>A Pocket can record for an hour or two straight, yet nobody ever watches dozens of gigabytes from start to finish once they’re dumped on a drive.</p>
-                    <p>A 360 camera captures everything around you, yet even exporting the raw file just to take a look feels like a chore.</p>
-                    <p>Trimly tackles that exhausting part after you hit stop, so you can turn every feature on your camera up to full, knowing you’ll actually come back and watch what you shot.</p>
-                </div>
+                <p class="wf-copy wf-summary">Today’s gear can shoot Log, hour-long takes and 360°, but what comes after is so tedious that most of it goes unused. Trimly takes care of that part.</p>
+                <button type="button" class="more-btn" data-more="why-more">Learn more</button>
                 <div class="wf-visual wf-compare">
                     <div class="wf-side">
                         <span class="wf-chip">What your gear can shoot</span>
@@ -162,194 +158,256 @@
                         </ul>
                     </div>
                 </div>
+                <dialog class="more" id="why-more" aria-labelledby="why-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Shooting is only step one</div>
+                        <h3 id="why-more-h">Great gear deserves<br>A better workflow</h3>
+                        <div class="wf-prose">
+                            <p>Your iPhone can shoot Apple Log, yet it looks flat and grey, and getting normal colour means opening an editor and fussing with it.</p>
+                            <p>A Pocket can record for an hour or two straight, yet nobody ever watches dozens of gigabytes from start to finish once they’re dumped on a drive.</p>
+                            <p>A 360 camera captures everything around you, yet even exporting the raw file just to take a look feels like a chore.</p>
+                            <p>Trimly tackles that exhausting part after you hit stop, so you can turn every feature on your camera up to full, knowing you’ll actually come back and watch what you shot.</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 03 · FLOW: from Photos, back to Photos -->
+            <!-- 03 · FLOW: from Photos, back to Photos — one step per slide -->
             <section class="wf" id="flow">
                 <div class="wf-label">How it works</div>
                 <h2>All your footage,<br>One place to land</h2>
                 <p class="wf-copy">No importing, and no copying tens of gigabytes onto your phone. Photos is the only place I go when I want to look back at my life, so that’s where every finished clip ends up.</p>
-                <div class="wf-steps">
-                    <div>
-                        <h3>Open originals in place</h3>
-                        <p>From Photos, the Files app, an external drive or card reader, or a NAS over SMB or WebDAV. Trimly reads the original file directly without duplicating it and filling up your phone.</p>
-                    </div>
-                    <div>
-                        <h3>Pick the keepers</h3>
-                        <p>Drag in and out points, nudge frame by frame, mark as many clips as you want, and grab a still or Live Photo along the way. Don’t feel like scrubbing a long video? Let Find Clips take a first pass.</p>
-                    </div>
-                    <div>
-                        <h3>Fix it as you go</h3>
-                        <p>Drop a LUT on Log, frame the angle on 360° footage, and keep HDR intact. Clips that don’t need re-encoding export as a lossless passthrough, at full quality, almost instant.</p>
-                    </div>
-                    <div>
-                        <h3>Never leave Photos</h3>
-                        <p>Apply a LUT with Trimly right inside Photos’ Edit view, and revert it any time. On Mac, you can even batch-apply LUTs, grab stills, or make Live Photos without switching apps.</p>
-                    </div>
-                </div>
-                <div class="shot-row shot-row-phones">
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="The import sheet on iPhone, opening from Photos, Files, an external drive, and a NAS">
+                <div class="gal gal-steps" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="The import sheet on iPhone, opening from Photos, Files, an external drive, and a NAS">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-import.webp</code>
                         <p>iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="The editor on iPhone with three clips marked on the timeline">
+                </figure></div>
+                            <p class="gal-cap"><b>Open originals in place</b> From Photos, the Files app, an external drive or card reader, or a NAS over SMB or WebDAV. Trimly reads the original file directly without duplicating it and filling up your phone.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="The editor on iPhone with three clips marked on the timeline">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-timeline.webp</code>
                         <p>iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="The export sheet on iPhone, exporting to Photos without transcoding">
+                </figure></div>
+                            <p class="gal-cap"><b>Pick the keepers</b> Drag in and out points, nudge frame by frame, mark as many clips as you want, and grab a still or Live Photo along the way. Don’t feel like scrubbing a long video? Let Find Clips take a first pass.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="The export sheet on iPhone, exporting to Photos without transcoding">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-export.webp</code>
                         <p>iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-mac" style="--ratio:12/13" role="img" aria-label="Trimly’s Projects extension inside Photos on Mac, batch-applying a LUT to multiple selected videos">
+                </figure></div>
+                            <p class="gal-cap"><b>Fix it as you go</b> Drop a LUT on Log, frame the angle on 360° footage, and keep HDR intact. Clips that don’t need re-encoding export as a lossless passthrough, at full quality, almost instant.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-mac" style="--ratio:12/13" role="img" aria-label="Trimly’s Projects extension inside Photos on Mac, batch-applying a LUT to multiple selected videos">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/photos-project.webp</code>
                         <p>Mac · 系统「照片」里的 Trimly 项目扩展（Projects），多选了几段 Log 视频，选好 LUT 准备批量写回；也可以是抽帧 / Live Photo 的界面。接近正方形，比 iPhone 竖图略宽</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap"><b>Never leave Photos</b> Apply a LUT with Trimly right inside Photos’ Edit view, and revert it any time. On Mac, you can even batch-apply LUTs, grab stills, or make Live Photos without switching apps.</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
                 </div>
-                <h3 class="wf-sub">Originals archived, highlights at hand</h3>
-                <p class="wf-copy">Here’s my setup: long originals live on a hard drive or NAS, while Photos holds only the few minutes I’ll actually watch again. Since Trimly opens originals straight from the drive or NAS, whenever a memory pops into my head, I can always go back and cut another clip.</p>
+                <button type="button" class="more-btn" data-more="flow-more">Originals archived, highlights at hand</button>
+                <dialog class="more" id="flow-more" aria-labelledby="flow-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">How it works</div>
+                        <h3 id="flow-more-h">Originals archived, highlights at hand</h3>
+                        <div class="wf-prose"><p>Here’s my setup: long originals live on a hard drive or NAS, while Photos holds only the few minutes I’ll actually watch again. Since Trimly opens originals straight from the drive or NAS, whenever a memory pops into my head, I can always go back and cut another clip.</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot -->
+            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot — before, after, then the details -->
             <section class="wf wf-signature" id="photos">
                 <div class="wf-label">Back to Photos</div>
                 <h2>Neat, orderly,<br>Never a mess</h2>
-                <div class="wf-prose">
-                    <p>Most editing apps save exported clips under “Today,” stripping away the location and camera info. Do that for a while and your library turns into chaos.</p>
-                    <p>Trimly calculates each clip’s real capture time from where it sits in the original video. Say you leave a Pocket rolling through a concert and snap a few photos on your phone along the way; your exported clips land right between those photos.</p>
-                </div>
-                <div class="wf-visual wf-compare">
-                    <div class="wf-side">
-                        <span class="wf-chip">A typical export</span>
-                        <p>The clip sits alone under <b>Today</b>, months away from that day’s photos. No location and no camera in the Info panel.</p>
+                <p class="wf-copy wf-summary">Most apps file exports under “Today” and drop the metadata. Trimly works out when each clip was really shot, so it lands among that day’s photos.</p>
+                <button type="button" class="more-btn" data-more="photos-more">Learn more</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-typical.webp</code>
+                        <p>对照组 · 系统相册「最近项目」，一段用别的 App 导出的片段孤零零排在「今天」，信息面板里没有地点和机型</p>
                     </div>
-                    <div class="wf-side wf-side-good">
-                        <span class="wf-chip wf-chip-good">Exported with Trimly</span>
-                        <p>The exact same clip sits under <b>Wednesday, 1 Oct 2025, 14:21</b>, right alongside that afternoon’s photos. The Info panel shows the Serengeti map, iPhone 17 Pro, Telephoto 100&nbsp;mm ƒ2.8.</p>
-                    </div>
-                </div>
-                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing location and camera">
+                </figure></div>
+                            <p class="gal-cap"><span class="wf-chip">A typical export</span> The clip sits alone under <b>Today</b>, months away from that day’s photos. No location and no camera in the Info panel.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing location and camera">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/photos-day.webp</code>
                         <p>Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）</p>
                     </div>
-                </figure>
-                <ul class="wf-points">
-                    <li>Save travel footage in the local time zone where it was shot</li>
-                    <li>Camera clock was wrong? Fix the original’s time once and every exported clip follows</li>
-                    <li>GPS coordinates, camera model, lens, and other metadata stay as faithful to the original as possible</li>
-                </ul>
+                </figure></div>
+                            <p class="gal-cap"><span class="wf-chip wf-chip-good">Exported with Trimly</span> The exact same clip sits under <b>Wednesday, 1 Oct 2025, 14:21</b>, right alongside that afternoon’s photos. The Info panel shows the Serengeti map, iPhone 17 Pro, Telephoto 100&nbsp;mm ƒ2.8.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-timezone.webp</code>
+                        <p>系统相册信息面板 · 一段在外地拍的片段，时间显示为当地时区（带时区标注）</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Save travel footage in the local time zone where it was shot</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-clock.webp</code>
+                        <p>Trimly · 修改原片拍摄时间的面板（相机时钟不准时校正一次），旁边是跟着变的片段</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Camera clock was wrong? Fix the original’s time once and every exported clip follows</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-info.webp</code>
+                        <p>系统相册信息面板特写 · GPS 地图、相机型号、镜头参数都在</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">GPS coordinates, camera model, lens, and other metadata stay as faithful to the original as possible</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
+                <dialog class="more" id="photos-more" aria-labelledby="photos-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Back to Photos</div>
+                        <h3 id="photos-more-h">Neat, orderly,<br>Never a mess</h3>
+                        <div class="wf-prose">
+                            <p>Most editing apps save exported clips under “Today,” stripping away the location and camera info. Do that for a while and your library turns into chaos.</p>
+                            <p>Trimly calculates each clip’s real capture time from where it sits in the original video. Say you leave a Pocket rolling through a concert and snap a few photos on your phone along the way; your exported clips land right between those photos.</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips -->
+            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips — the chips are the gallery's dots -->
             <section class="wf" id="find">
                 <div class="wf-label">On-device intelligence</div>
                 <h2>AI narrows it down.<br>You make the call.</h2>
                 <p class="wf-copy">Trimly puts Apple’s built-in on-device AI to work so you can quickly find the moments you remember. It only surfaces the candidates worth a look; what stays is still completely up to you.</p>
-                <div class="wf-visual wf-demo" data-tabs>
-                    <div class="wf-chips" role="tablist" aria-label="Six on-device intelligence features in Find Clips">
-                        <button type="button" role="tab" id="find-tab-transcript" aria-controls="find-panel-transcript" aria-selected="true">Transcript</button>
-                        <button type="button" role="tab" id="find-tab-sound" aria-controls="find-panel-sound" aria-selected="false" tabindex="-1">Sound</button>
-                        <button type="button" role="tab" id="find-tab-subject" aria-controls="find-panel-subject" aria-selected="false" tabindex="-1">Subject</button>
-                        <button type="button" role="tab" id="find-tab-text" aria-controls="find-panel-text" aria-selected="false" tabindex="-1">On-screen text</button>
-                        <button type="button" role="tab" id="find-tab-highlight" aria-controls="find-panel-highlight" aria-selected="false" tabindex="-1">Highlights</button>
-                        <button type="button" role="tab" id="find-tab-music" aria-controls="find-panel-music" aria-selected="false" tabindex="-1">Music & beats</button>
+                <div class="gal" data-gallery>
+                    <div class="wf-chips gal-tabs" data-gal-tabs aria-label="Six on-device intelligence features in Find Clips">
+                        <button type="button">Transcript</button>
+                        <button type="button">Sound</button>
+                        <button type="button">Subject</button>
+                        <button type="button">On-screen text</button>
+                        <button type="button">Highlights</button>
+                        <button type="button">Music & beats</button>
                     </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-transcript" aria-labelledby="find-tab-transcript">
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.08;--b:0.12;--c:var(--clip-1)"></i><i style="--a:0.44;--b:0.47;--c:var(--clip-2)"></i><i style="--a:0.81;--b:0.86;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>Transcript</b>Turns all dialogue and voiceover in a video into text. Tap any line to jump straight to that frame, or select clips right from the words. Search by keyword, topic, or meaning; for foreign-language videos, translate locally on-device to read along. Embed subtitles when exporting or save as an SRT file, and snap clip edges to speech and pauses.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Transcript in Find Clips showing search results for “happy birthday”">
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Transcript in Find Clips showing search results for “happy birthday”">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-transcript.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「转录文本」，阅读器里搜「生日快乐」高亮出几处（最好再开一个按话题找或翻译）</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-sound" aria-labelledby="find-tab-sound" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.22;--b:0.26;--c:var(--clip-1)"></i><i style="--a:0.3;--b:0.33;--c:var(--clip-2)"></i><i style="--a:0.67;--b:0.71;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>Sound</b>Recognises hundreds of everyday sounds (laughter, applause, cheering, singing, instruments, pets, running water, and ambient noise), marking each stretch on the timeline. Even after an afternoon-long party, concert, or outdoor shoot, skip scrubbing and jump straight to the liveliest moments.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Laughter and applause found by Sound in Find Clips">
+                </figure></div>
+                            <p class="gal-cap"><b>Transcript</b> Turns all dialogue and voiceover in a video into text. Tap any line to jump straight to that frame, or select clips right from the words. Search by keyword, topic, or meaning; for foreign-language videos, translate locally on-device to read along. Embed subtitles when exporting or save as an SRT file, and snap clip edges to speech and pauses.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Laughter and applause found by Sound in Find Clips">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-sound.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「声音」，结果列表里是几处笑声 / 掌声 / 狗叫</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-subject" aria-labelledby="find-tab-subject" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.05;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.52;--b:0.63;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>Subject</b>Tap a person, pet, or object in the frame and Trimly finds every stretch they appear in across the whole recording. Great for gathering every shot of the star of a trip or party, and any subject you lift out can be saved in one tap or sent straight as a Messages sticker.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="A cat selected in Find Clips, listing every stretch it appears in">
+                </figure></div>
+                            <p class="gal-cap"><b>Sound</b> Recognises hundreds of everyday sounds (laughter, applause, cheering, singing, instruments, pets, running water, and ambient noise), marking each stretch on the timeline. Even after an afternoon-long party, concert, or outdoor shoot, skip scrubbing and jump straight to the liveliest moments.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="A cat selected in Find Clips, listing every stretch it appears in">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-subject.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「主体」，选中了一只猫或一个人，列出它出现的每一段</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-text" aria-labelledby="find-tab-text" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.37;--b:0.4;--c:var(--clip-1)"></i><i style="--a:0.9;--b:0.93;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>On-screen text</b>Automatically reads text caught on camera: street signs, station names, storefronts, menus, plaques, slides, even phone screens. When you’ve shot hours of travel or exhibition footage and want that one place, dish, or slide, just search the words to jump right to it.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Street signs and station names found by On-screen text in Find Clips">
+                </figure></div>
+                            <p class="gal-cap"><b>Subject</b> Tap a person, pet, or object in the frame and Trimly finds every stretch they appear in across the whole recording. Great for gathering every shot of the star of a trip or party, and any subject you lift out can be saved in one tap or sent straight as a Messages sticker.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Street signs and station names found by On-screen text in Find Clips">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-text.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「文字」，列出画面里的路牌 / 站名 / 菜单文字</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-highlight" aria-labelledby="find-tab-highlight" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.14;--b:0.22;--c:var(--clip-1)"></i><i style="--a:0.47;--b:0.56;--c:var(--clip-2)"></i><i style="--a:0.8;--b:0.88;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>Highlights</b>Lets an on-device model watch the whole recording and rank the most engaging stretches by motion and content, pulling in GoPro HiLight and DJI markers alongside. When an hour-long video leaves you wondering where to start, begin here.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Candidate clips ranked by Highlights in Find Clips">
+                </figure></div>
+                            <p class="gal-cap"><b>On-screen text</b> Automatically reads text caught on camera: street signs, station names, storefronts, menus, plaques, slides, even phone screens. When you’ve shot hours of travel or exhibition footage and want that one place, dish, or slide, just search the words to jump right to it.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Candidate clips ranked by Highlights in Find Clips">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-highlight.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「精彩片段」，按精彩程度排好的候选</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-music" aria-labelledby="find-tab-music" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.1;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.26;--b:0.34;--c:var(--clip-2)"></i><i style="--a:0.42;--b:0.5;--c:var(--clip-3)"></i><i style="--a:0.58;--b:0.66;--c:var(--clip-1)"></i></div>
-                        <p class="find-about"><b>Music & beats</b>Analyses live music or background tracks to map out intros, choruses, and clean cut points. Clip edges snap right to the beat, so even quick cuts made outside a pro NLE land on rhythm and flow naturally.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Music sections and beats in Find Clips">
+                </figure></div>
+                            <p class="gal-cap"><b>Highlights</b> Lets an on-device model watch the whole recording and rank the most engaging stretches by motion and content, pulling in GoPro HiLight and DJI markers alongside. When an hour-long video leaves you wondering where to start, begin here.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Music sections and beats in Find Clips">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-music.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「音乐」，音乐段落图和节拍，片段边缘吸附在节拍上</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap"><b>Music & beats</b> Analyses live music or background tracks to map out intros, choruses, and clean cut points. Clip edges snap right to the beat, so even quick cuts made outside a pro NLE land on rhythm and flow naturally.</p>
+                        </article>
                     </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
                 </div>
                 <ul class="wf-points">
                     <li>Automatically labels clips and picks a sharp, well-framed cover</li>
                     <li>Generates a one-line summary of the whole video, searchable in Spotlight</li>
                     <li>Reads highlight markers you added while recording on GoPro and DJI cameras</li>
                 </ul>
-                <p class="wf-aside">Everything runs locally on your device using Apple’s built-in frameworks. No footage is uploaded and no third-party AI is involved. Some features require a device that supports Apple Intelligence.</p>
+                <button type="button" class="more-btn" data-more="find-more">Privacy & device requirements</button>
+                <dialog class="more" id="find-more" aria-labelledby="find-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">On-device intelligence</div>
+                        <h3 id="find-more-h">AI narrows it down.<br>You make the call.</h3>
+                        <div class="wf-prose"><p>Everything runs locally on your device using Apple’s built-in frameworks. No footage is uploaded and no third-party AI is involved. Some features require a device that supports Apple Intelligence.</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 07 · LOG: LUT written back to Photos -->
+            <!-- 07 · LOG: LUT written back to Photos — the library demo up top, then one detail per slide -->
             <section class="wf" id="log">
                 <div class="wf-label">Log</div>
                 <h2>Log has never been<br>This effortless</h2>
-                <div class="wf-prose">
-                    <p>Log’s dynamic range speaks for itself; the headache is how flat and grey it looks in Photos. Getting normal colour meant opening an editor, grading, exporting, and saving it back. After a few rounds of that, most people just turn Log off.</p>
-                    <p>Pick a LUT in Trimly and it writes the grade straight back to that video in Photos. The original stays intact, so you can revert any time. Select a batch of videos on the home screen to grade them all at once.</p>
-                </div>
+                <p class="wf-copy wf-summary">Pick a LUT and Trimly writes the grade straight back to the video in Photos. It’s reversible, and works in batches too.</p>
+                <button type="button" class="more-btn" data-more="log-more">Learn more</button>
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
                         <span>Photos · Recents</span>
@@ -357,49 +415,133 @@
                     </div>
                     <div class="wf-library-grid"><img src="img/moment-summit.webp" alt="" style="--i:0"><img src="img/moment-zebra.webp" alt="" style="--i:1"><img src="img/moment-dance.webp" alt="" style="--i:2"></div>
                 </div>
-                <ul class="wf-points">
-                    <li>Built-in conversion LUTs for Apple, DJI, Insta360, and GoPro</li>
-                    <li>Import your own .cube files and sync them across devices with iCloud</li>
-                    <li>Clips cut from Log footage export already graded</li>
-                    <li>Apply LUTs right from the Edit view in Photos without even opening Trimly</li>
-                </ul>
-                <figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="Before and after applying a LUT to Log footage">
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="Before and after applying a LUT to Log footage">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/log-compare.webp</code>
                         <p>Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap">Built-in conversion LUTs for Apple, DJI, Insta360, and GoPro</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-cube.webp</code>
+                        <p>Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Import your own .cube files and sync them across devices with iCloud</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-clips.webp</code>
+                        <p>Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Clips cut from Log footage export already graded</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-photos-edit.webp</code>
+                        <p>系统相册编辑界面 · 从扩展里调用 Trimly 套 LUT（iPhone 或 Mac 均可）</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Apply LUTs right from the Edit view in Photos without even opening Trimly</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
+                <dialog class="more" id="log-more" aria-labelledby="log-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Log</div>
+                        <h3 id="log-more-h">Log has never been<br>This effortless</h3>
+                        <div class="wf-prose">
+                            <p>Log’s dynamic range speaks for itself; the headache is how flat and grey it looks in Photos. Getting normal colour meant opening an editor, grading, exporting, and saving it back. After a few rounds of that, most people just turn Log off.</p>
+                            <p>Pick a LUT in Trimly and it writes the grade straight back to that video in Photos. The original stays intact, so you can revert any time. Select a batch of videos on the home screen to grade them all at once.</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 08 · 360°: raw files from the camera, no vendor app -->
             <section class="wf" id="spherical">
                 <div class="wf-label">360°</div>
                 <h2>360° video,<br>Made simple</h2>
-                <div class="wf-prose">
-                    <p>360° video can be a real headache. Photos can’t open the original files, so you have to use the camera maker’s app first. The footage is huge, and those apps are often packed with complicated features you’ll never use.</p>
-                    <p>Trimly opens original files straight from the camera card; just drag to look around. Find the angle you like and export it as a regular video to Photos.</p>
-                    <p>You can also use the Apple TV remote to watch 360° videos from network locations in Trimly on tvOS.</p>
-                    <p>Trimly can also export each maker’s proprietary format to the industry-standard 360° format, ready to watch in third-party video players or on Vision Pro.</p>
-                </div>
                 <div class="wf-cams" dir="ltr">
                     <span><b>.osv</b>DJI Osmo 360</span>
                     <span><b>.insv</b>Insta360 X3 · X4 · X5</span>
                     <span><b>.360</b>GoPro MAX · MAX 2</span>
                 </div>
-                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="A raw 360° file open in the Trimly editor while turning the view">
+                <p class="wf-copy wf-summary">Open raw 360° files straight from the card, drag to find your angle, and export a regular video to Photos. No vendor app needed.</p>
+                <button type="button" class="more-btn" data-more="spherical-more">Learn more</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="A raw 360° file open in the Trimly editor while turning the view">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/spherical-editor.webp</code>
                         <p>Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角，时间线上有片段</p>
                     </div>
-                </figure>
-                <ul class="wf-points">
-                    <li>Give each clip its own fixed angle, or follow a camera move you drag out</li>
-                    <li>Stabilisation and horizon lock powered by the camera’s own gyro data</li>
-                    <li>LUTs, HDR, and export settings work just like any regular video</li>
-                    <li>On Mac, press Space in Finder to preview raw 360° files, with proper thumbnails too</li>
-                </ul>
+                </figure></div>
+                            <p class="gal-cap">Give each clip its own fixed angle, or follow a camera move you drag out</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-stabilize.webp</code>
+                        <p>Trimly · 360° 编辑器里打开防抖 / 地平线锁定的设置</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Stabilisation and horizon lock powered by the camera’s own gyro data</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-grade.webp</code>
+                        <p>Trimly · 360° 片段套 LUT、HDR 导出设置，和普通视频一样</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">LUTs, HDR, and export settings work just like any regular video</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-quicklook.webp</code>
+                        <p>Mac 访达 · 对 .insv / .osv 原始文件按空格快速查看，图标是正常缩略图</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">On Mac, press Space in Finder to preview raw 360° files, with proper thumbnails too</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
+                <dialog class="more" id="spherical-more" aria-labelledby="spherical-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">360°</div>
+                        <h3 id="spherical-more-h">360° video,<br>Made simple</h3>
+                        <div class="wf-prose">
+                            <p>360° video can be a real headache. Photos can’t open the original files, so you have to use the camera maker’s app first. The footage is huge, and those apps are often packed with complicated features you’ll never use.</p>
+                            <p>Trimly opens original files straight from the camera card; just drag to look around. Find the angle you like and export it as a regular video to Photos.</p>
+                            <p>You can also use the Apple TV remote to watch 360° videos from network locations in Trimly on tvOS.</p>
+                            <p>Trimly can also export each maker’s proprietary format to the industry-standard 360° format, ready to watch in third-party video players or on Vision Pro.</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
         </div>
 
@@ -440,69 +582,114 @@
                     <div>Mac</div>
                     <div>Apple TV</div>
                 </div>
-                <ul class="wf-points">
-                    <li>A layout tuned for iPhone Duo</li>
-                    <li>Designed for iPad with an external keyboard and display</li>
-                    <li>tvOS gets the same attention</li>
-                    <li>Handoff and the Continue Editing widget let you resume right where you left off</li>
-                </ul>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-duo.webp</code>
+                        <p>iPhone Duo · Trimly 编辑器的专属布局</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">A layout tuned for iPhone Duo</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-ipad.webp</code>
+                        <p>iPad 外接键盘和显示器 · Trimly 编辑器</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Designed for iPad with an external keyboard and display</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-tv.webp</code>
+                        <p>Apple TV · Trimly 的 tvOS 界面</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">tvOS gets the same attention</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-handoff.webp</code>
+                        <p>「继续编辑」小组件 + 接力，在另一台设备上接着剪</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">Handoff and the Continue Editing widget let you resume right where you left off</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
             </section>
 
             <!-- 11 · COLLABORATION: shared workspaces -->
             <section class="wf" id="collab">
                 <div class="wf-label">Collaboration</div>
                 <h2>Shoot together,<br>Pick together</h2>
-                <div class="wf-collab">
-                    <div>
-                        <p class="wf-copy">Everyone comes back from a trip with a pile of footage, and sorting it all alone is exhausting. Share your trip workspace with friends in Trimly so everyone can go through the same videos together. New clips and updated labels show up for everyone right away.</p>
-                        <ul class="wf-points">
-                            <li>Everyone keeps their own copy of the files; Trimly matches videos by content even if filenames differ</li>
-                            <li>Edits sync across everyone via iCloud, and you can stop sharing any time</li>
-                            <li>Your default library stays private; only workspaces you explicitly share are visible to friends</li>
-                        </ul>
-                        <p class="wf-aside">Heads up: only edit records are shared, never the video files themselves. Footage in Photos can’t be shared right now, so place files somewhere everyone can reach first, like a shared NAS or cloud drive.</p>
-                    </div>
-                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="A trip workspace shared with travel companions">
+                <p class="wf-copy">Everyone comes back from a trip with a pile of footage, and sorting it all alone is exhausting. Share your trip workspace with friends in Trimly so everyone can go through the same videos together. New clips and updated labels show up for everyone right away.</p>
+                <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="A trip workspace shared with travel companions">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/collab-share.webp</code>
                         <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
                     </div>
                 </figure>
-                </div>
+                <ul class="wf-points">
+                    <li>Everyone keeps their own copy of the files; Trimly matches videos by content even if filenames differ</li>
+                    <li>Edits sync across everyone via iCloud, and you can stop sharing any time</li>
+                    <li>Your default library stays private; only workspaces you explicitly share are visible to friends</li>
+                </ul>
+                <button type="button" class="more-btn" data-more="collab-more">What gets shared</button>
+                <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Collaboration</div>
+                        <h3 id="collab-more-h">Shoot together,<br>Pick together</h3>
+                        <div class="wf-prose"><p>Heads up: only edit records are shared, never the video files themselves. Footage in Photos can’t be shared right now, so place files somewhere everyone can reach first, like a shared NAS or cloud drive.</p></div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 11 · AUTOMATION: the CLI first, then Shortcuts and AppleScript; all three cover the whole app -->
             <section class="wf" id="automation">
                 <div class="wf-label">Automation</div>
                 <h2>User-friendly.<br>Ready for AI agents.</h2>
-                <div class="wf-prose">
-                    <p>Trimly for Mac includes the trimly command-line tool. Import media, mark clips, apply LUTs, write back to Photos, frame 360° views, run any Find Clips analysis, export, manage workspaces and NAS locations: everything in the app has a command. Write your own scripts or hand it straight to an AI agent to organise your footage.</p>
-                    <p>Shortcuts and AppleScript are just as complete, covering the entire app rather than a token handful of actions. Use Shortcuts on iPhone and iPad; on Mac, AppleScript shines whenever you want to work with the active window.</p>
-                    <p>All three share the exact same underlying architecture, so you can mix and match freely.</p>
-                </div>
-                <div class="wf-auto">
-                    <figure class="wf-auto-card wf-auto-cli">
-                        <figcaption>Command line · Mac</figcaption>
-                        <pre class="wf-term" dir="ltr"><code><span class="c"># Back from a trip: sort NAS footage into Photos</span>
+                <p class="wf-copy wf-summary">On Mac, the trimly command-line tool covers everything the app does, and Shortcuts and AppleScript are just as complete, ready for your own scripts or an AI agent.</p>
+                <button type="button" class="more-btn" data-more="automation-more">Learn more</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term" dir="ltr"><code><span class="c"># Back from a trip: sort NAS footage into Photos</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language en-US
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query 'happy birthday'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label 'Blowing out candles'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album 'Trips' --json</code></pre>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>Shortcuts · iPhone, iPad, Mac</figcaption>
-                        <div class="wf-shortcut">
-                            <p class="wf-shortcut-name">Back from a trip</p>
-                            <div class="wf-action"><i style="--c:#f2a33a"></i><span>Find Photos Videos · Last 7 days</span></div>
-                            <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>Save LUT to Photos · Apple Log 2 → Rec.&nbsp;709</span></div>
-                            <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>Export Clips · To Photos</span></div>
-                        </div>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>AppleScript · Mac</figcaption>
-                        <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- Hit a shortcut while watching to save the last 10 seconds as a clip</span>
+                            </div>
+                            <p class="gal-cap"><b>Command line · Mac</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <div class="wf-shortcut">
+                                    <p class="wf-shortcut-name">Back from a trip</p>
+                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>Find Photos Videos · Last 7 days</span></div>
+                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>Save LUT to Photos · Apple Log 2 → Rec.&nbsp;709</span></div>
+                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>Export Clips · To Photos</span></div>
+                                </div>
+                            </div>
+                            <p class="gal-cap"><b>Shortcuts · iPhone, iPad, Mac</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- Hit a shortcut while watching to save the last 10 seconds as a clip</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -511,14 +698,30 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                    </figure>
+                            </div>
+                            <p class="gal-cap"><b>AppleScript · Mac</b></p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
                 </div>
-                <ul class="wf-points">
-                    <li>CLI, Shortcuts, and AppleScript each cover the full app</li>
-                    <li>Standard JSON output, with background jobs you can check, wait on, or cancel</li>
-                    <li>All three share the same document and clip IDs so you can mix them any time</li>
-                    <li>One-click CLI install in Settings, complete with man pages and shell completions</li>
-                </ul>
+                <dialog class="more" id="automation-more" aria-labelledby="automation-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Automation</div>
+                        <h3 id="automation-more-h">User-friendly.<br>Ready for AI agents.</h3>
+                        <div class="wf-prose">
+                            <p>Trimly for Mac includes the trimly command-line tool. Import media, mark clips, apply LUTs, write back to Photos, frame 360° views, run any Find Clips analysis, export, manage workspaces and NAS locations: everything in the app has a command. Write your own scripts or hand it straight to an AI agent to organise your footage.</p>
+                            <p>Shortcuts and AppleScript are just as complete, covering the entire app rather than a token handful of actions. Use Shortcuts on iPhone and iPad; on Mac, AppleScript shines whenever you want to work with the active window.</p>
+                            <p>All three share the exact same underlying architecture, so you can mix and match freely.</p>
+                        </div>
+                        <ul class="wf-points">
+                            <li>CLI, Shortcuts, and AppleScript each cover the full app</li>
+                            <li>Standard JSON output, with background jobs you can check, wait on, or cancel</li>
+                            <li>All three share the same document and clip IDs so you can mix them any time</li>
+                            <li>One-click CLI install in Settings, complete with man pages and shell completions</li>
+                        </ul>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 12 · PRIVACY -->

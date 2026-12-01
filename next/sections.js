@@ -36,32 +36,142 @@
 })();
 
 (() => {
-    // 06 Find Clips: each chip is one analysis; it swaps the track, the note and the screenshot below.
-    for (const root of document.querySelectorAll('[data-tabs]')) {
-        const tabs = [...root.querySelectorAll('[role="tab"]')];
-        const select = (tab, focus) => {
-            for (const t of tabs) {
-                const on = t === tab;
-                t.setAttribute('aria-selected', String(on));
-                t.tabIndex = on ? 0 : -1;
-                document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-            }
-            if (focus) {
-                tab.focus();
-            }
+    // Galleries: one slide at a time, swiped, dragged, or stepped with the arrows, dots or chips.
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    for (const gal of document.querySelectorAll('[data-gallery]')) {
+        const track = gal.querySelector('[data-gal-track]');
+        const slides = [...track.children];
+        const prev = gal.querySelector('[data-gal-prev]');
+        const next = gal.querySelector('[data-gal-next]');
+        const dotsBox = gal.querySelector('[data-gal-dots]');
+        const tabs = [...gal.querySelectorAll('[data-gal-tabs] button')];
+        const rtl = () => getComputedStyle(track).direction === 'rtl';
+        // Distance from the track's leading edge to a slide's leading edge, in reading direction.
+        const offset = slide => {
+            const t = track.getBoundingClientRect();
+            const r = slide.getBoundingClientRect();
+            return rtl() ? t.right - r.right : r.left - t.left;
         };
-        tabs.forEach((tab, i) => {
-            tab.addEventListener('click', () => select(tab, false));
-            tab.addEventListener('keydown', e => {
-                const rtl = getComputedStyle(root).direction === 'rtl';
-                const step = { ArrowRight: rtl ? -1 : 1, ArrowLeft: rtl ? 1 : -1 }[e.key];
-                const to = step ? tabs[(i + step + tabs.length) % tabs.length]
-                    : e.key === 'Home' ? tabs[0] : e.key === 'End' ? tabs[tabs.length - 1] : null;
-                if (to) {
-                    e.preventDefault();
-                    select(to, true);
-                }
-            });
+        const atEnd = () => Math.abs(track.scrollLeft) >= track.scrollWidth - track.clientWidth - 2;
+        let current = -1;
+
+        const dots = slides.map((slide, i) => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.setAttribute('aria-label', `${i + 1} / ${slides.length}`);
+            b.addEventListener('click', () => go(i));
+            dotsBox?.append(b);
+            return b;
+        });
+        tabs.forEach((tab, i) => tab.addEventListener('click', () => go(i)));
+
+        const go = i => {
+            i = Math.max(0, Math.min(slides.length - 1, i));
+            const by = offset(slides[i]);
+            track.scrollBy({ left: rtl() ? -by : by, behavior: reduced.matches ? 'auto' : 'smooth' });
+        };
+        const update = () => {
+            let best = 0;
+            if (atEnd()) {
+                best = slides.length - 1;
+            } else {
+                let min = Infinity;
+                slides.forEach((s, i) => {
+                    const d = Math.abs(offset(s));
+                    if (d < min) { min = d; best = i; }
+                });
+            }
+            if (best === current) {
+                return;
+            }
+            current = best;
+            slides.forEach((s, i) => s.classList.toggle('is-current', i === best));
+            dots.forEach((d, i) => d.setAttribute('aria-current', String(i === best)));
+            tabs.forEach((t, i) => t.setAttribute('aria-current', String(i === best)));
+            if (prev) prev.disabled = best === 0;
+            if (next) next.disabled = best === slides.length - 1;
+        };
+        prev?.addEventListener('click', () => go(current - 1));
+        next?.addEventListener('click', () => go(current + 1));
+        track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+        addEventListener('resize', () => { current = -1; update(); });
+
+        // Arrow keys while focus is inside the gallery.
+        gal.addEventListener('keydown', e => {
+            if (e.target.closest('pre')) {
+                return;
+            }
+            const step = { ArrowRight: rtl() ? -1 : 1, ArrowLeft: rtl() ? 1 : -1 }[e.key];
+            if (step) {
+                e.preventDefault();
+                go(current + step);
+            }
+        });
+
+        // Mouse drag (touch and trackpads already scroll natively).
+        let drag = null;
+        track.addEventListener('pointerdown', e => {
+            if (e.pointerType !== 'mouse' || e.button !== 0 || e.target.closest('pre, button, a')) {
+                return;
+            }
+            drag = { x: e.clientX, left: track.scrollLeft, start: current, moved: false };
+        });
+        addEventListener('pointermove', e => {
+            if (!drag) {
+                return;
+            }
+            const dx = e.clientX - drag.x;
+            if (!drag.moved && Math.abs(dx) > 4) {
+                drag.moved = true;
+                track.classList.add('is-dragging');
+            }
+            if (drag.moved) {
+                track.scrollLeft = drag.left - dx;
+            }
+        });
+        addEventListener('pointerup', e => {
+            if (!drag) {
+                return;
+            }
+            const { moved, x, start } = drag;
+            drag = null;
+            if (!moved) {
+                return;
+            }
+            // Keep the class until the click that ends the drag has been swallowed.
+            setTimeout(() => track.classList.remove('is-dragging'));
+            // A flick of 60px is enough to move one slide in that direction.
+            const dx = (e.clientX - x) * (rtl() ? -1 : 1);
+            const to = dx < -60 ? start + 1 : dx > 60 ? start - 1 : start;
+            requestAnimationFrame(() => go(to));
+        });
+        // Swallow the click that ends a drag.
+        track.addEventListener('click', e => {
+            if (track.classList.contains('is-dragging')) {
+                e.preventDefault();
+            }
+        }, true);
+
+        update();
+        gal.classList.add('is-ready');
+    }
+})();
+
+(() => {
+    // "Learn more": long explanations live in a modal sheet.
+    for (const btn of document.querySelectorAll('[data-more]')) {
+        const dialog = document.getElementById(btn.dataset.more);
+        if (!dialog) {
+            continue;
+        }
+        btn.setAttribute('aria-haspopup', 'dialog');
+        btn.addEventListener('click', () => dialog.showModal());
+        dialog.querySelector('[data-more-close]')?.addEventListener('click', () => dialog.close());
+        // Click on the backdrop (the dialog box itself, outside the sheet) closes it.
+        dialog.addEventListener('click', e => {
+            if (e.target === dialog) {
+                dialog.close();
+            }
         });
     }
 })();

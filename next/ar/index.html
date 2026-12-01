@@ -15,9 +15,9 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css?v=8541da218e">
+    <link rel="stylesheet" href="../next.css?v=42626845f9">
     <script defer src="../hero.js?v=456a5cea92"></script>
-    <script defer src="../sections.js?v=44972fee06"></script>
+    <script defer src="../sections.js?v=d78b9f23a6"></script>
 </head>
 <body>
     <header class="nav">
@@ -136,12 +136,8 @@
             <section class="wf" id="why">
                 <div class="wf-label">التصوير مجرد خطوة أولى</div>
                 <h2>عتادك جاهز،<br>وحان وقت إكمال التجربة</h2>
-                <div class="wf-prose">
-                    <p>يستطيع iPhone في يدك التصوير بصيغة Apple Log، لكنها تبدو باهتة ورمادية؛ ولرؤية الألوان الطبيعية لا بد من فتح برنامج مونتاج وبذل جهد طويل.</p>
-                    <p>يمكن لكاميرا Pocket التسجيل لساعة أو ساعتين متواصلتين، لكن لا أحد سيشاهد عشرات الجيجابايت من البداية إلى النهاية بعد نقلها إلى القرص الصلب.</p>
-                    <p>كاميرا 360° تلتقط كل ما حولك، لكن مجرد تصدير الملف الأصلي لإلقاء نظرة عليه يبدو مهمة شاقة.</p>
-                    <p>ما يسعى Trimly لحله هو تحديداً هذه المرحلة المرهقة بعد التصوير: لتستفيد من قدرات أجهزتك كاملة وأنت مطمئن إلى أنك ستعود فعلاً لمشاهدة ما صورته.</p>
-                </div>
+                <p class="wf-copy wf-summary">تستطيع الأجهزة اليوم التصوير بتنسيق Log ولساعات متواصلة وبزاوية 360°، لكن ما يأتي بعد التصوير مرهق لدرجة أن معظمه لا يُستخدم. يتولى Trimly هذا الجزء.</p>
+                <button type="button" class="more-btn" data-more="why-more">اعرف المزيد</button>
                 <div class="wf-visual wf-compare">
                     <div class="wf-side">
                         <span class="wf-chip">ما تستطيع أجهزتك تصويره</span>
@@ -162,194 +158,256 @@
                         </ul>
                     </div>
                 </div>
+                <dialog class="more" id="why-more" aria-labelledby="why-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="إغلاق"></button>
+                        <div class="wf-label">التصوير مجرد خطوة أولى</div>
+                        <h3 id="why-more-h">عتادك جاهز،<br>وحان وقت إكمال التجربة</h3>
+                        <div class="wf-prose">
+                            <p>يستطيع iPhone في يدك التصوير بصيغة Apple Log، لكنها تبدو باهتة ورمادية؛ ولرؤية الألوان الطبيعية لا بد من فتح برنامج مونتاج وبذل جهد طويل.</p>
+                            <p>يمكن لكاميرا Pocket التسجيل لساعة أو ساعتين متواصلتين، لكن لا أحد سيشاهد عشرات الجيجابايت من البداية إلى النهاية بعد نقلها إلى القرص الصلب.</p>
+                            <p>كاميرا 360° تلتقط كل ما حولك، لكن مجرد تصدير الملف الأصلي لإلقاء نظرة عليه يبدو مهمة شاقة.</p>
+                            <p>ما يسعى Trimly لحله هو تحديداً هذه المرحلة المرهقة بعد التصوير: لتستفيد من قدرات أجهزتك كاملة وأنت مطمئن إلى أنك ستعود فعلاً لمشاهدة ما صورته.</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 03 · FLOW: from Photos, back to Photos -->
+            <!-- 03 · FLOW: from Photos, back to Photos — one step per slide -->
             <section class="wf" id="flow">
                 <div class="wf-label">كيف يعمل</div>
                 <h2>لقطاتك من كل مكان،<br>تستقر في مكان واحد</h2>
                 <p class="wf-copy">لا حاجة للاستيراد المسبق ولا لنسخ عشرات الجيجابايت إلى هاتفك. عندما أتصفح ذكريات حياتي اليومية، لا أفتح سوى تطبيق الصور، ولذلك تعود جميع المقاطع المرتبة إليه في النهاية.</p>
-                <div class="wf-steps">
-                    <div>
-                        <h3>افتح الملفات الأصلية في مكانها</h3>
-                        <p>من الصور أو تطبيق الملفات أو الأقراص الخارجية وقارئات البطاقات أو NAS عبر SMB أو WebDAV. يقرأ Trimly الملف الأصلي مباشرة دون نسخ يملأ مساحة هاتفك.</p>
-                    </div>
-                    <div>
-                        <h3>اختر ما تريد إبقاءه</h3>
-                        <p>اسحب نقطتي البداية والنهاية واضبطهما بدقة الإطار، وحدّد ما تشاء من المقاطع، والتقط صورة ثابتة أو Live Photo في طريقك. ألا ترغب في تصفح فيديو طويل بنفسك؟ دع ميزة «اعثر على المقاطع» تمرّ عليه أولاً.</p>
-                    </div>
-                    <div>
-                        <h3>عدّل ما يلزم بسهولة</h3>
-                        <p>طبّق LUT على لقطات Log، ووجّه زاوية البانوراما، واحتفظ بتقنية HDR كما هي. المقاطع التي لا تحتاج إعادة ترميز تُنسخ بلا فقدان وبجودة كاملة وفي لحظات.</p>
-                    </div>
-                    <div>
-                        <h3>دون مغادرة تطبيق الصور</h3>
-                        <p>من واجهة التحرير داخل الصور يمكنك استدعاء Trimly مباشرة لتطبيق LUT، مع إمكانية الرجوع إلى الأصل في أي وقت. وعلى Mac يتيح لك الصور أيضاً تطبيق LUT على دفعات، واستخراج الصور الثابتة أو Live Photo دون تبديل التطبيق.</p>
-                    </div>
-                </div>
-                <div class="shot-row shot-row-phones">
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="لوحة الاستيراد على iPhone، تتيح الفتح من الصور والملفات والأقراص الخارجية وNAS">
+                <div class="gal gal-steps" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="لوحة الاستيراد على iPhone، تتيح الفتح من الصور والملفات والأقراص الخارجية وNAS">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-import.webp</code>
                         <p>iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="المحرر على iPhone مع تحديد ثلاثة مقاطع على الخط الزمني">
+                </figure></div>
+                            <p class="gal-cap"><b>افتح الملفات الأصلية في مكانها</b> من الصور أو تطبيق الملفات أو الأقراص الخارجية وقارئات البطاقات أو NAS عبر SMB أو WebDAV. يقرأ Trimly الملف الأصلي مباشرة دون نسخ يملأ مساحة هاتفك.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="المحرر على iPhone مع تحديد ثلاثة مقاطع على الخط الزمني">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-timeline.webp</code>
                         <p>iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="لوحة التصدير على iPhone، تصدر إلى الصور دون إعادة ترميز">
+                </figure></div>
+                            <p class="gal-cap"><b>اختر ما تريد إبقاءه</b> اسحب نقطتي البداية والنهاية واضبطهما بدقة الإطار، وحدّد ما تشاء من المقاطع، والتقط صورة ثابتة أو Live Photo في طريقك. ألا ترغب في تصفح فيديو طويل بنفسك؟ دع ميزة «اعثر على المقاطع» تمرّ عليه أولاً.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-phone" style="--ratio:9/19.5" role="img" aria-label="لوحة التصدير على iPhone، تصدر إلى الصور دون إعادة ترميز">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/flow-export.webp</code>
                         <p>iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭</p>
                     </div>
-                </figure>
-                    <figure class="shot shot-empty shot-mac" style="--ratio:12/13" role="img" aria-label="ملحق مشاريع Trimly داخل الصور على Mac، بعد تحديد عدة فيديوهات لتطبيق LUT عليها دفعة واحدة">
+                </figure></div>
+                            <p class="gal-cap"><b>عدّل ما يلزم بسهولة</b> طبّق LUT على لقطات Log، ووجّه زاوية البانوراما، واحتفظ بتقنية HDR كما هي. المقاطع التي لا تحتاج إعادة ترميز تُنسخ بلا فقدان وبجودة كاملة وفي لحظات.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty shot-mac" style="--ratio:12/13" role="img" aria-label="ملحق مشاريع Trimly داخل الصور على Mac، بعد تحديد عدة فيديوهات لتطبيق LUT عليها دفعة واحدة">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/photos-project.webp</code>
                         <p>Mac · 系统「照片」里的 Trimly 项目扩展（Projects），多选了几段 Log 视频，选好 LUT 准备批量写回；也可以是抽帧 / Live Photo 的界面。接近正方形，比 iPhone 竖图略宽</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap"><b>دون مغادرة تطبيق الصور</b> من واجهة التحرير داخل الصور يمكنك استدعاء Trimly مباشرة لتطبيق LUT، مع إمكانية الرجوع إلى الأصل في أي وقت. وعلى Mac يتيح لك الصور أيضاً تطبيق LUT على دفعات، واستخراج الصور الثابتة أو Live Photo دون تبديل التطبيق.</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="السابق"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="التالي"></button></div></div>
                 </div>
-                <h3 class="wf-sub">الأصول مؤرشفة، والزبدة في متناولك</h3>
-                <p class="wf-copy">طريقتي هي: تبقى الفيديوهات الأصلية الطويلة محفوظة على القرص الصلب أو NAS، ولا يحتفظ تطبيق الصور إلا بتلك الدقائق القليلة التي سأعود لمشاهدتها حقاً. وبما أن Trimly يفتح الأصول مباشرة من القرص أو NAS، فمتى تذكرت لقطة معينة يمكنك العودة واقتطاع مقطع آخر في أي وقت.</p>
+                <button type="button" class="more-btn" data-more="flow-more">الأصول مؤرشفة، والزبدة في متناولك</button>
+                <dialog class="more" id="flow-more" aria-labelledby="flow-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="إغلاق"></button>
+                        <div class="wf-label">كيف يعمل</div>
+                        <h3 id="flow-more-h">الأصول مؤرشفة، والزبدة في متناولك</h3>
+                        <div class="wf-prose"><p>طريقتي هي: تبقى الفيديوهات الأصلية الطويلة محفوظة على القرص الصلب أو NAS، ولا يحتفظ تطبيق الصور إلا بتلك الدقائق القليلة التي سأعود لمشاهدتها حقاً. وبما أن Trimly يفتح الأصول مباشرة من القرص أو NAS، فمتى تذكرت لقطة معينة يمكنك العودة واقتطاع مقطع آخر في أي وقت.</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot -->
+            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot — before, after, then the details -->
             <section class="wf wf-signature" id="photos">
                 <div class="wf-label">العودة إلى الصور</div>
                 <h2>مرتب بدقة،<br>بلا أي فوضى</h2>
-                <div class="wf-prose">
-                    <p>تحفظ معظم تطبيقات المونتاج المقاطع المُصدَّرة تحت تاريخ «اليوم»، وتفقد معها موقع التصوير وطراز الكاميرا. ومع تكرار ذلك، تعم الفوضى مكتبتك كلها.</p>
-                    <p>يحسب Trimly وقت التصوير الحقيقي لكل مقطع انطلاقاً من موضعه داخل الفيديو الأصلي. مثلاً، لو تركت كاميرا Pocket تسجل طوال حفل موسيقي والتقطت بهاتفك بضع صور في الأثناء، فستستقر المقاطع المُصدَّرة بين تلك الصور تماماً.</p>
-                </div>
-                <div class="wf-visual wf-compare">
-                    <div class="wf-side">
-                        <span class="wf-chip">التصدير المعتاد</span>
-                        <p>يقبع المقطع وحيداً تحت <b>اليوم</b>، بعيداً بأشهر عن صور ذلك اليوم. ولا يظهر في لوحة المعلومات لا الموقع ولا الكاميرا.</p>
+                <p class="wf-copy wf-summary">تحفظ معظم التطبيقات المقاطع المُصدَّرة تحت «اليوم» وتُسقط بياناتها الوصفية. يحسب Trimly وقت التصوير الحقيقي لكل مقطع، فيستقر بين صور ذلك اليوم.</p>
+                <button type="button" class="more-btn" data-more="photos-more">اعرف المزيد</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-typical.webp</code>
+                        <p>对照组 · 系统相册「最近项目」，一段用别的 App 导出的片段孤零零排在「今天」，信息面板里没有地点和机型</p>
                     </div>
-                    <div class="wf-side wf-side-good">
-                        <span class="wf-chip wf-chip-good">التصدير عبر Trimly</span>
-                        <p>المقطع نفسه يستقر في <b>الأربعاء، 1 أكتوبر 2025، 14:21</b>، وسط صور تلك الظهيرة. وتعرض لوحة المعلومات خريطة سيرينغيتي، وiPhone 17 Pro، وعدسة تقريب 100&nbsp;mm ƒ2.8.</p>
-                    </div>
-                </div>
-                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="شبكة يوم التصوير في الصور، يظهر المقطع المُصدَّر بين صور ذلك اليوم وتعرض لوحة المعلومات الموقع والكاميرا">
+                </figure></div>
+                            <p class="gal-cap"><span class="wf-chip">التصدير المعتاد</span> يقبع المقطع وحيداً تحت <b>اليوم</b>، بعيداً بأشهر عن صور ذلك اليوم. ولا يظهر في لوحة المعلومات لا الموقع ولا الكاميرا.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="شبكة يوم التصوير في الصور، يظهر المقطع المُصدَّر بين صور ذلك اليوم وتعرض لوحة المعلومات الموقع والكاميرا">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/photos-day.webp</code>
                         <p>Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）</p>
                     </div>
-                </figure>
-                <ul class="wf-points">
-                    <li>حفظ لقطات السفر عبر المناطق الزمنية بالتوقيت المحلي لمكان التصوير</li>
-                    <li>هل كانت ساعة الكاميرا مضبوطة خطأً؟ عدّل وقت الملف الأصلي مرة واحدة لتتبعه جميع المقاطع المُصدَّرة</li>
-                    <li>الحفاظ على بيانات GPS وطراز الكاميرا والعدسة مطابقة للأصل قدر الإمكان</li>
-                </ul>
+                </figure></div>
+                            <p class="gal-cap"><span class="wf-chip wf-chip-good">التصدير عبر Trimly</span> المقطع نفسه يستقر في <b>الأربعاء، 1 أكتوبر 2025، 14:21</b>، وسط صور تلك الظهيرة. وتعرض لوحة المعلومات خريطة سيرينغيتي، وiPhone 17 Pro، وعدسة تقريب 100&nbsp;mm ƒ2.8.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-timezone.webp</code>
+                        <p>系统相册信息面板 · 一段在外地拍的片段，时间显示为当地时区（带时区标注）</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">حفظ لقطات السفر عبر المناطق الزمنية بالتوقيت المحلي لمكان التصوير</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-clock.webp</code>
+                        <p>Trimly · 修改原片拍摄时间的面板（相机时钟不准时校正一次），旁边是跟着变的片段</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">هل كانت ساعة الكاميرا مضبوطة خطأً؟ عدّل وقت الملف الأصلي مرة واحدة لتتبعه جميع المقاطع المُصدَّرة</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/photos-info.webp</code>
+                        <p>系统相册信息面板特写 · GPS 地图、相机型号、镜头参数都在</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">الحفاظ على بيانات GPS وطراز الكاميرا والعدسة مطابقة للأصل قدر الإمكان</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="السابق"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="التالي"></button></div></div>
+                </div>
+                <dialog class="more" id="photos-more" aria-labelledby="photos-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="إغلاق"></button>
+                        <div class="wf-label">العودة إلى الصور</div>
+                        <h3 id="photos-more-h">مرتب بدقة،<br>بلا أي فوضى</h3>
+                        <div class="wf-prose">
+                            <p>تحفظ معظم تطبيقات المونتاج المقاطع المُصدَّرة تحت تاريخ «اليوم»، وتفقد معها موقع التصوير وطراز الكاميرا. ومع تكرار ذلك، تعم الفوضى مكتبتك كلها.</p>
+                            <p>يحسب Trimly وقت التصوير الحقيقي لكل مقطع انطلاقاً من موضعه داخل الفيديو الأصلي. مثلاً، لو تركت كاميرا Pocket تسجل طوال حفل موسيقي والتقطت بهاتفك بضع صور في الأثناء، فستستقر المقاطع المُصدَّرة بين تلك الصور تماماً.</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips -->
+            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips — the chips are the gallery's dots -->
             <section class="wf" id="find">
                 <div class="wf-label">ذكاء على الجهاز</div>
                 <h2>الذكاء الاصطناعي يفرز،<br>وعينك تقرر</h2>
                 <p class="wf-copy">يستفيد Trimly من قدرات الذكاء الاصطناعي المحلي التي يوفرها نظام Apple ليساعدك في العثور بسرعة على اللحظات التي في بالك. دوره يقتصر على ترشيح المقاطع التي تستحق المشاهدة، والقرار النهائي يبقى لك.</p>
-                <div class="wf-visual wf-demo" data-tabs>
-                    <div class="wf-chips" role="tablist" aria-label="ست ميزات ذكاء محلي في «اعثر على المقاطع»">
-                        <button type="button" role="tab" id="find-tab-transcript" aria-controls="find-panel-transcript" aria-selected="true">النص المكتوب</button>
-                        <button type="button" role="tab" id="find-tab-sound" aria-controls="find-panel-sound" aria-selected="false" tabindex="-1">تمييز الصوت</button>
-                        <button type="button" role="tab" id="find-tab-subject" aria-controls="find-panel-subject" aria-selected="false" tabindex="-1">تمييز العناصر</button>
-                        <button type="button" role="tab" id="find-tab-text" aria-controls="find-panel-text" aria-selected="false" tabindex="-1">النص على الشاشة</button>
-                        <button type="button" role="tab" id="find-tab-highlight" aria-controls="find-panel-highlight" aria-selected="false" tabindex="-1">أبرز اللقطات</button>
-                        <button type="button" role="tab" id="find-tab-music" aria-controls="find-panel-music" aria-selected="false" tabindex="-1">إيقاع الموسيقى</button>
+                <div class="gal" data-gallery>
+                    <div class="wf-chips gal-tabs" data-gal-tabs aria-label="ست ميزات ذكاء محلي في «اعثر على المقاطع»">
+                        <button type="button">النص المكتوب</button>
+                        <button type="button">تمييز الصوت</button>
+                        <button type="button">تمييز العناصر</button>
+                        <button type="button">النص على الشاشة</button>
+                        <button type="button">أبرز اللقطات</button>
+                        <button type="button">إيقاع الموسيقى</button>
                     </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-transcript" aria-labelledby="find-tab-transcript">
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.08;--b:0.12;--c:var(--clip-1)"></i><i style="--a:0.44;--b:0.47;--c:var(--clip-2)"></i><i style="--a:0.81;--b:0.86;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>النص المكتوب</b>يحوّل الحوارات والتعليقات الصوتية في الفيديو إلى نص؛ انقر على أي جملة للانتقال فوراً إلى ذلك الإطار أو حدّد المقاطع من النص مباشرة. ابحث بالكلمات المفتاحية أو بالموضوع والمعنى، وترجم الفيديوهات الأجنبية محلياً للقراءة بالتوازي. ويمكنك تضمين الترجمة عند التصدير أو حفظها كملف SRT مع محاذاة حواف المقاطع للكلام ووقفات الصمت.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="النص المكتوب داخل «اعثر على المقاطع» مع نتائج البحث عن «عيد ميلاد سعيد»">
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="النص المكتوب داخل «اعثر على المقاطع» مع نتائج البحث عن «عيد ميلاد سعيد»">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-transcript.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「转录文本」，阅读器里搜「生日快乐」高亮出几处（最好再开一个按话题找或翻译）</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-sound" aria-labelledby="find-tab-sound" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.22;--b:0.26;--c:var(--clip-1)"></i><i style="--a:0.3;--b:0.33;--c:var(--clip-2)"></i><i style="--a:0.67;--b:0.71;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>تمييز الصوت</b>يتعرف على مئات الأصوات الشائعة مثل الضحك والتصفيق والهتاف والغناء والآلات الموسيقية وأصوات الحيوانات الأليفة وجريان الماء والضوضاء المحيطة، ويضع علامات لها على الخط الزمني. حتى لو صورت حفلاً أو فعالية طوال الظهيرة، انتقل مباشرة إلى أكثر اللحظات حيوية دون تمرير الشريط كله.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="الضحك والتصفيق اللذان عثرت عليهما ميزة تمييز الصوت في «اعثر على المقاطع»">
+                </figure></div>
+                            <p class="gal-cap"><b>النص المكتوب</b> يحوّل الحوارات والتعليقات الصوتية في الفيديو إلى نص؛ انقر على أي جملة للانتقال فوراً إلى ذلك الإطار أو حدّد المقاطع من النص مباشرة. ابحث بالكلمات المفتاحية أو بالموضوع والمعنى، وترجم الفيديوهات الأجنبية محلياً للقراءة بالتوازي. ويمكنك تضمين الترجمة عند التصدير أو حفظها كملف SRT مع محاذاة حواف المقاطع للكلام ووقفات الصمت.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="الضحك والتصفيق اللذان عثرت عليهما ميزة تمييز الصوت في «اعثر على المقاطع»">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-sound.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「声音」，结果列表里是几处笑声 / 掌声 / 狗叫</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-subject" aria-labelledby="find-tab-subject" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.05;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.52;--b:0.63;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>تمييز العناصر</b>انقر على شخص أو حيوان أليف أو غرض في المشهد ليجد Trimly كل مقطع يظهر فيه طوال الفيديو الطويل. مثالي لتجميع لقطات بطل الرحلة أو المناسبة بسرعة، كما يمكنك حفظ العنصر المقتطع بنقرة واحدة أو إرساله مباشرة كملصق في الرسائل.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="تحديد قطة في «اعثر على المقاطع» مع سرد كل مقطع تظهر فيه">
+                </figure></div>
+                            <p class="gal-cap"><b>تمييز الصوت</b> يتعرف على مئات الأصوات الشائعة مثل الضحك والتصفيق والهتاف والغناء والآلات الموسيقية وأصوات الحيوانات الأليفة وجريان الماء والضوضاء المحيطة، ويضع علامات لها على الخط الزمني. حتى لو صورت حفلاً أو فعالية طوال الظهيرة، انتقل مباشرة إلى أكثر اللحظات حيوية دون تمرير الشريط كله.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="تحديد قطة في «اعثر على المقاطع» مع سرد كل مقطع تظهر فيه">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-subject.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「主体」，选中了一只猫或一个人，列出它出现的每一段</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-text" aria-labelledby="find-tab-text" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.37;--b:0.4;--c:var(--clip-1)"></i><i style="--a:0.9;--b:0.93;--c:var(--clip-2)"></i></div>
-                        <p class="find-about"><b>النص على الشاشة</b>يتعرف تلقائياً على النصوص الظاهرة في الفيديو: لوحات الطرق وأسماء المحطات ولافتات المتاجر وقوائم الطعام والملصقات والشرائح وحتى شاشات الهواتف. إذا صورت ساعات من السفر أو المعارض وتبحث عن مكان أو طبق أو شريحة معينة، فابحث عن الكلمة لتقفز إليها بدقة.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="لوحات الطرق وأسماء المحطات المكتشفة عبر النص على الشاشة في «اعثر على المقاطع»">
+                </figure></div>
+                            <p class="gal-cap"><b>تمييز العناصر</b> انقر على شخص أو حيوان أليف أو غرض في المشهد ليجد Trimly كل مقطع يظهر فيه طوال الفيديو الطويل. مثالي لتجميع لقطات بطل الرحلة أو المناسبة بسرعة، كما يمكنك حفظ العنصر المقتطع بنقرة واحدة أو إرساله مباشرة كملصق في الرسائل.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="لوحات الطرق وأسماء المحطات المكتشفة عبر النص على الشاشة في «اعثر على المقاطع»">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-text.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「文字」，列出画面里的路牌 / 站名 / 菜单文字</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-highlight" aria-labelledby="find-tab-highlight" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.14;--b:0.22;--c:var(--clip-1)"></i><i style="--a:0.47;--b:0.56;--c:var(--clip-2)"></i><i style="--a:0.8;--b:0.88;--c:var(--clip-3)"></i></div>
-                        <p class="find-about"><b>أبرز اللقطات</b>يمرّ النموذج المحلي على التسجيل كله ويرتّب أكثر المقاطع جذباً حسب الحركة والمحتوى، مع جمع علامات GoPro HiLight وعلامات كاميرات DJI معها. عندما تقف حائراً أمام فيديو مدته ساعة أو ساعتان، فهذا أفضل مكان تبدأ منه لتوفير الوقت.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="المقاطع المرشحة مرتبة حسب أبرز اللقطات في «اعثر على المقاطع»">
+                </figure></div>
+                            <p class="gal-cap"><b>النص على الشاشة</b> يتعرف تلقائياً على النصوص الظاهرة في الفيديو: لوحات الطرق وأسماء المحطات ولافتات المتاجر وقوائم الطعام والملصقات والشرائح وحتى شاشات الهواتف. إذا صورت ساعات من السفر أو المعارض وتبحث عن مكان أو طبق أو شريحة معينة، فابحث عن الكلمة لتقفز إليها بدقة.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="المقاطع المرشحة مرتبة حسب أبرز اللقطات في «اعثر على المقاطع»">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-highlight.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「精彩片段」，按精彩程度排好的候选</p>
                     </div>
-                </figure>
-                    </div>
-                    <div class="find-panel" role="tabpanel" id="find-panel-music" aria-labelledby="find-tab-music" hidden>
-                        <div class="wf-mini-track" dir="ltr"><i style="--a:0.1;--b:0.18;--c:var(--clip-1)"></i><i style="--a:0.26;--b:0.34;--c:var(--clip-2)"></i><i style="--a:0.42;--b:0.5;--c:var(--clip-3)"></i><i style="--a:0.58;--b:0.66;--c:var(--clip-1)"></i></div>
-                        <p class="find-about"><b>إيقاع الموسيقى</b>يحلّل بنية الموسيقى الحية أو الخلفية وضربات الإيقاع في الفيديو، ويحدّد المقدمات واللازمة ونقاط القص المناسبة. عند سحب حواف المقطع تلتصق بالإيقاع تلقائياً، لتخرج بمقاطع متناسقة الإيقاع وسلسة دون برامج مونتاج معقدة.</p>
-                        <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="مقاطع الموسيقى وضربات الإيقاع في «اعثر على المقاطع»">
+                </figure></div>
+                            <p class="gal-cap"><b>أبرز اللقطات</b> يمرّ النموذج المحلي على التسجيل كله ويرتّب أكثر المقاطع جذباً حسب الحركة والمحتوى، مع جمع علامات GoPro HiLight وعلامات كاميرات DJI معها. عندما تقف حائراً أمام فيديو مدته ساعة أو ساعتان، فهذا أفضل مكان تبدأ منه لتوفير الوقت.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="مقاطع الموسيقى وضربات الإيقاع في «اعثر على المقاطع»">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/find-music.webp</code>
                         <p>Mac · 找片段窗口，侧栏选中「音乐」，音乐段落图和节拍，片段边缘吸附在节拍上</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap"><b>إيقاع الموسيقى</b> يحلّل بنية الموسيقى الحية أو الخلفية وضربات الإيقاع في الفيديو، ويحدّد المقدمات واللازمة ونقاط القص المناسبة. عند سحب حواف المقطع تلتصق بالإيقاع تلقائياً، لتخرج بمقاطع متناسقة الإيقاع وسلسة دون برامج مونتاج معقدة.</p>
+                        </article>
                     </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="السابق"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="التالي"></button></div></div>
                 </div>
                 <ul class="wf-points">
                     <li>تسمية المقاطع تلقائياً واختيار إطار واضح وجميل كغلاف</li>
                     <li>توليد ملخص من سطر واحد للفيديو كله، قابل للبحث في Spotlight</li>
                     <li>قراءة علامات أبرز اللقطات المضافة يدوياً أثناء التسجيل على كاميرات GoPro وDJI</li>
                 </ul>
-                <p class="wf-aside">يتم كل ما سبق محلياً على جهازك باستخدام أطر العمل المدمجة في نظام Apple، دون رفع أي لقطات ودون أي ذكاء اصطناعي خارجي. تتطلب بعض الميزات جهازاً يدعم Apple Intelligence.</p>
+                <button type="button" class="more-btn" data-more="find-more">الخصوصية والأجهزة المدعومة</button>
+                <dialog class="more" id="find-more" aria-labelledby="find-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="إغلاق"></button>
+                        <div class="wf-label">ذكاء على الجهاز</div>
+                        <h3 id="find-more-h">الذكاء الاصطناعي يفرز،<br>وعينك تقرر</h3>
+                        <div class="wf-prose"><p>يتم كل ما سبق محلياً على جهازك باستخدام أطر العمل المدمجة في نظام Apple، دون رفع أي لقطات ودون أي ذكاء اصطناعي خارجي. تتطلب بعض الميزات جهازاً يدعم Apple Intelligence.</p></div>
+                    </div>
+                </dialog>
             </section>
 
-            <!-- 07 · LOG: LUT written back to Photos -->
+            <!-- 07 · LOG: LUT written back to Photos — the library demo up top, then one detail per slide -->
             <section class="wf" id="log">
                 <div class="wf-label">Log</div>
                 <h2>تصوير Log لم يكن<br>بهذه السهولة من قبل</h2>
-                <div class="wf-prose">
-                    <p>لا يخفى على أحد اتساع المدى الديناميكي في Log ومرونته في التعديل، لكن المزعج أنه يبدو باهتاً ورمادياً في تطبيق الصور. ولرؤية الألوان الطبيعية كان عليك فتح تطبيق مونتاج وتعديل الألوان وتصدير الفيديو وإعادة حفظه، وبعد عدة محاولات يتخلى معظم الناس عن التصوير به.</p>
-                    <p>اختر LUT للفيديو داخل Trimly، وسيكتب التعديل اللوني مباشرة على ذلك الفيديو في الصور مع بقاء ملف Log الأصلي محفوظاً للرجوع إليه متى شئت. ويمكنك تحديد عدة فيديوهات في الشاشة الرئيسية لتطبيق اللون عليها دفعة واحدة.</p>
-                </div>
+                <p class="wf-copy wf-summary">اختر LUT وسيكتب Trimly التعديل اللوني مباشرةً على الفيديو في الصور، مع إمكانية التراجع في أي وقت، ودفعة واحدة إن أردت.</p>
+                <button type="button" class="more-btn" data-more="log-more">اعرف المزيد</button>
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
                         <span>الصور · الحديثة</span>
@@ -357,49 +415,133 @@
                     </div>
                     <div class="wf-library-grid"><img src="../img/moment-summit.webp" alt="" style="--i:0"><img src="../img/moment-zebra.webp" alt="" style="--i:1"><img src="../img/moment-dance.webp" alt="" style="--i:2"></div>
                 </div>
-                <ul class="wf-points">
-                    <li>ملفات LUT مدمجة لتحويل لقطات Apple وDJI وInsta360 وGoPro</li>
-                    <li>استيراد ملفات .cube الخاصة بك ومزامنتها عبر iCloud إلى بقية أجهزتك</li>
-                    <li>المقاطع المقتطعة من فيديو Log طويل تُصدَّر وهي مصحّحة الألوان جاهزة</li>
-                    <li>طبّق LUT مباشرة من واجهة التحرير في الصور دون حتى فتح Trimly</li>
-                </ul>
-                <figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="مقارنة بين لقطة Log الأصلية وبعد تطبيق LUT">
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="مقارنة بين لقطة Log الأصلية وبعد تطبيق LUT">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/log-compare.webp</code>
                         <p>Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比</p>
                     </div>
-                </figure>
+                </figure></div>
+                            <p class="gal-cap">ملفات LUT مدمجة لتحويل لقطات Apple وDJI وInsta360 وGoPro</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-cube.webp</code>
+                        <p>Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">استيراد ملفات .cube الخاصة بك ومزامنتها عبر iCloud إلى بقية أجهزتك</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-clips.webp</code>
+                        <p>Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">المقاطع المقتطعة من فيديو Log طويل تُصدَّر وهي مصحّحة الألوان جاهزة</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/log-photos-edit.webp</code>
+                        <p>系统相册编辑界面 · 从扩展里调用 Trimly 套 LUT（iPhone 或 Mac 均可）</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">طبّق LUT مباشرة من واجهة التحرير في الصور دون حتى فتح Trimly</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="السابق"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="التالي"></button></div></div>
+                </div>
+                <dialog class="more" id="log-more" aria-labelledby="log-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="إغلاق"></button>
+                        <div class="wf-label">Log</div>
+                        <h3 id="log-more-h">تصوير Log لم يكن<br>بهذه السهولة من قبل</h3>
+                        <div class="wf-prose">
+                            <p>لا يخفى على أحد اتساع المدى الديناميكي في Log ومرونته في التعديل، لكن المزعج أنه يبدو باهتاً ورمادياً في تطبيق الصور. ولرؤية الألوان الطبيعية كان عليك فتح تطبيق مونتاج وتعديل الألوان وتصدير الفيديو وإعادة حفظه، وبعد عدة محاولات يتخلى معظم الناس عن التصوير به.</p>
+                            <p>اختر LUT للفيديو داخل Trimly، وسيكتب التعديل اللوني مباشرة على ذلك الفيديو في الصور مع بقاء ملف Log الأصلي محفوظاً للرجوع إليه متى شئت. ويمكنك تحديد عدة فيديوهات في الشاشة الرئيسية لتطبيق اللون عليها دفعة واحدة.</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 08 · 360°: raw files from the camera, no vendor app -->
             <section class="wf" id="spherical">
                 <div class="wf-label">بانوراما 360°</div>
                 <h2>فيديو 360°،<br>بخطوات أسهل</h2>
-                <div class="wf-prose">
-                    <p>قد تكون فيديوهات 360° مرهقة في التعامل. فتطبيق الصور لا يفتح الملفات الأصلية، لذا لا بد من استخدام تطبيق الشركة المصنّعة أولاً. ملفات الفيديو ضخمة، كما أن تطبيقات الشركات المصنّعة غالباً ما تكون محمّلة بميزات معقدة لن تحتاج إليها.</p>
-                    <p>يفتح Trimly الملفات الأصلية المنسوخة من بطاقة الكاميرا مباشرة، وما عليك إلا السحب لتحريك زاوية الرؤية. اختر الزاوية التي تناسبك وصدّرها كفيديو عادي إلى تطبيق الصور.</p>
-                    <p>يمكنك أيضاً استخدام جهاز تحكم Apple TV لمشاهدة فيديوهات 360° من مواقع التخزين على الشبكة عبر Trimly على tvOS.</p>
-                    <p>ويتيح Trimly أيضاً تصدير الصيغ الخاصة بكل شركة مصنّعة إلى صيغة بانورامية 360° معتمدة في المجال، لتشاهدها بعد ذلك عبر مشغلات فيديو أخرى أو على Vision Pro.</p>
-                </div>
                 <div class="wf-cams" dir="ltr">
                     <span><b>.osv</b>DJI Osmo 360</span>
                     <span><b>.insv</b>Insta360 X3 · X4 · X5</span>
                     <span><b>.360</b>GoPro MAX · MAX 2</span>
                 </div>
-                <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="ملف 360° أصلي مفتوح في محرر Trimly أثناء تدوير الزاوية">
+                <p class="wf-copy wf-summary">افتح ملفات 360° الأصلية مباشرةً من البطاقة، واسحب لاختيار الزاوية، ثم صدّرها فيديو عاديًا إلى الصور، دون الحاجة إلى تطبيق الشركة المصنّعة.</p>
+                <button type="button" class="more-btn" data-more="spherical-more">اعرف المزيد</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="ملف 360° أصلي مفتوح في محرر Trimly أثناء تدوير الزاوية">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/spherical-editor.webp</code>
                         <p>Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角，时间线上有片段</p>
                     </div>
-                </figure>
-                <ul class="wf-points">
-                    <li>يمكن لكل مقطع تثبيت زاويته الخاصة أو تتبع حركة الكاميرا التي ترسمها بالسحب</li>
-                    <li>تثبيت الاهتزاز وقفل الأفق بالاعتماد على بيانات الجيروسكوب المسجلة في الكاميرا</li>
-                    <li>ألوان LUT وHDR وإعدادات التصدير تعمل بالسلاسة نفسها كما في الفيديو العادي</li>
-                    <li>على Mac، اضغط مسافة في Finder لمعاينة ملفات 360° الأصلية مع ظهور مصغّراتها بشكل طبيعي</li>
-                </ul>
+                </figure></div>
+                            <p class="gal-cap">يمكن لكل مقطع تثبيت زاويته الخاصة أو تتبع حركة الكاميرا التي ترسمها بالسحب</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-stabilize.webp</code>
+                        <p>Trimly · 360° 编辑器里打开防抖 / 地平线锁定的设置</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">تثبيت الاهتزاز وقفل الأفق بالاعتماد على بيانات الجيروسكوب المسجلة في الكاميرا</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-grade.webp</code>
+                        <p>Trimly · 360° 片段套 LUT、HDR 导出设置，和普通视频一样</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">ألوان LUT وHDR وإعدادات التصدير تعمل بالسلاسة نفسها كما في الفيديو العادي</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/spherical-quicklook.webp</code>
+                        <p>Mac 访达 · 对 .insv / .osv 原始文件按空格快速查看，图标是正常缩略图</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">على Mac، اضغط مسافة في Finder لمعاينة ملفات 360° الأصلية مع ظهور مصغّراتها بشكل طبيعي</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="السابق"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="التالي"></button></div></div>
+                </div>
+                <dialog class="more" id="spherical-more" aria-labelledby="spherical-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="إغلاق"></button>
+                        <div class="wf-label">بانوراما 360°</div>
+                        <h3 id="spherical-more-h">فيديو 360°،<br>بخطوات أسهل</h3>
+                        <div class="wf-prose">
+                            <p>قد تكون فيديوهات 360° مرهقة في التعامل. فتطبيق الصور لا يفتح الملفات الأصلية، لذا لا بد من استخدام تطبيق الشركة المصنّعة أولاً. ملفات الفيديو ضخمة، كما أن تطبيقات الشركات المصنّعة غالباً ما تكون محمّلة بميزات معقدة لن تحتاج إليها.</p>
+                            <p>يفتح Trimly الملفات الأصلية المنسوخة من بطاقة الكاميرا مباشرة، وما عليك إلا السحب لتحريك زاوية الرؤية. اختر الزاوية التي تناسبك وصدّرها كفيديو عادي إلى تطبيق الصور.</p>
+                            <p>يمكنك أيضاً استخدام جهاز تحكم Apple TV لمشاهدة فيديوهات 360° من مواقع التخزين على الشبكة عبر Trimly على tvOS.</p>
+                            <p>ويتيح Trimly أيضاً تصدير الصيغ الخاصة بكل شركة مصنّعة إلى صيغة بانورامية 360° معتمدة في المجال، لتشاهدها بعد ذلك عبر مشغلات فيديو أخرى أو على Vision Pro.</p>
+                        </div>
+                    </div>
+                </dialog>
             </section>
         </div>
 
@@ -440,69 +582,114 @@
                     <div>Mac</div>
                     <div>Apple TV</div>
                 </div>
-                <ul class="wf-points">
-                    <li>واجهة محسّنة خصيصاً لـ iPhone Duo</li>
-                    <li>مصمم لـ iPad مع لوحة مفاتيح وشاشة خارجيتين</li>
-                    <li>ولم ننسَ tvOS أيضاً</li>
-                    <li>دعم Handoff وأداة «متابعة التحرير» للانطلاق من حيث توقفت على جهاز آخر</li>
-                </ul>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-duo.webp</code>
+                        <p>iPhone Duo · Trimly 编辑器的专属布局</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">واجهة محسّنة خصيصاً لـ iPhone Duo</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-ipad.webp</code>
+                        <p>iPad 外接键盘和显示器 · Trimly 编辑器</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">مصمم لـ iPad مع لوحة مفاتيح وشاشة خارجيتين</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/9" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-tv.webp</code>
+                        <p>Apple TV · Trimly 的 tvOS 界面</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">ولم ننسَ tvOS أيضاً</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
+                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
+                        <span class="shot-tag">截图待补</span>
+                        <code>img/shots/devices-handoff.webp</code>
+                        <p>「继续编辑」小组件 + 接力，在另一台设备上接着剪</p>
+                    </div>
+                </figure></div>
+                            <p class="gal-cap">دعم Handoff وأداة «متابعة التحرير» للانطلاق من حيث توقفت على جهاز آخر</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="السابق"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="التالي"></button></div></div>
+                </div>
             </section>
 
             <!-- 11 · COLLABORATION: shared workspaces -->
             <section class="wf" id="collab">
                 <div class="wf-label">التحرير التعاوني</div>
                 <h2>نستمتع معاً،<br>ونختار معاً</h2>
-                <div class="wf-collab">
-                    <div>
-                        <p class="wf-copy">بعد العودة من السفر يكون لدى كل شخص كومة من اللقطات، وفرزها بمفردك أمر مرهق. شارك مساحة عمل الرحلة في Trimly مع أصدقائك المرافقين لتستعرضوا الفيديوهات نفسها معاً؛ فكل مقطع جديد أو تسمية يعدّلها أحدكم تظهر للبقية سريعاً.</p>
-                        <ul class="wf-points">
-                            <li>يحتفظ كل شخص بنسخته من الملفات؛ يتعرّف Trimly على تطابق الفيديو من محتواه حتى لو اختلفت أسماء الملفات</li>
-                            <li>تتزامن تعديلات الجميع عبر iCloud ويمكنك إيقاف المشاركة في أي وقت</li>
-                            <li>تبقى مكتبتك الافتراضية خاصة؛ ولا يرى أصدقاؤك إلا مساحات العمل التي تختار مشاركتها</li>
-                        </ul>
-                        <p class="wf-aside">ملاحظة: ما يُشارك هو سجل التعديلات فقط دون إرسال ملفات الفيديو نفسها. اللقطات الموجودة في الصور لا يمكن مشاركتها حالياً، لذا ضع الملفات أولاً في مكان يصل إليه الجميع مثل NAS مشترك أو مجلد سحابي.</p>
-                    </div>
-                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="مساحة عمل رحلة مشتركة مع الأصدقاء المرافقين">
+                <p class="wf-copy">بعد العودة من السفر يكون لدى كل شخص كومة من اللقطات، وفرزها بمفردك أمر مرهق. شارك مساحة عمل الرحلة في Trimly مع أصدقائك المرافقين لتستعرضوا الفيديوهات نفسها معاً؛ فكل مقطع جديد أو تسمية يعدّلها أحدكم تظهر للبقية سريعاً.</p>
+                <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="مساحة عمل رحلة مشتركة مع الأصدقاء المرافقين">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/collab-share.webp</code>
                         <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
                     </div>
                 </figure>
-                </div>
+                <ul class="wf-points">
+                    <li>يحتفظ كل شخص بنسخته من الملفات؛ يتعرّف Trimly على تطابق الفيديو من محتواه حتى لو اختلفت أسماء الملفات</li>
+                    <li>تتزامن تعديلات الجميع عبر iCloud ويمكنك إيقاف المشاركة في أي وقت</li>
+                    <li>تبقى مكتبتك الافتراضية خاصة؛ ولا يرى أصدقاؤك إلا مساحات العمل التي تختار مشاركتها</li>
+                </ul>
+                <button type="button" class="more-btn" data-more="collab-more">ما الذي تتم مشاركته</button>
+                <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="إغلاق"></button>
+                        <div class="wf-label">التحرير التعاوني</div>
+                        <h3 id="collab-more-h">نستمتع معاً،<br>ونختار معاً</h3>
+                        <div class="wf-prose"><p>ملاحظة: ما يُشارك هو سجل التعديلات فقط دون إرسال ملفات الفيديو نفسها. اللقطات الموجودة في الصور لا يمكن مشاركتها حالياً، لذا ضع الملفات أولاً في مكان يصل إليه الجميع مثل NAS مشترك أو مجلد سحابي.</p></div>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 11 · AUTOMATION: the CLI first, then Shortcuts and AppleScript; all three cover the whole app -->
             <section class="wf" id="automation">
                 <div class="wf-label">الأتمتة</div>
                 <h2>سهل الاستخدام،<br>ومهيأ لوكلاء الذكاء الاصطناعي</h2>
-                <div class="wf-prose">
-                    <p>يأتي Trimly على Mac مزوداً بأداة سطر الأوامر trimly. استيراد اللقطات، تحديد المقاطع، تطبيق LUT، الحفظ في الصور، ضبط زوايا 360°، تشغيل تحليلات «اعثر على المقاطع»، التصدير، وإدارة مساحات العمل ومواقع NAS: كل ما يفعله التطبيق له أمر مقابل. يمكنك كتابة نصوصك البرمجية أو ترك المهمة لوكيل ذكاء اصطناعي ليرتب لقطاتك بسلاسة.</p>
-                    <p>تغطي الاختصارات وAppleScript التطبيق بالكامل بالقدر نفسه، وليس مجرد بضع عمليات شائعة. استخدم الاختصارات على iPhone وiPad، وAppleScript على Mac عندما تحتاج للعمل مع النافذة المفتوحة أمامك.</p>
-                    <p>تعتمد الطرق الثلاث على البنية التقنية نفسها، ويمكنك المزج بينها بحرية.</p>
-                </div>
-                <div class="wf-auto">
-                    <figure class="wf-auto-card wf-auto-cli">
-                        <figcaption>سطر الأوامر · Mac</figcaption>
-                        <pre class="wf-term" dir="ltr"><code><span class="c"># بعد العودة من السفر: تنظيم لقطات NAS في الصور</span>
+                <p class="wf-copy wf-summary">يتضمن Trimly على Mac أداة سطر الأوامر trimly التي تغطي كل ما يفعله التطبيق، كما أن الاختصارات وAppleScript بالقدر نفسه من الشمول، لنصوصك البرمجية أو لوكيل ذكاء اصطناعي.</p>
+                <button type="button" class="more-btn" data-more="automation-more">اعرف المزيد</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term" dir="ltr"><code><span class="c"># بعد العودة من السفر: تنظيم لقطات NAS في الصور</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language ar-SA
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query 'عيد ميلاد سعيد'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label 'إطفاء الشموع'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album 'السفر' --json</code></pre>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>الاختصارات · iPhone وiPad وMac</figcaption>
-                        <div class="wf-shortcut">
-                            <p class="wf-shortcut-name">العودة من السفر</p>
-                            <div class="wf-action"><i style="--c:#f2a33a"></i><span>البحث عن فيديوهات الصور · آخر 7 أيام</span></div>
-                            <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>حفظ LUT في الصور · Apple Log 2 ← Rec.&nbsp;709</span></div>
-                            <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>تصدير المقاطع · إلى الصور</span></div>
-                        </div>
-                    </figure>
-                    <figure class="wf-auto-card">
-                        <figcaption>AppleScript · Mac</figcaption>
-                        <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- بضغطة اختصار أثناء المشاهدة، احفظ آخر 10 ثوانٍ كمقطع</span>
+                            </div>
+                            <p class="gal-cap"><b>سطر الأوامر · Mac</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <div class="wf-shortcut">
+                                    <p class="wf-shortcut-name">العودة من السفر</p>
+                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>البحث عن فيديوهات الصور · آخر 7 أيام</span></div>
+                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>حفظ LUT في الصور · Apple Log 2 ← Rec.&nbsp;709</span></div>
+                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>تصدير المقاطع · إلى الصور</span></div>
+                                </div>
+                            </div>
+                            <p class="gal-cap"><b>الاختصارات · iPhone وiPad وMac</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-visual">
+                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- بضغطة اختصار أثناء المشاهدة، احفظ آخر 10 ثوانٍ كمقطع</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -511,14 +698,30 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                    </figure>
+                            </div>
+                            <p class="gal-cap"><b>AppleScript · Mac</b></p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="السابق"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="التالي"></button></div></div>
                 </div>
-                <ul class="wf-points">
-                    <li>سطر الأوامر والاختصارات وAppleScript تغطي جميع وظائف التطبيق</li>
-                    <li>مخرجات JSON قياسية في سطر الأوامر، مع دعم متابعة المهام الخلفية وانتظارها وإلغائها</li>
-                    <li>تتشارك الطرق الثلاث معرفات المستندات والمقاطع نفسها للدمج بينها في أي وقت</li>
-                    <li>تثبيت أداة سطر الأوامر بنقرة واحدة من الإعدادات، مع دليل man والإكمال التلقائي للطرفية</li>
-                </ul>
+                <dialog class="more" id="automation-more" aria-labelledby="automation-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="إغلاق"></button>
+                        <div class="wf-label">الأتمتة</div>
+                        <h3 id="automation-more-h">سهل الاستخدام،<br>ومهيأ لوكلاء الذكاء الاصطناعي</h3>
+                        <div class="wf-prose">
+                            <p>يأتي Trimly على Mac مزوداً بأداة سطر الأوامر trimly. استيراد اللقطات، تحديد المقاطع، تطبيق LUT، الحفظ في الصور، ضبط زوايا 360°، تشغيل تحليلات «اعثر على المقاطع»، التصدير، وإدارة مساحات العمل ومواقع NAS: كل ما يفعله التطبيق له أمر مقابل. يمكنك كتابة نصوصك البرمجية أو ترك المهمة لوكيل ذكاء اصطناعي ليرتب لقطاتك بسلاسة.</p>
+                            <p>تغطي الاختصارات وAppleScript التطبيق بالكامل بالقدر نفسه، وليس مجرد بضع عمليات شائعة. استخدم الاختصارات على iPhone وiPad، وAppleScript على Mac عندما تحتاج للعمل مع النافذة المفتوحة أمامك.</p>
+                            <p>تعتمد الطرق الثلاث على البنية التقنية نفسها، ويمكنك المزج بينها بحرية.</p>
+                        </div>
+                        <ul class="wf-points">
+                            <li>سطر الأوامر والاختصارات وAppleScript تغطي جميع وظائف التطبيق</li>
+                            <li>مخرجات JSON قياسية في سطر الأوامر، مع دعم متابعة المهام الخلفية وانتظارها وإلغائها</li>
+                            <li>تتشارك الطرق الثلاث معرفات المستندات والمقاطع نفسها للدمج بينها في أي وقت</li>
+                            <li>تثبيت أداة سطر الأوامر بنقرة واحدة من الإعدادات، مع دليل man والإكمال التلقائي للطرفية</li>
+                        </ul>
+                    </div>
+                </dialog>
             </section>
 
             <!-- 12 · PRIVACY -->

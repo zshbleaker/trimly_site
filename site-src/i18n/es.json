@@ -9,7 +9,11 @@
     "getTrimly": "Obtener Trimly",
     "downloadOnAppStore": "Descargar en el App Store",
     "language": "Idioma",
-    "purchaseNote": "Descarga y prueba gratis. Un solo pago para siempre, sin suscripciones y compatible con todas las plataformas."
+    "purchaseNote": "Descarga y prueba gratis. Un solo pago para siempre, sin suscripciones y compatible con todas las plataformas.",
+    "readMore": "Más información",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "close": "Cerrar"
   },
   "home": {
     "title": "Trimly | Más recuerdos, a tu alcance",
@@ -68,7 +72,8 @@
         "Solo pulsas grabar cuando parece que va a pasar algo",
         "Los videos largos acaban en un disco y no se vuelven a abrir",
         "La cámara 360° coge polvo en un cajón"
-      ]
+      ],
+      "summary": "Las cámaras de hoy graban en Log, durante horas y en 360°, pero lo que viene después es tan tedioso que casi nada se aprovecha. Trimly se encarga de esa parte."
     },
     "flow": {
       "label": "Cómo funciona",
@@ -110,7 +115,8 @@
         "Guarda los videos de viaje con la hora local del lugar donde los grabaste",
         "¿El reloj de la cámara estaba mal? Corrige la hora del original una vez y todos sus clips la heredan",
         "Los metadatos de GPS, modelo de cámara y lente se conservan lo más fieles posible al original"
-      ]
+      ],
+      "summary": "Casi todas las apps guardan los clips exportados en «Hoy» y pierden los metadatos. Trimly calcula cuándo se grabó de verdad cada clip, para que quede entre las fotos de ese día."
     },
     "rolling": {
       "label": "Tomas largas",
@@ -170,7 +176,8 @@
           "name": "Música y ritmo",
           "p": "Analiza la estructura y los golpes de ritmo de la música en directo o de fondo, marcando intros, estribillos y buenos puntos de corte. Al arrastrar los bordes de un clip se ajustan al compás automáticamente, logrando transiciones naturales y con ritmo sin abrir un editor profesional."
         }
-      ]
+      ],
+      "moreLabel": "Privacidad y dispositivos compatibles"
     },
     "log": {
       "label": "Log",
@@ -186,7 +193,8 @@
         "Importa tus propios archivos .cube y sincronízalos por iCloud con tus demás dispositivos",
         "Los clips cortados de un video Log largo ya salen exportados con el color aplicado",
         "Aplica LUTs directamente desde la vista de edición de Fotos, sin tener que abrir Trimly"
-      ]
+      ],
+      "summary": "Elige un LUT y Trimly guarda el ajuste de color directamente en el video de Fotos. Puedes deshacerlo cuando quieras y aplicarlo a varios videos a la vez."
     },
     "spherical": {
       "label": "360°",
@@ -202,7 +210,8 @@
         "Estabilización y bloqueo del horizonte a partir de los datos del giroscopio de la cámara",
         "El color con LUTs, el HDR y las opciones de exportación funcionan igual que en cualquier video normal",
         "En el Mac, pulsa Espacio en el Finder para previsualizar archivos 360° originales con sus miniaturas"
-      ]
+      ],
+      "summary": "Abre los archivos 360° originales directamente desde la tarjeta, arrastra para elegir el ángulo y exporta un video normal a Fotos, sin la app del fabricante."
     },
     "bay": {
       "label": "Calidad y formatos",
@@ -254,7 +263,8 @@
         "Las ediciones de todos se sincronizan por iCloud y puedes dejar de compartir en cualquier momento",
         "Tu biblioteca predeterminada sigue siendo privada; solo los espacios de trabajo que decidas compartir serán visibles para tus amigos"
       ],
-      "aside": "Ten en cuenta: solo se comparten los registros de edición, nunca los archivos de video. El material que vive en Fotos no se puede compartir por ahora, así que coloca primero los archivos donde todos puedan acceder, como un NAS compartido o una carpeta en la nube."
+      "aside": "Ten en cuenta: solo se comparten los registros de edición, nunca los archivos de video. El material que vive en Fotos no se puede compartir por ahora, así que coloca primero los archivos donde todos puedan acceder, como un NAS compartido o una carpeta en la nube.",
+      "moreLabel": "Qué se comparte"
     },
     "automation": {
       "label": "Automatización",
@@ -288,7 +298,8 @@
         "Salida JSON estándar en la CLI, con tareas en segundo plano que puedes consultar, esperar o cancelar",
         "Los tres comparten los mismos IDs de documentos y clips para mezclarlos cuando quieras",
         "Instala la CLI desde Ajustes con un clic, con página man y autocompletado para tu shell incluidos"
-      ]
+      ],
+      "summary": "En Mac, la herramienta de línea de comandos trimly cubre todo lo que hace la app, y Atajos y AppleScript son igual de completos: para tus propios scripts o para un agente de IA."
     },
     "privacy": {
       "label": "Privacidad",
