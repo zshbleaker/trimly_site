@@ -72,7 +72,7 @@
     },
     "flow": {
       "label": "Cómo funciona",
-      "h2": "Todo tu material,<br>reunido en un solo lugar",
+      "h2": "Todo tu material,<br>Reunido en un solo lugar",
       "copy": "Sin importaciones previas ni tener que copiar decenas de gigabytes al teléfono. Cuando quiero repasar mis recuerdos del día a día, la única app que abro es Fotos, así que ahí es donde acaba cada clip terminado.",
       "steps": [
         {
@@ -97,7 +97,7 @@
     },
     "photos": {
       "label": "De vuelta a Fotos",
-      "h2": "Todo en orden,<br>sin desordenar tu fototeca",
+      "h2": "Todo en orden,<br>Sin desordenar tu fototeca",
       "p": [
         "La mayoría de editores guardan los clips exportados con la fecha de «Hoy», perdiendo la ubicación y los datos de la cámara. Haz eso un par de veces y tu fototeca acaba hecha un caos.",
         "Trimly calcula el instante exacto en que se grabó cada clip según su posición dentro del video original. Si dejaste la Pocket grabando todo un concierto mientras hacías algunas fotos con el móvil, los clips exportados caerán justo entre esas fotos."
@@ -174,7 +174,7 @@
     },
     "log": {
       "label": "Log",
-      "h2": "Grabar en Log nunca fue<br>tan cómodo",
+      "h2": "Grabar en Log nunca fue<br>Tan cómodo",
       "p": [
         "El rango dinámico del formato Log habla por sí solo; lo pesado es verlo plano y gris en Fotos. Para recuperar un color normal tocaba abrir un editor, etalonar, exportar y volver a guardarlo. Tras hacerlo un par de veces, la mayoría acaba desactivando Log.",
         "Elige un LUT en Trimly y el ajuste de color se guarda directamente sobre ese video en Fotos. El original permanece intacto para volver atrás cuando quieras. Selecciona varios videos en la pantalla inicial para aplicarles el LUT a todos de una vez."
@@ -190,10 +190,12 @@
     },
     "spherical": {
       "label": "360°",
-      "h2": "En tu próxima salida,<br>llévate también la cámara 360°.",
+      "h2": "Video 360°,<br>Sin complicaciones",
       "p": [
-        "El video 360° suele ser el mayor dolor de cabeza. Fotos no abre los archivos originales, así que toca pasar primero por la app del fabricante, esperar exportaciones de decenas de gigabytes y volver a entrar en otro editor para recortar.",
-        "Trimly abre directamente los archivos originales copiados de la tarjeta de la cámara y te deja girar la vista con solo arrastrar. Elige el encuadre que te gusta y expórtalo como un video normal a Fotos, o exporta el video 360° completo si quieres conservar toda la esfera."
+        "El video 360° puede ser un verdadero quebradero de cabeza. Fotos no abre los archivos originales, así que tienes que pasar primero por la app del fabricante. Los videos ocupan muchísimo y esas apps suelen estar llenas de funciones complejas que nunca vas a usar.",
+        "Trimly abre los archivos originales directamente desde la tarjeta de la cámara; solo tienes que arrastrar para cambiar el punto de vista. Elige el ángulo que más te guste y expórtalo como un video normal a Fotos.",
+        "También puedes usar el mando del Apple TV para ver en Trimly, en tvOS, videos 360° guardados en ubicaciones de red.",
+        "Trimly también exporta los formatos propietarios de cada fabricante al formato panorámico 360° estándar del sector, para que puedas verlos en otros reproductores de vídeo o en Vision Pro."
       ],
       "points": [
         "Cada clip puede mantener un ángulo fijo o seguir el movimiento de cámara que traces arrastrando",
@@ -204,7 +206,7 @@
     },
     "bay": {
       "label": "Calidad y formatos",
-      "h2": "Tal como lo grabaste,<br>tal como se queda.",
+      "h2": "Tal como lo grabaste,<br>Tal como se queda.",
       "items": [
         {
           "h": "HDR de principio a fin",
@@ -234,16 +236,18 @@
     },
     "devices": {
       "label": "Multidispositivo",
-      "h2": "Elige en el iPhone de vuelta a casa.<br>Remata en el Mac.",
+      "h2": "Funciona de maravilla en todos tus dispositivos",
       "copy": "Marca unos cuantos clips en el móvil durante el camino de regreso, afínalos en tu escritorio al llegar y ponlos por la noche en el Apple TV del salón para verlos en familia. iCloud solo sincroniza tu historial de edición y nunca sube los videos, así que cualquier dispositivo con acceso al mismo archivo puede continuar al instante.",
       "points": [
-        "Compatible con Handoff y el widget Seguir editando para retomar justo donde lo dejaste",
-        "Crea varios espacios de trabajo, por ejemplo uno distinto para cada viaje"
+        "Interfaz optimizada para iPhone Duo",
+        "Diseñada para usar el iPad con teclado y pantalla externos",
+        "Y tvOS no se queda atrás",
+        "Compatible con Handoff y el widget Seguir editando para retomar justo donde lo dejaste"
       ]
     },
     "collab": {
       "label": "Edición colaborativa",
-      "h2": "Viajad juntos,<br>elegid juntos",
+      "h2": "Viajad juntos,<br>Elegid juntos",
       "copy": "Al volver de un viaje cada uno trae un montón de videos y seleccionarlos a solas agota. Comparte el espacio de trabajo del viaje en Trimly con tus compañeros de ruta para revisar juntos el mismo material; en cuanto alguien marca un clip o cambia una etiqueta, los demás lo ven enseguida.",
       "points": [
         "Cada persona conserva su propia copia del material; Trimly empareja los videos por su contenido aunque los nombres de archivo sean distintos",
@@ -254,7 +258,7 @@
     },
     "automation": {
       "label": "Automatización",
-      "h2": "Cómodo para ti.<br>Cómodo también para tus bots.",
+      "h2": "Fácil de usar.<br>Listo para agentes de IA.",
       "p": [
         "Trimly para Mac incluye la herramienta de línea de comandos trimly. Importar material, marcar clips, aplicar LUTs, guardar en Fotos, ajustar vistas 360°, lanzar cualquier análisis de Encontrar clips, exportar o gestionar espacios de trabajo y ubicaciones NAS: todo lo que hace la app tiene su comando. Ideal tanto para tus propios scripts como para dejar que un agente de IA organice tus videos.",
         "Atajos y AppleScript son igual de completos y cubren toda la aplicación, no solo cuatro acciones sueltas. Usa Atajos en iPhone y iPad; en el Mac, AppleScript brilla cuando necesitas actuar sobre la ventana que tienes delante.",
@@ -315,7 +319,7 @@
       "legacy": "¿Compraste Trimly durante la versión 1.x? Al actualizar a 2.0 obtienes la versión completa automáticamente, sin pagar ni un céntimo más."
     },
     "closing": {
-      "h2": "La próxima vez que salgas,<br>déjalo grabando sin miedo.",
+      "h2": "La próxima vez que salgas,<br>Déjalo grabando sin miedo.",
       "p": "Al volver, abre Fotos y encuentra solo esos pocos minutos que de verdad querías guardar.",
       "fine": "Descarga gratis · Pago único · Sin suscripciones"
     }

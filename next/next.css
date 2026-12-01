@@ -1027,7 +1027,7 @@ a { color: inherit; }
 .wf {
     --c: var(--clip-1);
     position: relative;
-    padding-block: clamp(56px, 8vw, 96px);
+    padding-block: clamp(40px, 6vw, 72px);
     padding-inline-start: 40px;
     border-inline-start: 2px solid color-mix(in srgb, var(--playhead) 55%, transparent);
     background: repeating-linear-gradient(180deg, color-mix(in srgb, var(--playhead) 40%, transparent) 0 1px, transparent 1px 14px) 0 0 / 7px 100% no-repeat;
@@ -1806,11 +1806,12 @@ a { color: inherit; }
 /* Devices: sharing a workspace */
 .wf-collab {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 32px;
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
 }
-.wf-collab .shot { margin: 0; }
+.wf-collab > div { max-width: 900px; }
+.wf-collab .shot { width: min(100%, 900px); margin: 0 auto; }
 .wf-collab .wf-sub { margin-block-start: 0; }
 
 /* Automation: the CLI across the top, Shortcuts and AppleScript side by side below */
