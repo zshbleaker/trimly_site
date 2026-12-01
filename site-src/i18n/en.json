@@ -318,12 +318,12 @@
         },
         {
           "name": "Full trial",
-          "price": "3 days",
+          "price": "7 days",
           "p": "Every feature unlocked, including on-device intelligence, NAS, shared workspaces, and automation. No auto-charge."
         },
         {
           "name": "Full version",
-          "price": "[price TBD]",
+          "price": "$4.99",
           "p": "Pay once, unlocked for good. Export, write back to Photos, and every feature across all Apple platforms."
         }
       ],
@@ -367,7 +367,7 @@
           },
           {
             "q": "How is Trimly priced?",
-            "a": "<p>Starting with 2.0, Trimly is free to download. You get a 3-day full trial with no automatic charge when it ends. After that, pay once to unlock the full version for good, with no subscription. One purchase covers iPhone, iPad, Mac, and Apple&nbsp;TV.</p>"
+            "a": "<p>Starting with 2.0, Trimly is free to download. You get a 7-day full trial with no automatic charge when it ends. After that, pay $4.99 once to unlock the full version for good, with no subscription. One purchase covers iPhone, iPad, Mac, and Apple&nbsp;TV.</p>"
           },
           {
             "q": "What can I do without paying?",
@@ -481,7 +481,7 @@
           },
           {
             "q": "Can I open 360° videos without paying?",
-            "a": "<p>Raw 360° files, MKV/WebM, and PCM are full-version formats. Without paying, they appear in your library but won’t open in the editor. Everything works during the 3-day trial.</p>"
+            "a": "<p>Raw 360° files, MKV/WebM, and PCM are full-version formats. Without paying, they appear in your library but won’t open in the editor. Everything works during the 7-day trial.</p>"
           }
         ]
       },
@@ -555,7 +555,7 @@
         "date": "[release date TBD]",
         "headline": "360° video, shared workspaces, and a new way to buy",
         "new": [
-          "Free to download with a 3-day full trial; pay once to unlock for good, no subscription",
+          "Free to download with a 7-day full trial; pay once to unlock for good, no subscription",
           "Anyone who bought Trimly during 1.x gets the full version automatically",
           "Open raw 360° video from DJI, Insta360, and GoPro cameras: look around, stabilise, and export a view or the full sphere",
           "Quick Look and Finder thumbnails for raw 360° files on Mac",

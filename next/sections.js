@@ -44,6 +44,7 @@
         const prev = gal.querySelector('[data-gal-prev]');
         const next = gal.querySelector('[data-gal-next]');
         const dotsBox = gal.querySelector('[data-gal-dots]');
+        const tabsBox = gal.querySelector('[data-gal-tabs]');
         const tabs = [...gal.querySelectorAll('[data-gal-tabs] button')];
         const rtl = () => getComputedStyle(track).direction === 'rtl';
         // Distance from the track's leading edge to a slide's leading edge, in reading direction.
@@ -88,6 +89,13 @@
             slides.forEach((s, i) => s.classList.toggle('is-current', i === best));
             dots.forEach((d, i) => d.setAttribute('aria-current', String(i === best)));
             tabs.forEach((t, i) => t.setAttribute('aria-current', String(i === best)));
+            if (tabsBox && tabs[best]) {
+                const box = tabsBox.getBoundingClientRect();
+                const tab = tabs[best].getBoundingClientRect();
+                const shift = tab.left < box.left ? tab.left - box.left :
+                    tab.right > box.right ? tab.right - box.right : 0;
+                if (shift) tabsBox.scrollBy({ left: shift, behavior: reduced.matches ? 'auto' : 'smooth' });
+            }
             if (prev) prev.disabled = best === 0;
             if (next) next.disabled = best === slides.length - 1;
         };

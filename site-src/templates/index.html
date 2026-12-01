@@ -214,13 +214,16 @@
                 <h2>{{home.find.h2}}</h2>
                 <p class="wf-copy">{{home.find.copy}}</p>
                 <div class="gal" data-gallery>
-                    <div class="wf-chips gal-tabs" data-gal-tabs aria-label="{{home.find.tabsLabel}}">
-                        <button type="button">{{home.find.tabs.0.chip}}</button>
-                        <button type="button">{{home.find.tabs.1.chip}}</button>
-                        <button type="button">{{home.find.tabs.2.chip}}</button>
-                        <button type="button">{{home.find.tabs.3.chip}}</button>
-                        <button type="button">{{home.find.tabs.4.chip}}</button>
-                        <button type="button">{{home.find.tabs.5.chip}}</button>
+                    <div class="gal-toolbar">
+                        <div class="wf-chips gal-tabs" data-gal-tabs aria-label="{{home.find.tabsLabel}}">
+                            <button type="button">{{home.find.tabs.0.chip}}</button>
+                            <button type="button">{{home.find.tabs.1.chip}}</button>
+                            <button type="button">{{home.find.tabs.2.chip}}</button>
+                            <button type="button">{{home.find.tabs.3.chip}}</button>
+                            <button type="button">{{home.find.tabs.4.chip}}</button>
+                            <button type="button">{{home.find.tabs.5.chip}}</button>
+                        </div>
+                        {{galleryNav}}
                     </div>
                     <div class="gal-track" data-gal-track>
                         <article class="gal-slide">
@@ -248,7 +251,6 @@
                             <p class="gal-cap"><b>{{home.find.tabs.5.name}}</b> {{home.find.tabs.5.p}}</p>
                         </article>
                     </div>
-                    {{galleryNav}}
                 </div>
                 <ul class="wf-points">
                     {{#each home.find.points}}
@@ -275,7 +277,6 @@
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
                         <span>{{home.log.libraryHead}}</span>
-                        <span class="wf-library-action">{{home.log.libraryAction}}</span>
                     </div>
                     <div class="wf-library-grid"><img src="{{root}}img/moment-summit.webp" alt="" style="--i:0"><img src="{{root}}img/moment-zebra.webp" alt="" style="--i:1"><img src="{{root}}img/moment-dance.webp" alt="" style="--i:2"></div>
                 </div>
@@ -507,7 +508,7 @@
                 <p class="wf-copy">{{home.privacy.copy}}</p>
             </section>
 
-            <!-- 13 · PRICING: free download, 3-day trial, one-time purchase -->
+            <!-- 13 · PRICING: free download, 7-day trial, one-time purchase -->
             <section class="wf" id="pricing">
                 <div class="wf-label">{{home.pricing.label}}</div>
                 <h2>{{home.pricing.h2}}</h2>

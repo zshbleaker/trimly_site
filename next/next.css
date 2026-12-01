@@ -310,7 +310,6 @@ a { color: inherit; }
 
 /* Aqua gel: the glossy top half and the darker belly, as on the app's pills and the icon's selection. */
 .btn-store,
-.wf-library-action,
 .wf-chips button,
 .lang,
 .page-chips a {
@@ -318,7 +317,6 @@ a { color: inherit; }
     isolation: isolate;
 }
 .btn-store::before,
-.wf-library-action::before,
 .wf-chips button::before,
 .lang::before,
 .page-chips a::before {
@@ -1370,23 +1368,6 @@ a { color: inherit; }
         radial-gradient(circle at 26px 6px, #ffc130 0 5px, #c48d12 5.5px, transparent 6px),
         radial-gradient(circle at 46px 6px, #2aca44 0 5px, #18942b 5.5px, transparent 6px);
 }
-.wf-library-action {
-    padding: 4px 12px;
-    border-radius: 999px;
-    border: 1px solid var(--aqua-edge);
-    background: linear-gradient(180deg, var(--aqua-top), var(--aqua-mid) 55%, var(--aqua-low));
-    color: #fff;
-    font-weight: 700;
-    font-size: 12px;
-    text-shadow: 0 -1px 0 rgba(10, 50, 110, 0.55), 0 0 3px rgba(10, 60, 130, 0.45);
-    box-shadow: 0 1px 2px rgba(20, 60, 120, 0.25);
-    --sheen: rgba(255, 255, 255, 0.28);
-    /* A pill stays one line: wrapped, the capsule turns into a blob */
-    max-width: 100%;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
 .wf-library-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1583,7 +1564,6 @@ a { color: inherit; }
     .wf-visual:not(.wf-library) { padding: 18px 16px; }
     .wf-note { padding-inline-start: 40px; background-size: auto, 100% 22px, auto; }
     .wf-library-head { gap: 8px; padding: 8px 10px; }
-    .wf-library-action { font-size: 11px; padding: 4px 10px; }
     .wf-library-grid { grid-template-columns: repeat(3, 1fr); padding: 8px; }
 
 }
@@ -1666,7 +1646,7 @@ a { color: inherit; }
 .shot-phone .shot-ph { padding: 12px; font-size: 12px; }
 
 /* 360: the three raw formats as file chips */
-.wf-cams { display: flex; flex-wrap: wrap; gap: 10px; margin-block-start: 24px; }
+.wf-cams { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 24px 12px; }
 .wf-cams span {
     display: inline-flex;
     align-items: baseline;
@@ -2173,6 +2153,7 @@ a { color: inherit; }
 .gal-media > .shot-phone { border-radius: 26px; }
 .gal-media > .shot-mac { border-radius: 12px; }
 .gal-media-visual { padding: clamp(18px, 4vw, 48px); }
+#automation .gal-media-visual { flex: 1; }
 .gal-media-visual > * { width: 100%; max-width: 720px; }
 .gal-media-visual .wf-term { font-size: 13px; padding: 20px 22px; }
 .gal-media-visual .wf-shortcut { max-width: 440px; }
@@ -2184,7 +2165,8 @@ a { color: inherit; }
     line-height: 1.65;
     color: var(--ink-2);
 }
-.gal-cap b { color: var(--ink); margin-inline-end: 0.3em; }
+.gal-cap b { color: var(--ink); }
+.gal-cap b::after { content: ""; display: block; }
 .gal-cap .wf-chip { margin: 0; margin-inline-end: 0.5em; vertical-align: 0.1em; font-size: 11px; }
 .gal-cap .wf-chip + b, .gal-cap b { font-weight: 700; }
 
@@ -2262,7 +2244,12 @@ a { color: inherit; }
 }
 
 /* Find: the analysis chips double as the gallery's index */
-.gal-tabs { margin-block-end: 14px; }
+.gal-toolbar { display: flex; align-items: center; gap: 16px; margin-block-end: 14px; }
+.gal-toolbar .gal-nav { flex: none; margin: 0; }
+.gal-toolbar .gal-dots { display: none; }
+.gal-tabs { flex: 1; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-block: 4px; }
+.gal-tabs::-webkit-scrollbar { display: none; }
+.gal-tabs button { flex: none; }
 
 @media (max-width: 680px) {
     .gal { --slide-w: 84%; }
@@ -2271,9 +2258,6 @@ a { color: inherit; }
     .gal-media-visual .wf-term { padding: 14px; font-size: 11.5px; overflow: visible; }
     .gal-media-visual .wf-term code { min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
     .gal-cap { font-size: 15px; }
-    .gal-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline-end: calc(-1 * var(--bleed)); padding-block: 4px; }
-    .gal-tabs::-webkit-scrollbar { display: none; }
-    .gal-tabs button { flex: none; }
 }
 @media (prefers-reduced-motion: reduce) {
     .gal-slide, .gal-dots button { transition: none; }
@@ -2316,7 +2300,6 @@ a { color: inherit; }
 .more-btn:hover::before { transform: rotate(90deg); }
 .more-btn:focus-visible { outline: 2px solid var(--aqua-mid); outline-offset: 2px; }
 .gal + .more-btn, .wf-points + .more-btn { margin-block-start: 20px; }
-.wf-summary { max-width: 40em; }
 .wf-summary + .more-btn { margin-block-start: 16px; }
 @media (prefers-color-scheme: dark) {
     .more-btn { background: linear-gradient(180deg, color-mix(in srgb, var(--card) 80%, #fff), var(--card)); }

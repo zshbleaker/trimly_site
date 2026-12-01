@@ -318,12 +318,12 @@
         },
         {
           "name": "Prueba completa",
-          "price": "3 días",
+          "price": "7 días",
           "p": "Todas las funciones abiertas, incluida la inteligencia local, NAS, espacios compartidos y automatización. Sin cobro automático."
         },
         {
           "name": "Versión completa",
-          "price": "[precio por confirmar]",
+          "price": "$4.99",
           "p": "Pago único, desbloqueo permanente. Exportación, guardado en Fotos y todas las funciones en todas las plataformas."
         }
       ],
@@ -367,7 +367,7 @@
           },
           {
             "q": "¿Cuánto cuesta Trimly?",
-            "a": "<p>A partir de la versión 2.0, Trimly se descarga gratis. Tienes 3 días de prueba completa sin cobros automáticos al terminar. Después, un pago único desbloquea la versión completa para siempre, sin suscripciones. Una compra cubre iPhone, iPad, Mac y Apple&nbsp;TV.</p>"
+            "a": "<p>A partir de la versión 2.0, Trimly se descarga gratis. Tienes 7 días de prueba completa sin cobros automáticos al terminar. Después, un pago único de $4.99 desbloquea la versión completa para siempre, sin suscripciones. Una compra cubre iPhone, iPad, Mac y Apple&nbsp;TV.</p>"
           },
           {
             "q": "¿Qué puedo hacer sin pagar?",
@@ -481,7 +481,7 @@
           },
           {
             "q": "¿Puedo abrir videos 360° sin pagar?",
-            "a": "<p>Los archivos 360° originales, MKV/WebM y PCM son formatos de la versión completa. Sin pagar aparecen en tu biblioteca, pero no se abren en el editor. Durante la prueba de 3 días funcionan todos.</p>"
+            "a": "<p>Los archivos 360° originales, MKV/WebM y PCM son formatos de la versión completa. Sin pagar aparecen en tu biblioteca, pero no se abren en el editor. Durante la prueba de 7 días funcionan todos.</p>"
           }
         ]
       },
@@ -555,7 +555,7 @@
         "date": "[fecha de lanzamiento por definir]",
         "headline": "Vídeo 360°, espacios compartidos y una nueva forma de comprar",
         "new": [
-          "Descarga gratuita con 3 días de prueba completa; después, un solo pago para desbloquearlo para siempre, sin suscripción",
+          "Descarga gratuita con 7 días de prueba completa; después, un solo pago para desbloquearlo para siempre, sin suscripción",
           "Quien compró Trimly en la era 1.x obtiene la versión completa automáticamente",
           "Abre vídeo 360° de DJI, Insta360 y GoPro: mira alrededor, estabiliza y exporta una vista o la esfera completa",
           "Quick Look y miniaturas del Finder para archivos 360° en bruto en Mac",
