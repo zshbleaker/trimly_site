@@ -1613,10 +1613,17 @@ a { color: inherit; }
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(40, 30, 15, 0.1), 0 22px 50px rgba(40, 30, 15, 0.16);
 }
 .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.collab-layout > .shot { width: min(100%, 600px); margin-block-start: 20px; }
+.collab-layout > .shot { margin-block-start: 20px; }
 .collab-copy > .wf-points { grid-template-columns: 1fr; }
 @media (min-width: 769px) {
-    .collab-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+    .collab-layout {
+        display: grid;
+        grid-template-columns: min(44%, 38rem) minmax(0, 1fr);
+        gap: 24px;
+        align-items: start;
+        /* Match the device cards when they fit, up to the page gutter. */
+        inline-size: min(var(--devices-gallery-width, 100%), calc(100% + max(0px, (100vw - var(--max-w)) / 2)));
+    }
     .collab-layout > .shot { margin: 0; }
 }
 .shot-empty {
@@ -1845,9 +1852,8 @@ a { color: inherit; }
 
 .foot-brand .brand { font-size: 20px; }
 .foot-brand .brand img { border-radius: 9px; }
-.foot-tagline { margin-block: 8px 18px; color: var(--ink-2); font-family: var(--hand); font-size: 19px; }
-.foot-brand .btn-store svg { width: 15px; height: 15px; }
-.foot-platforms { margin-block-start: 12px; font-size: 12.5px; color: var(--ink-3); }
+.foot-copy { margin-block-start: 8px; font-size: 11.5px; color: var(--ink-3); }
+.foot-copy a { color: var(--ink-2); }
 
 .foot-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .foot-cols h2 {
@@ -1865,13 +1871,6 @@ a { color: inherit; }
 .foot-cols a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--playhead); text-underline-offset: 3px; }
 .foot-cols a[aria-current="page"] { color: var(--ink); font-weight: 700; }
 
-.foot-bottom {
-    max-width: var(--max-w);
-    margin: 40px auto 0;
-    padding-block-start: 24px;
-    border-block-start: 1px solid var(--line);
-    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset;
-}
 .page-chips a {
     padding: 5px 12px;
     border-radius: 999px;
@@ -1884,8 +1883,6 @@ a { color: inherit; }
     text-shadow: var(--emboss);
 }
 @media (prefers-color-scheme: dark) { .page-chips a { --sheen: rgba(255, 255, 255, 0.12); } }
-.foot-copy { font-size: 11.5px; color: var(--ink-3); }
-.foot-copy a { color: var(--ink-2); }
 
 @media (max-width: 860px) {
     .foot-inner { grid-template-columns: 1fr; }
@@ -2086,20 +2083,20 @@ a { color: inherit; }
 }
 :lang(ar) :is(.wf-label, .page-eyebrow, .foot-cols h2, .release h3, .wf-scenes span, .wf-chip) { letter-spacing: 0; }
 /* Handwriting in CJK reads better a touch larger */
-:is(:lang(zh), :lang(ja), :lang(ko)) :is(.tag, .wf-devices small, .foot-tagline) { font-size: 1.12em; }
+:is(:lang(zh), :lang(ja), :lang(ko)) :is(.tag, .wf-devices small) { font-size: 1.12em; }
 
 /* ---------- Galleries: one point and its picture at a time, swiped sideways ---------- */
 
 .gal {
     /* How far the track may run past the column to the viewport edge, Apple-style */
     --bleed: calc((100vw - min(100vw, var(--max-w))) / 2 + var(--page-x));
-    --slide-w: min(72%, 720px, (100svh - 380px) * 1.6);
+    --slide-w: min(72%, 720px, max(240px, (100svh - 380px) * 1.6));
     /* Portrait slides share one stage height and take their width from it */
     --stage-h: clamp(300px, 100svh - 420px, 440px);
     position: relative;
     margin-block-start: 30px;
 }
-@media (width < 861px) { #devices .gal { --slide-w: min(60%, 600px, (100svh - 380px) * 1.35); } }
+@media (width < 861px) { #devices .gal { --slide-w: min(60%, 600px, max(240px, (100svh - 380px) * 1.35)); } }
 @media (max-width: 680px) { #devices .gal { --slide-w: 76%; } }
 .gal-track {
     display: flex;
@@ -2115,6 +2112,7 @@ a { color: inherit; }
     cursor: grab;
 }
 .gal-track::-webkit-scrollbar { display: none; }
+.gal.is-static .gal-track { overflow: clip; cursor: default; }
 .gal-track.is-dragging { scroll-snap-type: none; cursor: grabbing; user-select: none; }
 .gal-track.is-dragging * { pointer-events: none; }
 .gal-slide {
@@ -2126,10 +2124,9 @@ a { color: inherit; }
     scroll-snap-align: start;
     transition: opacity 0.45s var(--ease-out);
 }
-.gal.is-ready .gal-slide:not(.is-current) { opacity: 0.5; }
-.gal.is-ready .gal-slide:not(.is-current):hover { opacity: 0.8; }
-/* Several portrait slides are in view at once, so none of them is dimmed */
-.gal:has(.shot-phone).is-ready .gal-slide:not(.is-current) { opacity: 1; }
+/* Keep fully visible galleries and galleries with portrait slides at full opacity. */
+.gal.is-ready:not(.is-static, :has(.shot-phone)) .gal-slide:not(.is-current) { opacity: 0.5; }
+.gal.is-ready:not(.is-static, :has(.shot-phone)) .gal-slide:not(.is-current):hover { opacity: 0.8; }
 .gal-slide:has(> .gal-media > .shot-phone) { flex-basis: calc(var(--stage-h) * 0.62); }
 .gal-slide:has(> .gal-media > .shot-mac) { flex-basis: calc(var(--stage-h) * 0.95); }
 .gal-slide:has(> .gal-media > :is(.shot-phone, .shot-mac)) { max-width: 86%; }
@@ -2590,8 +2587,9 @@ a { color: inherit; }
     cursor: pointer;
     transition: width 0.35s var(--ease-out), background-color 0.35s;
 }
-.gal-dots button:hover { background: color-mix(in srgb, var(--ink) 50%, transparent); }
+.gal-dots button:hover:not(:disabled) { background: color-mix(in srgb, var(--ink) 50%, transparent); }
 .gal-dots button[aria-current="true"] { width: 26px; background: var(--ink); }
+.gal-dots button:disabled, .gal-tabs button:disabled { cursor: default; }
 .gal-dots button:focus-visible, .gal-arrow:focus-visible { outline: 2px solid var(--aqua-mid); outline-offset: 3px; }
 .gal:has(.gal-tabs) .gal-dots { visibility: hidden; }
 .gal-arrows { display: flex; gap: 10px; }
@@ -2820,14 +2818,7 @@ html:has(dialog.more[open]) { overflow: hidden; }
         margin-block-start: 14px;
     }
     #find .gal { --phone-slide-w: min(86cqw, clamp(280px, 32cqw, 360px)); }
-    .gal-track { --last-slide-w: var(--slide-w); gap: var(--slide-gap); }
-    .gal-track:has(> .gal-slide:last-child > .gal-media > .shot-phone) { --last-slide-w: var(--phone-slide-w); }
-    .gal-track:has(> .gal-slide:last-child > .gal-media > .shot-mac) { --last-slide-w: var(--mac-slide-w); }
-    /* Leave enough scroll room for even the narrowest last slide to align with the others. */
-    .gal-track::after {
-        content: "";
-        flex: 0 0 max(0px, calc(100cqw - var(--last-slide-w) - var(--slide-gap)));
-    }
+    .gal-track { gap: var(--slide-gap); }
     .gal-slide { gap: 10px; }
     .gal-slide:has(> .gal-media > .shot-phone) { flex-basis: var(--phone-slide-w); }
     .gal-slide:has(> .gal-media > .shot-mac) { flex-basis: var(--mac-slide-w); }
@@ -2870,11 +2861,8 @@ html:has(dialog.more[open]) { overflow: hidden; }
     .closing p { margin-block: 12px 18px; }
     .site-foot { margin-block-start: 32px; padding-block-end: 26px; }
     .foot-inner { margin-block-start: 28px; }
-    .foot-tagline { margin-block: 6px 12px; }
-    .foot-platforms { margin-block-start: 8px; }
     .foot-cols h2 { margin-block-end: 8px; }
     .foot-cols li { margin-block: 5px; }
-    .foot-bottom { margin-block-start: 24px; padding-block-start: 14px; }
 
     .page { max-width: 1040px; padding-block: clamp(30px, 5svh, 54px) 20px; }
     .page-head h1 { margin-block: 12px 8px; font-size: clamp(36px, 4vw, 50px); }
@@ -2907,4 +2895,3 @@ html:has(dialog.more[open]) { overflow: hidden; }
 
 /* End the devices gallery at its last card. */
 #devices .gal-track { padding-inline-end: 0; }
-#devices .gal-track::after { content: none; }

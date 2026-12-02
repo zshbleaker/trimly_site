@@ -221,9 +221,7 @@ def footer(s, folder, page, root):
                     <img src="{root}../assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
                     <span>Trimly</span>
                 </a>
-                <p class="foot-tagline">{f["tagline"]}</p>
-                <a class="btn-store btn-small" href="{STORE}">{APPLE_LOGO}<span>{s["common"]["downloadOnAppStore"]}</span></a>
-                <p class="foot-platforms">{f["platforms"]}</p>
+                <p class="foot-copy">&copy; 2026 Trimly · {f["crafted"]} <a href="https://zshbleaker.me" rel="noopener">@zshbleaker</a></p>
             </div>
             <nav class="foot-cols" aria-label="Footer">
                 <div>
@@ -242,9 +240,6 @@ def footer(s, folder, page, root):
                     </ul>
                 </div>
             </nav>
-        </div>
-        <div class="foot-bottom">
-            <p class="foot-copy">&copy; 2026 Trimly · {f["crafted"]} <a href="https://zshbleaker.me" rel="noopener">@zshbleaker</a></p>
         </div>
     </footer>'''
 

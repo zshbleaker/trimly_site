@@ -38,6 +38,7 @@
 (() => {
     // Galleries: one slide at a time, swiped, dragged, or stepped with the arrows, dots or chips.
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const tolerance = 1;
     for (const gal of document.querySelectorAll('[data-gallery]')) {
         const track = gal.querySelector('[data-gal-track]');
         const slides = [...track.children];
@@ -46,15 +47,12 @@
         const dotsBox = gal.querySelector('[data-gal-dots]');
         const tabsBox = gal.querySelector('[data-gal-tabs]');
         const tabs = [...gal.querySelectorAll('[data-gal-tabs] button')];
-        const rtl = () => getComputedStyle(track).direction === 'rtl';
-        // Distance from the track's leading edge to a slide's leading edge, in reading direction.
-        const offset = slide => {
-            const t = track.getBoundingClientRect();
-            const r = slide.getBoundingClientRect();
-            return rtl() ? t.right - r.right : r.left - t.left;
-        };
-        const atEnd = () => Math.abs(track.scrollLeft) >= track.scrollWidth - track.clientWidth - 2;
+        const collabLayout = gal.closest('#devices') ? document.querySelector('#collab .collab-layout') : null;
+        const behavior = () => reduced.matches ? 'auto' : 'smooth';
+        let direction = 1;
+        let positions = [];
         let current = -1;
+        let requested = -1;
 
         const dots = slides.map((slide, i) => {
             const b = document.createElement('button');
@@ -67,21 +65,14 @@
         tabs.forEach((tab, i) => tab.addEventListener('click', () => go(i)));
 
         const go = i => {
-            i = Math.max(0, Math.min(slides.length - 1, i));
-            const by = offset(slides[i]);
-            track.scrollBy({ left: rtl() ? -by : by, behavior: reduced.matches ? 'auto' : 'smooth' });
-        };
-        const update = () => {
-            let best = 0;
-            if (atEnd()) {
-                best = slides.length - 1;
-            } else {
-                let min = Infinity;
-                slides.forEach((s, i) => {
-                    const d = Math.abs(offset(s));
-                    if (d < min) { min = d; best = i; }
-                });
+            if (!positions.at(-1)) {
+                return;
             }
+            requested = Math.max(0, Math.min(slides.length - 1, i));
+            track.scrollTo({ left: direction * positions[requested], behavior: behavior() });
+            update();
+        };
+        const setCurrent = best => {
             if (best === current) {
                 return;
             }
@@ -94,32 +85,81 @@
                 const tab = tabs[best].getBoundingClientRect();
                 const shift = tab.left < box.left ? tab.left - box.left :
                     tab.right > box.right ? tab.right - box.right : 0;
-                if (shift) tabsBox.scrollBy({ left: shift, behavior: reduced.matches ? 'auto' : 'smooth' });
+                if (shift) tabsBox.scrollBy({ left: shift, behavior: behavior() });
             }
-            if (prev) prev.disabled = best === 0;
-            if (next) next.disabled = best === slides.length - 1;
         };
-        prev?.addEventListener('click', () => go(current - 1));
-        next?.addEventListener('click', () => go(current + 1));
+        const update = () => {
+            const left = direction * track.scrollLeft;
+            if (prev) prev.disabled = left <= tolerance;
+            if (next) next.disabled = left >= positions.at(-1) - tolerance;
+
+            // Several cards can share the last reachable position. Keep the one the user selected.
+            if (requested >= 0 && Math.abs(positions[requested] - left) <= tolerance) {
+                setCurrent(requested);
+                requested = -1;
+                return;
+            }
+            let best = Math.max(0, current);
+            positions.forEach((position, i) => {
+                if (Math.abs(position - left) < Math.abs(positions[best] - left)) best = i;
+            });
+            setCurrent(best);
+        };
+        const refresh = () => {
+            direction = getComputedStyle(track).direction === 'rtl' ? -1 : 1;
+            const bounds = slides.map(slide => slide.getBoundingClientRect());
+            const start = direction === 1 ? bounds[0].left : bounds[0].right;
+            const end = direction === 1 ? bounds.at(-1).right : bounds.at(-1).left;
+            // Measure the cards themselves, excluding the page gutter.
+            const contentWidth = direction * (end - start);
+            const fits = contentWidth <= track.clientWidth + tolerance;
+            collabLayout?.style.setProperty('--devices-gallery-width', `${contentWidth}px`);
+            gal.classList.toggle('is-static', fits);
+            dots.forEach(dot => { dot.disabled = fits; });
+            tabs.forEach(tab => { tab.disabled = fits; });
+
+            const max = fits ? 0 : track.scrollWidth - track.clientWidth;
+            positions = bounds.map(rect => {
+                const leading = direction === 1 ? rect.left : rect.right;
+                return Math.min(max, direction * (leading - start));
+            });
+            requested = -1;
+            if (fits) setCurrent(0);
+            update();
+        };
+        const step = forward => {
+            const left = direction * track.scrollLeft;
+            const i = forward
+                ? positions.findIndex(position => position > left + tolerance)
+                : positions.findLastIndex(position => position < left - tolerance);
+            if (i < 0) {
+                return;
+            }
+            // The final arrow lands on the last card when several cards share the end position.
+            go(forward && positions[i] === positions.at(-1) ? slides.length - 1 : i);
+        };
+        prev?.addEventListener('click', () => step(false));
+        next?.addEventListener('click', () => step(true));
         track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-        addEventListener('resize', () => { current = -1; update(); });
+        track.addEventListener('wheel', () => { requested = -1; }, { passive: true });
+        const resizeObserver = new ResizeObserver(refresh);
+        resizeObserver.observe(track);
+        slides.forEach(slide => resizeObserver.observe(slide));
 
         // Arrow keys while focus is inside the gallery.
         gal.addEventListener('keydown', e => {
-            if (e.target.closest('pre')) {
+            if (!positions.at(-1) || e.target.closest('pre') || !['ArrowRight', 'ArrowLeft'].includes(e.key)) {
                 return;
             }
-            const step = { ArrowRight: rtl() ? -1 : 1, ArrowLeft: rtl() ? 1 : -1 }[e.key];
-            if (step) {
-                e.preventDefault();
-                go(current + step);
-            }
+            e.preventDefault();
+            step((e.key === 'ArrowRight') === (direction === 1));
         });
 
         // Mouse drag (touch and trackpads already scroll natively).
         let drag = null;
         track.addEventListener('pointerdown', e => {
-            if (e.pointerType !== 'mouse' || e.button !== 0 || e.target.closest('pre, button, a')) {
+            requested = -1;
+            if (!positions.at(-1) || e.pointerType !== 'mouse' || e.button !== 0 || e.target.closest('pre, button, a')) {
                 return;
             }
             drag = { x: e.clientX, left: track.scrollLeft, start: current, moved: false };
@@ -149,7 +189,7 @@
             // Keep the class until the click that ends the drag has been swallowed.
             setTimeout(() => track.classList.remove('is-dragging'));
             // A flick of 60px is enough to move one slide in that direction.
-            const dx = (e.clientX - x) * (rtl() ? -1 : 1);
+            const dx = (e.clientX - x) * direction;
             const to = dx < -60 ? start + 1 : dx > 60 ? start - 1 : start;
             requestAnimationFrame(() => go(to));
         });
@@ -160,7 +200,7 @@
             }
         }, true);
 
-        update();
+        refresh();
         gal.classList.add('is-ready');
     }
 })();
