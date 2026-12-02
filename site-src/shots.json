@@ -55,10 +55,6 @@
         "ratio": "16/10",
         "spec": "Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角，时间线上有片段"
     },
-    "bay-mac": {
-        "ratio": "16/10",
-        "spec": "Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材"
-    },
     "collab-share": {
         "ratio": "4/3",
         "spec": "Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行"
@@ -114,9 +110,5 @@
     "devices-tv": {
         "ratio": "16/9",
         "spec": "Apple TV · Trimly 的 tvOS 界面"
-    },
-    "devices-handoff": {
-        "ratio": "16/10",
-        "spec": "「继续编辑」小组件 + 接力，在另一台设备上接着剪"
     }
 }

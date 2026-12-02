@@ -21,7 +21,7 @@
     "hero": {
       "eyebrow": "Trimly 2.0 · Graba sin miedo, guarda los recuerdos en Fotos",
       "h1": "Más recuerdos,<br>a tu alcance",
-      "lede": "Los teléfonos y cámaras de hoy lo graban todo, pero el problema llega justo al pulsar detener. Archivos desperdigados y una posproducción tediosa nos quitan las ganas de capturar la vida tal como pasa.<br>Trimly replantea cómo organizas tu material para llevar de vuelta a Fotos solo esos momentos que de verdad volverás a ver.",
+      "lede": "Encuentra los momentos que quieres conservar en tus grabaciones largas. Recórtalos y guárdalos en Fotos.",
       "deskLabel": "Tres clips cortados de una sola grabación larga, cada uno guardado en Fotos con su fecha y lugar originales"
     },
     "prints": [
@@ -251,8 +251,15 @@
         "Interfaz optimizada para iPhone Duo",
         "Diseñada para usar el iPad con teclado y pantalla externos",
         "Y tvOS no se queda atrás",
-        "Compatible con Handoff y el widget Seguir editando para retomar justo donde lo dejaste"
-      ]
+        "Un buen ciudadano en cada plataforma de Apple: puramente nativo, fiel a las tradiciones de cada sistema y construido como un discreto homenaje a los clásicos independientes que marcaron el estándar."
+      ],
+      "citizen": {
+        "label": "Diseño nativo fiel a cada plataforma de Apple",
+        "mac": { "h": "Mac", "p": "Barra de menús · Ventanas" },
+        "ipad": { "h": "iPad", "p": "Vista dividida · Puntero" },
+        "iphone": { "h": "iPhone", "p": "Hojas · Táctil" },
+        "tv": { "h": "Apple TV", "p": "Foco · Salón" }
+      }
     },
     "collab": {
       "label": "Edición colaborativa",
@@ -304,7 +311,14 @@
     "privacy": {
       "label": "Privacidad",
       "h2": "Todo ocurre en tu dispositivo",
-      "copy": "Trimly no requiere registro ni inicio de sesión, y no se conecta a ningún sitio salvo tu propio iCloud y los NAS que tú añadas. Todas las funciones inteligentes corren en local con los frameworks del sistema de Apple, sin analíticas de terceros, anuncios ni IA en la nube."
+      "copy": "Trimly no requiere registro ni inicio de sesión, y no se conecta a ningún sitio salvo tu propio iCloud y los NAS que tú añadas. Todas las funciones inteligentes corren en local con los frameworks del sistema de Apple, sin analíticas de terceros, anuncios ni IA en la nube.",
+      "points": [
+        "No necesitas registrarte ni iniciar sesión, y Trimly no recopila datos personales.",
+        "Tus vídeos permanecen en tus dispositivos; la edición y las funciones inteligentes se ejecutan localmente con los frameworks integrados de Apple.",
+        "iCloud sincroniza los registros de edición y las LUT entre tus dispositivos, pero nunca sube ni sincroniza archivos de vídeo o audio.",
+        "Las conexiones se limitan a tu iCloud y a los NAS que añadas. No hay analítica de terceros, publicidad ni IA en la nube.",
+        "Desarrollado con tecnologías nativas de Apple y una sola biblioteca de terceros."
+      ]
     },
     "pricing": {
       "label": "Precio",

@@ -373,7 +373,6 @@
                         <div><b>{{this.h}}</b>{{this.p}}</div>
                         {{/each}}
                     </div>
-                    {{shot:bay-mac}}
                 </section>
             </div>
         </section>
@@ -404,10 +403,6 @@
                             <div class="gal-media">{{shot:devices-tv}}</div>
                             <p class="gal-cap">{{home.devices.points.2}}</p>
                         </article>
-                        <article class="gal-slide">
-                            <div class="gal-media">{{shot:devices-handoff}}</div>
-                            <p class="gal-cap">{{home.devices.points.3}}</p>
-                        </article>
                     </div>
                     {{galleryNav}}
                 </div>
@@ -417,14 +412,18 @@
             <section class="wf" id="collab">
                 <div class="wf-label">{{home.collab.label}}</div>
                 <h2>{{home.collab.h2}}</h2>
-                <p class="wf-copy">{{home.collab.copy}}</p>
-                {{shot:collab-share}}
-                <ul class="wf-points">
-                    {{#each home.collab.points}}
-                    <li>{{this}}</li>
-                    {{/each}}
-                </ul>
-                <button type="button" class="more-btn" data-more="collab-more">{{home.collab.moreLabel}}</button>
+                <div class="collab-layout">
+                    <div class="collab-copy">
+                        <p class="wf-copy">{{home.collab.copy}}</p>
+                        <ul class="wf-points">
+                            {{#each home.collab.points}}
+                            <li>{{this}}</li>
+                            {{/each}}
+                        </ul>
+                        <button type="button" class="more-btn" data-more="collab-more">{{home.collab.moreLabel}}</button>
+                    </div>
+                    {{shot:collab-share}}
+                </div>
                 <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
                     <div class="more-sheet">
                         <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
@@ -444,30 +443,25 @@
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term" dir="ltr"><code><span class="c"># {{home.automation.cli.comment}}</span>
+                            <pre class="wf-term" dir="ltr"><code><span class="c"># {{home.automation.cli.comment}}</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language {{home.automation.cli.language}}
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query '{{home.automation.cli.query}}'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label '{{home.automation.cli.label}}'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album '{{home.automation.cli.album}}' --json</code></pre>
-                            </div>
                             <p class="gal-cap"><b>{{home.automation.cards.0}}</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <div class="wf-shortcut">
-                                    <p class="wf-shortcut-name">{{home.automation.shortcutName}}</p>
-                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>{{home.automation.actions.0}}</span></div>
-                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>{{home.automation.actions.1}}</span></div>
-                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>{{home.automation.actions.2}}</span></div>
-                                </div>
+                            <div class="wf-shortcut">
+                                <p class="wf-shortcut-name">{{home.automation.shortcutName}}</p>
+                                <div class="wf-action"><i style="--c:#f2a33a"></i><span>{{home.automation.actions.0}}</span></div>
+                                <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>{{home.automation.actions.1}}</span></div>
+                                <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>{{home.automation.actions.2}}</span></div>
                             </div>
                             <p class="gal-cap"><b>{{home.automation.cards.1}}</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- {{home.automation.scriptComment}}</span>
+                            <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- {{home.automation.scriptComment}}</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -476,7 +470,6 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                            </div>
                             <p class="gal-cap"><b>{{home.automation.cards.2}}</b></p>
                         </article>
                     </div>
@@ -505,7 +498,11 @@
             <section class="wf" id="privacy">
                 <div class="wf-label">{{home.privacy.label}}</div>
                 <h2>{{home.privacy.h2}}</h2>
-                <p class="wf-copy">{{home.privacy.copy}}</p>
+                <ul class="wf-points">
+                    {{#each home.privacy.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
+                </ul>
             </section>
 
             <!-- 13 · PRICING: free download, 7-day trial, one-time purchase -->

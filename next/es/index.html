@@ -15,7 +15,7 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css?v=4bc06e4d8c">
+    <link rel="stylesheet" href="../next.css?v=5f3c07d8cc">
     <script defer src="../hero.js?v=456a5cea92"></script>
     <script defer src="../sections.js?v=91977f4336"></script>
 </head>
@@ -47,7 +47,7 @@
             <div class="hero-grid">
                 <div class="hero-copy">
                     <h1>Más recuerdos,<br>a tu alcance</h1>
-                    <p class="lede">Los teléfonos y cámaras de hoy lo graban todo, pero el problema llega justo al pulsar detener. Archivos desperdigados y una posproducción tediosa nos quitan las ganas de capturar la vida tal como pasa.<br>Trimly replantea cómo organizas tu material para llevar de vuelta a Fotos solo esos momentos que de verdad volverás a ver.</p>
+                    <p class="lede">Encuentra los momentos que quieres conservar en tus grabaciones largas. Recórtalos y guárdalos en Fotos.</p>
                     <div class="cta-row">
                         <a class="btn-store" href="https://apps.apple.com/app/id6773276396">
                             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -560,13 +560,6 @@
                         <div><b>Edita directo desde el NAS</b>Reproduce y recorta por SMB o WebDAV sin tener que descargar decenas de gigabytes a tu dispositivo.</div>
                         <div><b>Listo para editores pro</b>Exporta proyectos FCPXML y EDL, y guarda las transcripciones como subtítulos SRT.</div>
                     </div>
-                    <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="El editor en modo oscuro en el Mac con material HDR abierto desde un NAS">
-                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
-                        <span class="shot-tag">截图待补</span>
-                        <code>img/shots/bay-mac.webp</code>
-                        <p>Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材</p>
-                    </div>
-                </figure>
                 </section>
             </div>
         </section>
@@ -615,16 +608,6 @@
                 </figure></div>
                             <p class="gal-cap">Y tvOS no se queda atrás</p>
                         </article>
-                        <article class="gal-slide">
-                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
-                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
-                        <span class="shot-tag">截图待补</span>
-                        <code>img/shots/devices-handoff.webp</code>
-                        <p>「继续编辑」小组件 + 接力，在另一台设备上接着剪</p>
-                    </div>
-                </figure></div>
-                            <p class="gal-cap">Compatible con Handoff y el widget Seguir editando para retomar justo donde lo dejaste</p>
-                        </article>
                     </div>
                     <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Anterior"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Siguiente"></button></div></div>
                 </div>
@@ -634,20 +617,24 @@
             <section class="wf" id="collab">
                 <div class="wf-label">Edición colaborativa</div>
                 <h2>Viajad juntos,<br>Elegid juntos</h2>
-                <p class="wf-copy">Al volver de un viaje cada uno trae un montón de videos y seleccionarlos a solas agota. Comparte el espacio de trabajo del viaje en Trimly con tus compañeros de ruta para revisar juntos el mismo material; en cuanto alguien marca un clip o cambia una etiqueta, los demás lo ven enseguida.</p>
-                <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="Un espacio de trabajo de viaje compartido con los compañeros de ruta">
+                <div class="collab-layout">
+                    <div class="collab-copy">
+                        <p class="wf-copy">Al volver de un viaje cada uno trae un montón de videos y seleccionarlos a solas agota. Comparte el espacio de trabajo del viaje en Trimly con tus compañeros de ruta para revisar juntos el mismo material; en cuanto alguien marca un clip o cambia una etiqueta, los demás lo ven enseguida.</p>
+                        <ul class="wf-points">
+                            <li>Cada persona conserva su propia copia del material; Trimly empareja los videos por su contenido aunque los nombres de archivo sean distintos</li>
+                            <li>Las ediciones de todos se sincronizan por iCloud y puedes dejar de compartir en cualquier momento</li>
+                            <li>Tu biblioteca predeterminada sigue siendo privada; solo los espacios de trabajo que decidas compartir serán visibles para tus amigos</li>
+                        </ul>
+                        <button type="button" class="more-btn" data-more="collab-more">Qué se comparte</button>
+                    </div>
+                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="Un espacio de trabajo de viaje compartido con los compañeros de ruta">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/collab-share.webp</code>
                         <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
                     </div>
                 </figure>
-                <ul class="wf-points">
-                    <li>Cada persona conserva su propia copia del material; Trimly empareja los videos por su contenido aunque los nombres de archivo sean distintos</li>
-                    <li>Las ediciones de todos se sincronizan por iCloud y puedes dejar de compartir en cualquier momento</li>
-                    <li>Tu biblioteca predeterminada sigue siendo privada; solo los espacios de trabajo que decidas compartir serán visibles para tus amigos</li>
-                </ul>
-                <button type="button" class="more-btn" data-more="collab-more">Qué se comparte</button>
+                </div>
                 <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
                     <div class="more-sheet">
                         <button type="button" class="more-close" data-more-close aria-label="Cerrar"></button>
@@ -667,30 +654,25 @@
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term" dir="ltr"><code><span class="c"># De vuelta del viaje: organiza en Fotos el material del NAS</span>
+                            <pre class="wf-term" dir="ltr"><code><span class="c"># De vuelta del viaje: organiza en Fotos el material del NAS</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language es-ES
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query 'feliz cumpleaños'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label 'Soplar las velas'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album 'Viajes' --json</code></pre>
-                            </div>
                             <p class="gal-cap"><b>Línea de comandos · Mac</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <div class="wf-shortcut">
-                                    <p class="wf-shortcut-name">De vuelta del viaje</p>
-                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>Buscar videos de Fotos · Últimos 7 días</span></div>
-                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>Guardar LUT en Fotos · Apple Log 2 → Rec.&nbsp;709</span></div>
-                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>Exportar clips · A Fotos</span></div>
-                                </div>
+                            <div class="wf-shortcut">
+                                <p class="wf-shortcut-name">De vuelta del viaje</p>
+                                <div class="wf-action"><i style="--c:#f2a33a"></i><span>Buscar videos de Fotos · Últimos 7 días</span></div>
+                                <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>Guardar LUT en Fotos · Apple Log 2 → Rec.&nbsp;709</span></div>
+                                <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>Exportar clips · A Fotos</span></div>
                             </div>
                             <p class="gal-cap"><b>Atajos · iPhone, iPad, Mac</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- Pulsa un atajo mientras ves un video para guardar los últimos 10 segundos como clip</span>
+                            <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- Pulsa un atajo mientras ves un video para guardar los últimos 10 segundos como clip</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -699,7 +681,6 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                            </div>
                             <p class="gal-cap"><b>AppleScript · Mac</b></p>
                         </article>
                     </div>
@@ -729,7 +710,13 @@
             <section class="wf" id="privacy">
                 <div class="wf-label">Privacidad</div>
                 <h2>Todo ocurre en tu dispositivo</h2>
-                <p class="wf-copy">Trimly no requiere registro ni inicio de sesión, y no se conecta a ningún sitio salvo tu propio iCloud y los NAS que tú añadas. Todas las funciones inteligentes corren en local con los frameworks del sistema de Apple, sin analíticas de terceros, anuncios ni IA en la nube.</p>
+                <ul class="wf-points">
+                    <li>No necesitas registrarte ni iniciar sesión, y Trimly no recopila datos personales.</li>
+                    <li>Tus vídeos permanecen en tus dispositivos; la edición y las funciones inteligentes se ejecutan localmente con los frameworks integrados de Apple.</li>
+                    <li>iCloud sincroniza los registros de edición y las LUT entre tus dispositivos, pero nunca sube ni sincroniza archivos de vídeo o audio.</li>
+                    <li>Las conexiones se limitan a tu iCloud y a los NAS que añadas. No hay analítica de terceros, publicidad ni IA en la nube.</li>
+                    <li>Desarrollado con tecnologías nativas de Apple y una sola biblioteca de terceros.</li>
+                </ul>
             </section>
 
             <!-- 13 · PRICING: free download, 7-day trial, one-time purchase -->

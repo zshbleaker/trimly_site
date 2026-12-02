@@ -15,7 +15,7 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css?v=4bc06e4d8c">
+    <link rel="stylesheet" href="../next.css?v=5f3c07d8cc">
     <script defer src="../hero.js?v=456a5cea92"></script>
     <script defer src="../sections.js?v=91977f4336"></script>
 </head>
@@ -47,7 +47,7 @@
             <div class="hero-grid">
                 <div class="hero-copy">
                     <h1>たくさんの<br>思い出を、<br>すぐそばに</h1>
-                    <p class="lede">今のスマホもカメラも何でも撮れますが、大変なのはいつも撮ったあと。あちこちに散らばった素材と手間のかかる後処理が、暮らしの記録を素直に楽しむ邪魔をしていました。<br>Trimlyは整理のしかたを見直し、何度でも見返したくなるハイライトを、すっきりと「写真」へ届けます。</p>
+                    <p class="lede">長い動画から残したいシーンを見つけ、切り出して「写真」に保存できます。</p>
                     <div class="cta-row">
                         <a class="btn-store" href="https://apps.apple.com/app/id6773276396">
                             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -560,13 +560,6 @@
                         <div><b>NASの上でそのまま編集</b>SMBやWebDAV経由で直接再生・カットでき、数十GBのファイルをローカルに落とし切る必要がありません。</div>
                         <div><b>プロの編集ソフトへ引き継ぐ</b>FCPXMLやEDLプロジェクトとして書き出せるほか、文字起こしはSRT字幕として保存できます。</div>
                     </div>
-                    <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Macのダークモードのエディタ。NAS上のHDR素材を開いている">
-                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
-                        <span class="shot-tag">截图待补</span>
-                        <code>img/shots/bay-mac.webp</code>
-                        <p>Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材</p>
-                    </div>
-                </figure>
                 </section>
             </div>
         </section>
@@ -615,16 +608,6 @@
                 </figure></div>
                             <p class="gal-cap">tvOSにももちろん対応</p>
                         </article>
-                        <article class="gal-slide">
-                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
-                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
-                        <span class="shot-tag">截图待补</span>
-                        <code>img/shots/devices-handoff.webp</code>
-                        <p>「继续编辑」小组件 + 接力，在另一台设备上接着剪</p>
-                    </div>
-                </figure></div>
-                            <p class="gal-cap">Handoffと「編集を続ける」ウィジェットで、別の端末でも前回の続きからすぐ再開</p>
-                        </article>
                     </div>
                     <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="前へ"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="次へ"></button></div></div>
                 </div>
@@ -634,20 +617,24 @@
             <section class="wf" id="collab">
                 <div class="wf-label">共同編集</div>
                 <h2>みんなで撮って、<br>みんなで選ぶ</h2>
-                <p class="wf-copy">旅から帰ると各自が大量の素材を抱えていて、ひとりで全部見返すのは大変です。Trimlyで旅行のワークスペースを同行の友人に共有すれば、同じ映像をみんなで一緒にチェック可能。誰かが新しいクリップをマークしたりラベルを変えたりすると、ほかのメンバーにもすぐ反映されます。</p>
-                <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="同行の友人に共有した旅行ワークスペース">
+                <div class="collab-layout">
+                    <div class="collab-copy">
+                        <p class="wf-copy">旅から帰ると各自が大量の素材を抱えていて、ひとりで全部見返すのは大変です。Trimlyで旅行のワークスペースを同行の友人に共有すれば、同じ映像をみんなで一緒にチェック可能。誰かが新しいクリップをマークしたりラベルを変えたりすると、ほかのメンバーにもすぐ反映されます。</p>
+                        <ul class="wf-points">
+                            <li>動画ファイルは各自の手元に置いたまま、Trimlyがファイルの中身から同一動画かを判別（ファイル名が違ってもOK）</li>
+                            <li>全員の編集記録をiCloudで同期し、共有はいつでも停止可能</li>
+                            <li>デフォルトのライブラリは非公開のまま。自分が共有を選んだワークスペースだけが相手に見えます</li>
+                        </ul>
+                        <button type="button" class="more-btn" data-more="collab-more">共有されるもの</button>
+                    </div>
+                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="同行の友人に共有した旅行ワークスペース">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/collab-share.webp</code>
                         <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
                     </div>
                 </figure>
-                <ul class="wf-points">
-                    <li>動画ファイルは各自の手元に置いたまま、Trimlyがファイルの中身から同一動画かを判別（ファイル名が違ってもOK）</li>
-                    <li>全員の編集記録をiCloudで同期し、共有はいつでも停止可能</li>
-                    <li>デフォルトのライブラリは非公開のまま。自分が共有を選んだワークスペースだけが相手に見えます</li>
-                </ul>
-                <button type="button" class="more-btn" data-more="collab-more">共有されるもの</button>
+                </div>
                 <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
                     <div class="more-sheet">
                         <button type="button" class="more-close" data-more-close aria-label="閉じる"></button>
@@ -667,30 +654,25 @@
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term" dir="ltr"><code><span class="c"># 旅のあと、NASの映像を「写真」へ整理</span>
+                            <pre class="wf-term" dir="ltr"><code><span class="c"># 旅のあと、NASの映像を「写真」へ整理</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language ja-JP
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query 'お誕生日おめでとう'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label 'ろうそく吹き消し'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album '旅行' --json</code></pre>
-                            </div>
                             <p class="gal-cap"><b>コマンドライン · Mac</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <div class="wf-shortcut">
-                                    <p class="wf-shortcut-name">旅のあと</p>
-                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>「写真」のビデオを検索 · 過去7日間</span></div>
-                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>写真にLUTを保存 · Apple Log 2 → Rec.&nbsp;709</span></div>
-                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>クリップを書き出し · 「写真」へ</span></div>
-                                </div>
+                            <div class="wf-shortcut">
+                                <p class="wf-shortcut-name">旅のあと</p>
+                                <div class="wf-action"><i style="--c:#f2a33a"></i><span>「写真」のビデオを検索 · 過去7日間</span></div>
+                                <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>写真にLUTを保存 · Apple Log 2 → Rec.&nbsp;709</span></div>
+                                <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>クリップを書き出し · 「写真」へ</span></div>
                             </div>
                             <p class="gal-cap"><b>ショートカット · iPhone、iPad、Mac</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 再生中にショートカットキー一発で、直前10秒をクリップとして保存</span>
+                            <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 再生中にショートカットキー一発で、直前10秒をクリップとして保存</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -699,7 +681,6 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                            </div>
                             <p class="gal-cap"><b>AppleScript · Mac</b></p>
                         </article>
                     </div>
@@ -729,7 +710,13 @@
             <section class="wf" id="privacy">
                 <div class="wf-label">プライバシー</div>
                 <h2>完全にローカル処理</h2>
-                <p class="wf-copy">Trimlyはアカウント登録もログインも不要。あなた自身のiCloudと、自分で追加したNAS以外にはどこにも接続しません。スマート機能はすべてApple標準のフレームワークでデバイス上に完結し、サードパーティの解析、広告、クラウドAIは一切ありません。</p>
+                <ul class="wf-points">
+                    <li>アカウント登録やログインは不要。Trimly は個人情報を収集しません。</li>
+                    <li>動画はお使いのデバイスに残り、編集とインテリジェント機能は Apple 標準のフレームワークを使ってローカルで動作します。</li>
+                    <li>iCloud は編集記録と LUT をデバイス間で同期します。動画や音声ファイルはアップロードも同期もしません。</li>
+                    <li>通信先はご自身の iCloud と手動で追加した NAS のみ。第三者の解析、広告、クラウド AI はありません。</li>
+                    <li>Apple のネイティブ技術で開発され、サードパーティ製ライブラリは一つだけです。</li>
+                </ul>
             </section>
 
             <!-- 13 · PRICING: free download, 7-day trial, one-time purchase -->

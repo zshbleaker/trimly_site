@@ -15,7 +15,7 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="../next.css?v=4bc06e4d8c">
+    <link rel="stylesheet" href="../next.css?v=5f3c07d8cc">
     <script defer src="../hero.js?v=456a5cea92"></script>
     <script defer src="../sections.js?v=91977f4336"></script>
 </head>
@@ -47,7 +47,7 @@
             <div class="hero-grid">
                 <div class="hero-copy">
                     <h1>더 많은 추억을,<br>손닿는 곳에</h1>
-                    <p class="lede">요즘 스마트폰과 카메라는 못 찍는 게 없지만, 번거로움은 전부 찍고 난 뒤에 시작됩니다. 여기저기 흩어진 원본과 귀찮은 후처리 때문에 소중한 일상을 마음껏 담기 망설이게 되죠.<br>Trimly는 영상을 정리하는 방식을 새롭게 바꿉니다. 두고두고 다시 꺼내 볼 하이라이트만 깔끔하게 추려 사진 앱에 담아 두세요.</p>
+                    <p class="lede">긴 영상에서 남기고 싶은 장면을 찾아 클립으로 잘라내고 사진 앱에 저장하세요.</p>
                     <div class="cta-row">
                         <a class="btn-store" href="https://apps.apple.com/app/id6773276396">
                             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -560,13 +560,6 @@
                         <div><b>NAS에서 바로 편집</b>SMB나 WebDAV를 통해 수십 GB짜리 파일을 기기로 내려받지 않고도 즉시 재생하고 잘라낼 수 있습니다.</div>
                         <div><b>전문 편집 앱으로 이어서</b>FCPXML과 EDL 프로젝트 내보내기를 지원하며, 스크립트는 SRT 자막 파일로 저장할 수 있습니다.</div>
                     </div>
-                    <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="Mac의 다크 모드 편집기, NAS에 있는 HDR 원본을 연 상태">
-                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
-                        <span class="shot-tag">截图待补</span>
-                        <code>img/shots/bay-mac.webp</code>
-                        <p>Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材</p>
-                    </div>
-                </figure>
                 </section>
             </div>
         </section>
@@ -615,16 +608,6 @@
                 </figure></div>
                             <p class="gal-cap">tvOS도 빠짐없이 지원</p>
                         </article>
-                        <article class="gal-slide">
-                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
-                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
-                        <span class="shot-tag">截图待补</span>
-                        <code>img/shots/devices-handoff.webp</code>
-                        <p>「继续编辑」小组件 + 接力，在另一台设备上接着剪</p>
-                    </div>
-                </figure></div>
-                            <p class="gal-cap">Handoff와 ‘편집 계속하기’ 위젯으로 다른 기기에서도 멈췄던 지점부터 바로 재개</p>
-                        </article>
                     </div>
                     <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="이전"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="다음"></button></div></div>
                 </div>
@@ -634,20 +617,24 @@
             <section class="wf" id="collab">
                 <div class="wf-label">공동 편집</div>
                 <h2>함께 찍고,<br>함께 골라요</h2>
-                <p class="wf-copy">여행을 다녀오면 각자 찍은 영상이 산더미처럼 쌓여 혼자서 다 추려 내기엔 너무 벅찹니다. Trimly에서 여행 작업 공간을 동행한 친구들과 공유해 보세요. 같은 영상을 다 같이 훑어보며 누가 새 클립을 표시하고 이름표를 바꿨는지 모두가 금세 확인할 수 있습니다.</p>
-                <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="함께 여행한 친구들에게 공유한 여행 작업 공간">
+                <div class="collab-layout">
+                    <div class="collab-copy">
+                        <p class="wf-copy">여행을 다녀오면 각자 찍은 영상이 산더미처럼 쌓여 혼자서 다 추려 내기엔 너무 벅찹니다. Trimly에서 여행 작업 공간을 동행한 친구들과 공유해 보세요. 같은 영상을 다 같이 훑어보며 누가 새 클립을 표시하고 이름표를 바꿨는지 모두가 금세 확인할 수 있습니다.</p>
+                        <ul class="wf-points">
+                            <li>영상 파일은 각자 보관한 채로 Trimly가 파일 내용을 비교해 같은 영상인지 판별하므로 파일 이름이 달라도 문제없습니다</li>
+                            <li>iCloud를 통해 모든 사람의 편집 기록이 동기화되며 언제든 공유를 중단할 수 있습니다</li>
+                            <li>기본 보관함은 비공개로 유지되며, 내가 직접 공유한 작업 공간만 친구들에게 보입니다</li>
+                        </ul>
+                        <button type="button" class="more-btn" data-more="collab-more">공유되는 항목</button>
+                    </div>
+                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="함께 여행한 친구들에게 공유한 여행 작업 공간">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/collab-share.webp</code>
                         <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
                     </div>
                 </figure>
-                <ul class="wf-points">
-                    <li>영상 파일은 각자 보관한 채로 Trimly가 파일 내용을 비교해 같은 영상인지 판별하므로 파일 이름이 달라도 문제없습니다</li>
-                    <li>iCloud를 통해 모든 사람의 편집 기록이 동기화되며 언제든 공유를 중단할 수 있습니다</li>
-                    <li>기본 보관함은 비공개로 유지되며, 내가 직접 공유한 작업 공간만 친구들에게 보입니다</li>
-                </ul>
-                <button type="button" class="more-btn" data-more="collab-more">공유되는 항목</button>
+                </div>
                 <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
                     <div class="more-sheet">
                         <button type="button" class="more-close" data-more-close aria-label="닫기"></button>
@@ -667,30 +654,25 @@
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term" dir="ltr"><code><span class="c"># 여행 다녀온 뒤 NAS 영상을 사진 앱으로 정리</span>
+                            <pre class="wf-term" dir="ltr"><code><span class="c"># 여행 다녀온 뒤 NAS 영상을 사진 앱으로 정리</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language ko-KR
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query '생일 축하해'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label '촛불 끄기'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album '여행' --json</code></pre>
-                            </div>
                             <p class="gal-cap"><b>명령줄 · Mac</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <div class="wf-shortcut">
-                                    <p class="wf-shortcut-name">여행 다녀온 뒤</p>
-                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>사진 앱 동영상 찾기 · 최근 7일</span></div>
-                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>사진에 LUT 저장 · Apple Log 2 → Rec.&nbsp;709</span></div>
-                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>클립 내보내기 · 사진 앱으로</span></div>
-                                </div>
+                            <div class="wf-shortcut">
+                                <p class="wf-shortcut-name">여행 다녀온 뒤</p>
+                                <div class="wf-action"><i style="--c:#f2a33a"></i><span>사진 앱 동영상 찾기 · 최근 7일</span></div>
+                                <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>사진에 LUT 저장 · Apple Log 2 → Rec.&nbsp;709</span></div>
+                                <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>클립 내보내기 · 사진 앱으로</span></div>
                             </div>
                             <p class="gal-cap"><b>단축어 · iPhone, iPad, Mac</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 영상 감상 중 단축키 한 번으로 직전 10초를 클립으로 저장</span>
+                            <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- 영상 감상 중 단축키 한 번으로 직전 10초를 클립으로 저장</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -699,7 +681,6 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                            </div>
                             <p class="gal-cap"><b>AppleScript · Mac</b></p>
                         </article>
                     </div>
@@ -729,7 +710,13 @@
             <section class="wf" id="privacy">
                 <div class="wf-label">개인정보 보호</div>
                 <h2>100% 로컬 처리</h2>
-                <p class="wf-copy">Trimly는 회원 가입도 로그인도 필요 없습니다. 사용자 본인의 iCloud와 직접 추가한 NAS 외에는 그 어디에도 연결하지 않습니다. 모든 스마트 기능은 Apple 시스템 내장 프레임워크를 통해 기기 안에서만 처리되며, 서드파티 분석 도구, 광고, 클라우드 AI는 일절 없습니다.</p>
+                <ul class="wf-points">
+                    <li>계정 가입이나 로그인이 필요 없으며 Trimly는 개인 정보를 수집하지 않습니다.</li>
+                    <li>영상은 기기에 남고, 편집과 지능형 기능은 Apple 내장 프레임워크를 사용해 기기에서 실행됩니다.</li>
+                    <li>iCloud는 기기 간에 편집 기록과 LUT만 동기화하며, 영상과 음성 파일은 업로드하거나 동기화하지 않습니다.</li>
+                    <li>네트워크 연결은 본인의 iCloud와 직접 추가한 NAS로 제한됩니다. 제3자 분석, 광고, 클라우드 AI는 없습니다.</li>
+                    <li>Apple의 네이티브 기술로 개발했으며 서드파티 라이브러리는 단 하나만 사용합니다.</li>
+                </ul>
             </section>
 
             <!-- 13 · PRICING: free download, 7-day trial, one-time purchase -->

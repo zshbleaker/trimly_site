@@ -21,7 +21,7 @@
     "hero": {
       "eyebrow": "Trimly 2.0 · Shoot freely, keep the memories in Photos",
       "h1": "More memories,<br>within reach",
-      "lede": "Today’s phones and cameras can capture anything, but the hassle is everything that happens after. Scattered files and tedious post-processing get in the way of actually enjoying what we record.<br>Trimly rethinks how you sort through it all, bringing the moments you’ll actually revisit neatly back into Photos.",
+      "lede": "Find the moments worth keeping in long recordings. Trim them into clips and save them back to Photos.",
       "deskLabel": "Three clips cut from one long recording, each saved back to Photos with the date and place it was shot"
     },
     "prints": [
@@ -251,8 +251,15 @@
         "A layout tuned for iPhone Duo",
         "Designed for iPad with an external keyboard and display",
         "tvOS gets the same attention",
-        "Handoff and the Continue Editing widget let you resume right where you left off"
-      ]
+        "A good citizen of every Apple platform—purely native, faithful to each system’s own traditions, and built in quiet homage to the timeless indie classics that set the bar."
+      ],
+      "citizen": {
+        "label": "Native craft across Apple platforms",
+        "mac": { "h": "Mac", "p": "Menu bar · Multi-window" },
+        "ipad": { "h": "iPad", "p": "Split view · Pointer" },
+        "iphone": { "h": "iPhone", "p": "Sheets · Touch" },
+        "tv": { "h": "Apple TV", "p": "Focus · Living room" }
+      }
     },
     "collab": {
       "label": "Collaboration",
@@ -304,7 +311,14 @@
     "privacy": {
       "label": "Privacy",
       "h2": "Purely on-device",
-      "copy": "Trimly requires no sign-up or login and connects nowhere except your own iCloud and any NAS you add yourself. Every smart feature runs locally using Apple’s built-in frameworks, with no third-party analytics, ads, or cloud AI."
+      "copy": "Trimly requires no sign-up or login and connects nowhere except your own iCloud and any NAS you add yourself. Every smart feature runs locally using Apple’s built-in frameworks, with no third-party analytics, ads, or cloud AI.",
+      "points": [
+        "No account or sign-in is required, and Trimly collects no personal data.",
+        "Your videos stay on your devices; editing and intelligent features run locally using Apple’s built-in frameworks.",
+        "iCloud syncs editing records and LUTs between your devices; video and audio files are never uploaded or synced.",
+        "Network connections are limited to your own iCloud and NAS devices you add. There are no third-party analytics, ads, or cloud AI.",
+        "Built with Apple’s native technologies, with only one third-party library."
+      ]
     },
     "pricing": {
       "label": "Pricing",

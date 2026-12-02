@@ -14,7 +14,6 @@
 | `find-workbench` | 16:10 | 本地智能 | Mac · 找片段窗口，一段 5–15 分钟、有人声 / 笑声 / 动物 / 画面文字的录像 |
 | `log-compare` | 16:9 | Log | Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比 |
 | `spherical-editor` | 16:10 | 360° 全景 | Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角 |
-| `bay-mac` | 16:10 | 画质与格式（深色区） | Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材 |
 | `collab-share` | 4:3 | 多设备与协作 | Mac 或 iPad · 共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行 |
 | `photos-typical` | 16:10 | 在「照片」里（滑动卡片） | 对照组 · 系统相册「最近项目」，一段用别的 App 导出的片段孤零零排在「今天」，信息面板里没有地点和机型 |
 | `photos-timezone` | 16:10 | 在「照片」里（滑动卡片） | 系统相册信息面板 · 一段在外地拍的片段，时间显示为当地时区（带时区标注） |
@@ -29,7 +28,6 @@
 | `devices-duo` | 16:10 | 多设备（滑动卡片） | iPhone Duo · Trimly 编辑器的专属布局 |
 | `devices-ipad` | 16:10 | 多设备（滑动卡片） | iPad 外接键盘和显示器 · Trimly 编辑器 |
 | `devices-tv` | 16:9 | 多设备（滑动卡片） | Apple TV · Trimly 的 tvOS 界面 |
-| `devices-handoff` | 16:10 | 多设备（滑动卡片） | 「继续编辑」小组件 + 接力，在另一台设备上接着剪 |
 
 滑动卡片（gallery）里的截图会放在 16:10 的底板上：横图铺满，手机竖图和 `photos-project` 居中显示。
 

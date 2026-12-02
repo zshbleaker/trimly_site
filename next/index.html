@@ -15,7 +15,7 @@
     <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/next/ar/">
     <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/next/">
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="next.css?v=4bc06e4d8c">
+    <link rel="stylesheet" href="next.css?v=5f3c07d8cc">
     <script defer src="hero.js?v=456a5cea92"></script>
     <script defer src="sections.js?v=91977f4336"></script>
 </head>
@@ -47,7 +47,7 @@
             <div class="hero-grid">
                 <div class="hero-copy">
                     <h1>More memories,<br>within reach</h1>
-                    <p class="lede">Today’s phones and cameras can capture anything, but the hassle is everything that happens after. Scattered files and tedious post-processing get in the way of actually enjoying what we record.<br>Trimly rethinks how you sort through it all, bringing the moments you’ll actually revisit neatly back into Photos.</p>
+                    <p class="lede">Find the moments worth keeping in long recordings. Trim them into clips and save them back to Photos.</p>
                     <div class="cta-row">
                         <a class="btn-store" href="https://apps.apple.com/app/id6773276396">
                             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -560,13 +560,6 @@
                         <div><b>Edit straight off a NAS</b>Play and cut over SMB or WebDAV without pulling tens of gigabytes down to your device first.</div>
                         <div><b>Hand off to pro editors</b>Export FCPXML and EDL projects, and save transcripts as SRT subtitles.</div>
                     </div>
-                    <figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="The dark editor on Mac with HDR footage from a NAS">
-                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
-                        <span class="shot-tag">截图待补</span>
-                        <code>img/shots/bay-mac.webp</code>
-                        <p>Mac · 深色编辑器全屏，打开的是 SMB 共享上的 HDR 素材</p>
-                    </div>
-                </figure>
                 </section>
             </div>
         </section>
@@ -615,16 +608,6 @@
                 </figure></div>
                             <p class="gal-cap">tvOS gets the same attention</p>
                         </article>
-                        <article class="gal-slide">
-                            <div class="gal-media"><figure class="shot shot-empty" style="--ratio:16/10" role="img" aria-label="">
-                    <div class="shot-ph" lang="zh-Hans" dir="ltr">
-                        <span class="shot-tag">截图待补</span>
-                        <code>img/shots/devices-handoff.webp</code>
-                        <p>「继续编辑」小组件 + 接力，在另一台设备上接着剪</p>
-                    </div>
-                </figure></div>
-                            <p class="gal-cap">Handoff and the Continue Editing widget let you resume right where you left off</p>
-                        </article>
                     </div>
                     <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
                 </div>
@@ -634,20 +617,24 @@
             <section class="wf" id="collab">
                 <div class="wf-label">Collaboration</div>
                 <h2>Shoot together,<br>Pick together</h2>
-                <p class="wf-copy">Everyone comes back from a trip with a pile of footage, and sorting it all alone is exhausting. Share your trip workspace with friends in Trimly so everyone can go through the same videos together. New clips and updated labels show up for everyone right away.</p>
-                <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="A trip workspace shared with travel companions">
+                <div class="collab-layout">
+                    <div class="collab-copy">
+                        <p class="wf-copy">Everyone comes back from a trip with a pile of footage, and sorting it all alone is exhausting. Share your trip workspace with friends in Trimly so everyone can go through the same videos together. New clips and updated labels show up for everyone right away.</p>
+                        <ul class="wf-points">
+                            <li>Everyone keeps their own copy of the files; Trimly matches videos by content even if filenames differ</li>
+                            <li>Edits sync across everyone via iCloud, and you can stop sharing any time</li>
+                            <li>Your default library stays private; only workspaces you explicitly share are visible to friends</li>
+                        </ul>
+                        <button type="button" class="more-btn" data-more="collab-more">What gets shared</button>
+                    </div>
+                    <figure class="shot shot-empty" style="--ratio:4/3" role="img" aria-label="A trip workspace shared with travel companions">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/collab-share.webp</code>
                         <p>Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行</p>
                     </div>
                 </figure>
-                <ul class="wf-points">
-                    <li>Everyone keeps their own copy of the files; Trimly matches videos by content even if filenames differ</li>
-                    <li>Edits sync across everyone via iCloud, and you can stop sharing any time</li>
-                    <li>Your default library stays private; only workspaces you explicitly share are visible to friends</li>
-                </ul>
-                <button type="button" class="more-btn" data-more="collab-more">What gets shared</button>
+                </div>
                 <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
                     <div class="more-sheet">
                         <button type="button" class="more-close" data-more-close aria-label="Close"></button>
@@ -667,30 +654,25 @@
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term" dir="ltr"><code><span class="c"># Back from a trip: sort NAS footage into Photos</span>
+                            <pre class="wf-term" dir="ltr"><code><span class="c"># Back from a trip: sort NAS footage into Photos</span>
 <span class="p">$</span> trimly import network NAS Trip/day1.mov
 <span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language en-US
 <span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query 'happy birthday'
 <span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label 'Blowing out candles'
 <span class="p">$</span> trimly export file-a1b2c3d4 --photos --album 'Trips' --json</code></pre>
-                            </div>
                             <p class="gal-cap"><b>Command line · Mac</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <div class="wf-shortcut">
-                                    <p class="wf-shortcut-name">Back from a trip</p>
-                                    <div class="wf-action"><i style="--c:#f2a33a"></i><span>Find Photos Videos · Last 7 days</span></div>
-                                    <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>Save LUT to Photos · Apple Log 2 → Rec.&nbsp;709</span></div>
-                                    <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>Export Clips · To Photos</span></div>
-                                </div>
+                            <div class="wf-shortcut">
+                                <p class="wf-shortcut-name">Back from a trip</p>
+                                <div class="wf-action"><i style="--c:#f2a33a"></i><span>Find Photos Videos · Last 7 days</span></div>
+                                <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>Save LUT to Photos · Apple Log 2 → Rec.&nbsp;709</span></div>
+                                <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>Export Clips · To Photos</span></div>
                             </div>
                             <p class="gal-cap"><b>Shortcuts · iPhone, iPad, Mac</b></p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media gal-media-visual">
-                                <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- Hit a shortcut while watching to save the last 10 seconds as a clip</span>
+                            <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- Hit a shortcut while watching to save the last 10 seconds as a clip</span>
 <span class="k">tell</span> application "Trimly"
     <span class="k">tell</span> front window
         <span class="k">set</span> t <span class="k">to</span> playhead
@@ -699,7 +681,6 @@
             {start time:(t - 10), end time:t}
     <span class="k">end tell</span>
 <span class="k">end tell</span></code></pre>
-                            </div>
                             <p class="gal-cap"><b>AppleScript · Mac</b></p>
                         </article>
                     </div>
@@ -729,7 +710,13 @@
             <section class="wf" id="privacy">
                 <div class="wf-label">Privacy</div>
                 <h2>Purely on-device</h2>
-                <p class="wf-copy">Trimly requires no sign-up or login and connects nowhere except your own iCloud and any NAS you add yourself. Every smart feature runs locally using Apple’s built-in frameworks, with no third-party analytics, ads, or cloud AI.</p>
+                <ul class="wf-points">
+                    <li>No account or sign-in is required, and Trimly collects no personal data.</li>
+                    <li>Your videos stay on your devices; editing and intelligent features run locally using Apple’s built-in frameworks.</li>
+                    <li>iCloud syncs editing records and LUTs between your devices; video and audio files are never uploaded or synced.</li>
+                    <li>Network connections are limited to your own iCloud and NAS devices you add. There are no third-party analytics, ads, or cloud AI.</li>
+                    <li>Built with Apple’s native technologies, with only one third-party library.</li>
+                </ul>
             </section>
 
             <!-- 13 · PRICING: free download, 7-day trial, one-time purchase -->
