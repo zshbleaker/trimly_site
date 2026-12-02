@@ -1772,6 +1772,7 @@ a { color: inherit; }
     letter-spacing: -0.025em;
     font-weight: 760;
     text-shadow: var(--emboss);
+    margin-block-end: 26px;
 }
 .closing p { margin-block: 16px 26px; font-size: 17px; color: var(--ink-2); }
 .closing .fine { margin-block: 14px 0; font-size: 13px; color: var(--ink-3); }
@@ -2865,7 +2866,7 @@ html:has(dialog.more[open]) { overflow: hidden; }
     .wf-devices > div { min-height: 104px; padding-block-start: 72px; }
 
     .closing { padding-block: 56px 30px; }
-    .closing h2 { font-size: clamp(32px, 3.2vw, 42px); }
+    .closing h2 { font-size: clamp(32px, 3.2vw, 42px); margin-block-end: 18px; }
     .closing p { margin-block: 12px 18px; }
     .site-foot { margin-block-start: 32px; padding-block-end: 26px; }
     .foot-inner { margin-block-start: 28px; }
@@ -2903,3 +2904,7 @@ html:has(dialog.more[open]) { overflow: hidden; }
     .prose p { max-width: 49em; line-height: 1.55; }
     .prose-contact { margin-block-start: 26px; padding-block-start: 14px; }
 }
+
+/* End the devices gallery at its last card. */
+#devices .gal-track { padding-inline-end: 0; }
+#devices .gal-track::after { content: none; }

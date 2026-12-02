@@ -21,7 +21,7 @@
     "hero": {
       "eyebrow": "Trimly 2.0 · Graba sin miedo, guarda los recuerdos en Fotos",
       "h1": "Más recuerdos,<br>a tu alcance",
-      "lede": "Encuentra los momentos que quieres conservar en tus grabaciones largas. Recórtalos y guárdalos en Fotos.",
+      "lede": "¿Cada vez más cámaras para grabar, pero sin saber qué hacer al terminar?<br>Trimly te permite grabar sin preocupaciones y volver a tus mejores recuerdos cuando quieras.",
       "deskLabel": "Tres clips cortados de una sola grabación larga, cada uno guardado en Fotos con su fecha y lugar originales"
     },
     "prints": [
@@ -73,12 +73,12 @@
         "Los videos largos acaban en un disco y no se vuelven a abrir",
         "La cámara 360° coge polvo en un cajón"
       ],
-      "summary": "Las cámaras de hoy graban en Log, durante horas y en 360°, pero lo que viene después es tan tedioso que casi nada se aprovecha. Trimly se encarga de esa parte."
+      "summary": "Las cámaras traen cada vez más funciones, pero el flujo de trabajo se vuelve más complejo y volver a ver lo grabado da pereza. Al final no aprovechas esos modos avanzados, ni vuelves a abrir lo que grabas, y tanto el equipo como los archivos acaban olvidados. Trimly nace para resolver justo eso."
     },
     "flow": {
       "label": "Cómo funciona",
       "h2": "Todo tu material,<br>Reunido en un solo lugar",
-      "copy": "Sin importaciones previas ni tener que copiar decenas de gigabytes al teléfono. Cuando quiero repasar mis recuerdos del día a día, la única app que abro es Fotos, así que ahí es donde acaba cada clip terminado.",
+      "copy": "Cuando queremos repasar nuestros recuerdos del día a día, el primer sitio al que acudimos siempre es Fotos. Pero los vídeos largos, los archivos 360° y el material Log rara vez están en el teléfono, y ver solo unos segundos de ellos se vuelve toda una odisea. ¿Cómo resolverlo?",
       "steps": [
         {
           "h": "Abre el original donde esté",
@@ -110,7 +110,7 @@
       "typical": "Exportación habitual",
       "typicalDesc": "El clip aparece aislado en <b>Hoy</b>, a meses de distancia de las fotos de aquel día. Sin ubicación ni cámara en el panel de información.",
       "trimly": "Exportado con Trimly",
-      "trimlyDesc": "El mismo clip aparece el <b>miércoles, 1 de octubre de 2025, 14:21</b>, justo entre las fotos de esa tarde. El panel de información conserva el mapa del Serengueti, iPhone 17 Pro, teleobjetivo 100&nbsp;mm ƒ2.8.",
+      "trimlyDesc": "El mismo clip queda justo entre las fotos de esa tarde. En el panel de información se conservan la ubicación y el objetivo del vídeo original, además de las notas añadidas en Trimly, todo buscable directamente en Fotos.",
       "points": [
         "Guarda los videos de viaje con la hora local del lugar donde los grabaste",
         "¿El reloj de la cámara estaba mal? Corrige la hora del original una vez y todos sus clips la heredan",
@@ -211,7 +211,7 @@
         "El color con LUTs, el HDR y las opciones de exportación funcionan igual que en cualquier video normal",
         "En el Mac, pulsa Espacio en el Finder para previsualizar archivos 360° originales con sus miniaturas"
       ],
-      "summary": "Abre los archivos 360° originales directamente desde la tarjeta, arrastra para elegir el ángulo y exporta un video normal a Fotos, sin la app del fabricante."
+      "summary": "Abre los archivos 360° originales directamente, arrastra para elegir el ángulo y exporta un vídeo normal a Fotos, sin tener que abrir a cada paso la pesada app del fabricante."
     },
     "bay": {
       "label": "Calidad y formatos",
@@ -251,15 +251,8 @@
         "Interfaz optimizada para iPhone Duo",
         "Diseñada para usar el iPad con teclado y pantalla externos",
         "Y tvOS no se queda atrás",
-        "Un buen ciudadano en cada plataforma de Apple: puramente nativo, fiel a las tradiciones de cada sistema y construido como un discreto homenaje a los clásicos independientes que marcaron el estándar."
-      ],
-      "citizen": {
-        "label": "Diseño nativo fiel a cada plataforma de Apple",
-        "mac": { "h": "Mac", "p": "Barra de menús · Ventanas" },
-        "ipad": { "h": "iPad", "p": "Vista dividida · Puntero" },
-        "iphone": { "h": "iPhone", "p": "Hojas · Táctil" },
-        "tv": { "h": "Apple TV", "p": "Foco · Salón" }
-      }
+        "Compatible con Handoff y el widget Seguir editando para retomar justo donde lo dejaste"
+      ]
     },
     "collab": {
       "label": "Edición colaborativa",
@@ -275,7 +268,7 @@
     },
     "automation": {
       "label": "Automatización",
-      "h2": "Fácil de usar.<br>Listo para agentes de IA.",
+      "h2": "Listo para la era de la IA",
       "p": [
         "Trimly para Mac incluye la herramienta de línea de comandos trimly. Importar material, marcar clips, aplicar LUTs, guardar en Fotos, ajustar vistas 360°, lanzar cualquier análisis de Encontrar clips, exportar o gestionar espacios de trabajo y ubicaciones NAS: todo lo que hace la app tiene su comando. Ideal tanto para tus propios scripts como para dejar que un agente de IA organice tus videos.",
         "Atajos y AppleScript son igual de completos y cubren toda la aplicación, no solo cuatro acciones sueltas. Usa Atajos en iPhone y iPad; en el Mac, AppleScript brilla cuando necesitas actuar sobre la ventana que tienes delante.",
@@ -315,9 +308,8 @@
       "points": [
         "No necesitas registrarte ni iniciar sesión, y Trimly no recopila datos personales.",
         "Tus vídeos permanecen en tus dispositivos; la edición y las funciones inteligentes se ejecutan localmente con los frameworks integrados de Apple.",
-        "iCloud sincroniza los registros de edición y las LUT entre tus dispositivos, pero nunca sube ni sincroniza archivos de vídeo o audio.",
-        "Las conexiones se limitan a tu iCloud y a los NAS que añadas. No hay analítica de terceros, publicidad ni IA en la nube.",
-        "Desarrollado con tecnologías nativas de Apple y una sola biblioteca de terceros."
+        "Las conexiones se limitan a tu iCloud y a los NAS que añadas.",
+        "Desarrollado con tecnologías nativas de Apple."
       ]
     },
     "pricing": {
@@ -344,8 +336,7 @@
       "legacy": "¿Compraste Trimly durante la versión 1.x? Al actualizar a 2.0 obtienes la versión completa automáticamente, sin pagar ni un céntimo más."
     },
     "closing": {
-      "h2": "La próxima vez que salgas,<br>Déjalo grabando sin miedo.",
-      "p": "Al volver, abre Fotos y encuentra solo esos pocos minutos que de verdad querías guardar.",
+      "h2": "Graba libremente, revívelo cuando quieras",
       "fine": "Descarga gratis · Pago único · Sin suscripciones"
     }
   },

@@ -21,7 +21,7 @@
     "hero": {
       "eyebrow": "Trimly 2.0 · Shoot freely, keep the memories in Photos",
       "h1": "More memories,<br>within reach",
-      "lede": "Find the moments worth keeping in long recordings. Trim them into clips and save them back to Photos.",
+      "lede": "More cameras than ever, yet lost once you hit stop?<br>Trimly lets you shoot freely and keep the memories worth revisiting close at hand.",
       "deskLabel": "Three clips cut from one long recording, each saved back to Photos with the date and place it was shot"
     },
     "prints": [
@@ -73,12 +73,12 @@
         "Long videos sit on a drive, never opened again",
         "The 360 camera gathers dust in a drawer"
       ],
-      "summary": "Today’s gear can shoot Log, hour-long takes and 360°, but what comes after is so tedious that most of it goes unused. Trimly takes care of that part."
+      "summary": "Cameras keep packing in more features, yet the workflow only gets more complicated and rewatching is a chore. Those advanced modes end up unused, the footage goes unwatched, and both the gear and the files gather dust. Trimly is built to fix that."
     },
     "flow": {
       "label": "How it works",
       "h2": "All your footage,<br>One place to land",
-      "copy": "No importing, and no copying tens of gigabytes onto your phone. Photos is the only place I go when I want to look back at my life, so that’s where every finished clip ends up.",
+      "copy": "Photos is always the first place we go to revisit life’s moments. Yet long videos, 360° clips, and Log footage rarely live on your phone, and just watching a few seconds of them takes way too much work. How do we solve that?",
       "steps": [
         {
           "h": "Open originals in place",
@@ -110,7 +110,7 @@
       "typical": "A typical export",
       "typicalDesc": "The clip sits alone under <b>Today</b>, months away from that day’s photos. No location and no camera in the Info panel.",
       "trimly": "Exported with Trimly",
-      "trimlyDesc": "The exact same clip sits under <b>Wednesday, 1 Oct 2025, 14:21</b>, right alongside that afternoon’s photos. The Info panel shows the Serengeti map, iPhone 17 Pro, Telephoto 100&nbsp;mm ƒ2.8.",
+      "trimlyDesc": "The exact same clip lands right among that afternoon’s photos. The Info panel keeps the original video’s location and lens, along with notes you added in Trimly, all directly searchable right in Photos.",
       "points": [
         "Save travel footage in the local time zone where it was shot",
         "Camera clock was wrong? Fix the original’s time once and every exported clip follows",
@@ -211,7 +211,7 @@
         "LUTs, HDR, and export settings work just like any regular video",
         "On Mac, press Space in Finder to preview raw 360° files, with proper thumbnails too"
       ],
-      "summary": "Open raw 360° files straight from the card, drag to find your angle, and export a regular video to Photos. No vendor app needed."
+      "summary": "Open raw 360° files directly, drag to find your angle, and export a regular video to Photos without having to constantly open bloated vendor apps."
     },
     "bay": {
       "label": "Quality & formats",
@@ -251,15 +251,8 @@
         "A layout tuned for iPhone Duo",
         "Designed for iPad with an external keyboard and display",
         "tvOS gets the same attention",
-        "A good citizen of every Apple platform—purely native, faithful to each system’s own traditions, and built in quiet homage to the timeless indie classics that set the bar."
-      ],
-      "citizen": {
-        "label": "Native craft across Apple platforms",
-        "mac": { "h": "Mac", "p": "Menu bar · Multi-window" },
-        "ipad": { "h": "iPad", "p": "Split view · Pointer" },
-        "iphone": { "h": "iPhone", "p": "Sheets · Touch" },
-        "tv": { "h": "Apple TV", "p": "Focus · Living room" }
-      }
+        "Handoff and the Continue Editing widget let you resume right where you left off"
+      ]
     },
     "collab": {
       "label": "Collaboration",
@@ -275,7 +268,7 @@
     },
     "automation": {
       "label": "Automation",
-      "h2": "User-friendly.<br>Ready for AI agents.",
+      "h2": "Built for the AI era",
       "p": [
         "Trimly for Mac includes the trimly command-line tool. Import media, mark clips, apply LUTs, write back to Photos, frame 360° views, run any Find Clips analysis, export, manage workspaces and NAS locations: everything in the app has a command. Write your own scripts or hand it straight to an AI agent to organise your footage.",
         "Shortcuts and AppleScript are just as complete, covering the entire app rather than a token handful of actions. Use Shortcuts on iPhone and iPad; on Mac, AppleScript shines whenever you want to work with the active window.",
@@ -315,9 +308,8 @@
       "points": [
         "No account or sign-in is required, and Trimly collects no personal data.",
         "Your videos stay on your devices; editing and intelligent features run locally using Apple’s built-in frameworks.",
-        "iCloud syncs editing records and LUTs between your devices; video and audio files are never uploaded or synced.",
-        "Network connections are limited to your own iCloud and NAS devices you add. There are no third-party analytics, ads, or cloud AI.",
-        "Built with Apple’s native technologies, with only one third-party library."
+        "Network connections are limited to your own iCloud and NAS devices you add.",
+        "Built with Apple’s native technologies."
       ]
     },
     "pricing": {
@@ -344,8 +336,7 @@
       "legacy": "Already bought Trimly during 1.x? Upgrading to 2.0 unlocks the full version automatically, with not a penny more."
     },
     "closing": {
-      "h2": "Next time you head out,<br>Just leave it rolling.",
-      "p": "When you get back, open Photos and see only the few minutes you actually wanted to keep.",
+      "h2": "Shoot freely. Revisit anytime.",
       "fine": "Free download · Pay once · No subscription"
     }
   },
@@ -800,7 +791,7 @@
         "date": "Jul 2026",
         "headline": "Apple TV and grid browsing",
         "new": [
-          "Trimly on tvOS — open files from Photos or network locations on your TV and mark clips",
+          "Trimly on tvOS: open files from Photos or network locations on your TV and mark clips",
           "New grid view for browsing your library"
         ],
         "fixes": [
@@ -847,7 +838,7 @@
         "date": "Jul 2026",
         "headline": "New app icon",
         "new": [
-          "A new app icon — hope you like it"
+          "A new app icon. Hope you like it"
         ],
         "fixes": [
           "Refined the interface, fixed bugs, and improved overall stability"
