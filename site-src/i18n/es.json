@@ -16,11 +16,11 @@
     "close": "Cerrar"
   },
   "home": {
-    "title": "Trimly | Más recuerdos, a tu alcance",
+    "title": "Trimly | Recuerdos siempre a mano",
     "description": "Trimly se encarga de todo lo que viene después de grabar: saca los mejores momentos de videos largos, aplica LUTs a tu material Log, edita archivos 360° originales directamente y guárdalo todo en Fotos con su fecha original. Descarga gratis, pago único.",
     "hero": {
       "eyebrow": "Trimly 2.0 · Graba sin miedo, guarda los recuerdos en Fotos",
-      "h1": "Más recuerdos,<br>a tu alcance",
+      "h1": "Recuerdos<br>siempre a mano",
       "lede": "¿Cada vez más cámaras para grabar, pero sin saber qué hacer al terminar?<br>Trimly te permite grabar sin preocupaciones y volver a tus mejores recuerdos cuando quieras.",
       "deskLabel": "Tres clips cortados de una sola grabación larga, cada uno guardado en Fotos con su fecha y lugar originales"
     },
@@ -181,7 +181,7 @@
     },
     "log": {
       "label": "Log",
-      "h2": "Grabar en Log nunca fue<br>Tan cómodo",
+      "h2": "Grabar en Log nunca fue<br>tan cómodo",
       "p": [
         "El rango dinámico del formato Log habla por sí solo; lo pesado es verlo plano y gris en Fotos. Para recuperar un color normal tocaba abrir un editor, etalonar, exportar y volver a guardarlo. Tras hacerlo un par de veces, la mayoría acaba desactivando Log.",
         "Elige un LUT en Trimly y el ajuste de color se guarda directamente sobre ese video en Fotos. El original permanece intacto para volver atrás cuando quieras. Selecciona varios videos en la pantalla inicial para aplicarles el LUT a todos de una vez."

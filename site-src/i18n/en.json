@@ -16,11 +16,11 @@
     "close": "Close"
   },
   "home": {
-    "title": "Trimly | More memories, within reach",
+    "title": "Trimly | Memories within Reach",
     "description": "Trimly handles what comes after you stop recording: pull the keepers out of long videos, grade Log footage with a LUT, edit raw 360° files directly, and save everything back to Photos at the time it was shot. Free to download, pay once to unlock.",
     "hero": {
       "eyebrow": "Trimly 2.0 · Shoot freely, keep the memories in Photos",
-      "h1": "More memories,<br>within reach",
+      "h1": "Memories<br>within Reach",
       "lede": "More cameras than ever, yet lost once you hit stop?<br>Trimly lets you shoot freely and keep the memories worth revisiting close at hand.",
       "deskLabel": "Three clips cut from one long recording, each saved back to Photos with the date and place it was shot"
     },
@@ -52,7 +52,7 @@
     },
     "why": {
       "label": "Shooting is only step one",
-      "h2": "Great gear deserves<br>A better workflow",
+      "h2": "Great gear deserves<br>a better workflow",
       "p": [
         "Your iPhone can shoot Apple Log, yet it looks flat and grey, and getting normal colour means opening an editor and fussing with it.",
         "A Pocket can record for an hour or two straight, yet nobody ever watches dozens of gigabytes from start to finish once they’re dumped on a drive.",
@@ -181,7 +181,7 @@
     },
     "log": {
       "label": "Log",
-      "h2": "Log has never been<br>This effortless",
+      "h2": "Log has never been<br>this effortless",
       "p": [
         "Log’s dynamic range speaks for itself; the headache is how flat and grey it looks in Photos. Getting normal colour meant opening an editor, grading, exporting, and saving it back. After a few rounds of that, most people just turn Log off.",
         "Pick a LUT in Trimly and it writes the grade straight back to that video in Photos. The original stays intact, so you can revert any time. Select a batch of videos on the home screen to grade them all at once."
@@ -215,7 +215,7 @@
     },
     "bay": {
       "label": "Quality & formats",
-      "h2": "What you shot<br>Is what you keep.",
+      "h2": "What you shot<br>is what you keep.",
       "items": [
         {
           "h": "End-to-end HDR",
