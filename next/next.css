@@ -901,7 +901,7 @@ a { color: inherit; }
 
 .playhead {
     position: absolute;
-    top: -14px;
+    top: -6px;
     bottom: -6px;
     left: calc(var(--p, 0) * 100%);
     width: 3px;

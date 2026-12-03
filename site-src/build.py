@@ -372,12 +372,7 @@ def changelog_body(s):
     return f'''        <header class="page-head">
             <p class="page-eyebrow">{c["eyebrow"]}</p>
             <h1>{c["h1"]}</h1>
-            <p class="page-lede">{c["lede"]}</p>
         </header>
-
-        <div class="draft-banner draft-banner-page" lang="en" dir="ltr">
-            <p><b>Draft:</b> 2.0 is drafted from design docs (release date TBD). 1.9.1–1.3.1 follow published App Store notes plus local release notes; 1.3.0 and earlier follow git tags and local notes. Please review before publishing.</p>
-        </div>
 
         <div class="releases">
 {entries}
