@@ -16,7 +16,7 @@
                 <div class="desk" role="img" aria-label="{{home.hero.deskLabel}}">
                     <div class="slot" style="--x:0%;--y:20%">
                         <figure class="print" style="--c:var(--clip-1)" data-moment="0" data-r="-5">
-                            <img src="{{root}}img/moment-summit.webp" alt="" width="600" height="400">
+                            {{img:moment-summit}}
                             <figcaption data-stamp="'26 4 5">
                                 <span class="tag">{{home.prints.0.tag}}</span>
                                 <span class="meta">{{home.prints.0.date}}</span>
@@ -26,7 +26,7 @@
                     </div>
                     <div class="slot" style="--x:31%;--y:0%">
                         <figure class="print" style="--c:var(--clip-2)" data-moment="1" data-r="2.5">
-                            <img src="{{root}}img/moment-zebra.webp" alt="" width="600" height="400">
+                            {{img:moment-zebra}}
                             <figcaption data-stamp="'25 10 1">
                                 <span class="tag">{{home.prints.1.tag}}</span>
                                 <span class="meta">{{home.prints.1.date}}</span>
@@ -36,7 +36,7 @@
                     </div>
                     <div class="slot" style="--x:58%;--y:26%">
                         <figure class="print" style="--c:var(--clip-3)" data-moment="2" data-r="-1.5">
-                            <img src="{{root}}img/moment-dance.webp" alt="" width="600" height="400">
+                            {{img:moment-dance}}
                             <figcaption data-stamp="'26 4 26">
                                 <span class="tag">{{home.prints.2.tag}}</span>
                                 <span class="meta">{{home.prints.2.date}}</span>
@@ -131,6 +131,7 @@
                 <div class="wf-label">{{home.flow.label}}</div>
                 <h2>{{home.flow.h2}}</h2>
                 <p class="wf-copy">{{home.flow.copy}}</p>
+                <button type="button" class="more-btn" data-more="flow-more">{{home.flow.tidyTitle}}</button>
                 <div class="gal gal-steps" data-gallery>
                     <div class="gal-track" data-gal-track>
                         <article class="gal-slide">
@@ -142,17 +143,20 @@
                             <p class="gal-cap"><b>{{home.flow.steps.1.h}}</b> {{home.flow.steps.1.p}}</p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media">{{shot:flow-export}}</div>
+                            <div class="gal-media">{{shot:flow-spherical}}</div>
                             <p class="gal-cap"><b>{{home.flow.steps.2.h}}</b> {{home.flow.steps.2.p}}</p>
                         </article>
                         <article class="gal-slide">
-                            <div class="gal-media">{{shot:photos-project}}</div>
+                            <div class="gal-media">{{shot:flow-export}}</div>
                             <p class="gal-cap"><b>{{home.flow.steps.3.h}}</b> {{home.flow.steps.3.p}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:photos-project}}</div>
+                            <p class="gal-cap"><b>{{home.flow.steps.4.h}}</b> {{home.flow.steps.4.p}}</p>
                         </article>
                     </div>
                     {{galleryNav}}
                 </div>
-                <button type="button" class="more-btn" data-more="flow-more">{{home.flow.tidyTitle}}</button>
                 <dialog class="more" id="flow-more" aria-labelledby="flow-more-h">
                     <div class="more-sheet">
                         <button type="button" class="more-close" data-more-close aria-label="{{common.close}}"></button>
@@ -266,7 +270,15 @@
                     <div class="wf-library-head">
                         <span>{{home.log.libraryHead}}</span>
                     </div>
-                    <div class="wf-library-grid"><img src="{{root}}img/moment-summit.webp" alt="" style="--i:0"><img src="{{root}}img/moment-zebra.webp" alt="" style="--i:1"><img src="{{root}}img/moment-dance.webp" alt="" style="--i:2"></div>
+                    <!-- Replace these six placeholders with the supplied Photos library images. -->
+                    <div class="wf-library-grid" aria-hidden="true">
+                        <div class="wf-library-placeholder">01</div>
+                        <div class="wf-library-placeholder">02</div>
+                        <div class="wf-library-placeholder">03</div>
+                        <div class="wf-library-placeholder">04</div>
+                        <div class="wf-library-placeholder">05</div>
+                        <div class="wf-library-placeholder">06</div>
+                    </div>
                 </div>
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>
@@ -308,9 +320,9 @@
                 <div class="wf-label">{{home.spherical.label}}</div>
                 <h2>{{home.spherical.h2}}</h2>
                 <div class="wf-cams" dir="ltr">
-                    <span><b>.osv</b>DJI Osmo 360</span>
-                    <span><b>.insv</b>Insta360 X3 · X4 · X5</span>
-                    <span><b>.360</b>GoPro MAX · MAX 2</span>
+                    <span><b>.osv</b>DJI</span>
+                    <span><b>.insv</b>Insta360</span>
+                    <span><b>.360</b>GoPro</span>
                 </div>
                 <p class="wf-copy wf-summary">{{home.spherical.summary}}</p>
                 <button type="button" class="more-btn" data-more="spherical-more">{{common.readMore}}</button>
@@ -528,3 +540,13 @@
             </a>
             <p class="fine">{{home.closing.fine}}</p>
         </section>
+
+        <dialog class="shot-preview" id="shot-preview" aria-label="{{common.shotPreview}}">
+            <button type="button" class="more-close" data-preview-close aria-label="{{common.close}}" autofocus></button>
+            <img alt="" draggable="false">
+            <div class="shot-preview-nav" data-preview-nav>
+                <button type="button" class="gal-arrow gal-prev" data-preview-prev aria-label="{{common.prev}}"></button>
+                <span data-preview-position role="status" dir="ltr"></span>
+                <button type="button" class="gal-arrow gal-next" data-preview-next aria-label="{{common.next}}"></button>
+            </div>
+        </dialog>

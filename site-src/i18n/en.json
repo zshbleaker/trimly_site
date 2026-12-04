@@ -13,7 +13,8 @@
     "readMore": "Learn more",
     "prev": "Previous",
     "next": "Next",
-    "close": "Close"
+    "close": "Close",
+    "shotPreview": "Screenshot preview"
   },
   "home": {
     "title": "Trimly | Memories within Reach",
@@ -26,7 +27,7 @@
     },
     "prints": [
       {
-        "tag": "Summit",
+        "tag": "Via ferrata",
         "date": "5 Apr 2026 · 06:40",
         "detail": "DJI · 4K"
       },
@@ -36,9 +37,9 @@
         "detail": "Serengeti, Tanzania"
       },
       {
-        "tag": "First dance",
+        "tag": "When in Rome",
         "date": "26 Apr 2026 · 20:43",
-        "detail": "iPhone · Apple Log"
+        "detail": "iPhone · Apple Log · Turkmenistan"
       }
     ],
     "recorder": {
@@ -52,7 +53,7 @@
     },
     "why": {
       "label": "Shooting is only step one",
-      "h2": "Great gear deserves<br>a better workflow",
+      "h2": "Acknowledge the problem",
       "p": [
         "Your iPhone can shoot Apple Log, yet it looks flat and grey, and getting normal colour means opening an editor and fussing with it.",
         "A Pocket can record for an hour or two straight, yet nobody ever watches dozens of gigabytes from start to finish once they’re dumped on a drive.",
@@ -61,7 +62,7 @@
       ],
       "canTitle": "What your gear can shoot",
       "can": [
-        "Apple Log, D-Log M, GP-Log, I-Log",
+        "LOG format",
         "Hour-long continuous recordings",
         "HDR video and Live Photos",
         "8K 360° video"
@@ -87,6 +88,10 @@
         {
           "h": "Pick the keepers",
           "p": "Drag in and out points, nudge frame by frame, mark as many clips as you want, and grab a still or Live Photo along the way. Don’t feel like scrubbing a long video? Let Find Clips take a first pass."
+        },
+        {
+          "h": "Reframe 360° video",
+          "p": "Open the original 360° footage and drag the image to adjust the view and framing. Set keyframes along the timeline to follow a person or turn towards the scenery, then export a video with smooth camera movement."
         },
         {
           "h": "Fix it as you go",
@@ -1047,9 +1052,10 @@
     ]
   },
   "shots": {
-    "flow-import": "The import sheet on iPhone, opening from Photos, Files, an external drive, and a NAS",
-    "flow-timeline": "The editor on iPhone with three clips marked on the timeline",
-    "flow-export": "The export sheet on iPhone, exporting to Photos without transcoding",
+    "flow-import": "Add Files menu and media library on iPhone",
+    "flow-timeline": "Timeline with marked clips in the iPhone editor",
+    "flow-spherical": "The 360° video editor on iPad, adjusting the view and framing",
+    "flow-export": "Trimly editor on Mac with the DJI D-Log LUT menu open",
     "photos-day": "The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing location and camera",
     "photos-project": "Trimly’s Projects extension inside Photos on Mac, batch-applying a LUT to multiple selected videos",
     "log-compare": "Before and after applying a LUT to Log footage",

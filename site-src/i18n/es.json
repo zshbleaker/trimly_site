@@ -13,7 +13,8 @@
     "readMore": "Más información",
     "prev": "Anterior",
     "next": "Siguiente",
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "shotPreview": "Vista previa de la captura"
   },
   "home": {
     "title": "Trimly | Recuerdos siempre a mano",
@@ -26,7 +27,7 @@
     },
     "prints": [
       {
-        "tag": "Cima",
+        "tag": "Vía ferrata",
         "date": "5 abr 2026 · 06:40",
         "detail": "DJI · 4K"
       },
@@ -36,9 +37,9 @@
         "detail": "Serengueti, Tanzania"
       },
       {
-        "tag": "Primer baile",
+        "tag": "Donde fueres, haz lo que vieres",
         "date": "26 abr 2026 · 20:43",
-        "detail": "iPhone · Apple Log"
+        "detail": "iPhone · Apple Log · Turkmenistán"
       }
     ],
     "recorder": {
@@ -52,7 +53,7 @@
     },
     "why": {
       "label": "Grabar es solo el principio",
-      "h2": "Tu equipo da para mucho.<br>Faltaba el resto.",
+      "h2": "Reconozcamos el problema",
       "p": [
         "Tu iPhone puede grabar en Apple Log, pero el resultado se ve lavado y gris; para recuperar los colores normales toca abrir un editor y pelearse con él.",
         "Una Pocket aguanta una o dos horas seguidas grabando, pero nadie se sienta a ver decenas de gigabytes de principio a fin después de pasarlos al disco.",
@@ -61,7 +62,7 @@
       ],
       "canTitle": "Lo que tu equipo puede grabar",
       "can": [
-        "Apple Log, D-Log M, GP-Log, I-Log",
+        "Formato LOG",
         "Grabaciones continuas de una o dos horas",
         "Video HDR y Live Photos",
         "Video panorámico 360° en 8K"
@@ -87,6 +88,10 @@
         {
           "h": "Quédate con lo mejor",
           "p": "Arrastra los puntos de entrada y salida, ajusta fotograma a fotograma, marca tantos clips como quieras y saca una foto fija o una Live Photo al vuelo. ¿Sin ganas de revisar un video eterno? Deja que Encontrar clips haga la primera pasada."
+        },
+        {
+          "h": "Encuadra tu video 360°",
+          "p": "Abre el archivo 360° original y arrastra la imagen para ajustar la perspectiva y el encuadre. Añade fotogramas clave en la línea de tiempo para seguir a una persona o girar hacia el paisaje y exporta un video con movimientos suaves."
         },
         {
           "h": "Déjalo listo sobre la marcha",
@@ -1047,9 +1052,10 @@
     ]
   },
   "shots": {
-    "flow-import": "La hoja de importación en iPhone, lista para abrir desde Fotos, Archivos, un disco externo y un NAS",
-    "flow-timeline": "El editor en iPhone con tres clips marcados en la línea de tiempo",
-    "flow-export": "La hoja de exportación en iPhone, exportando a Fotos sin transcodificación",
+    "flow-import": "Menú para añadir archivos y biblioteca multimedia en iPhone",
+    "flow-timeline": "Línea de tiempo con clips marcados en el editor de iPhone",
+    "flow-spherical": "Editor de video 360° en iPad, ajustando la perspectiva y el encuadre",
+    "flow-export": "Editor de Trimly en Mac con el menú LUT de DJI D-Log abierto",
     "photos-day": "La cuadrícula de aquel día en Fotos con el clip exportado entre las fotos de la jornada y el panel de información mostrando lugar y cámara",
     "photos-project": "La extensión de Proyectos de Trimly dentro de Fotos en el Mac, con varios videos seleccionados para aplicar un LUT por lotes",
     "log-compare": "Comparativa del metraje Log original antes y después de aplicar el LUT",

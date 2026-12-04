@@ -13,7 +13,8 @@
     "readMore": "了解更多",
     "prev": "上一张",
     "next": "下一张",
-    "close": "关闭"
+    "close": "关闭",
+    "shotPreview": "截图预览"
   },
   "home": {
     "title": "Trimly | 美好回忆，触手可及",
@@ -26,7 +27,7 @@
     },
     "prints": [
       {
-        "tag": "山顶",
+        "tag": "飞拉达",
         "date": "2026年4月5日 · 06:40",
         "detail": "DJI · 4K"
       },
@@ -36,9 +37,9 @@
         "detail": "塞伦盖蒂，坦桑尼亚"
       },
       {
-        "tag": "第一支舞",
+        "tag": "入乡随俗",
         "date": "2026年4月26日 · 20:43",
-        "detail": "iPhone · Apple Log"
+        "detail": "iPhone · Apple Log · 土库曼斯坦"
       }
     ],
     "recorder": {
@@ -52,7 +53,7 @@
     },
     "why": {
       "label": "拍完只是第一步",
-      "h2": "好马配好鞍",
+      "h2": "承认问题",
       "p": [
         "手里的 iPhone 明明能拍 Apple Log，可拍出来灰蒙蒙一片，想看正常颜色就得开剪辑软件折腾半天。",
         "Pocket 一场能录一两个小时，可几十 G 的长录像扔进硬盘，谁也不会再从头看到尾。",
@@ -61,7 +62,7 @@
       ],
       "canTitle": "手里的设备能拍的",
       "can": [
-        "Apple Log、D-Log M、GP-Log、I-Log",
+        "LOG 格式",
         "一两个小时不停机的长录像",
         "HDR 视频和 Live Photo",
         "8K 的 360° 全景"
@@ -87,6 +88,10 @@
         {
           "h": "挑出想留的",
           "p": "拖动起止点，逐帧微调，想标多少段都行，也能顺手截张静帧或 Live Photo。懒得自己翻长视频，就先让「查找片段」过一遍。"
+        },
+        {
+          "h": "在全景视频里运镜",
+          "p": "直接打开全景原片，拖动画面调整视角和构图，想看哪里就转向哪里。沿着时间线设置关键帧，让镜头跟着人物移动、转向风景，导出一段视角流畅的视频。"
         },
         {
           "h": "顺手调好",
@@ -1047,9 +1052,10 @@
     ]
   },
   "shots": {
-    "flow-import": "iPhone 上的导入面板，可以从系统相册、文件、外接硬盘和 NAS 打开",
-    "flow-timeline": "iPhone 上的编辑器，时间线上标好了三个片段",
-    "flow-export": "iPhone 上的导出面板，导出到系统相册，不转码",
+    "flow-import": "iPhone 上的添加文件菜单和素材库",
+    "flow-timeline": "iPhone 编辑器中标记片段的时间线",
+    "flow-spherical": "iPad 上的全景视频编辑器，正在调整视角和构图",
+    "flow-export": "Mac 上的 Trimly 编辑器，打开 DJI D-Log LUT 菜单",
     "photos-day": "系统相册里拍摄当天的网格，导出的片段排在当天的照片之间，信息面板显示地点和相机",
     "photos-project": "Mac 系统相册里的 Trimly 项目扩展，选中多段视频后批量套 LUT",
     "log-compare": "Log 原片和套上 LUT 之后的对比",

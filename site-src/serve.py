@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Local preview server with auto-rebuild and live reload.
 
-Watches site-src (templates, i18n, shots) and rebuilds into next/ on change.
+Watches site-src and the source images and rebuilds into next/ on change.
 Also watches next/*.css and next/*.js so direct asset edits refresh the browser.
 Every HTML response gets a tiny poll script; /__preview reports the current
 generation so the page reloads when something changes.
@@ -62,6 +62,7 @@ def _sig(paths):
 def src_fingerprint():
     paths = list(SRC.glob("templates/**/*"))
     paths += list(SRC.glob("i18n/**/*"))
+    paths += list(OUT.glob("img/shots/*.webp")) + list(OUT.glob("img/moment-*.webp"))
     for name in ("shots.json", "build.py"):
         p = SRC / name
         if p.exists():
@@ -128,7 +129,7 @@ def watch_loop():
             continue
         if pending_since is not None and time.monotonic() - pending_since >= 0.2:
             pending_since = None
-            build("site-src changed")
+            build("source changed")
             last_assets = asset_fingerprint()
             continue
         if assets != last_assets:

@@ -1,18 +1,23 @@
 {
     "flow-import": {
         "kind": "phone",
-        "ratio": "9/19.5",
+        "ratio": "201/437",
         "spec": "iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源"
     },
     "flow-timeline": {
         "kind": "phone",
-        "ratio": "9/19.5",
+        "ratio": "201/437",
         "spec": "iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段"
     },
+    "flow-spherical": {
+        "kind": "ipad",
+        "ratio": "59/41",
+        "spec": "iPad 横屏 · 全景视频编辑器，展示调整视角和构图"
+    },
     "flow-export": {
-        "kind": "phone",
-        "ratio": "9/19.5",
-        "spec": "iPhone 竖屏 · 导出面板，目标是「照片」，转码设为关闭"
+        "kind": "mac",
+        "ratio": "1536/869",
+        "spec": "Mac 横屏 · Trimly 编辑器中的 DJI D-Log LUT 菜单"
     },
     "photos-day": {
         "ratio": "16/10",
@@ -20,7 +25,7 @@
     },
     "photos-project": {
         "kind": "mac",
-        "ratio": "12/13",
+        "ratio": "1499/892",
         "spec": "Mac · 系统「照片」里的 Trimly 项目扩展（Projects），多选了几段 Log 视频，选好 LUT 准备批量写回；也可以是抽帧 / Live Photo 的界面。接近正方形，比 iPhone 竖图略宽"
     },
     "find-transcript": {

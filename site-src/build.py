@@ -23,7 +23,14 @@ import html
 import json
 import re
 import sys
+from io import BytesIO
 from pathlib import Path
+from tempfile import TemporaryDirectory
+
+try:
+    from PIL import Image
+except ModuleNotFoundError:
+    sys.exit("Install Pillow to build the site's responsive images: python3 -m pip install Pillow")
 
 SRC = Path(__file__).resolve().parent
 OUT = SRC.parent / "next"
@@ -48,14 +55,63 @@ APPLE_LOGO = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><p
 TAG = re.compile(r"<[^>]+>")
 PLACEHOLDER = re.compile(r"\{\{([\w.]+)\}\}")
 SHOT = re.compile(r"\{\{shot:([\w-]+)\}\}")
+HERO_IMAGE = re.compile(r"\{\{img:([\w-]+)\}\}")
 SHOTS = json.loads((SRC / "shots.json").read_text())
-SHOT_DIR = OUT / "img" / "shots"
+IMG_DIR = OUT / "img"
+SHOT_DIR = IMG_DIR / "shots"
+PREVIEW_DIR = IMG_DIR / "previews"
+HERO_IMAGES = ("moment-summit", "moment-zebra", "moment-dance")
+HERO_WIDTHS = (160, 240, 320, 480, 600)
+HERO_SIZES = "(max-width: 860px) calc(42vw - 16px), (max-width: 1276px) calc(20vw - 16px), 232px"
+SHOT_WIDTHS = (256, 384, 640, 960, 1440, 2160)
+PHONE_WIDTHS = (192, 320, 480, 640)
+SHOT_SIZES = {
+    "phone": "clamp(138px, (100svh - 420px) * 0.46, 202px)",
+    "ipad": "min(78vw, clamp(300px, 100svh - 420px, 440px) * 1.3)",
+    "mac": "min(78vw, 720px)",
+    "collab-share": "(max-width: 768px) calc(92vw - 32px), min(50vw, 720px)",
+}
 
 
 def versioned(name):
     """Asset URL with a short content hash, so browsers never pair new HTML with an old cached script or stylesheet."""
     digest = hashlib.sha256((OUT / name).read_bytes()).hexdigest()[:10]
     return f"{name}?v={digest}"
+
+
+# ---------- Responsive images ----------
+
+def build_previews(source, widths):
+    data = source.read_bytes()
+    options = {"quality": 82, "method": 4}
+    digest = hashlib.sha256(data + repr(options).encode()).hexdigest()[:12]
+    with Image.open(BytesIO(data)) as original:
+        variants = {
+            width: PREVIEW_DIR / f"{source.stem}-{width}w.{digest}.webp"
+            for width in sorted({min(width, original.width) for width in widths})
+        }
+        missing = [(width, path) for width, path in variants.items() if not path.is_file()]
+        if missing:
+            PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
+            with TemporaryDirectory(dir=PREVIEW_DIR) as staging:
+                for width, path in missing:
+                    height = max(1, round(original.height * width / original.width))
+                    preview = original.resize((width, height), Image.Resampling.LANCZOS)
+                    temp = Path(staging) / path.name
+                    preview.save(temp, icc_profile=original.info.get("icc_profile"), **options)
+                    temp.replace(path)
+        return original.size, variants, digest
+
+
+def responsive_img(asset, root, alt, sizes, *, original=None):
+    (width, height), variants, version = asset
+    srcset = ", ".join(f"{root}{path.relative_to(OUT).as_posix()} {w}w" for w, path in variants.items())
+    fallback = next(iter(variants.values())).relative_to(OUT).as_posix()
+    lazy = f' loading="lazy" data-full-src="{root}{original}?v={version}"' if original else ""
+    return (
+        f'<img src="{root}{fallback}" srcset="{srcset}" sizes="{sizes}" '
+        f'width="{width}" height="{height}" alt="{alt}" decoding="async"{lazy}>'
+    )
 
 
 # ---------- Strings ----------
@@ -262,16 +318,20 @@ def document(s, folder, page, title, description, body, scripts=""):
 
 # ---------- Pages ----------
 
-def shot(name, s, root):
+def shot(name, s, root, previews):
     """A screenshot slot. Drop next/img/shots/<name>.webp in and the next build uses it;
     until then the slot renders a placeholder that says what to capture."""
     spec = SHOTS[name]
     alt = html.escape(s["shots"].get(name, ""), quote=True)
-    kind = f' shot-{spec["kind"]}' if spec.get("kind") else ""
-    style = f'style="--ratio:{spec["ratio"]}"'
-    if (SHOT_DIR / f"{name}.webp").exists():
-        return f'<figure class="shot{kind}" {style}><img src="{root}img/shots/{name}.webp" alt="{alt}" loading="lazy"></figure>'
-    return f'''<figure class="shot shot-empty{kind}" {style} role="img" aria-label="{alt}">
+    kind = spec.get("kind")
+    kind_class = f" shot-{kind}" if kind else ""
+    if name in previews:
+        asset = previews[name]
+        (width, height), _, _ = asset
+        sizes = SHOT_SIZES.get(kind or name, "min(72vw, 720px)")
+        image = responsive_img(asset, root, alt, f"auto, {sizes}", original=f"img/shots/{name}.webp")
+        return f'<figure class="shot{kind_class}" style="--ratio:{width}/{height}">{image}</figure>'
+    return f'''<figure class="shot shot-empty{kind_class}" style="--ratio:{spec["ratio"]}" role="img" aria-label="{alt}">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
                         <code>img/shots/{name}.webp</code>
@@ -280,10 +340,11 @@ def shot(name, s, root):
                 </figure>'''
 
 
-def home_body(s, root):
+def home_body(s, root, previews):
     template = (SRC / "templates" / "index.html").read_text()
     template = expand_each(template, s)
-    template = SHOT.sub(lambda m: shot(m.group(1), s, root), template)
+    template = SHOT.sub(lambda m: shot(m.group(1), s, root, previews), template)
+    template = HERO_IMAGE.sub(lambda m: responsive_img(previews[m.group(1)], root, "", HERO_SIZES), template)
     extra = {"root": root, "store": STORE, "appleLogo": APPLE_LOGO, "supportHref": "support.html"}
     c = s["common"]
     extra["galleryNav"] = (
@@ -432,6 +493,12 @@ def main():
     strict = "--strict" in sys.argv
     english = load("en")
     failed = False
+    previews = {name: build_previews(IMG_DIR / f"{name}.webp", HERO_WIDTHS) for name in HERO_IMAGES}
+    for name, spec in SHOTS.items():
+        source = SHOT_DIR / f"{name}.webp"
+        if source.is_file():
+            widths = PHONE_WIDTHS if spec.get("kind") == "phone" else SHOT_WIDTHS
+            previews[name] = build_previews(source, widths)
 
     for code, folder, _, _ in LANGS:
         problems = []
@@ -456,7 +523,7 @@ def main():
         site_js = f'\n    <script defer src="{root}{versioned("sections.js")}"></script>'
         home_js = f'\n    <script defer src="{root}{versioned("hero.js")}"></script>{site_js}'
         pages = {
-            "index.html": (s["home"]["title"], s["home"]["description"], home_body(s, root), home_js),
+            "index.html": (s["home"]["title"], s["home"]["description"], home_body(s, root, previews), home_js),
             "support.html": (s["support"]["title"], s["support"]["description"], support_body(s), site_js),
             "changelog.html": (s["changelog"]["title"], s["changelog"]["description"], changelog_body(s), site_js),
             "privacy.html": (s["privacyPage"]["title"], s["privacyPage"]["description"], privacy_body(s), site_js),

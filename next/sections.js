@@ -159,7 +159,7 @@
         let drag = null;
         track.addEventListener('pointerdown', e => {
             requested = -1;
-            if (!positions.at(-1) || e.pointerType !== 'mouse' || e.button !== 0 || e.target.closest('pre, button, a')) {
+            if (!positions.at(-1) || e.pointerType !== 'mouse' || e.button !== 0 || e.target.closest('pre, button:not(.shot-open), a')) {
                 return;
             }
             drag = { x: e.clientX, left: track.scrollLeft, start: current, moved: false };
@@ -203,6 +203,68 @@
         refresh();
         gal.classList.add('is-ready');
     }
+})();
+
+(() => {
+    const dialog = document.getElementById('shot-preview');
+    if (!dialog) {
+        return;
+    }
+    const image = dialog.querySelector('img');
+    const nav = dialog.querySelector('[data-preview-nav]');
+    const position = dialog.querySelector('[data-preview-position]');
+    let shots = [];
+    let current = 0;
+    let opener;
+
+    const show = index => {
+        current = (index + shots.length) % shots.length;
+        const shot = shots[current];
+        image.alt = shot.alt;
+        image.src = shot.dataset.fullSrc;
+        position.textContent = `${current + 1} / ${shots.length}`;
+    };
+
+    const selector = '.shot img[data-full-src]';
+    for (const shot of document.querySelectorAll(selector)) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'shot-open';
+        button.title = dialog.getAttribute('aria-label');
+        button.setAttribute('aria-haspopup', 'dialog');
+        shot.draggable = false;
+        shot.replaceWith(button);
+        button.append(shot);
+        button.addEventListener('click', e => {
+            if (e.defaultPrevented) {
+                return;
+            }
+            const track = shot.closest('[data-gal-track]');
+            shots = track ? [...track.querySelectorAll(selector)] : [shot];
+            opener = button;
+            nav.hidden = shots.length < 2;
+            dialog.showModal();
+            show(shots.indexOf(shot));
+        });
+    }
+
+    dialog.querySelector('[data-preview-prev]').addEventListener('click', () => show(current - 1));
+    dialog.querySelector('[data-preview-next]').addEventListener('click', () => show(current + 1));
+    dialog.querySelector('[data-preview-close]').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('keydown', e => {
+        if (shots.length < 2 || !['ArrowLeft', 'ArrowRight'].includes(e.key)) {
+            return;
+        }
+        e.preventDefault();
+        const rtl = getComputedStyle(dialog).direction === 'rtl';
+        show(current + ((e.key === 'ArrowRight') !== rtl ? 1 : -1));
+    });
+    dialog.addEventListener('click', e => {
+        if (e.target === dialog) {
+            dialog.close();
+        }
+    });
+    dialog.addEventListener('close', () => opener?.focus({ preventScroll: true }));
 })();
 
 (() => {
