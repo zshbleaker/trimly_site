@@ -522,6 +522,36 @@ a { color: inherit; }
     font-weight: 780;
     text-shadow: var(--emboss), 0 18px 36px rgba(67, 62, 52, 0.1);
 }
+
+@media (prefers-color-scheme: dark) {
+    .hero h1 {
+        color: #dce6e3;
+        text-shadow:
+            0 -1px 0 rgba(255, 255, 255, 0.16),
+            0 1px 0 rgba(0, 0, 0, 0.58),
+            0 10px 22px rgba(0, 0, 0, 0.24);
+    }
+
+    @supports (height: 1lh) and ((background-clip: text) or (-webkit-background-clip: text)) {
+        .hero h1 {
+            /* Repeat the original gloss on each line at the heading's computed line height. */
+            background: linear-gradient(180deg, #f2f8f6 0%, #cfdad7 28%, #aebcba 58%, #dde7e4 100%) 0 0 / 100% 1lh repeat-y;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            text-shadow: none;
+        }
+    }
+}
+
+@media (forced-colors: active) {
+    .hero h1 {
+        color: CanvasText;
+        -webkit-text-fill-color: currentColor;
+    }
+}
+
 /* A marker stroke under the headline, in playhead green */
 .hero h1::after {
     content: "";
