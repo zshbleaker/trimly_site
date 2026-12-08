@@ -242,7 +242,10 @@ def lang_links(folder, page, indent):
 def nav(s, folder, page, root):
     return f'''    <header class="nav">
         <a class="brand" href="index.html">
-            <img src="{root}../assets/icon/apple-touch-icon-light.png" alt="" width="28" height="28">
+            <picture>
+                <source srcset="{root}../assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
+                <img src="{root}../assets/icon/apple-touch-icon-light.png" alt="" width="28" height="28">
+            </picture>
             <span>Trimly</span>
         </a>
         <div class="nav-end">
@@ -274,7 +277,10 @@ def footer(s, folder, page, root):
         <div class="foot-inner">
             <div class="foot-brand">
                 <a class="brand" href="index.html">
-                    <img src="{root}../assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
+                    <picture>
+                        <source srcset="{root}../assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
+                        <img src="{root}../assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
+                    </picture>
                     <span>Trimly</span>
                 </a>
                 <p class="foot-copy">&copy; 2026 Trimly · {f["crafted"]} <a href="https://zshbleaker.me" rel="noopener">@zshbleaker</a></p>
@@ -442,7 +448,6 @@ def changelog_body(s):
 
 def privacy_body(s):
     p = s["privacyPage"]
-    facts = "\n".join(f'            <li><b>{f["h"]}</b>{f["p"]}</li>' for f in p["facts"])
     sections = "\n".join(
         f'''            <section>
                 <h2>{x["h"]}</h2>
@@ -454,10 +459,6 @@ def privacy_body(s):
             <h1>{p["h1"]}</h1>
             <p class="page-lede">{p["updated"]}</p>
         </header>
-
-        <ul class="privacy-facts">
-{facts}
-        </ul>
 
         <p class="prose-intro">{p["intro"]}</p>
 
