@@ -535,16 +535,13 @@ a { color: inherit; }
     box-shadow: 0 1px 3px rgba(0, 20, 60, 0.4) inset;
 }
 
-/* ---------- Hero ---------- */
-
-.hero {
+/* Grid paper from the app icon continues softly through the whole page. */
+main:not(.page) {
     position: relative;
-    padding: clamp(40px, 7vw, 88px) var(--page-x) clamp(48px, 7vw, 96px);
     isolation: isolate;
 }
 
-/* Grid paper from the top half of the app icon */
-.hero::before {
+main:not(.page)::before {
     content: "";
     position: absolute;
     inset: 0;
@@ -554,8 +551,17 @@ a { color: inherit; }
         linear-gradient(90deg, var(--grid) 1px, transparent 1px);
     background-size: 28px 28px;
     background-position: center top;
-    mask-image: linear-gradient(#000 70%, transparent);
-    -webkit-mask-image: linear-gradient(#000 70%, transparent);
+    mask-image: linear-gradient(to bottom, #000 0, #000 45vh, rgba(0, 0, 0, 0.4) 120vh);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 45vh, rgba(0, 0, 0, 0.4) 120vh);
+    pointer-events: none;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+    position: relative;
+    padding: clamp(40px, 7vw, 88px) var(--page-x) clamp(48px, 7vw, 96px);
+    isolation: isolate;
 }
 
 .hero-grid {
@@ -1925,6 +1931,8 @@ a { color: inherit; }
     margin-block-start: 48px;
     padding: 0 var(--page-x) 40px;
     background:
+        linear-gradient(color-mix(in srgb, var(--grid) 40%, transparent) 1px, transparent 1px) center top / 28px 28px,
+        linear-gradient(90deg, color-mix(in srgb, var(--grid) 40%, transparent) 1px, transparent 1px) center top / 28px 28px,
         linear-gradient(180deg, rgba(20, 26, 38, 0.04), rgba(20, 26, 38, 0.1)),
         var(--linen) 0 0 / 192px 192px repeat,
         var(--paper-deep);
@@ -1933,7 +1941,7 @@ a { color: inherit; }
 }
 @media (prefers-color-scheme: dark) {
     .site-foot {
-        background: linear-gradient(180deg, rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.32)), var(--linen) 0 0 / 192px 192px repeat, var(--paper-deep);
+        background: linear-gradient(color-mix(in srgb, var(--grid) 40%, transparent) 1px, transparent 1px) center top / 28px 28px, linear-gradient(90deg, color-mix(in srgb, var(--grid) 40%, transparent) 1px, transparent 1px) center top / 28px 28px, linear-gradient(180deg, rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.32)), var(--linen) 0 0 / 192px 192px repeat, var(--paper-deep);
         box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 8px 14px -6px rgba(0, 0, 0, 0.5) inset;
     }
 }
