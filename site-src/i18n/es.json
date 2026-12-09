@@ -312,9 +312,9 @@
       "copy": "Trimly no requiere registro ni inicio de sesión, y no se conecta a ningún sitio salvo tu propio iCloud y los NAS que tú añadas. Todas las funciones inteligentes corren en local con los frameworks del sistema de Apple, sin analíticas de terceros, anuncios ni IA en la nube.",
       "points": [
         "No necesitas registrarte ni iniciar sesión, y Trimly no recopila datos personales.",
-        "Tus vídeos permanecen en tus dispositivos; la edición y las funciones inteligentes se ejecutan localmente con los frameworks integrados de Apple.",
+        "La edición y las funciones inteligentes se ejecutan en tu dispositivo con los frameworks integrados de Apple.",
         "Las conexiones se limitan a tu iCloud y a los NAS que añadas.",
-        "Desarrollado con tecnologías nativas de Apple."
+        "Desarrollado con tecnologías nativas de Apple para aprovechar al máximo la GPU y el Neural Engine del dispositivo."
       ]
     },
     "pricing": {

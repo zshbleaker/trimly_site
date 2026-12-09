@@ -312,9 +312,9 @@
       "copy": "Trimly requires no sign-up or login and connects nowhere except your own iCloud and any NAS you add yourself. Every smart feature runs locally using Apple’s built-in frameworks, with no third-party analytics, ads, or cloud AI.",
       "points": [
         "No account or sign-in is required, and Trimly collects no personal data.",
-        "Your videos stay on your devices; editing and intelligent features run locally using Apple’s built-in frameworks.",
+        "Editing and intelligent features run on-device using Apple’s built-in frameworks.",
         "Network connections are limited to your own iCloud and NAS devices you add.",
-        "Built with Apple’s native technologies."
+        "Built with Apple-native technologies to make the most of your device’s GPU and Neural Engine."
       ]
     },
     "pricing": {
