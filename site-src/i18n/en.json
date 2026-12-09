@@ -197,7 +197,8 @@
         "Built-in conversion LUTs for Apple, DJI, Insta360, and GoPro",
         "Import your own .cube files and sync them across devices with iCloud",
         "Clips cut from Log footage export already graded",
-        "Apply LUTs right from the Edit view in Photos without even opening Trimly"
+        "Apply LUTs right from the Edit view in Photos without even opening Trimly",
+        "On Mac, select a .cube file in Finder and press Space to preview its LUT instantly in Quick Look."
       ],
       "summary": "Pick a LUT and Trimly writes the grade straight back to the video in Photos. It’s reversible, and works in batches too."
     },
@@ -1063,6 +1064,7 @@
     "find-subject": "A cat selected in Find Clips, listing every stretch it appears in",
     "find-text": "Street signs and station names found by On-screen text in Find Clips",
     "find-highlight": "Candidate clips ranked by Highlights in Find Clips",
-    "find-music": "Music sections and beats in Find Clips"
+    "find-music": "Music sections and beats in Find Clips",
+    "log-quicklook": "A .cube LUT file previewed in Quick Look on Mac"
   }
 }

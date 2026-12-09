@@ -23,6 +23,7 @@
 | `log-cube` | 16:10 | Log（滑动卡片） | Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步 |
 | `log-clips` | 16:10 | Log（滑动卡片） | Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子 |
 | `log-photos-edit` | 16:10 | Log（滑动卡片） | 系统相册编辑界面 · 从扩展里调用 Trimly 套 LUT（iPhone 或 Mac 均可） |
+| `log-quicklook` | 16:10 | Log（滑动卡片） | Mac 访达 · 选中 `.cube` LUT 文件后按空格键，在 Quick Look 中直接预览 LUT 的画面效果 |
 | `spherical-stabilize` | 16:10 | 360° 全景（滑动卡片） | Trimly · 360° 编辑器里打开防抖 / 地平线锁定的设置 |
 | `spherical-grade` | 16:10 | 360° 全景（滑动卡片） | Trimly · 360° 片段套 LUT、HDR 导出设置，和普通视频一样 |
 | `spherical-quicklook` | 16:10 | 360° 全景（滑动卡片） | Mac 访达 · 对 .insv / .osv 原始文件按空格快速查看，图标是正常缩略图 |
