@@ -110,5 +110,13 @@
     "devices-tv": {
         "ratio": "16/9",
         "spec": "Apple TV · Trimly 的 tvOS 界面"
+    },
+    "sticker-video": {
+        "ratio": "1206/2622",
+        "spec": "iPhone · Trimly 视频画面，展示可制作贴纸的主体"
+    },
+    "sticker-message": {
+        "ratio": "1206/2622",
+        "spec": "iPhone · iMessage 中由视频主体制作的贴纸"
     }
 }

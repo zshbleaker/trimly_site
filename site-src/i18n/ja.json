@@ -254,7 +254,8 @@
         "iPhone Duoに合わせてレイアウトを最適化",
         "iPad 専用に設計し、外付けキーボードとディスプレイにも完全対応",
         "tvOS にも手を抜かず、360° 動画の再生や視点の調整にも完全対応"
-      ]
+      ],
+      "sticker": "動画の被写体を iMessage ステッカーに"
     },
     "collab": {
       "label": "共同編集",
@@ -1068,6 +1069,8 @@
     "devices-tv": "Apple TV の Trimly で 360° 動画、タイムライン、クリップの操作を表示",
     "devices-duo": "iPhone Duoに合わせてレイアウトを最適化",
     "devices-widget": "iPad のホーム画面に表示された、最近のプロジェクトを開く3種類の Trimly ウィジェット",
-    "devices-ipad": "iPad 専用に設計し、外付けキーボードとディスプレイにも完全対応"
+    "devices-ipad": "iPad 専用に設計し、外付けキーボードとディスプレイにも完全対応",
+    "sticker-video": "Trimly の動画に映る被写体",
+    "sticker-message": "動画の被写体から作った iMessage ステッカー"
   }
 }

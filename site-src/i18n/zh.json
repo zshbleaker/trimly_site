@@ -254,7 +254,8 @@
         "针对 iPhone Duo 深度优化布局",
         "为 iPad 专门设计，完美支持外接键盘与显示器",
         "tvOS 也没有忘记，甚至完整支持全景视频的播放与视角调整"
-      ]
+      ],
+      "sticker": "把视频中的主体做成 iMessage 贴纸"
     },
     "collab": {
       "label": "协同编辑",
@@ -1068,6 +1069,8 @@
     "devices-tv": "Apple TV 上的 Trimly，显示 360° 视频、时间线和片段控制",
     "devices-duo": "针对 iPhone Duo 深度优化布局",
     "devices-widget": "iPad 主屏幕上三种尺寸的 Trimly 小组件，显示最近编辑的项目",
-    "devices-ipad": "为 iPad 专门设计，完美支持外接键盘与显示器"
+    "devices-ipad": "为 iPad 专门设计，完美支持外接键盘与显示器",
+    "sticker-video": "Trimly 视频中的主体",
+    "sticker-message": "视频主体制成的 iMessage 贴纸"
   }
 }

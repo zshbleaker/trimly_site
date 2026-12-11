@@ -254,7 +254,8 @@
         "Interfaz optimizada para iPhone Duo",
         "Diseñado para iPad, con compatibilidad completa con teclado y pantalla externos",
         "tvOS recibe la misma atención, con reproducción de vídeo 360° y ajuste de la vista"
-      ]
+      ],
+      "sticker": "Convierte un sujeto de tu vídeo en un sticker de iMessage"
     },
     "collab": {
       "label": "Edición colaborativa",
@@ -1068,6 +1069,8 @@
     "devices-tv": "Trimly en Apple TV con un vídeo de 360°, la línea de tiempo y los controles de clips",
     "devices-duo": "Interfaz optimizada para iPhone Duo",
     "devices-widget": "Tres tamaños de widgets de Trimly en la pantalla de inicio del iPad con proyectos recientes",
-    "devices-ipad": "Diseñado para iPad, con compatibilidad completa con teclado y pantalla externos"
+    "devices-ipad": "Diseñado para iPad, con compatibilidad completa con teclado y pantalla externos",
+    "sticker-video": "Un sujeto de vídeo en Trimly",
+    "sticker-message": "El sujeto del vídeo como sticker de iMessage"
   }
 }

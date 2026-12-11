@@ -254,7 +254,8 @@
         "iPhone Duo에 맞춰 레이아웃을 세밀하게 최적화",
         "iPad에 맞게 설계하고 외장 키보드와 디스플레이도 완벽하게 지원",
         "tvOS도 빠짐없이, 360° 동영상 재생과 시점 조정까지 완벽하게 지원"
-      ]
+      ],
+      "sticker": "동영상 속 피사체를 iMessage 스티커로 만들기"
     },
     "collab": {
       "label": "공동 편집",
@@ -1068,6 +1069,8 @@
     "devices-tv": "Apple TV의 Trimly에서 360° 동영상, 타임라인 및 클립 제어 화면",
     "devices-duo": "iPhone Duo에 맞춰 레이아웃을 세밀하게 최적화",
     "devices-widget": "최근 프로젝트를 보여 주는 iPad 홈 화면의 세 가지 크기 Trimly 위젯",
-    "devices-ipad": "iPad에 맞게 설계하고 외장 키보드와 디스플레이도 완벽하게 지원"
+    "devices-ipad": "iPad에 맞게 설계하고 외장 키보드와 디스플레이도 완벽하게 지원",
+    "sticker-video": "Trimly 동영상 속 피사체",
+    "sticker-message": "동영상 속 피사체로 만든 iMessage 스티커"
   }
 }

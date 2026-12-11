@@ -2516,6 +2516,16 @@ main:not(.page)::before {
     width: calc(var(--shot-height) * (var(--selected-ratio)));
     height: var(--shot-height);
 }
+.gal-media-sticker:has(> .shot:not(.shot-empty)) {
+    display: flex;
+    gap: 8px;
+    overflow: visible;
+}
+.gal-media-sticker > .shot:not(.shot-empty) {
+    flex: none;
+    overflow: hidden;
+    border-radius: 8px;
+}
 /* Show the Find Clips results without the navigation sidebar. */
 #find .gal-media > .shot:not(.shot-empty) {
     width: calc(var(--shot-height) * (var(--selected-ratio)) * 0.76);

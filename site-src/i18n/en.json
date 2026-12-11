@@ -254,7 +254,8 @@
         "A layout tuned for iPhone Duo",
         "Designed for iPad, with full support for an external keyboard and display",
         "tvOS gets the same attention, including full support for playing 360° videos and adjusting the view"
-      ]
+      ],
+      "sticker": "Turn a subject from your video into an iMessage sticker"
     },
     "collab": {
       "label": "Collaboration",
@@ -1068,6 +1069,8 @@
     "devices-tv": "Trimly on Apple TV showing a 360° video, timeline, and clip controls",
     "devices-duo": "A layout tuned for iPhone Duo",
     "devices-widget": "Three sizes of Trimly widgets on the iPad Home Screen showing recent projects",
-    "devices-ipad": "Designed for iPad, with full support for an external keyboard and display"
+    "devices-ipad": "Designed for iPad, with full support for an external keyboard and display",
+    "sticker-video": "A video subject in Trimly",
+    "sticker-message": "The video subject as an iMessage sticker"
   }
 }
