@@ -53,7 +53,7 @@
     },
     "why": {
       "label": "Grabar es solo el principio",
-      "h2": "Sácale más partido a tu cámara",
+      "h2": "Aprovecha al máximo tu cámara",
       "p": [
         "Tu iPhone puede grabar en Apple Log, pero el resultado se ve lavado y gris; para recuperar los colores normales toca abrir un editor y pelearse con él.",
         "Una cámara de acción puede grabar durante una o dos horas seguidas, pero nadie se sienta a ver decenas de gigabytes de principio a fin después de pasarlos al disco.",
@@ -188,12 +188,12 @@
       "h2": "Grabar en Log nunca fue<br>tan cómodo",
       "p": [
         "El rango dinámico del formato Log habla por sí solo; lo pesado es verlo plano y gris en Fotos. Para recuperar un color normal tocaba abrir un editor, etalonar, exportar y volver a guardarlo. Tras hacerlo un par de veces, la mayoría acaba desactivando Log.",
-        "Elige un LUT en Trimly y el ajuste de color se guarda directamente sobre ese video en Fotos. El original permanece intacto para volver atrás cuando quieras. Selecciona varios videos en la pantalla inicial para aplicarles el LUT a todos de una vez."
+        "Elige un LUT en Trimly y el ajuste de color se guarda directamente sobre ese video en Fotos. El original permanece intacto para volver atrás cuando quieras. Selecciona varios videos en la pantalla inicial para aplicarles el LUT a todos de una vez.",
+        "Trimly incluye LUTs de conversión para Apple, DJI, Insta360 y GoPro."
       ],
       "libraryHead": "Fotos · Recientes",
       "libraryAction": "Aplicar LUT · Apple Log 2 → Rec.&nbsp;709",
       "points": [
-        "LUTs de conversión integrados para Apple, DJI, Insta360 y GoPro",
         "Importa tus propios archivos .cube y sincronízalos por iCloud con tus demás dispositivos",
         "Los clips cortados de un video Log largo ya salen exportados con el color aplicado",
         "En el Mac, selecciona un archivo .cube en Finder y pulsa la barra espaciadora para previsualizar el LUT al instante en Quick Look."
@@ -1053,7 +1053,6 @@
     "flow-export": "Conversión de Apple Log 2 a Rec. 709 en el menú de LUT de Trimly para Mac",
     "photos-day": "La cuadrícula de aquel día en Fotos con el clip exportado entre las fotos de la jornada y el panel de información mostrando lugar y cámara",
     "photos-project": "La extensión de Proyectos de Trimly dentro de Fotos en el Mac, con varios videos seleccionados para aplicar un LUT por lotes",
-    "log-compare": "Comparativa del metraje Log original antes y después de aplicar el LUT",
     "spherical-editor": "Vista de una calle reencuadrada a 300° en Trimly",
     "bay-mac": "El editor en modo oscuro en el Mac con material HDR abierto desde un NAS",
     "collab-share": "Espacio de trabajo Travel marcado como compartido en la barra lateral de Trimly",
@@ -1064,7 +1063,7 @@
     "find-highlight": "Momento destacado de un vídeo de ciclismo con su código de tiempo y miniatura",
     "find-music": "Mapa musical con 118 BPM, capas de pulsos y cinco secciones",
     "log-quicklook": "Un LUT .cube en Vista Rápida de Mac, con cartas de color antes y después y controles SDR, HLG y PQ",
-    "log-cube": "LUT de conversión integradas en el gestor de LUT de Mac",
+    "log-cube": "Gestor de LUT de Mac con el LUT importado Qing AL seleccionado debajo de los LUTs de conversión integrados",
     "log-clips": "Un clip corto marcado en la línea de tiempo de un vídeo Log invernal",
     "spherical-stabilize": "Estabilización y bloqueo de horizonte activados junto a una vista amplia del cráter",
     "spherical-grade": "Menú de salida de 360° con resolución de 7.680 × 3.840",

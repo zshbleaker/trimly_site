@@ -52,10 +52,6 @@
         "ratio": "16/10",
         "spec": "Mac · 音乐地图，展示识别到的速度、节拍图层和音乐段落"
     },
-    "log-compare": {
-        "ratio": "16/9",
-        "spec": "Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比"
-    },
     "spherical-editor": {
         "ratio": "16/10",
         "spec": "Mac 或 iPad · 编辑器打开一个 .insv / .osv 原始文件，正在拖动视角，时间线上有片段"
@@ -81,7 +77,7 @@
         "spec": "系统相册信息面板特写 · GPS 地图、相机型号、镜头参数都在"
     },
     "log-cube": {
-        "ratio": "16/10",
+        "ratio": "310/273",
         "spec": "Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步"
     },
     "log-clips": {

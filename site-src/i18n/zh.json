@@ -53,7 +53,7 @@
     },
     "why": {
       "label": "拍完只是第一步",
-      "h2": "物尽其用了吗？",
+      "h2": "物尽其用",
       "p": [
         "手里的 iPhone 明明能拍 Apple Log，可拍出来灰蒙蒙一片，想看正常颜色就得开剪辑软件折腾半天。",
         "运动相机续航足够一录就是一两个小时，可几十 G 的长录像扔进硬盘，谁也不会再从头看到尾。",
@@ -188,12 +188,12 @@
       "h2": "LOG 从未如此便利",
       "p": [
         "Log 的宽容度和后期空间不用多说，麻烦的是在系统相册里看灰蒙蒙一片。想看正常的颜色，就得开剪辑软件调色、导出、再存回去。折腾几回，大多数人就直接忽略了这个功能",
-        "在 Trimly 里给视频选一个 LUT，它会直接把调色写回系统相册里的那个视频。原片依然留着，随时可以复原。在首页多选几段视频，一次就能全部套上。"
+        "在 Trimly 里给视频选一个 LUT，它会直接把调色写回系统相册里的那个视频。原片依然留着，随时可以复原。在首页多选几段视频，一次就能全部套上。",
+        "Trimly 内置 Apple、DJI、Insta360 和 GoPro 的还原 LUT。"
       ],
       "libraryHead": "照片 · 最近项目",
       "libraryAction": "应用 LUT · Apple Log 2 → Rec.&nbsp;709",
       "points": [
-        "内置 Apple, DJI, Insta360 以及 GoPro 的还原 LUT",
         "支持导入自己的 .cube 文件，并通过 iCloud 同步到其他设备",
         "从 LOG 长视频里剪出来的片段，导出时就已经带好色彩",
         "在 Mac 访达中选中 .cube 文件，按下空格键即可在 Quick Look 中快速预览 LUT 效果"
@@ -1053,7 +1053,6 @@
     "flow-export": "Mac 版 Trimly 的 LUT 菜单，显示 Apple Log 2 转 Rec.709",
     "photos-day": "系统相册里拍摄当天的网格，导出的片段排在当天的照片之间，信息面板显示地点和相机",
     "photos-project": "Mac 系统相册里的 Trimly 项目扩展，选中多段视频后批量套 LUT",
-    "log-compare": "Log 原片和套上 LUT 之后的对比",
     "spherical-editor": "Trimly 中以 300° 视场角重构图的城市街景",
     "bay-mac": "Mac 上的深色编辑器，打开的是 NAS 上的 HDR 素材",
     "collab-share": "Trimly 侧边栏中的共享 Travel 工作区",
@@ -1064,7 +1063,7 @@
     "find-highlight": "骑行影片的高光候选，显示时间码与缩略图",
     "find-music": "显示 118 BPM、节拍图层和五个段落的音乐地图",
     "log-quicklook": "Mac 快速查看中的 .cube LUT，显示调色前后的色卡和 SDR、HLG、PQ 输出选项",
-    "log-cube": "Mac 版 Trimly 的 LUT 管理器中列出的内置还原 LUT",
+    "log-cube": "Mac 版 Trimly 的 LUT 管理器，内置还原 LUT 下方选中了自行导入的 Qing AL",
     "log-clips": "雪景 LOG 原片时间线上标记好的短片段",
     "spherical-stabilize": "火山口超广角预览旁，已开启防抖和地平线锁定",
     "spherical-grade": "全景输出菜单中的 7,680 × 3,840 分辨率选项",

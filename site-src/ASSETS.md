@@ -15,14 +15,13 @@
 | `photos-day` | 横屏 | 在「照片」里 | Mac · Apple「照片」的视频详情和信息面板 |
 | `photos-project` | 横屏 | 怎么用（第 5 格） | Mac · 系统「照片」里的 Trimly 项目扩展，展示批量套 LUT 和导出 |
 | `find-workbench` | 16:10 | 本地智能 | Mac · 找片段窗口，一段 5–15 分钟、有人声 / 笑声 / 动物 / 画面文字的录像 |
-| `log-compare` | 16:9 | Log | Log 原片和套 LUT 后的对比，最好每个品牌一组（Apple Log 2 / D-Log M / GP-Log / I-Log），2400 px 宽；之后可以做成拖动对比 |
 | `spherical-editor` | 局部 | 360° 全景 | Mac · 300° 视场角的城市环视画面 |
 | `collab-share` | 4:3 | 多设备与协作 | Mac 或 iPad · 共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行 |
 | `photos-typical` | 16:10 | 在「照片」里（滑动卡片） | 对照组 · 系统相册「最近项目」，一段用别的 App 导出的片段孤零零排在「今天」，信息面板里没有地点和机型 |
 | `photos-timezone` | 16:10 | 在「照片」里（滑动卡片） | 系统相册信息面板 · 一段在外地拍的片段，时间显示为当地时区（带时区标注） |
 | `photos-clock` | 16:10 | 在「照片」里（滑动卡片） | Trimly · 修改原片拍摄时间的面板（相机时钟不准时校正一次），旁边是跟着变的片段 |
 | `photos-info` | 16:10 | 在「照片」里（滑动卡片） | 系统相册信息面板特写 · GPS 地图、相机型号、镜头参数都在 |
-| `log-cube` | 16:10 | Log（滑动卡片） | Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步 |
+| `log-cube` | 窗口 | Log（滑动卡片） | Trimly · LUT Manager 列表，选中自己导入的 .cube 文件 |
 | `log-clips` | 16:10 | Log（滑动卡片） | Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子 |
 | `log-quicklook` | 16:10 | Log（滑动卡片） | Mac 访达 · 选中 `.cube` LUT 文件后按空格键，在 Quick Look 中直接预览 LUT 的画面效果 |
 | `spherical-stabilize` | 局部 | 360° 全景（滑动卡片） | Trimly · 火山口取景，防抖和地平线锁定开关均已开启 |

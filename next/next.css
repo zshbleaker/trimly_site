@@ -2384,15 +2384,6 @@ main:not(.page)::before {
     object-position: var(--shot-focus, center);
 }
 
-.log-comparison-labels {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    margin-block-start: 8px;
-    color: var(--ink-2);
-    text-align: center;
-    font-size: 13px;
-}
-
 .gal-media-visual { padding: clamp(18px, 4vw, 48px); }
 .gal-media-visual.wf-citizen-stage { padding: clamp(14px, 2.4vw, 28px); }
 #automation .gal-slide > :is(.wf-term, .wf-shortcut) { flex: 1; }
