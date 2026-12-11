@@ -380,11 +380,23 @@
                     <div>Mac</div>
                     <div>Apple TV</div>
                 </div>
-                <ul class="wf-points">
-                    {{#each home.devices.points}}
-                    <li>{{this}}</li>
-                    {{/each}}
-                </ul>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:devices-tv}}</div>
+                            <p class="gal-cap">{{home.devices.points.2}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-device">{{shot:devices-duo}}</div>
+                            <p class="gal-cap">{{home.devices.points.0}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:devices-ipad}}</div>
+                            <p class="gal-cap">{{home.devices.points.1}}</p>
+                        </article>
+                    </div>
+                    {{galleryNav}}
+                </div>
             </section>
 
             <!-- 11 · COLLABORATION: shared workspaces -->

@@ -253,9 +253,8 @@
       "copy": "Marca unos cuantos clips en el móvil durante el camino de regreso, afínalos en tu escritorio al llegar y ponlos por la noche en el Apple TV del salón para verlos en familia. iCloud solo sincroniza tu historial de edición y nunca sube los videos, así que cualquier dispositivo con acceso al mismo archivo puede continuar al instante.",
       "points": [
         "Interfaz optimizada para iPhone Duo",
-        "Diseñada para usar el iPad con teclado y pantalla externos",
-        "Y tvOS no se queda atrás",
-        "Compatible con Handoff y el widget Seguir editando para retomar justo donde lo dejaste"
+        "Diseñado para iPad, con compatibilidad completa con teclado y pantalla externos",
+        "tvOS recibe la misma atención, con reproducción de vídeo 360° y ajuste de la vista"
       ]
     },
     "collab": {
@@ -1067,6 +1066,9 @@
     "log-clips": "Un clip corto marcado en la línea de tiempo de un vídeo Log invernal",
     "spherical-stabilize": "Estabilización y bloqueo de horizonte activados junto a una vista amplia del cráter",
     "spherical-grade": "Menú de salida de 360° con resolución de 7.680 × 3.840",
-    "spherical-quicklook": "Vista ultra gran angular de un cráter en llamas en un archivo .insv original abierto en Vista Rápida del Finder, con controles de reproducción en la parte inferior"
+    "spherical-quicklook": "Vista ultra gran angular de un cráter en llamas en un archivo .insv original abierto en Vista Rápida del Finder, con controles de reproducción en la parte inferior",
+    "devices-tv": "Trimly en Apple TV con un vídeo de 360°, la línea de tiempo y los controles de clips",
+    "devices-duo": "Interfaz optimizada para iPhone Duo",
+    "devices-ipad": "Diseñado para iPad, con compatibilidad completa con teclado y pantalla externos"
   }
 }

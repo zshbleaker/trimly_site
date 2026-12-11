@@ -2385,6 +2385,8 @@ main:not(.page)::before {
     border-radius: inherit;
 }
 .gal-media > .shot img { object-fit: contain; }
+.gal-media-device:has(> .shot:not(.shot-empty)),
+.gal-media-device > .shot:not(.shot-empty) { overflow: visible; border-radius: 0; }
 .gal-media > .shot:not(.shot-empty) {
     width: calc(var(--shot-height) * (var(--selected-ratio)));
     height: var(--shot-height);

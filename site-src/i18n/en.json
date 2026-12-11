@@ -253,9 +253,8 @@
       "copy": "Mark a few clips on your phone on the ride home, refine them at your desk, and play them for the family on Apple TV in the living room. iCloud only syncs your edit history (the video itself is never uploaded), so any other device that can reach the same file picks right up.",
       "points": [
         "A layout tuned for iPhone Duo",
-        "Designed for iPad with an external keyboard and display",
-        "tvOS gets the same attention",
-        "Handoff and the Continue Editing widget let you resume right where you left off"
+        "Designed for iPad, with full support for an external keyboard and display",
+        "tvOS gets the same attention, including full support for playing 360° videos and adjusting the view"
       ]
     },
     "collab": {
@@ -1067,6 +1066,9 @@
     "log-clips": "A short clip marked on the timeline of winter Log footage",
     "spherical-stabilize": "Stabilization and Horizon Lock enabled over a wide view of the crater",
     "spherical-grade": "The 360° output menu with 7,680 × 3,840 resolution",
-    "spherical-quicklook": "An ultra-wide view of the fiery crater from an original .insv file in Finder Quick Look, with playback controls below"
+    "spherical-quicklook": "An ultra-wide view of the fiery crater from an original .insv file in Finder Quick Look, with playback controls below",
+    "devices-tv": "Trimly on Apple TV showing a 360° video, timeline, and clip controls",
+    "devices-duo": "A layout tuned for iPhone Duo",
+    "devices-ipad": "Designed for iPad, with full support for an external keyboard and display"
   }
 }
