@@ -2419,6 +2419,14 @@ main:not(.page)::before {
     width: calc(var(--shot-height) * (var(--selected-ratio)));
     height: var(--shot-height);
 }
+/* Show the Find Clips results without the navigation sidebar. */
+#find .gal-media > .shot:not(.shot-empty) {
+    width: calc(var(--shot-height) * (var(--selected-ratio)) * 0.76);
+}
+#find .gal-media > .shot:not(.shot-empty) picture {
+    width: calc(100% / 0.76);
+    margin-left: calc(-24% / 0.76);
+}
 .gal-media > .shot-phone { border-radius: 26px; }
 .gal-media > .shot-mac,
 .gal-media > .shot-ipad { border-radius: 8px; }
@@ -2452,6 +2460,8 @@ main:not(.page)::before {
 #flow .gal-media > .shot img {
     object-fit: var(--shot-fit, cover);
     object-position: var(--shot-focus, center);
+    transform: scale(var(--shot-zoom, 1));
+    transform-origin: var(--shot-origin, center);
 }
 
 .gal-media-visual { padding: clamp(18px, 4vw, 48px); }
