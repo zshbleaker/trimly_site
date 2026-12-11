@@ -1184,6 +1184,31 @@ main:not(.page)::before {
     text-shadow: var(--emboss);
 }
 
+@media (prefers-color-scheme: dark) {
+    .wf h2 {
+        color: #dce6e3;
+        text-shadow: 0 -1px 0 rgba(255, 255, 255, 0.16), 0 1px 0 rgba(0, 0, 0, 0.58), 0 10px 22px rgba(0, 0, 0, 0.24);
+    }
+
+    @supports (height: 1lh) and ((background-clip: text) or (-webkit-background-clip: text)) {
+        .wf h2 {
+            background: linear-gradient(180deg, #f2f8f6 0%, #cfdad7 28%, #aebcba 58%, #dde7e4 100%) 0 0 / 100% 1lh repeat-y;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            text-shadow: none;
+        }
+    }
+}
+
+@media (forced-colors: active) {
+    .wf h2 {
+        color: CanvasText;
+        -webkit-text-fill-color: currentColor;
+    }
+}
+
 .wf-copy { font-size: 17px; line-height: 1.65; color: var(--ink-2); }
 
 /* Card stock, stitched near the edge, taped to the page */
@@ -1760,8 +1785,23 @@ main:not(.page)::before {
 }
 .shot picture, .shot img { width: 100%; height: 100%; display: block; }
 .shot img { object-fit: cover; }
-.collab-layout > .shot { margin-block-start: 20px; }
-.collab-copy > .wf-points { grid-template-columns: 1fr; }
+.collab-layout > .shot {
+    margin-block-start: 20px;
+    box-shadow: none;
+    filter: drop-shadow(0 10px 22px rgba(20, 24, 32, 0.16));
+}
+.collab-layout > .shot img,
+.shot-preview > img[src*="/collab-share.webp"] {
+    /* Follow the iOS sheet's outline and trim the surrounding dimmed backdrop. */
+    clip-path: inset(0.4% 0.25% 0 round 12% 12% 12px 12px / 17% 17% 12px 12px);
+}
+.collab-copy > .wf-copy { line-height: 1.7; }
+.collab-copy > .wf-points {
+    grid-template-columns: 1fr;
+    row-gap: 16px;
+    margin-block-start: 26px;
+}
+.collab-copy > .wf-points + .more-btn { margin-block-start: 24px; }
 .photos-export-layout {
     display: grid;
     grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);

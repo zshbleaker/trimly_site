@@ -58,7 +58,7 @@
     },
     "collab-share": {
         "ratio": "4/3",
-        "spec": "Mac · 素材库侧边栏里标记为共享的 Travel 工作区"
+        "spec": "iOS · Workspaces 面板局部，露出 Travel 的共享图标和已开启的 iCloud 同步"
     },
     "photos-typical": {
         "ratio": "16/10",
