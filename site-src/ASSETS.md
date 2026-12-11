@@ -24,7 +24,6 @@
 | `photos-info` | 16:10 | 在「照片」里（滑动卡片） | 系统相册信息面板特写 · GPS 地图、相机型号、镜头参数都在 |
 | `log-cube` | 16:10 | Log（滑动卡片） | Trimly · LUT 列表，导入了自己的 .cube 文件，显示 iCloud 同步 |
 | `log-clips` | 16:10 | Log（滑动卡片） | Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子 |
-| `log-photos-edit` | 16:10 | Log（滑动卡片） | 系统相册编辑界面 · 从扩展里调用 Trimly 套 LUT（iPhone 或 Mac 均可） |
 | `log-quicklook` | 16:10 | Log（滑动卡片） | Mac 访达 · 选中 `.cube` LUT 文件后按空格键，在 Quick Look 中直接预览 LUT 的画面效果 |
 | `spherical-stabilize` | 局部 | 360° 全景（滑动卡片） | Trimly · 火山口取景，防抖和地平线锁定开关均已开启 |
 | `spherical-grade` | 局部 | 360° 全景（滑动卡片） | Trimly · 整球输出菜单中的 7,680 × 3,840 分辨率 |

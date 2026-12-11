@@ -88,10 +88,6 @@
         "ratio": "16/10",
         "spec": "Trimly · 从 Log 原片剪出的片段导出预览，已经是调好色的样子"
     },
-    "log-photos-edit": {
-        "ratio": "16/10",
-        "spec": "系统相册编辑界面 · 从扩展里调用 Trimly 套 LUT（iPhone 或 Mac 均可）"
-    },
     "log-quicklook": {
         "ratio": "16/10",
         "spec": "Mac 访达 · 选中 .cube LUT 文件后按空格键，在 Quick Look 中直接预览 LUT 的画面效果"

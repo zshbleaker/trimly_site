@@ -2360,6 +2360,30 @@ main:not(.page)::before {
     border-radius: 12px;
     background: var(--pane);
 }
+
+/* Keep the workflow captions and screenshot frames aligned across steps. */
+#flow .gal {
+    --step-shot-ratio: 1.7;
+    --slide-w: min(86cqw, clamp(240px, 40svh, 360px) * var(--step-shot-ratio));
+}
+#flow .gal-slide {
+    flex-basis: var(--slide-w);
+    width: auto;
+}
+#flow .gal-media:has(> .shot:not(.shot-empty)) {
+    aspect-ratio: var(--step-shot-ratio);
+}
+#flow .gal-media > .shot:not(.shot-empty) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+#flow .gal-media > .shot img {
+    object-fit: cover;
+    object-position: var(--shot-focus, center);
+}
+
 .log-comparison-labels {
     display: grid;
     grid-template-columns: 1fr 1fr;

@@ -197,7 +197,6 @@
         "LUTs de conversión integrados para Apple, DJI, Insta360 y GoPro",
         "Importa tus propios archivos .cube y sincronízalos por iCloud con tus demás dispositivos",
         "Los clips cortados de un video Log largo ya salen exportados con el color aplicado",
-        "Aplica LUTs directamente desde la vista de edición de Fotos, sin tener que abrir Trimly",
         "En el Mac, selecciona un archivo .cube en Finder y pulsa la barra espaciadora para previsualizar el LUT al instante en Quick Look."
       ],
       "summary": "Elige un LUT y Trimly guarda el ajuste de color directamente en el video de Fotos. Puedes deshacerlo cuando quieras y aplicarlo a varios videos a la vez."
