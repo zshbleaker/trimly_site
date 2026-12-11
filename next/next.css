@@ -343,6 +343,7 @@ a { color: inherit; }
 /* Aqua gel cap (app: AquaGelGlossRegion): an inset reflection with rounded shoulders across the
    upper third — from 6% to 35% of the height, held in from the ends — fading out downwards. */
 .btn-store,
+.wf-library-grade,
 .wf-chips button,
 .lang,
 .page-chips a,
@@ -352,6 +353,7 @@ a { color: inherit; }
     isolation: isolate;
 }
 .btn-store::before,
+.wf-library-grade::before,
 .wf-chips button::before,
 .lang::before,
 .page-chips a::before,
@@ -494,7 +496,7 @@ a { color: inherit; }
 
 /* ---------- Buttons ---------- */
 
-.btn-store {
+:is(.btn-store, .wf-library-grade) {
     display: inline-flex;
     align-items: center;
     gap: 10px;
@@ -511,9 +513,9 @@ a { color: inherit; }
     transition: transform 0.2s var(--ease-out), filter 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out);
     --sheen: rgb(255 255 255 / var(--gel-gloss));
 }
-.btn-store:hover { transform: translateY(-1px); filter: brightness(1.05) saturate(1.05); }
+:is(.btn-store, .wf-library-grade):hover { transform: translateY(-1px); filter: brightness(1.05) saturate(1.05); }
 /* Pressed: the gel darkens, the cap dims to 65%, the shadow tucks in */
-.btn-store:active {
+:is(.btn-store, .wf-library-grade):active {
     transform: translateY(0);
     filter: brightness(0.9);
     --sheen: rgb(255 255 255 / calc(var(--gel-gloss) * 0.65));
@@ -1456,91 +1458,155 @@ main:not(.page)::before {
 .wf-scenes span:nth-child(4) { --c: var(--playhead-deep); --tilt: 1.8deg; }
 .wf-scenes span:nth-child(5) { --c: #9a6bd8; --tilt: -1deg; }
 
-/* 06 Shoot Log: a Photos grid in an Aqua window, turning from flat Log to graded */
+/* Photos demo with OS X Mavericks-inspired Aqua window chrome */
 .wf-library {
-    padding: 0;
     overflow: hidden;
-    border-radius: 11px;
-    background: var(--print);
-    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(20, 24, 32, 0.1), 0 22px 50px rgba(20, 24, 32, 0.18);
+    padding: 0;
+    border: 1px solid #676767;
+    border-radius: 8px;
+    background: #343434;
+    box-shadow: 0 2px 4px #0003, 0 14px 28px #0004;
+    color: #292929;
+    font: 12px/1.35 var(--font);
+    text-shadow: 0 1px 0 #fff9;
 }
 .wf-library::before,
 .wf-library::after { content: none; }
-.wf-library-head {
+.wf-library-titlebar {
+    display: grid;
+    grid-template-columns: minmax(60px, 1fr) minmax(0, auto) minmax(60px, 1fr);
+    align-items: center;
+    gap: 6px;
+    min-block-size: 25px;
+    padding: 3px 9px;
+    background: linear-gradient(#eee, #cecece);
+    box-shadow: inset 0 1px #fff, inset 1px 0 #fff5, inset -1px 0 #fff5;
+}
+.wf-library-title {
+    color: #292929;
+    font-size: 13px;
+    text-align: center;
+}
+.wf-library-lights {
+    display: flex;
+    gap: 7px;
+    justify-self: start;
+}
+.wf-library-lights i {
+    inline-size: 12px;
+    block-size: 12px;
+    border: 1px solid var(--lamp-rim);
+    border-radius: 50%;
+    background:
+        radial-gradient(ellipse 60% 32% at 50% 23%, #fffe, #fff0 100%),
+        radial-gradient(ellipse 70% 55% at 50% 85%, var(--lamp-glow), #fff0 95%),
+        linear-gradient(var(--lamp-top), var(--lamp-bottom));
+    box-shadow: 0 1px 0 #fff9, inset 0 1px 1px #0002;
+}
+.wf-library-lights i:nth-child(1) {
+    --lamp-rim: #96342d;
+    --lamp-top: #f19589;
+    --lamp-bottom: #dc3f35;
+    --lamp-glow: #ff997d;
+}
+.wf-library-lights i:nth-child(2) {
+    --lamp-rim: #986d26;
+    --lamp-top: #f7d580;
+    --lamp-bottom: #e8a226;
+    --lamp-glow: #ffe99e;
+}
+.wf-library-lights i:nth-child(3) {
+    --lamp-rim: #56802a;
+    --lamp-top: #bade7e;
+    --lamp-bottom: #79b930;
+    --lamp-glow: #e3f694;
+}
+.wf-library-toolbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
     flex-wrap: wrap;
-    padding: 9px 12px;
-    background:
-        repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0 1px, rgba(0, 0, 0, 0.018) 1px 2px),
-        linear-gradient(180deg, #f4f5f6, #d2d5d9);
-    border-block-end: 1px solid rgba(0, 0, 0, 0.18);
-    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset;
-    font-size: 13px;
-    font-weight: 700;
-    color: #3a362f;
-    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+    gap: 8px 12px;
+    padding: 8px 12px 9px;
+    border-block: 1px solid;
+    border-block-start-color: #b5b5b5;
+    border-block-end-color: #626262;
+    background: linear-gradient(#dbdbdb, #b4b4b4);
+    box-shadow: inset 0 1px #f5f5f5, inset 1px 0 #fff4, inset -1px 0 #fff4;
 }
-/* Traffic lights, in the glossy 2005 style */
-.wf-library-head > span:first-child::before {
+.wf-library-grade {
+    gap: 7px;
+    max-inline-size: 100%;
+    min-block-size: 34px;
+    margin-inline-start: auto;
+    padding: 5px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.25;
+    text-align: start;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.wf-library-grade bdi { font-weight: 400; }
+.wf-library-check {
+    display: grid;
+    flex: 0 0 12px;
+    block-size: 12px;
+    place-items: center;
+    border: 1px solid #274d81;
+    border-radius: 3px;
+    background: linear-gradient(#c7d9f0, #f5faff);
+    box-shadow: inset 0 1px 1px #0002, 0 1px #fffa;
+}
+.wf-library-grade[aria-pressed="true"] .wf-library-check {
+    background: linear-gradient(#6a99d6, #2b538d);
+    box-shadow: inset 0 1px #fffa, 0 1px #fff6;
+}
+.wf-library-grade[aria-pressed="true"] .wf-library-check::after {
     content: "";
-    display: inline-block;
-    width: 52px;
-    height: 12px;
-    margin-inline-end: 12px;
-    vertical-align: -1px;
-    background:
-        radial-gradient(circle at 6px 4.5px, rgba(255, 255, 255, 0.9) 0 1.5px, transparent 2.5px),
-        radial-gradient(circle at 26px 4.5px, rgba(255, 255, 255, 0.9) 0 1.5px, transparent 2.5px),
-        radial-gradient(circle at 46px 4.5px, rgba(255, 255, 255, 0.9) 0 1.5px, transparent 2.5px),
-        radial-gradient(circle at 6px 6px, #ff6159 0 5px, #c9362f 5.5px, transparent 6px),
-        radial-gradient(circle at 26px 6px, #ffc130 0 5px, #c48d12 5.5px, transparent 6px),
-        radial-gradient(circle at 46px 6px, #2aca44 0 5px, #18942b 5.5px, transparent 6px);
+    inline-size: 7px;
+    block-size: 4px;
+    border: solid #fff;
+    border-width: 0 0 1.5px 1.5px;
+    transform: translateY(-1px) rotate(-45deg);
+}
+.wf-library-grade:focus-visible { outline: 2px solid #22548b; outline-offset: 2px; }
+@media (hover: none), (prefers-reduced-motion: reduce) {
+    .wf-library-grade:hover { transform: none; }
+}
+@media (pointer: coarse) {
+    .wf-library-grade { min-block-size: 44px; }
 }
 .wf-library-grid {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 3px;
+    gap: 8px;
     padding: 12px;
+    background: linear-gradient(#323232, #3c3c3c);
+    box-shadow: inset 0 2px 5px #0007;
 }
-.wf-library-grade {
-    padding: 4px 10px;
-    border: 1px solid #0003;
-    border-radius: 6px;
-    background: var(--print);
-    color: var(--print-ink);
-    font: inherit;
-    cursor: pointer;
+.wf-library-status {
+    padding: 4px 9px;
+    border-block-start: 1px solid #5a5a5a;
+    background: linear-gradient(#d2d2d2, #b4b4b4);
+    box-shadow: inset 0 1px #fff9;
+    font-size: 11px;
+    text-align: center;
 }
-.wf-library-grade[aria-pressed="true"] {
-    background: #166447;
-    color: #fff;
-}
-.wf-library-grade:focus-visible { outline: 2px solid var(--aqua-mid); outline-offset: 2px; }
 @media (prefers-color-scheme: dark) {
     .wf-library {
-        background: #24252a;
-        border-color: rgba(255, 255, 255, 0.15);
-    }
-    .wf-library-grade:not([aria-pressed="true"]) {
-        background: #3c3e44;
-        color: #f2f2f7;
-        border-color: rgba(255, 255, 255, 0.12);
-    }
-    .wf-library-head {
-        background: linear-gradient(180deg, #414247, #2a2b30);
-        color: #f5f1e8;
-        box-shadow: 0 1px 0 #ffffff24 inset;
-        text-shadow: none;
+        border-color: #151515;
+        box-shadow: 0 1px 0 #fff3, 0 14px 28px #0007;
     }
 }
 .wf-library-tile {
     position: relative;
-    aspect-ratio: 1;
+    aspect-ratio: 4 / 3;
     overflow: hidden;
-    background: var(--pane);
+    border: 1px solid #242424;
+    border-radius: 2px;
+    background: #292929;
+    box-shadow: 0 1px 0 #fff3, 0 2px 4px #0006;
 }
 .wf-library-tile img {
     position: absolute;
@@ -1554,8 +1620,24 @@ main:not(.page)::before {
     transition-delay: calc(var(--i) * 70ms);
 }
 .wf-library.is-graded .wf-library-tile img:last-child { opacity: 0; }
+@media (max-width: 768px) {
+    .wf-library-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+    .wf-library-grid { gap: 6px; padding: 8px; }
+    .wf-library-toolbar { padding-inline: 8px; }
+}
+@media (max-width: 400px) {
+    .wf-library-grade {
+        justify-content: center;
+        inline-size: 100%;
+        gap: 6px;
+        padding-inline: 8px;
+        font-size: 12px;
+    }
+}
 @media (prefers-reduced-motion: reduce) {
-    .wf-library-tile img:last-child { transition: none; }
+    .wf-library-tile img:last-child, .wf-library-grade { transition: none; }
     .rec-name::before { animation: none; }
 }
 
@@ -1744,9 +1826,6 @@ main:not(.page)::before {
 @media (max-width: 520px) {
     .wf-visual:not(.wf-library) { padding: 18px 16px; }
     .wf-note { padding-inline-start: 40px; background-size: auto, 100% 22px, auto; }
-    .wf-library-head { gap: 8px; padding: 8px 10px; }
-    .wf-library-grid { grid-template-columns: repeat(3, 1fr); padding: 8px; }
-
 }
 
 /* ---------- 2.0 story ---------- */
@@ -1832,6 +1911,13 @@ main:not(.page)::before {
     .photos-export-layout { grid-template-columns: 1fr; }
 }
 @media (min-width: 769px) {
+    .photos-export-layout { grid-template-columns: minmax(0, 4.6fr) minmax(0, 5.4fr); }
+    .photos-export-layout:has(> .shot:not(.shot-empty)) .wf-compare {
+        align-self: stretch;
+        grid-template-rows: repeat(2, 1fr);
+    }
+    .photos-export-layout > .shot:not(.shot-empty) { --selected-ratio: 5/4; }
+    .photos-export-layout > .shot img { object-position: center 42%; }
     .collab-layout {
         display: grid;
         grid-template-columns: min(44%, 38rem) minmax(0, 1fr);

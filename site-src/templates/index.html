@@ -262,14 +262,21 @@
                 <h2>{{home.log.h2}}</h2>
                 <p class="wf-copy wf-summary">{{home.log.summary}}</p>
                 <button type="button" class="more-btn" data-more="log-more">{{common.readMore}}</button>
-                <div class="wf-visual wf-library" data-grade>
-                    <div class="wf-library-head">
-                        <span>{{home.log.libraryHead}}</span>
-                        <button type="button" class="wf-library-grade" data-grade-toggle aria-pressed="false">{{home.log.libraryAction}}</button>
+                <div class="wf-visual wf-library" data-grade role="group" aria-labelledby="log-library-title">
+                    <div class="wf-library-titlebar">
+                        <span class="wf-library-lights" dir="ltr" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="wf-library-title" id="log-library-title">{{home.log.libraryTitle}}</span>
+                    </div>
+                    <div class="wf-library-toolbar">
+                        <button type="button" class="wf-library-grade" data-grade-toggle aria-pressed="false">
+                            <span class="wf-library-check" aria-hidden="true"></span>
+                            <span>{{home.log.libraryAction}} <bdi dir="ltr">Apple Log 2 → Rec.&nbsp;709</bdi></span>
+                        </button>
                     </div>
                     <div class="wf-library-grid" aria-hidden="true">
                         {{logGrid}}
                     </div>
+                    <div class="wf-library-status">{{logLibraryCount}}</div>
                 </div>
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>
@@ -385,6 +392,10 @@
                         <article class="gal-slide">
                             <div class="gal-media">{{shot:devices-ipad}}</div>
                             <p class="gal-cap">{{home.devices.points.1}}</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:devices-widget}}</div>
+                            <p class="gal-cap">{{home.devices.widget}}</p>
                         </article>
                     </div>
                     {{galleryNav}}

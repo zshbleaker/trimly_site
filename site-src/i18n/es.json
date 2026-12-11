@@ -187,8 +187,10 @@
         "Elige un LUT en Trimly y el ajuste de color se guarda directamente sobre ese video en Fotos. El original permanece intacto para volver atrás cuando quieras. Selecciona varios videos en la pantalla inicial para aplicarles el LUT a todos de una vez.",
         "Trimly incluye LUTs de conversión para Apple, DJI, Insta360 y GoPro."
       ],
-      "libraryHead": "Fotos · Recientes",
-      "libraryAction": "Aplicar LUT · Apple Log 2 → Rec.&nbsp;709",
+      "libraryTitle": "Fotos",
+      "libraryView": "Recientes",
+      "libraryAction": "Aplicar LUT",
+      "libraryCount": "{count} vídeos",
       "points": [
         "Importa tus propios archivos .cube y sincronízalos por iCloud con tus demás dispositivos",
         "Los clips cortados de un video Log largo ya salen exportados con el color aplicado",
@@ -247,6 +249,7 @@
       "label": "Multidispositivo",
       "h2": "Funciona de maravilla en todos tus dispositivos",
       "copy": "Marca unos cuantos clips en el móvil durante el camino de regreso, afínalos en tu escritorio al llegar y ponlos por la noche en el Apple TV del salón para verlos en familia. iCloud solo sincroniza tu historial de edición y nunca sube los videos, así que cualquier dispositivo con acceso al mismo archivo puede continuar al instante.",
+      "widget": "Retoma proyectos recientes desde los widgets de la pantalla de inicio",
       "points": [
         "Interfaz optimizada para iPhone Duo",
         "Diseñado para iPad, con compatibilidad completa con teclado y pantalla externos",
@@ -1064,6 +1067,7 @@
     "spherical-quicklook": "Vista ultra gran angular de un cráter en llamas en un archivo .insv original abierto en Vista Rápida del Finder, con controles de reproducción en la parte inferior",
     "devices-tv": "Trimly en Apple TV con un vídeo de 360°, la línea de tiempo y los controles de clips",
     "devices-duo": "Interfaz optimizada para iPhone Duo",
+    "devices-widget": "Tres tamaños de widgets de Trimly en la pantalla de inicio del iPad con proyectos recientes",
     "devices-ipad": "Diseñado para iPad, con compatibilidad completa con teclado y pantalla externos"
   }
 }

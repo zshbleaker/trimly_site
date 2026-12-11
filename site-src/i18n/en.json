@@ -187,8 +187,10 @@
         "Pick a LUT in Trimly and it writes the grade straight back to that video in Photos. The original stays intact, so you can revert any time. Select a batch of videos on the home screen to grade them all at once.",
         "Trimly includes built-in conversion LUTs for Apple, DJI, Insta360, and GoPro."
       ],
-      "libraryHead": "Photos · Recents",
-      "libraryAction": "Apply LUT · Apple Log 2 → Rec.&nbsp;709",
+      "libraryTitle": "Photos",
+      "libraryView": "Recents",
+      "libraryAction": "Apply LUT",
+      "libraryCount": "{count} videos",
       "points": [
         "Import your own .cube files and sync them across devices with iCloud",
         "Clips cut from Log footage export already graded",
@@ -247,6 +249,7 @@
       "label": "Multi-device",
       "h2": "Great on every device",
       "copy": "Mark a few clips on your phone on the ride home, refine them at your desk, and play them for the family on Apple TV in the living room. iCloud only syncs your edit history (the video itself is never uploaded), so any other device that can reach the same file picks right up.",
+      "widget": "Pick up recent projects from the Home Screen with widgets",
       "points": [
         "A layout tuned for iPhone Duo",
         "Designed for iPad, with full support for an external keyboard and display",
@@ -1064,6 +1067,7 @@
     "spherical-quicklook": "An ultra-wide view of the fiery crater from an original .insv file in Finder Quick Look, with playback controls below",
     "devices-tv": "Trimly on Apple TV showing a 360° video, timeline, and clip controls",
     "devices-duo": "A layout tuned for iPhone Duo",
+    "devices-widget": "Three sizes of Trimly widgets on the iPad Home Screen showing recent projects",
     "devices-ipad": "Designed for iPad, with full support for an external keyboard and display"
   }
 }

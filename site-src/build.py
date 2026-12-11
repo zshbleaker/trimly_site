@@ -378,7 +378,8 @@ def home_body(s, root, previews):
     template = SHOT.sub(lambda m: shot(m.group(1), s, root, previews), template)
     template = HERO_IMAGE.sub(lambda m: responsive_img(previews[m.group(1)], root, "", HERO_SIZES), template)
     extra = {"root": root, "store": STORE, "appleLogo": APPLE_LOGO, "supportHref": "support.html",
-             "logGrid": log_grid(root, previews)}
+             "logGrid": log_grid(root, previews),
+             "logLibraryCount": s["home"]["log"]["libraryCount"].replace("{count}", str(LOG_GRID_SIZE))}
     c = s["common"]
     extra["galleryNav"] = (
         '<div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows">'

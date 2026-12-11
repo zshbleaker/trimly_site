@@ -103,6 +103,10 @@
         "ratio": "16/10",
         "spec": "iPad 外接键盘和显示器 · Trimly 编辑器"
     },
+    "devices-widget": {
+        "ratio": "2/1",
+        "spec": "iPad · 主屏幕上的 Trimly 小组件，显示不同尺寸的最近编辑项目"
+    },
     "devices-tv": {
         "ratio": "16/9",
         "spec": "Apple TV · Trimly 的 tvOS 界面"

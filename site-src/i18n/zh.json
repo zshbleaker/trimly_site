@@ -187,8 +187,10 @@
         "在 Trimly 里给视频选一个 LUT，它会直接把调色写回系统相册里的那个视频。原片依然留着，随时可以复原。在首页多选几段视频，一次就能全部套上。",
         "Trimly 内置 Apple、DJI、Insta360 和 GoPro 的还原 LUT。"
       ],
-      "libraryHead": "照片 · 最近项目",
-      "libraryAction": "应用 LUT · Apple Log 2 → Rec.&nbsp;709",
+      "libraryTitle": "照片",
+      "libraryView": "最近项目",
+      "libraryAction": "应用 LUT",
+      "libraryCount": "{count} 个视频",
       "points": [
         "支持导入自己的 .cube 文件，并通过 iCloud 同步到其他设备",
         "从 LOG 长视频里剪出来的片段，导出时就已经带好色彩",
@@ -247,6 +249,7 @@
       "label": "多设备",
       "h2": "全平台都好用",
       "copy": "回家路上用手机先标几段，到家坐到电脑前接着精修，晚上在客厅的 Apple TV 上放给家人看。iCloud 只同步你的编辑记录，视频本身绝不上传，所以另一台设备只要能访问到同一个文件就能接着做。",
+      "widget": "通过主屏幕小组件，快速回到最近编辑的项目",
       "points": [
         "针对 iPhone Duo 深度优化布局",
         "为 iPad 专门设计，完美支持外接键盘与显示器",
@@ -1064,6 +1067,7 @@
     "spherical-quicklook": "访达快速查看中的 .insv 全景原片，超广角画面里可见环形天空和坑内火焰，底部为播放控件",
     "devices-tv": "Apple TV 上的 Trimly，显示 360° 视频、时间线和片段控制",
     "devices-duo": "针对 iPhone Duo 深度优化布局",
+    "devices-widget": "iPad 主屏幕上三种尺寸的 Trimly 小组件，显示最近编辑的项目",
     "devices-ipad": "为 iPad 专门设计，完美支持外接键盘与显示器"
   }
 }

@@ -187,8 +187,10 @@
         "Trimly에서 동영상에 LUT를 고르면 그 색보정 결과가 사진 앱의 해당 동영상에 곧바로 기록됩니다. 원본 Log는 그대로 남아 있어 언제든 원래대로 되돌릴 수 있고, 홈 화면에서 여러 동영상을 선택해 한 번에 LUT를 입히는 것도 가능합니다.",
         "Trimly에는 Apple, DJI, Insta360, GoPro용 복원 LUT가 내장되어 있습니다."
       ],
-      "libraryHead": "사진 · 최근 항목",
-      "libraryAction": "LUT 적용 · Apple Log 2 → Rec.&nbsp;709",
+      "libraryTitle": "사진",
+      "libraryView": "최근 항목",
+      "libraryAction": "LUT 적용",
+      "libraryCount": "비디오 {count}개",
       "points": [
         "나만의 .cube 파일을 가져와 iCloud를 통해 다른 기기와 동기화",
         "Log 긴 영상에서 잘라낸 클립은 내보낼 때 이미 색보정이 적용된 상태로 출력",
@@ -247,6 +249,7 @@
       "label": "멀티 기기",
       "h2": "모든 기기에서 편리하게",
       "copy": "귀갓길에 스마트폰으로 몇 개 표시해 두고, 집에 돌아와 책상 앞 Mac에서 세밀하게 다듬은 뒤, 저녁엔 거실 Apple TV로 가족들과 함께 감상하세요. iCloud는 편집 기록만 동기화하고 영상 자체는 절대 업로드하지 않으므로, 같은 파일에 접근할 수 있는 다른 기기라면 어디서든 곧바로 이어서 작업할 수 있습니다.",
+      "widget": "홈 화면 위젯에서 최근 프로젝트를 빠르게 이어서 편집",
       "points": [
         "iPhone Duo에 맞춰 레이아웃을 세밀하게 최적화",
         "iPad에 맞게 설계하고 외장 키보드와 디스플레이도 완벽하게 지원",
@@ -1064,6 +1067,7 @@
     "spherical-quicklook": "Finder 빠른 보기에서 연 .insv 원본의 초광각 영상에 담긴 분화구와 불길, 하단에 표시된 재생 컨트롤",
     "devices-tv": "Apple TV의 Trimly에서 360° 동영상, 타임라인 및 클립 제어 화면",
     "devices-duo": "iPhone Duo에 맞춰 레이아웃을 세밀하게 최적화",
+    "devices-widget": "최근 프로젝트를 보여 주는 iPad 홈 화면의 세 가지 크기 Trimly 위젯",
     "devices-ipad": "iPad에 맞게 설계하고 외장 키보드와 디스플레이도 완벽하게 지원"
   }
 }
