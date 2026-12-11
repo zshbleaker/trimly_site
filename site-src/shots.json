@@ -1,27 +1,27 @@
 {
     "flow-import": {
-        "kind": "phone",
-        "ratio": "201/437",
-        "spec": "iPhone 竖屏 · 导入面板，能看到「照片」、文件、外接硬盘、NAS 几个来源"
+        "kind": "mac",
+        "ratio": "2/1",
+        "spec": "Mac · 打开「添加文件」菜单，展示几种不同格式的旅行素材"
     },
     "flow-timeline": {
-        "kind": "phone",
-        "ratio": "201/437",
-        "spec": "iPhone 竖屏 · 编辑器，一段长视频的时间线上已经标好 3 个片段"
+        "kind": "mac",
+        "ratio": "2/1",
+        "spec": "Mac · 运动相机原片的时间线上标记三个片段"
     },
     "flow-spherical": {
-        "kind": "ipad",
-        "ratio": "59/41",
-        "spec": "iPad 横屏 · 全景视频编辑器，展示调整视角和构图"
+        "kind": "mac",
+        "ratio": "2/1",
+        "spec": "Mac · 打开 Insta360 全景原片并显示片段时间线"
     },
     "flow-export": {
         "kind": "mac",
-        "ratio": "1536/869",
-        "spec": "Mac 横屏 · Trimly 编辑器中的 DJI D-Log LUT 菜单"
+        "ratio": "2/1",
+        "spec": "Mac · Apple Log 原片的 LUT 菜单显示 Apple Log 2 转 Rec.709"
     },
     "photos-day": {
         "ratio": "16/10",
-        "spec": "Mac 或 iPad 的「照片」· 拍摄当天的网格（8–12 张相邻照片），导出的片段夹在中间，旁边打开信息面板（地图、机型、镜头）"
+        "spec": "Mac · Apple「照片」的视频详情和信息面板，显示拍摄时间、地图、机型与镜头等参数"
     },
     "photos-project": {
         "kind": "mac",
@@ -30,27 +30,27 @@
     },
     "find-transcript": {
         "ratio": "16/10",
-        "spec": "Mac · 找片段窗口，侧栏选中「转录文本」，阅读器里搜「生日快乐」高亮出几处（最好再开一个按话题找或翻译）"
+        "spec": "Mac · 在「转录文本」中搜索播客关键词并高亮结果"
     },
     "find-sound": {
         "ratio": "16/10",
-        "spec": "Mac · 找片段窗口，侧栏选中「声音」，结果列表里是几处笑声 / 掌声 / 狗叫"
+        "spec": "Mac · 在「声音」中列出播客里检测到的笑声"
     },
     "find-subject": {
         "ratio": "16/10",
-        "spec": "Mac · 找片段窗口，侧栏选中「主体」，选中了一只猫或一个人，列出它出现的每一段"
+        "spec": "Mac · 从旅行影片中提取斑马主体，显示单只斑马的匹配片段"
     },
     "find-text": {
         "ratio": "16/10",
-        "spec": "Mac · 找片段窗口，侧栏选中「文字」，列出画面里的路牌 / 站名 / 菜单文字"
+        "spec": "Mac · 显示骑行相机原片上的文字识别结果与所在帧"
     },
     "find-highlight": {
         "ratio": "16/10",
-        "spec": "Mac · 找片段窗口，侧栏选中「精彩片段」，按精彩程度排好的候选"
+        "spec": "Mac · 显示骑行影片的精彩片段候选，附时间码和缩略图"
     },
     "find-music": {
         "ratio": "16/10",
-        "spec": "Mac · 找片段窗口，侧栏选中「音乐」，音乐段落图和节拍，片段边缘吸附在节拍上"
+        "spec": "Mac · 音乐地图，展示识别到的速度、节拍图层和音乐段落"
     },
     "log-compare": {
         "ratio": "16/9",
@@ -62,7 +62,7 @@
     },
     "collab-share": {
         "ratio": "4/3",
-        "spec": "Mac 或 iPad · 工作区管理里共享一个工作区（系统共享界面或参与者列表），能看出是一次旅行"
+        "spec": "Mac · 素材库侧边栏里标记为共享的 Travel 工作区"
     },
     "photos-typical": {
         "ratio": "16/10",
@@ -105,8 +105,8 @@
         "spec": "Trimly · 360° 片段套 LUT、HDR 导出设置，和普通视频一样"
     },
     "spherical-quicklook": {
-        "ratio": "16/10",
-        "spec": "Mac 访达 · 对 .insv / .osv 原始文件按空格快速查看，图标是正常缩略图"
+        "ratio": "16/9",
+        "spec": "Mac 访达 · 选中 .insv 全景原片后按空格打开快速查看，将视场角调到最大，横向裁切并保留底部播放控件，画面不含人脸"
     },
     "devices-duo": {
         "ratio": "16/10",

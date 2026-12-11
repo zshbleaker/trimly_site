@@ -1475,25 +1475,48 @@ main:not(.page)::before {
     gap: 3px;
     padding: 12px;
 }
-.wf-library-placeholder {
-    display: grid;
-    place-items: center;
-    aspect-ratio: 1;
-    background: repeating-linear-gradient(135deg, #d9dce0 0 8px, #e5e7ea 8px 16px);
-    color: #817c73;
-    font: 600 13px/1 var(--label);
+.wf-library-grade {
+    padding: 4px 10px;
+    border: 1px solid #0003;
+    border-radius: 6px;
+    background: var(--print);
+    color: var(--print-ink);
+    font: inherit;
+    cursor: pointer;
 }
-.wf-library-grid img {
+.wf-library-grade[aria-pressed="true"] {
+    background: #166447;
+    color: #fff;
+}
+.wf-library-grade:focus-visible { outline: 2px solid var(--aqua-mid); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+    .wf-library-head {
+        background: linear-gradient(180deg, #414247, #2a2b30);
+        color: #f5f1e8;
+        box-shadow: 0 1px 0 #ffffff24 inset;
+        text-shadow: none;
+    }
+}
+.wf-library-tile {
+    position: relative;
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: var(--pane);
+}
+.wf-library-tile img {
+    position: absolute;
+    inset: 0;
     width: 100%;
-    aspect-ratio: 1;
+    height: 100%;
     object-fit: cover;
-    filter: saturate(0.3) contrast(0.6) brightness(1.2) sepia(0.06);
-    transition: filter 0.6s var(--ease-out);
-    transition-delay: calc(var(--i) * 0.12s + 0.2s);
 }
-.wf-library.is-graded .wf-library-grid img { filter: none; }
+.wf-library-tile img:last-child {
+    transition: opacity 0.45s var(--ease-out);
+    transition-delay: calc(var(--i) * 70ms);
+}
+.wf-library.is-graded .wf-library-tile img:last-child { opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
-    .wf-library-grid img { transition: none; }
+    .wf-library-tile img:last-child { transition: none; }
     .rec-name::before { animation: none; }
 }
 
@@ -1726,22 +1749,40 @@ main:not(.page)::before {
 .shot {
     position: relative;
     margin-block-start: 30px;
-    aspect-ratio: var(--ratio, 16/10);
+    aspect-ratio: var(--selected-ratio);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(20, 24, 32, 0.1), 0 22px 50px rgba(20, 24, 32, 0.16);
 }
-.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.shot { --selected-ratio: var(--ratio, 16/10); }
+@media (prefers-color-scheme: dark) {
+    .shot { --selected-ratio: var(--ratio-dark, var(--ratio, 16/10)); }
+}
+.shot picture, .shot img { width: 100%; height: 100%; display: block; }
+.shot img { object-fit: cover; }
 .collab-layout > .shot { margin-block-start: 20px; }
 .collab-copy > .wf-points { grid-template-columns: 1fr; }
+.photos-export-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+    align-items: center;
+    gap: clamp(18px, 3vw, 36px);
+    margin-block-start: 32px;
+}
+.photos-export-layout:has(> .shot-empty) { grid-template-columns: 1fr; }
+.photos-export-layout:has(> .shot:not(.shot-empty)) .wf-compare { grid-template-columns: 1fr; }
+.photos-export-layout .shot { margin: 0; }
+.photos-export-layout > .shot-empty { display: none; }
+.photos-export-layout .wf-side { min-height: 0; }
+@media (max-width: 768px) {
+    .photos-export-layout { grid-template-columns: 1fr; }
+}
 @media (min-width: 769px) {
     .collab-layout {
         display: grid;
         grid-template-columns: min(44%, 38rem) minmax(0, 1fr);
         gap: 24px;
         align-items: start;
-        /* Match the device cards when they fit, up to the page gutter. */
-        inline-size: min(var(--devices-gallery-width, 100%), calc(100% + max(0px, (100vw - var(--max-w)) / 2)));
     }
     .collab-layout > .shot { margin: 0; }
 }
@@ -2232,14 +2273,13 @@ main:not(.page)::before {
     /* How far the track may run past the column to the viewport edge, Apple-style */
     --bleed: calc((100vw - min(100vw, var(--max-w))) / 2 + var(--page-x));
     --slide-w: min(72%, 720px, max(240px, (100svh - 380px) * 1.6));
-    /* Limit device screenshots by both the viewport height and the gallery width. */
-    --stage-h: clamp(300px, 100svh - 420px, 440px);
+    --max-shot-ratio: 2.1;
     container-type: inline-size;
     position: relative;
     margin-block-start: 30px;
 }
-@media (width < 861px) { #devices .gal { --slide-w: min(60%, 600px, max(240px, (100svh - 380px) * 1.35)); } }
-@media (max-width: 680px) { #devices .gal { --slide-w: 76%; } }
+#find .gal { --max-shot-ratio: 1.25; }
+#spherical .gal { --max-shot-ratio: calc(16 / 9); }
 .gal-track {
     display: flex;
     align-items: stretch;
@@ -2269,11 +2309,12 @@ main:not(.page)::before {
 /* Keep fully visible galleries and galleries with portrait slides at full opacity. */
 .gal.is-ready:not(.is-static, :has(.shot-phone)) .gal-slide:not(.is-current) { opacity: 0.5; }
 .gal.is-ready:not(.is-static, :has(.shot-phone)) .gal-slide:not(.is-current):hover { opacity: 0.8; }
-.gal-slide:has(> .gal-media > :is(.shot-phone, .shot-mac, .shot-ipad)) {
+.gal-slide:has(.shot:not(.shot-empty)) {
+    --shot-height: min(clamp(240px, 40svh, 360px), 86cqw / var(--max-shot-ratio));
     flex-basis: auto;
     width: min-content;
 }
-.gal-slide:has(> .gal-media > :is(.shot-phone, .shot-mac, .shot-ipad)) .gal-cap {
+.gal-slide:has(.shot:not(.shot-empty)) .gal-cap {
     font-size: 15px;
     overflow-wrap: anywhere;
 }
@@ -2304,13 +2345,29 @@ main:not(.page)::before {
     border-radius: inherit;
 }
 .gal-media > .shot img { object-fit: contain; }
-.gal-media > :is(.shot-phone, .shot-mac, .shot-ipad) {
-    width: min(86cqw, var(--stage-h) * (var(--ratio)));
+.gal-media > .shot:not(.shot-empty) {
+    width: calc(var(--shot-height) * (var(--selected-ratio)));
+    height: var(--shot-height);
 }
 .gal-media > .shot-phone { border-radius: 26px; }
 .gal-media > .shot-mac,
 .gal-media > .shot-ipad { border-radius: 12px; }
 .gal-media:has(> :is(.shot-phone, .shot-mac, .shot-ipad)) { overflow: visible; }
+.gal-media:has(> .shot-empty) { display: none; }
+.gal-slide:has(> .gal-media > .shot-empty) > .gal-cap {
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--pane);
+}
+.log-comparison-labels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-block-start: 8px;
+    color: var(--ink-2);
+    text-align: center;
+    font-size: 13px;
+}
 
 .gal-media-visual { padding: clamp(18px, 4vw, 48px); }
 .gal-media-visual.wf-citizen-stage { padding: clamp(14px, 2.4vw, 28px); }
@@ -3040,6 +3097,3 @@ html:has(:is(.more, .shot-preview)[open]) { overflow: hidden; }
     .prose p { max-width: 49em; line-height: 1.55; }
     .prose-contact { margin-block-start: 26px; padding-block-start: 14px; }
 }
-
-/* End the devices gallery at its last card. */
-#devices .gal-track { padding-inline-end: 0; }

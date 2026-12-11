@@ -60,9 +60,11 @@ SHOTS = json.loads((SRC / "shots.json").read_text())
 IMG_DIR = OUT / "img"
 SHOT_DIR = IMG_DIR / "shots"
 PREVIEW_DIR = IMG_DIR / "previews"
-HERO_IMAGES = ("moment-summit", "moment-zebra", "moment-dance")
+HERO_IMAGES = ("moment-coast", "moment-zebra", "moment-bridge")
 HERO_WIDTHS = (160, 240, 320, 480, 600)
 HERO_SIZES = "(max-width: 860px) calc(42vw - 16px), (max-width: 1276px) calc(20vw - 16px), 232px"
+LOG_GRID_SIZES = "(max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px"
+LOG_GRID_SIZE = 6
 SHOT_WIDTHS = (256, 384, 640, 960, 1440, 2160)
 PHONE_WIDTHS = (192, 320, 480, 640)
 SHOT_SIZES = {
@@ -103,14 +105,19 @@ def build_previews(source, widths):
         return original.size, variants, digest
 
 
-def responsive_img(asset, root, alt, sizes, *, original=None):
+def preview_srcset(asset, root):
+    return ", ".join(f"{root}{path.relative_to(OUT).as_posix()} {w}w" for w, path in asset[1].items())
+
+
+def responsive_img(asset, root, alt, sizes, *, original=None, lazy=False):
     (width, height), variants, version = asset
-    srcset = ", ".join(f"{root}{path.relative_to(OUT).as_posix()} {w}w" for w, path in variants.items())
+    srcset = preview_srcset(asset, root)
     fallback = next(iter(variants.values())).relative_to(OUT).as_posix()
-    lazy = f' loading="lazy" data-full-src="{root}{original}?v={version}"' if original else ""
+    loading = ' loading="lazy"' if lazy or original else ''
+    full = f' data-full-src="{root}{original}?v={version}"' if original else ''
     return (
         f'<img src="{root}{fallback}" srcset="{srcset}" sizes="{sizes}" '
-        f'width="{width}" height="{height}" alt="{alt}" decoding="async"{lazy}>'
+        f'width="{width}" height="{height}" alt="{alt}" decoding="async"{loading}{full}>'
     )
 
 
@@ -335,8 +342,18 @@ def shot(name, s, root, previews):
         asset = previews[name]
         (width, height), _, _ = asset
         sizes = SHOT_SIZES.get(kind or name, "min(72vw, 720px)")
-        image = responsive_img(asset, root, alt, f"auto, {sizes}", original=f"img/shots/{name}.webp")
-        return f'<figure class="shot{kind_class}" style="--ratio:{width}/{height}">{image}</figure>'
+        sizes = f"auto, {sizes}"
+        image = responsive_img(asset, root, alt, sizes, original=f"img/shots/{name}.webp")
+        ratios = f"--ratio:{width}/{height}"
+        dark = previews.get(f"{name}-dark")
+        if dark:
+            (dark_width, dark_height), _, version = dark
+            ratios += f";--ratio-dark:{dark_width}/{dark_height}"
+            image = (f'<picture><source media="(prefers-color-scheme: dark)" sizes="{sizes}" '
+                     f'width="{dark_width}" height="{dark_height}" '
+                     f'srcset="{preview_srcset(dark, root)}" '
+                     f'data-full-src="{root}img/shots/{name}-dark.webp?v={version}">{image}</picture>')
+        return f'<figure class="shot{kind_class}" style="{ratios}">{image}</figure>'
     return f'''<figure class="shot shot-empty{kind_class}" style="--ratio:{spec["ratio"]}" role="img" aria-label="{alt}">
                     <div class="shot-ph" lang="zh-Hans" dir="ltr">
                         <span class="shot-tag">截图待补</span>
@@ -346,12 +363,22 @@ def shot(name, s, root, previews):
                 </figure>'''
 
 
+def log_grid(root, previews):
+    tiles = []
+    for i in range(1, LOG_GRID_SIZE + 1):
+        graded = responsive_img(previews[f"log-grid-{i}-graded"], root, "", f"auto, {LOG_GRID_SIZES}", lazy=True)
+        flat = responsive_img(previews[f"log-grid-{i}-flat"], root, "", f"auto, {LOG_GRID_SIZES}", lazy=True)
+        tiles.append(f'<div class="wf-library-tile" style="--i:{i - 1}">{graded}{flat}</div>')
+    return "\n                        ".join(tiles)
+
+
 def home_body(s, root, previews):
     template = (SRC / "templates" / "index.html").read_text()
     template = expand_each(template, s)
     template = SHOT.sub(lambda m: shot(m.group(1), s, root, previews), template)
     template = HERO_IMAGE.sub(lambda m: responsive_img(previews[m.group(1)], root, "", HERO_SIZES), template)
-    extra = {"root": root, "store": STORE, "appleLogo": APPLE_LOGO, "supportHref": "support.html"}
+    extra = {"root": root, "store": STORE, "appleLogo": APPLE_LOGO, "supportHref": "support.html",
+             "logGrid": log_grid(root, previews)}
     c = s["common"]
     extra["galleryNav"] = (
         '<div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows">'
@@ -495,11 +522,18 @@ def main():
     english = load("en")
     failed = False
     previews = {name: build_previews(IMG_DIR / f"{name}.webp", HERO_WIDTHS) for name in HERO_IMAGES}
+    for i in range(1, LOG_GRID_SIZE + 1):
+        for grade in ("flat", "graded"):
+            name = f"log-grid-{i}-{grade}"
+            previews[name] = build_previews(IMG_DIR / "log" / f"{name}.webp", HERO_WIDTHS)
     for name, spec in SHOTS.items():
         source = SHOT_DIR / f"{name}.webp"
         if source.is_file():
             widths = PHONE_WIDTHS if spec.get("kind") == "phone" else SHOT_WIDTHS
             previews[name] = build_previews(source, widths)
+            dark = SHOT_DIR / f"{name}-dark.webp"
+            if dark.is_file():
+                previews[dark.stem] = build_previews(dark, widths)
 
     for code, folder, _, _ in LANGS:
         problems = []

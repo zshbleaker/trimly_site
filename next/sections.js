@@ -21,17 +21,25 @@
 })();
 
 (() => {
-    // 06 Shoot Log: grade the Photos grid once it scrolls into view.
     const library = document.querySelector('[data-grade]');
     if (!library) {
         return;
     }
+    const toggle = library.querySelector('[data-grade-toggle]');
+    const setGrade = graded => {
+        library.classList.toggle('is-graded', graded);
+        toggle.setAttribute('aria-pressed', String(graded));
+    };
     const io = new IntersectionObserver(entries => {
         if (entries.some(e => e.isIntersecting)) {
             io.disconnect();
-            library.classList.add('is-graded');
+            setGrade(true);
         }
     }, { threshold: 0.5 });
+    toggle.addEventListener('click', () => {
+        io.disconnect();
+        setGrade(toggle.getAttribute('aria-pressed') === 'false');
+    });
     io.observe(library);
 })();
 
@@ -47,7 +55,6 @@
         const dotsBox = gal.querySelector('[data-gal-dots]');
         const tabsBox = gal.querySelector('[data-gal-tabs]');
         const tabs = [...gal.querySelectorAll('[data-gal-tabs] button')];
-        const collabLayout = gal.closest('#devices') ? document.querySelector('#collab .collab-layout') : null;
         const behavior = () => reduced.matches ? 'auto' : 'smooth';
         let direction = 1;
         let positions = [];
@@ -113,7 +120,6 @@
             // Measure the cards themselves, excluding the page gutter.
             const contentWidth = direction * (end - start);
             const fits = contentWidth <= track.clientWidth + tolerance;
-            collabLayout?.style.setProperty('--devices-gallery-width', `${contentWidth}px`);
             gal.classList.toggle('is-static', fits);
             dots.forEach(dot => { dot.disabled = fits; });
             tabs.forEach(tab => { tab.disabled = fits; });
@@ -213,6 +219,7 @@
     const image = dialog.querySelector('img');
     const nav = dialog.querySelector('[data-preview-nav]');
     const position = dialog.querySelector('[data-preview-position]');
+    const darkMode = matchMedia('(prefers-color-scheme: dark)');
     let shots = [];
     let current = 0;
     let opener;
@@ -221,7 +228,8 @@
         current = (index + shots.length) % shots.length;
         const shot = shots[current];
         image.alt = shot.alt;
-        image.src = shot.dataset.fullSrc;
+        const darkSource = shot.closest('picture')?.querySelector('source[data-full-src]');
+        image.src = (darkMode.matches && darkSource?.dataset.fullSrc) || shot.dataset.fullSrc;
         position.textContent = `${current + 1} / ${shots.length}`;
     };
 
@@ -233,8 +241,9 @@
         button.title = dialog.getAttribute('aria-label');
         button.setAttribute('aria-haspopup', 'dialog');
         shot.draggable = false;
-        shot.replaceWith(button);
-        button.append(shot);
+        const preview = shot.closest('picture') || shot;
+        preview.replaceWith(button);
+        button.append(preview);
         button.addEventListener('click', e => {
             if (e.defaultPrevented) {
                 return;
@@ -248,6 +257,9 @@
         });
     }
 
+    darkMode.addEventListener('change', () => {
+        if (dialog.open) show(current);
+    });
     dialog.querySelector('[data-preview-prev]').addEventListener('click', () => show(current - 1));
     dialog.querySelector('[data-preview-next]').addEventListener('click', () => show(current + 1));
     dialog.querySelector('[data-preview-close]').addEventListener('click', () => dialog.close());

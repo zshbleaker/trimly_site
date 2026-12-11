@@ -16,8 +16,8 @@
                 <div class="desk" role="img" aria-label="{{home.hero.deskLabel}}">
                     <div class="slot" style="--x:0%;--y:20%">
                         <figure class="print" style="--c:var(--clip-1)" data-moment="0" data-r="-5">
-                            {{img:moment-summit}}
-                            <figcaption data-stamp="'26 4 5">
+                            {{img:moment-coast}}
+                            <figcaption data-stamp="'25 9 14">
                                 <span class="tag">{{home.prints.0.tag}}</span>
                                 <span class="meta">{{home.prints.0.date}}</span>
                                 <span class="meta">{{home.prints.0.detail}}</span>
@@ -36,8 +36,8 @@
                     </div>
                     <div class="slot" style="--x:58%;--y:26%">
                         <figure class="print" style="--c:var(--clip-3)" data-moment="2" data-r="-1.5">
-                            {{img:moment-dance}}
-                            <figcaption data-stamp="'26 4 26">
+                            {{img:moment-bridge}}
+                            <figcaption data-stamp="'26 1 2">
                                 <span class="tag">{{home.prints.2.tag}}</span>
                                 <span class="meta">{{home.prints.2.date}}</span>
                                 <span class="meta">{{home.prints.2.detail}}</span>
@@ -173,18 +173,18 @@
                 <h2>{{home.photos.h2}}</h2>
                 <p class="wf-copy wf-summary">{{home.photos.summary}}</p>
                 <button type="button" class="more-btn" data-more="photos-more">{{common.readMore}}</button>
-                <div class="gal" data-gallery>
-                    <div class="gal-track" data-gal-track>
-                        <article class="gal-slide">
-                            <div class="gal-media">{{shot:photos-typical}}</div>
-                            <p class="gal-cap"><span class="wf-chip">{{home.photos.typical}}</span> {{home.photos.typicalDesc}}</p>
-                        </article>
-                        <article class="gal-slide">
-                            <div class="gal-media">{{shot:photos-day}}</div>
-                            <p class="gal-cap"><span class="wf-chip wf-chip-good">{{home.photos.trimly}}</span> {{home.photos.trimlyDesc}}</p>
-                        </article>
+                <div class="photos-export-layout">
+                    <div class="wf-compare">
+                        <div class="wf-side wf-side-bad">
+                            <span class="wf-chip">{{home.photos.typical}}</span>
+                            <p>{{home.photos.typicalDesc}}</p>
+                        </div>
+                        <div class="wf-side">
+                            <span class="wf-chip wf-chip-good">{{home.photos.trimly}}</span>
+                            <p>{{home.photos.trimlyDesc}}</p>
+                        </div>
                     </div>
-                    {{galleryNav}}
+                    {{shot:photos-day}}
                 </div>
                 <dialog class="more" id="photos-more" aria-labelledby="photos-more-h">
                     <div class="more-sheet">
@@ -269,21 +269,22 @@
                 <div class="wf-visual wf-library" data-grade>
                     <div class="wf-library-head">
                         <span>{{home.log.libraryHead}}</span>
+                        <button type="button" class="wf-library-grade" data-grade-toggle aria-pressed="false">{{home.log.libraryAction}}</button>
                     </div>
-                    <!-- Replace these six placeholders with the supplied Photos library images. -->
                     <div class="wf-library-grid" aria-hidden="true">
-                        <div class="wf-library-placeholder">01</div>
-                        <div class="wf-library-placeholder">02</div>
-                        <div class="wf-library-placeholder">03</div>
-                        <div class="wf-library-placeholder">04</div>
-                        <div class="wf-library-placeholder">05</div>
-                        <div class="wf-library-placeholder">06</div>
+                        {{logGrid}}
                     </div>
                 </div>
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>
                         <article class="gal-slide">
-                            <div class="gal-media">{{shot:log-compare}}</div>
+                            <div class="log-comparison">
+                                <div class="gal-media">{{shot:log-compare}}</div>
+                                <div class="log-comparison-labels" dir="ltr">
+                                    <span>Apple Log 2</span>
+                                    <span>Rec. 709</span>
+                                </div>
+                            </div>
                             <p class="gal-cap">{{home.log.points.0}}</p>
                         </article>
                         <article class="gal-slide">
@@ -393,23 +394,11 @@
                     <div>Mac</div>
                     <div>Apple TV</div>
                 </div>
-                <div class="gal" data-gallery>
-                    <div class="gal-track" data-gal-track>
-                        <article class="gal-slide">
-                            <div class="gal-media">{{shot:devices-duo}}</div>
-                            <p class="gal-cap">{{home.devices.points.0}}</p>
-                        </article>
-                        <article class="gal-slide">
-                            <div class="gal-media">{{shot:devices-ipad}}</div>
-                            <p class="gal-cap">{{home.devices.points.1}}</p>
-                        </article>
-                        <article class="gal-slide">
-                            <div class="gal-media">{{shot:devices-tv}}</div>
-                            <p class="gal-cap">{{home.devices.points.2}}</p>
-                        </article>
-                    </div>
-                    {{galleryNav}}
-                </div>
+                <ul class="wf-points">
+                    {{#each home.devices.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
+                </ul>
             </section>
 
             <!-- 11 · COLLABORATION: shared workspaces -->

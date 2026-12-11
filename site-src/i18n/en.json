@@ -27,9 +27,9 @@
     },
     "prints": [
       {
-        "tag": "Via ferrata",
-        "date": "5 Apr 2026 · 06:40",
-        "detail": "DJI · 4K"
+        "tag": "Jeju coast",
+        "date": "14 Sep 2025 · 11:35",
+        "detail": "DJI · Jeju, South Korea"
       },
       {
         "tag": "Crossing",
@@ -37,9 +37,9 @@
         "detail": "Serengeti, Tanzania"
       },
       {
-        "tag": "When in Rome",
-        "date": "26 Apr 2026 · 20:43",
-        "detail": "iPhone · Apple Log · Turkmenistan"
+        "tag": "Snow bridge",
+        "date": "2 Jan 2026 · 15:36",
+        "detail": "iPhone · Apple Log · Japan"
       }
     ],
     "recorder": {
@@ -192,7 +192,7 @@
         "Pick a LUT in Trimly and it writes the grade straight back to that video in Photos. The original stays intact, so you can revert any time. Select a batch of videos on the home screen to grade them all at once."
       ],
       "libraryHead": "Photos · Recents",
-      "libraryAction": "Apply LUT · Apple Log 2 → Rec.&nbsp;709 · 3 videos",
+      "libraryAction": "Apply LUT · Apple Log 2 → Rec.&nbsp;709",
       "points": [
         "Built-in conversion LUTs for Apple, DJI, Insta360, and GoPro",
         "Import your own .cube files and sync them across devices with iCloud",
@@ -212,9 +212,9 @@
         "Trimly can also export each maker’s proprietary format to the industry-standard 360° format, ready to watch in third-party video players or on Vision Pro."
       ],
       "points": [
-        "Give each clip its own fixed angle, or follow a camera move you drag out",
-        "Stabilisation and horizon lock powered by the camera’s own gyro data",
-        "LUTs, HDR, and export settings work just like any regular video",
+        "Open the view up to 300°. Hold a fixed angle or record a camera move for each clip.",
+        "Turn on stabilization and horizon lock using the camera’s own gyro data.",
+        "Export the whole sphere at up to 8K when supported, or reframe the footage as a flat video.",
         "On Mac, press Space in Finder to preview raw 360° files, with proper thumbnails too"
       ],
       "summary": "Open raw 360° files directly, drag to find your angle, and export a regular video to Photos without having to constantly open bloated vendor apps."
@@ -1049,22 +1049,27 @@
     ]
   },
   "shots": {
-    "flow-import": "Add Files menu and media library on iPhone",
-    "flow-timeline": "Timeline with marked clips in the iPhone editor",
-    "flow-spherical": "The 360° video editor on iPad, adjusting the view and framing",
-    "flow-export": "Trimly editor on Mac with the DJI D-Log LUT menu open",
+    "flow-import": "Add Files menu above a library of travel clips in Trimly for Mac",
+    "flow-timeline": "Three marked clips on the timeline in Trimly for Mac",
+    "flow-spherical": "A 300° reframed view of a city street in Trimly",
+    "flow-export": "Apple Log 2 to Rec. 709 in the Trimly LUT menu on Mac",
     "photos-day": "The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing location and camera",
     "photos-project": "Trimly’s Projects extension inside Photos on Mac, batch-applying a LUT to multiple selected videos",
     "log-compare": "Before and after applying a LUT to Log footage",
-    "spherical-editor": "A raw 360° file open in the Trimly editor while turning the view",
+    "spherical-editor": "A 300° reframed view of a city street in Trimly",
     "bay-mac": "The dark editor on Mac with HDR footage from a NAS",
-    "collab-share": "A trip workspace shared with travel companions",
-    "find-transcript": "Transcript in Find Clips showing search results for “happy birthday”",
-    "find-sound": "Laughter and applause found by Sound in Find Clips",
-    "find-subject": "A cat selected in Find Clips, listing every stretch it appears in",
-    "find-text": "Street signs and station names found by On-screen text in Find Clips",
-    "find-highlight": "Candidate clips ranked by Highlights in Find Clips",
-    "find-music": "Music sections and beats in Find Clips",
-    "log-quicklook": "A .cube LUT file previewed in Quick Look on Mac"
+    "collab-share": "The Travel workspace marked as shared in the Trimly sidebar",
+    "find-transcript": "Podcast transcript search results for “turkey” in Find Clips",
+    "find-sound": "Three laughter segments found in a podcast",
+    "find-subject": "Zebra cutouts in Find Clips, with a matched clip for one zebra",
+    "find-text": "On-screen text detected in a cycling video, including “Sehwa”",
+    "find-highlight": "A highlight suggested in a cycling video, with its timecode and thumbnail",
+    "find-music": "A music map showing 118 BPM, beat layers and five sections",
+    "log-quicklook": "A .cube LUT in Mac Quick Look, with before-and-after color charts and SDR, HLG, and PQ controls",
+    "log-cube": "Built-in conversion LUTs shown in the Mac LUT Manager",
+    "log-clips": "A short clip marked on the timeline of winter Log footage",
+    "spherical-stabilize": "Stabilization and Horizon Lock enabled over a wide view of the crater",
+    "spherical-grade": "The 360° output menu with 7,680 × 3,840 resolution",
+    "spherical-quicklook": "An ultra-wide view of the fiery crater from an original .insv file in Finder Quick Look, with playback controls below"
   }
 }

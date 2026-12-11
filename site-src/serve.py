@@ -63,6 +63,7 @@ def src_fingerprint():
     paths = list(SRC.glob("templates/**/*"))
     paths += list(SRC.glob("i18n/**/*"))
     paths += list(OUT.glob("img/shots/*.webp")) + list(OUT.glob("img/moment-*.webp"))
+    paths += list(OUT.glob("img/log/*.webp"))
     for name in ("shots.json", "build.py"):
         p = SRC / name
         if p.exists():

@@ -27,9 +27,9 @@
     },
     "prints": [
       {
-        "tag": "Vía ferrata",
-        "date": "5 abr 2026 · 06:40",
-        "detail": "DJI · 4K"
+        "tag": "Costa de Jeju",
+        "date": "14 sep 2025 · 11:35",
+        "detail": "DJI · Jeju, Corea del Sur"
       },
       {
         "tag": "Cruce del río",
@@ -37,9 +37,9 @@
         "detail": "Serengueti, Tanzania"
       },
       {
-        "tag": "Donde fueres, haz lo que vieres",
-        "date": "26 abr 2026 · 20:43",
-        "detail": "iPhone · Apple Log · Turkmenistán"
+        "tag": "Puente en la nieve",
+        "date": "2 ene 2026 · 15:36",
+        "detail": "iPhone · Apple Log · Japón"
       }
     ],
     "recorder": {
@@ -192,7 +192,7 @@
         "Elige un LUT en Trimly y el ajuste de color se guarda directamente sobre ese video en Fotos. El original permanece intacto para volver atrás cuando quieras. Selecciona varios videos en la pantalla inicial para aplicarles el LUT a todos de una vez."
       ],
       "libraryHead": "Fotos · Recientes",
-      "libraryAction": "Aplicar LUT · Apple Log 2 → Rec.&nbsp;709 · 3 videos",
+      "libraryAction": "Aplicar LUT · Apple Log 2 → Rec.&nbsp;709",
       "points": [
         "LUTs de conversión integrados para Apple, DJI, Insta360 y GoPro",
         "Importa tus propios archivos .cube y sincronízalos por iCloud con tus demás dispositivos",
@@ -212,9 +212,9 @@
         "Trimly también exporta los formatos propietarios de cada fabricante al formato panorámico 360° estándar del sector, para que puedas verlos en otros reproductores de vídeo o en Vision Pro."
       ],
       "points": [
-        "Cada clip puede mantener un ángulo fijo o seguir el movimiento de cámara que traces arrastrando",
-        "Estabilización y bloqueo del horizonte a partir de los datos del giroscopio de la cámara",
-        "El color con LUTs, el HDR y las opciones de exportación funcionan igual que en cualquier video normal",
+        "Amplía el campo de visión hasta 300°. Mantén un ángulo fijo o graba un movimiento de cámara para cada clip.",
+        "Activa la estabilización y el bloqueo del horizonte con los datos del giroscopio de la cámara.",
+        "Exporta la esfera completa en hasta 8K si el archivo es compatible, o reencuadra el vídeo para exportarlo en plano.",
         "En el Mac, pulsa Espacio en el Finder para previsualizar archivos 360° originales con sus miniaturas"
       ],
       "summary": "Abre los archivos 360° originales directamente, arrastra para elegir el ángulo y exporta un vídeo normal a Fotos, sin tener que abrir a cada paso la pesada app del fabricante."
@@ -1049,22 +1049,27 @@
     ]
   },
   "shots": {
-    "flow-import": "Menú para añadir archivos y biblioteca multimedia en iPhone",
-    "flow-timeline": "Línea de tiempo con clips marcados en el editor de iPhone",
-    "flow-spherical": "Editor de video 360° en iPad, ajustando la perspectiva y el encuadre",
-    "flow-export": "Editor de Trimly en Mac con el menú LUT de DJI D-Log abierto",
+    "flow-import": "Menú Añadir archivos sobre una biblioteca de vídeos de viaje en Trimly para Mac",
+    "flow-timeline": "Tres clips marcados en la línea de tiempo de Trimly para Mac",
+    "flow-spherical": "Vista de una calle reencuadrada a 300° en Trimly",
+    "flow-export": "Conversión de Apple Log 2 a Rec. 709 en el menú de LUT de Trimly para Mac",
     "photos-day": "La cuadrícula de aquel día en Fotos con el clip exportado entre las fotos de la jornada y el panel de información mostrando lugar y cámara",
     "photos-project": "La extensión de Proyectos de Trimly dentro de Fotos en el Mac, con varios videos seleccionados para aplicar un LUT por lotes",
     "log-compare": "Comparativa del metraje Log original antes y después de aplicar el LUT",
-    "spherical-editor": "Un archivo 360° original abierto en el editor de Trimly mientras se gira la vista",
+    "spherical-editor": "Vista de una calle reencuadrada a 300° en Trimly",
     "bay-mac": "El editor en modo oscuro en el Mac con material HDR abierto desde un NAS",
-    "collab-share": "Un espacio de trabajo de viaje compartido con los compañeros de ruta",
-    "find-transcript": "Transcripción en Encontrar clips mostrando los resultados de búsqueda para «feliz cumpleaños»",
-    "find-sound": "Risas y aplausos encontrados por Sonido en Encontrar clips",
-    "find-subject": "Un gato seleccionado en Encontrar clips, listando cada tramo en el que aparece",
-    "find-text": "Señales de tráfico y nombres de estación encontrados por Texto en pantalla en Encontrar clips",
-    "find-highlight": "Clips candidatos ordenados por Momentos destacados en Encontrar clips",
-    "find-music": "Secciones musicales y compases en Encontrar clips",
-    "log-quicklook": "Archivo LUT .cube previsualizado en Quick Look en el Mac"
+    "collab-share": "Espacio de trabajo Travel marcado como compartido en la barra lateral de Trimly",
+    "find-transcript": "Resultados de buscar «turkey» en la transcripción de un pódcast",
+    "find-sound": "Tres fragmentos de risas detectados en un pódcast",
+    "find-subject": "Recortes de cebras en Buscar clips, con un clip que coincide con una de ellas",
+    "find-text": "Texto en pantalla detectado en un vídeo de ciclismo, como «Sehwa»",
+    "find-highlight": "Momento destacado de un vídeo de ciclismo con su código de tiempo y miniatura",
+    "find-music": "Mapa musical con 118 BPM, capas de pulsos y cinco secciones",
+    "log-quicklook": "Un LUT .cube en Vista Rápida de Mac, con cartas de color antes y después y controles SDR, HLG y PQ",
+    "log-cube": "LUT de conversión integradas en el gestor de LUT de Mac",
+    "log-clips": "Un clip corto marcado en la línea de tiempo de un vídeo Log invernal",
+    "spherical-stabilize": "Estabilización y bloqueo de horizonte activados junto a una vista amplia del cráter",
+    "spherical-grade": "Menú de salida de 360° con resolución de 7.680 × 3.840",
+    "spherical-quicklook": "Vista ultra gran angular de un cráter en llamas en un archivo .insv original abierto en Vista Rápida del Finder, con controles de reproducción en la parte inferior"
   }
 }

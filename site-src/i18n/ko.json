@@ -27,9 +27,9 @@
     },
     "prints": [
       {
-        "tag": "비아 페라타",
-        "date": "2026년 4월 5일 · 06:40",
-        "detail": "DJI · 4K"
+        "tag": "제주 해안",
+        "date": "2025년 9월 14일 · 11:35",
+        "detail": "DJI · 대한민국 제주"
       },
       {
         "tag": "강 건너기",
@@ -37,9 +37,9 @@
         "detail": "세렝게티, 탄자니아"
       },
       {
-        "tag": "현지의 풍습을 따라",
-        "date": "2026년 4월 26일 · 20:43",
-        "detail": "iPhone · Apple Log · 투르크메니스탄"
+        "tag": "눈 덮인 붉은 다리",
+        "date": "2026년 1월 2일 · 15:36",
+        "detail": "iPhone · Apple Log · 일본"
       }
     ],
     "recorder": {
@@ -192,7 +192,7 @@
         "Trimly에서 동영상에 LUT를 고르면 그 색보정 결과가 사진 앱의 해당 동영상에 곧바로 기록됩니다. 원본 Log는 그대로 남아 있어 언제든 원래대로 되돌릴 수 있고, 홈 화면에서 여러 동영상을 선택해 한 번에 LUT를 입히는 것도 가능합니다."
       ],
       "libraryHead": "사진 · 최근 항목",
-      "libraryAction": "LUT 적용 · Apple Log 2 → Rec.&nbsp;709 · 동영상 3개",
+      "libraryAction": "LUT 적용 · Apple Log 2 → Rec.&nbsp;709",
       "points": [
         "Apple, DJI, Insta360, GoPro용 복원 LUT 기본 내장",
         "나만의 .cube 파일을 가져와 iCloud를 통해 다른 기기와 동기화",
@@ -212,9 +212,9 @@
         "Trimly는 제조사별 독자 포맷을 업계 표준 360° 파노라마 포맷으로 내보낼 수도 있습니다. 이렇게 내보낸 영상은 다른 동영상 플레이어나 Vision Pro에서 감상할 수 있습니다."
       ],
       "points": [
-        "클립마다 원하는 앵글을 고정하거나, 직접 드래그해 만든 카메라 무빙을 따라가도록 설정",
-        "카메라에 기록된 자이로 데이터를 활용한 손떨림 보정 및 수평 잠금",
-        "LUT 색보정, HDR, 내보내기 설정 모두 일반 동영상과 똑같이 간편하게 처리",
+        "화각을 최대 300°까지 넓히고, 클립마다 시점을 고정하거나 카메라 움직임을 기록할 수 있어요.",
+        "카메라의 자이로 데이터로 흔들림 보정과 수평 잠금을 켜세요.",
+        "지원되는 영상은 최대 8K의 전체 구면으로 내보내거나, 프레임을 다시 잡아 평면 영상으로 저장할 수 있어요.",
         "Mac에서는 Finder에서 스페이스 바만 눌러도 360° 원본을 미리 볼 수 있고 썸네일도 정상 표시"
       ],
       "summary": "360° 원본 파일을 바로 열고 드래그로 원하는 앵글을 잡아 일반 동영상으로 사진 앱에 내보내세요. 무거운 제조사 앱을 매번 켜지 않아도 됩니다."
@@ -1049,22 +1049,27 @@
     ]
   },
   "shots": {
-    "flow-import": "iPhone의 파일 추가 메뉴와 미디어 보관함",
-    "flow-timeline": "iPhone 편집기에서 클립을 표시한 타임라인",
-    "flow-spherical": "iPad의 360° 영상 편집기에서 시점과 구도를 조절하는 화면",
-    "flow-export": "DJI D-Log LUT 메뉴를 연 Mac용 Trimly 편집기",
+    "flow-import": "Mac용 Trimly의 파일 추가 메뉴와 여행 영상 보관함",
+    "flow-timeline": "Mac용 Trimly 타임라인에 표시한 클립 세 개",
+    "flow-spherical": "Trimly에서 300° 화각으로 다시 잡은 도시 거리",
+    "flow-export": "Mac용 Trimly LUT 메뉴의 Apple Log 2에서 Rec.709로 변환하는 항목",
     "photos-day": "사진 앱의 촬영 당일 그리드: 내보낸 클립이 그날 찍은 사진들 사이에 배치되고, 정보 패널에 위치와 카메라 표시",
     "photos-project": "Mac 사진 앱 안의 Trimly 프로젝트 확장: 여러 동영상을 선택해 일괄 LUT 적용",
     "log-compare": "Log 원본과 LUT 적용 후 비교",
-    "spherical-editor": "Trimly 편집기에서 연 360° 원본 파일, 시점을 돌리는 모습",
+    "spherical-editor": "Trimly에서 300° 화각으로 다시 잡은 도시 거리",
     "bay-mac": "Mac의 다크 모드 편집기, NAS에 있는 HDR 원본을 연 상태",
-    "collab-share": "함께 여행한 친구들에게 공유한 여행 작업 공간",
-    "find-transcript": "‘클립 찾기’의 스크립트에서 ‘생일 축하해’를 검색한 결과",
-    "find-sound": "‘클립 찾기’의 소리 인식으로 찾아낸 웃음소리와 박수",
-    "find-subject": "‘클립 찾기’에서 고양이를 선택해 등장하는 모든 구간을 나열한 모습",
-    "find-text": "‘클립 찾기’의 화면 텍스트로 찾아낸 도로 표지판과 역 이름",
-    "find-highlight": "‘클립 찾기’에서 흥미로운 순서대로 정렬된 후보 클립",
-    "find-music": "‘클립 찾기’의 음악 구간 및 비트 표시",
-    "log-quicklook": "Mac Quick Look에서 미리 보는 .cube LUT 파일"
+    "collab-share": "Trimly 사이드바에 공유로 표시된 Travel 작업 공간",
+    "find-transcript": "팟캐스트 대본에서 “turkey”를 검색한 결과",
+    "find-sound": "팟캐스트에서 감지한 웃음소리 세 구간",
+    "find-subject": "클립 찾기에 표시된 얼룩말 피사체와 얼룩말 한 마리가 나온 클립",
+    "find-text": "라이딩 영상에서 인식한 “Sehwa” 등의 화면 속 글자",
+    "find-highlight": "라이딩 영상의 하이라이트 후보와 타임코드, 썸네일",
+    "find-music": "118 BPM, 박자 레이어, 다섯 구간이 표시된 음악 지도",
+    "log-quicklook": "Mac 빠른 보기에서 연 .cube LUT의 적용 전후 색상 차트와 SDR, HLG, PQ 출력 설정",
+    "log-cube": "Mac용 LUT 관리자에 표시된 내장 변환 LUT",
+    "log-clips": "겨울 풍경 Log 영상의 타임라인에 표시한 짧은 클립",
+    "spherical-stabilize": "분화구의 초광각 영상과 켜진 흔들림 보정 및 수평 잠금",
+    "spherical-grade": "7,680 × 3,840 해상도가 표시된 360° 출력 메뉴",
+    "spherical-quicklook": "Finder 빠른 보기에서 연 .insv 원본의 초광각 영상에 담긴 분화구와 불길, 하단에 표시된 재생 컨트롤"
   }
 }
