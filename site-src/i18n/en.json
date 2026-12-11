@@ -145,8 +145,7 @@
       "copy": "Trimly puts Apple’s built-in on-device AI to work so you can quickly find the moments you remember. It only surfaces the candidates worth a look; what stays is still completely up to you.",
       "points": [
         "Automatically labels clips and picks a sharp, well-framed cover",
-        "Generates a one-line summary of the whole video, searchable in Spotlight",
-        "Reads highlight markers you added while recording on GoPro and DJI cameras"
+        "Generates a one-line summary of the whole video, searchable in Spotlight"
       ],
       "aside": "Everything runs locally on your device using Apple’s built-in frameworks. No footage is uploaded and no third-party AI is involved. Some features require a device that supports Apple Intelligence.",
       "tabsLabel": "Six on-device intelligence features in Find Clips",
@@ -174,7 +173,7 @@
         {
           "chip": "Highlights",
           "name": "Highlights",
-          "p": "Lets an on-device model watch the whole recording and rank the most engaging stretches by motion and content, pulling in GoPro HiLight and DJI markers alongside. When an hour-long video leaves you wondering where to start, begin here."
+          "p": "Lets an on-device model watch the whole recording and rank the most engaging stretches by motion and content. When an hour-long video leaves you wondering where to start, begin here."
         },
         {
           "chip": "Music & beats",
@@ -1050,7 +1049,7 @@
   "shots": {
     "flow-import": "Add Files menu above a library of travel clips in Trimly for Mac",
     "flow-timeline": "Three marked clips on the timeline in Trimly for Mac",
-    "flow-spherical": "A 300° reframed view of a city street in Trimly",
+    "flow-spherical": "An Insta360 .insv file in the Mac editor, showing a panoramic street view, the timeline, and the Clips panel",
     "flow-export": "Apple Log 2 to Rec. 709 in the Trimly LUT menu on Mac",
     "photos-day": "The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing location and camera",
     "photos-project": "Trimly’s Projects extension inside Photos on Mac, batch-applying a LUT to multiple selected videos",

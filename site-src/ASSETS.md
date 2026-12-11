@@ -10,7 +10,7 @@
 |---|---|---|---|
 | `flow-import` | 横屏 | 怎么用 | Mac · 打开「添加文件」菜单，展示旅行素材库 |
 | `flow-timeline` | 横屏 | 怎么用 | Mac · 运动相机素材，时间线上标出三个片段 |
-| `flow-spherical` | 横屏 | 怎么用（第 3 格） | Mac · 在 Trimly 中打开 Insta360 全景原片 |
+| `flow-spherical` | 横屏 | 怎么用（第 3 格） | Mac · 打开 Insta360 全景原片，保留全景预览、时间线和右侧片段面板 |
 | `flow-export` | 横屏 | 怎么用（第 4 格） | Mac · Apple Log 2 转 Rec.709 的 LUT 菜单 |
 | `photos-day` | 横屏 | 在「照片」里 | Mac · Apple「照片」的视频详情和信息面板 |
 | `photos-project` | 横屏 | 怎么用（第 5 格） | Mac · 系统「照片」里的 Trimly 项目扩展，展示批量套 LUT 和导出 |

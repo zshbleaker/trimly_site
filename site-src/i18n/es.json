@@ -145,8 +145,7 @@
       "copy": "Trimly aprovecha la IA local integrada en el sistema de Apple para ayudarte a encontrar al instante esos momentos que tienes en mente. Solo selecciona los candidatos que merecen la pena; qué se queda lo decides tú.",
       "points": [
         "Etiqueta los clips automáticamente y elige un fotograma nítido como portada",
-        "Genera un resumen de una línea de todo el video, buscable desde Spotlight",
-        "Lee directamente las marcas de momentos destacados que pusiste al grabar en GoPro y DJI"
+        "Genera un resumen de una línea de todo el video, buscable desde Spotlight"
       ],
       "aside": "Todo se procesa de forma local en tu dispositivo con los frameworks integrados de Apple, sin subir material ni usar IA de terceros. Algunas funciones requieren un dispositivo compatible con Apple Intelligence.",
       "tabsLabel": "Seis funciones de inteligencia local en Encontrar clips",
@@ -174,7 +173,7 @@
         {
           "chip": "Momentos destacados",
           "name": "Momentos destacados",
-          "p": "Un modelo local recorre toda la grabación y ordena los tramos más llamativos según el movimiento y el contenido, sumando también las marcas GoPro HiLight y de cámaras DJI. Cuando tienes una o dos horas de video y no sabes por dónde empezar, este es el mejor atajo."
+          "p": "Un modelo local recorre toda la grabación y ordena los tramos más llamativos según el movimiento y el contenido. Cuando tienes una o dos horas de video y no sabes por dónde empezar, este es el mejor atajo."
         },
         {
           "chip": "Música y ritmo",
@@ -1050,7 +1049,7 @@
   "shots": {
     "flow-import": "Menú Añadir archivos sobre una biblioteca de vídeos de viaje en Trimly para Mac",
     "flow-timeline": "Tres clips marcados en la línea de tiempo de Trimly para Mac",
-    "flow-spherical": "Vista de una calle reencuadrada a 300° en Trimly",
+    "flow-spherical": "Un archivo .insv de Insta360 abierto en Trimly para Mac, con la vista panorámica de una calle, la línea de tiempo y el panel de clips",
     "flow-export": "Conversión de Apple Log 2 a Rec. 709 en el menú de LUT de Trimly para Mac",
     "photos-day": "La cuadrícula de aquel día en Fotos con el clip exportado entre las fotos de la jornada y el panel de información mostrando lugar y cámara",
     "photos-project": "La extensión de Proyectos de Trimly dentro de Fotos en el Mac, con varios videos seleccionados para aplicar un LUT por lotes",

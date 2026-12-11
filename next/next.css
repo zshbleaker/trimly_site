@@ -2380,7 +2380,7 @@ main:not(.page)::before {
     height: 100%;
 }
 #flow .gal-media > .shot img {
-    object-fit: cover;
+    object-fit: var(--shot-fit, cover);
     object-position: var(--shot-focus, center);
 }
 
