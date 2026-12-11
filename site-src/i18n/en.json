@@ -1057,7 +1057,7 @@
     "find-highlight": "A highlight suggested in a cycling video, with its timecode and thumbnail",
     "find-music": "A music map showing 118 BPM, beat layers and five sections",
     "log-quicklook": "A .cube LUT in Mac Quick Look, with before-and-after color charts and SDR, HLG, and PQ controls",
-    "log-cube": "Mac LUT Manager with the imported Qing AL LUT selected below the built-in conversion LUTs",
+    "log-cube": "Mac LUT Manager showing the imported Qing AL LUT below the built-in conversion LUTs",
     "log-clips": "A short clip marked on the timeline of winter Log footage",
     "spherical-stabilize": "Stabilization and Horizon Lock enabled over a wide view of the crater",
     "spherical-grade": "The 360° output menu with 7,680 × 3,840 resolution",

@@ -1057,7 +1057,7 @@
     "find-highlight": "サイクリング動画のハイライト候補とタイムコード、サムネイル",
     "find-music": "118 BPM、拍のレイヤー、5 つのセクションを表示した音楽マップ",
     "log-quicklook": "Mac のクイックルックで開いた .cube LUT、適用前後のカラーチャートと SDR、HLG、PQ の出力設定",
-    "log-cube": "Mac の LUT マネージャーで、内蔵の変換 LUT の下にある読み込み済みの Qing AL が選択されている",
+    "log-cube": "Mac の LUT マネージャーで、内蔵の変換 LUT の下に読み込み済みの Qing AL が表示されている",
     "log-clips": "冬の Log 動画のタイムラインにマークされた短いクリップ",
     "spherical-stabilize": "火口の超広角プレビューと、有効になった手ぶれ補正と水平ロック",
     "spherical-grade": "7,680 × 3,840 を表示する全天球出力メニュー",

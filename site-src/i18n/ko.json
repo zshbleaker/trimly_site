@@ -1057,7 +1057,7 @@
     "find-highlight": "라이딩 영상의 하이라이트 후보와 타임코드, 썸네일",
     "find-music": "118 BPM, 박자 레이어, 다섯 구간이 표시된 음악 지도",
     "log-quicklook": "Mac 빠른 보기에서 연 .cube LUT의 적용 전후 색상 차트와 SDR, HLG, PQ 출력 설정",
-    "log-cube": "Mac용 LUT 관리자에서 내장 변환 LUT 아래에 가져온 Qing AL이 선택된 화면",
+    "log-cube": "Mac용 LUT 관리자에서 내장 변환 LUT 아래에 가져온 Qing AL이 표시된 화면",
     "log-clips": "겨울 풍경 Log 영상의 타임라인에 표시한 짧은 클립",
     "spherical-stabilize": "분화구의 초광각 영상과 켜진 흔들림 보정 및 수평 잠금",
     "spherical-grade": "7,680 × 3,840 해상도가 표시된 360° 출력 메뉴",

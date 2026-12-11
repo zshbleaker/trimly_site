@@ -2376,6 +2376,12 @@ main:not(.page)::before {
     font-size: 15px;
     overflow-wrap: anywhere;
 }
+@media (min-width: 768px) {
+    /* Fit both Log screenshots across the same width as the Photos window. */
+    #log .gal-slide:has(.shot:not(.shot-empty)) {
+        --shot-height: calc((100cqw - clamp(14px, 2vw, 26px)) / (1240 / 1092 + 1940 / 1606));
+    }
+}
 
 /* A backing card for placeholders and CSS illustrations. */
 .gal-media {

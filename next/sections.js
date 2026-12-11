@@ -97,20 +97,20 @@
         };
         const update = () => {
             const left = direction * track.scrollLeft;
-            if (prev) prev.disabled = left <= tolerance;
-            if (next) next.disabled = left >= positions.at(-1) - tolerance;
-
             // Several cards can share the last reachable position. Keep the one the user selected.
             if (requested >= 0 && Math.abs(positions[requested] - left) <= tolerance) {
                 setCurrent(requested);
                 requested = -1;
-                return;
+            } else {
+                let best = Math.max(0, current);
+                positions.forEach((position, i) => {
+                    if (Math.abs(position - left) < Math.abs(positions[best] - left)) best = i;
+                });
+                setCurrent(best);
             }
-            let best = Math.max(0, current);
-            positions.forEach((position, i) => {
-                if (Math.abs(position - left) < Math.abs(positions[best] - left)) best = i;
-            });
-            setCurrent(best);
+            const selected = requested >= 0 ? requested : current;
+            if (prev) prev.disabled = !positions.at(-1) || selected <= 0;
+            if (next) next.disabled = !positions.at(-1) || selected >= slides.length - 1;
         };
         const refresh = () => {
             direction = getComputedStyle(track).direction === 'rtl' ? -1 : 1;
@@ -135,18 +135,19 @@
             update();
         };
         const step = forward => {
-            const left = direction * track.scrollLeft;
-            const i = forward
-                ? positions.findIndex(position => position > left + tolerance)
-                : positions.findLastIndex(position => position < left - tolerance);
-            if (i < 0) {
-                return;
-            }
-            // The final arrow lands on the last card when several cards share the end position.
-            go(forward && positions[i] === positions.at(-1) ? slides.length - 1 : i);
+            const selected = requested >= 0 ? requested : current;
+            const i = selected + (forward ? 1 : -1);
+            if (i >= 0 && i < slides.length) go(i);
         };
         prev?.addEventListener('click', () => step(false));
         next?.addEventListener('click', () => step(true));
+        track.addEventListener('click', e => {
+            if (track.classList.contains('is-dragging') || e.target.closest('a, button, input, select, textarea')) return;
+            const caption = e.target.closest('.gal-cap');
+            const slide = caption?.closest('.gal-slide');
+            const index = slides.indexOf(slide);
+            if (index >= 0 && index !== current) go(index);
+        });
         track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
         track.addEventListener('wheel', () => { requested = -1; }, { passive: true });
         const resizeObserver = new ResizeObserver(refresh);

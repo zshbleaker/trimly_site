@@ -1057,7 +1057,7 @@
     "find-highlight": "骑行影片的高光候选，显示时间码与缩略图",
     "find-music": "显示 118 BPM、节拍图层和五个段落的音乐地图",
     "log-quicklook": "Mac 快速查看中的 .cube LUT，显示调色前后的色卡和 SDR、HLG、PQ 输出选项",
-    "log-cube": "Mac 版 Trimly 的 LUT 管理器，内置还原 LUT 下方选中了自行导入的 Qing AL",
+    "log-cube": "Mac 版 Trimly 的 LUT 管理器，内置还原 LUT 下方显示自行导入的 Qing AL",
     "log-clips": "雪景 LOG 原片时间线上标记好的短片段",
     "spherical-stabilize": "火山口超广角预览旁，已开启防抖和地平线锁定",
     "spherical-grade": "全景输出菜单中的 7,680 × 3,840 分辨率选项",
