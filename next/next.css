@@ -1775,9 +1775,9 @@ main:not(.page)::before {
     position: relative;
     margin-block-start: 30px;
     aspect-ratio: var(--selected-ratio);
-    border-radius: 12px;
+    border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(20, 24, 32, 0.1), 0 22px 50px rgba(20, 24, 32, 0.16);
+    box-shadow: 0 2px 4px rgba(32, 27, 22, 0.22), 0 10px 22px rgba(32, 27, 22, 0.24);
 }
 .shot { --selected-ratio: var(--ratio, 16/10); }
 @media (prefers-color-scheme: dark) {
@@ -1788,7 +1788,7 @@ main:not(.page)::before {
 .collab-layout > .shot {
     margin-block-start: 20px;
     box-shadow: none;
-    filter: drop-shadow(0 10px 22px rgba(20, 24, 32, 0.16));
+    filter: drop-shadow(0 2px 3px rgba(32, 27, 22, 0.22)) drop-shadow(0 8px 12px rgba(32, 27, 22, 0.24));
 }
 .collab-layout > .shot img,
 .shot-preview > img[src*="/collab-share.webp"] {
@@ -1855,7 +1855,7 @@ main:not(.page)::before {
 }
 .shot-ph code { display: block; margin-block-end: 6px; font: 600 12px/1.4 var(--mono); color: var(--ink-2); word-break: break-all; }
 .shot-ph p { color: var(--ink-3); }
-.shot-mac { border-radius: 12px; }
+.shot-mac { border-radius: 8px; }
 .shot-phone { border-radius: 26px; }
 .shot-phone .shot-ph { padding: 12px; font-size: 12px; }
 
@@ -2328,9 +2328,13 @@ main:not(.page)::before {
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
+    /* Leave room for the first card's shadow without shifting its alignment. */
+    margin-inline-start: -28px;
     margin-inline-end: calc(-1 * var(--bleed));
-    padding-block: 12px 8px;
+    padding-block: 18px 22px;
+    padding-inline-start: 28px;
     padding-inline-end: var(--bleed);
+    scroll-padding-inline-start: 28px;
     cursor: grab;
 }
 .gal-track::-webkit-scrollbar { display: none; }
@@ -2380,6 +2384,11 @@ main:not(.page)::before {
     background: none;
     box-shadow: none;
 }
+/* Lift screenshots like paper, following transparent device outlines. */
+.gal-media:has(> .shot:not(.shot-empty)) {
+    border-radius: 8px;
+    filter: drop-shadow(0 2px 3px rgba(32, 27, 22, 0.22)) drop-shadow(0 8px 12px rgba(32, 27, 22, 0.24));
+}
 .gal-media > :is(.shot:not(.shot-empty), .shot-phone, .shot-mac, .shot-ipad) {
     height: auto;
     border-radius: inherit;
@@ -2393,7 +2402,7 @@ main:not(.page)::before {
 }
 .gal-media > .shot-phone { border-radius: 26px; }
 .gal-media > .shot-mac,
-.gal-media > .shot-ipad { border-radius: 12px; }
+.gal-media > .shot-ipad { border-radius: 8px; }
 .gal-media:has(> :is(.shot-phone, .shot-mac, .shot-ipad)) { overflow: visible; }
 .gal-media:has(> .shot-empty) { display: none; }
 .gal-slide:has(> .gal-media > .shot-empty) > .gal-cap {
@@ -2915,6 +2924,7 @@ main:not(.page)::before {
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
+    filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.2)) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.24));
 }
 .shot-preview-nav:not([hidden]) {
     display: flex;

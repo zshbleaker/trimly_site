@@ -119,7 +119,8 @@
             const end = direction === 1 ? bounds.at(-1).right : bounds.at(-1).left;
             // Measure the cards themselves, excluding the page gutter.
             const contentWidth = direction * (end - start);
-            const fits = contentWidth <= track.clientWidth + tolerance;
+            const startPadding = parseFloat(getComputedStyle(track).paddingInlineStart) || 0;
+            const fits = contentWidth <= track.clientWidth - startPadding + tolerance;
             gal.classList.toggle('is-static', fits);
             dots.forEach(dot => { dot.disabled = fits; });
             tabs.forEach(tab => { tab.disabled = fits; });
