@@ -1058,7 +1058,7 @@
     "collab-share": "iOS 版 Trimly 的工作区面板，Travel 显示共享图标，iCloud 同步已开启",
     "find-transcript": "在查找片段中搜索播客转录里的「turkey」",
     "find-sound": "在播客中识别出的三段笑声",
-    "find-subject": "「查找片段」里的斑马主体抠图，以及单只斑马的匹配片段",
+    "find-subject": "「查找片段」的主体网格显示野生动物抠图，选中的主体找到 1 段匹配片段",
     "find-text": "从骑行影片中识别出的画面文字，包括「Sehwa」",
     "find-highlight": "骑行影片的高光候选，显示时间码与缩略图",
     "find-music": "显示 118 BPM、节拍图层和五个段落的音乐地图",
