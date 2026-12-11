@@ -9,11 +9,6 @@
         "ratio": "2/1",
         "spec": "Mac · 运动相机原片的时间线上标记三个片段"
     },
-    "flow-spherical": {
-        "kind": "mac",
-        "ratio": "2/1",
-        "spec": "Mac · 打开 Insta360 全景原片，保留全景预览、底部时间线和右侧片段面板"
-    },
     "flow-export": {
         "kind": "mac",
         "ratio": "2/1",

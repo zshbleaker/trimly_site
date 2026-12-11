@@ -1515,6 +1515,15 @@ main:not(.page)::before {
 }
 .wf-library-grade:focus-visible { outline: 2px solid var(--aqua-mid); outline-offset: 2px; }
 @media (prefers-color-scheme: dark) {
+    .wf-library {
+        background: #24252a;
+        border-color: rgba(255, 255, 255, 0.15);
+    }
+    .wf-library-grade:not([aria-pressed="true"]) {
+        background: #3c3e44;
+        color: #f2f2f7;
+        border-color: rgba(255, 255, 255, 0.12);
+    }
     .wf-library-head {
         background: linear-gradient(180deg, #414247, #2a2b30);
         color: #f5f1e8;
@@ -1791,7 +1800,8 @@ main:not(.page)::before {
     filter: drop-shadow(0 2px 3px rgba(32, 27, 22, 0.22)) drop-shadow(0 8px 12px rgba(32, 27, 22, 0.24));
 }
 .collab-layout > .shot img,
-.shot-preview > img[src*="/collab-share.webp"] {
+.shot-preview > img[src*="/collab-share.webp"],
+.shot-preview > img[src*="/collab-share-dark.webp"] {
     /* Follow the iOS sheet's outline and trim the surrounding dimmed backdrop. */
     clip-path: inset(0.4% 0.25% 0 round 12% 12% 12px 12px / 17% 17% 12px 12px);
 }
@@ -2394,6 +2404,11 @@ main:not(.page)::before {
     border-radius: inherit;
 }
 .gal-media > .shot img { object-fit: contain; }
+@media (prefers-color-scheme: dark) {
+    /* This light-mode source includes a pale frame; crop just that frame. */
+    .gal-media .shot img[src*="/spherical-editor-"] { transform: scale(1.035); }
+    .shot-preview > img[src*="/spherical-editor.webp"] { clip-path: inset(1.7% round 8px); }
+}
 .gal-media-device:has(> .shot:not(.shot-empty)),
 .gal-media-device > .shot:not(.shot-empty) { overflow: visible; border-radius: 0; }
 .gal-media > .shot:not(.shot-empty) {

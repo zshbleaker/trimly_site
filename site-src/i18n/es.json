@@ -90,10 +90,6 @@
           "p": "Arrastra los puntos de entrada y salida, ajusta fotograma a fotograma, marca tantos clips como quieras y saca una foto fija o una Live Photo al vuelo. ¿Sin ganas de revisar un video eterno? Deja que Encontrar clips haga la primera pasada."
         },
         {
-          "h": "Encuadra tu video 360°",
-          "p": "Abre el archivo 360° original y arrastra la imagen para ajustar la perspectiva y el encuadre. Añade fotogramas clave en la línea de tiempo para seguir a una persona o girar hacia el paisaje y exporta un video con movimientos suaves."
-        },
-        {
           "h": "Déjalo listo sobre la marcha",
           "p": "Aplica un LUT al material Log, encuadra el ángulo en tus videos 360° y mantén el HDR intacto. Los clips que no necesitan recodificación se copian sin pérdida y casi al instante."
         },
@@ -278,9 +274,9 @@
         "Las tres opciones comparten exactamente la misma arquitectura, así que puedes combinarlas sin problema."
       ],
       "cards": [
-        "Línea de comandos · Mac",
-        "Atajos · iPhone, iPad, Mac",
-        "AppleScript · Mac"
+        "Línea de comandos",
+        "Atajos",
+        "AppleScript"
       ],
       "cli": {
         "comment": "De vuelta del viaje: organiza en Fotos el material del NAS",
@@ -1048,7 +1044,6 @@
   "shots": {
     "flow-import": "Menú Añadir archivos sobre una biblioteca de vídeos de viaje en Trimly para Mac",
     "flow-timeline": "Tres clips marcados en la línea de tiempo de Trimly para Mac",
-    "flow-spherical": "Un archivo .insv de Insta360 abierto en Trimly para Mac, con la vista panorámica de una calle, la línea de tiempo y el panel de clips",
     "flow-export": "Conversión de Apple Log 2 a Rec. 709 en el menú de LUT de Trimly para Mac",
     "photos-day": "La cuadrícula de aquel día en Fotos con el clip exportado entre las fotos de la jornada y el panel de información mostrando lugar y cámara",
     "photos-project": "La extensión de Proyectos de Trimly dentro de Fotos en el Mac, con varios videos seleccionados para aplicar un LUT por lotes",

@@ -90,10 +90,6 @@
           "p": "Drag in and out points, nudge frame by frame, mark as many clips as you want, and grab a still or Live Photo along the way. Don’t feel like scrubbing a long video? Let Find Clips take a first pass."
         },
         {
-          "h": "Reframe 360° video",
-          "p": "Open the original 360° footage and drag the image to adjust the view and framing. Set keyframes along the timeline to follow a person or turn towards the scenery, then export a video with smooth camera movement."
-        },
-        {
           "h": "Fix it as you go",
           "p": "Drop a LUT on Log, frame the angle on 360° footage, and keep HDR intact. Clips that don’t need re-encoding export as a lossless passthrough, at full quality, almost instant."
         },
@@ -278,9 +274,9 @@
         "All three share the exact same underlying architecture, so you can mix and match freely."
       ],
       "cards": [
-        "Command line · Mac",
-        "Shortcuts · iPhone, iPad, Mac",
-        "AppleScript · Mac"
+        "Command line",
+        "Shortcuts",
+        "AppleScript"
       ],
       "cli": {
         "comment": "Back from a trip: sort NAS footage into Photos",
@@ -1048,7 +1044,6 @@
   "shots": {
     "flow-import": "Add Files menu above a library of travel clips in Trimly for Mac",
     "flow-timeline": "Three marked clips on the timeline in Trimly for Mac",
-    "flow-spherical": "An Insta360 .insv file in the Mac editor, showing a panoramic street view, the timeline, and the Clips panel",
     "flow-export": "Apple Log 2 to Rec. 709 in the Trimly LUT menu on Mac",
     "photos-day": "The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing location and camera",
     "photos-project": "Trimly’s Projects extension inside Photos on Mac, batch-applying a LUT to multiple selected videos",
