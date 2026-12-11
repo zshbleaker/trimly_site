@@ -1,0 +1,72 @@
+Recuerdos siempre a mano.
+
+Cada vez más cámaras, pero al dejar de grabar casi nada se vuelve a ver. Horas de vídeo, Log y 360° se quedan en un disco, lejos de donde repasas tus recuerdos: Fotos.
+
+Trimly te deja grabar sin preocupaciones y tener a mano los momentos que merecen volver a verse. Encuéntralos, recórtalos y devuélvelos a Fotos en el día correcto. Votos de boda, primeros pasos, el estribillo de un concierto. Sin ser editor profesional.
+
+Abre los originales donde estén
+• Desde Fotos, Archivos, discos externos, lectores de tarjetas o un NAS por SMB o WebDAV
+• Lee el original directamente, sin copiarlo al dispositivo
+• MOV, MP4, MKV, WebM, audio y grabaciones PCM
+
+Elige lo que vale la pena
+• Arrastra inicio y fin, ajusta fotograma a fotograma y marca todos los clips que quieras
+• Captura una imagen o una Live Photo en cualquier momento
+• Los clips sin recodificar se exportan sin pérdidas, casi al instante y con HDR
+
+Encontrar clips con IA local
+¿Sin ganas de recorrer un vídeo largo? Trimly hace la primera criba; tú decides.
+• Transcripción: toca una frase para saltar a ella, busca por significado, traduce y exporta SRT
+• Sonido: risas, aplausos, canto, mascotas y cientos más
+• Sujeto: toca a una persona o mascota y encuentra cada momento en que aparece
+• Texto en pantalla: busca un cartel, un menú o una diapositiva y salta allí
+• Momentos destacados: ordena los mejores tramos de una grabación de una hora
+• Música y ritmo: los bordes del clip se ajustan al compás
+
+De vuelta a Fotos, en su sitio
+• Calcula la hora real de cada clip para que quede entre las fotos de ese día, no en «Hoy»
+• Conserva ubicación, cámara, objetivo y tus notas, que puedes buscar en Fotos
+
+Log sin complicaciones
+• Elige un LUT y Trimly guarda el color directamente en el vídeo de Fotos. Reversible y por lotes
+• LUTs integrados para Apple Log 2, DJI, Insta360 y GoPro, y tus propios .cube sincronizados por iCloud
+• En el Mac, aplica LUTs o crea Live Photos sin salir de Fotos
+
+Vídeo 360°, fácil
+• Abre archivos 360° de DJI, Insta360 y GoPro directamente desde la tarjeta
+• Arrastra para encuadrar y estabiliza con nivelación del horizonte
+• Exporta un vídeo normal a Fotos o la esfera completa hasta 8K para Vision Pro
+• Vista previa con Quick Look y miniaturas en el Finder del Mac
+
+Grabad juntos, elegid juntos
+• Comparte por iCloud el espacio de trabajo del viaje y revisad el mismo material entre todos
+• Solo se comparten las ediciones, nunca los vídeos
+
+Genial en todos tus dispositivos
+• iPhone, iPad, Mac y Apple TV, con las ediciones sincronizadas por iCloud
+• Marca clips de camino a casa, pule en el escritorio y míralos en familia en el Apple TV
+• Adaptado a iPhone Duo, teclado y pantalla externa en iPad, widgets de pantalla de inicio
+
+Listo para la era de la IA
+• Atajos, AppleScript y la herramienta de línea de comandos trimly en Mac cubren toda la app
+• Escribe tus scripts o deja tu material a un agente de IA
+• Exporta FCPXML y EDL para editores profesionales
+
+Paga una vez, tuyo para siempre
+• Descarga gratuita: abre material, marca clips y prueba LUTs y ángulos 360°
+• Prueba completa de 7 días, sin cobro automático
+• Un único pago desbloquea la exportación y todo lo demás en iPhone, iPad, Mac y Apple TV. Sin suscripción
+• ¿Compraste Trimly 1.x? Ya tienes la versión completa
+
+Privacidad
+• Sin cuenta, sin anuncios y sin recopilar datos personales
+• La edición y la IA funcionan en el dispositivo con los frameworks integrados de Apple
+• La red se limita a tu iCloud y a los NAS que añadas
+• Algunas funciones requieren un dispositivo compatible con Apple Intelligence
+
+Aviso legal
+• Apple, iPhone, iPad, Mac, Apple TV y Apple Vision Pro son marcas de Apple Inc. GoPro es una marca de GoPro, Inc. DJI es una marca de SZ DJI Technology Co., Ltd. Insta360 es una marca de Arashi Vision Inc.
+• Trimly es una app independiente, sin afiliación ni respaldo de estas empresas
+• Los LUTs integrados son solo para uso personal y no comercial
+
+© 2026 Trimly

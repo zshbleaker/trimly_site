@@ -1,0 +1,14 @@
+Trimly 2.0: vídeo 360°, espacios compartidos y una nueva forma de comprar
+
+Novedades
+• Descarga gratuita con 7 días de prueba completa; después, un solo pago lo desbloquea todo para siempre. Sin suscripción ni cobros automáticos
+• ¿Compraste Trimly en la versión 1.x? Obtienes la versión completa automáticamente, sin pagar más
+• Vídeo 360°: abre archivos de cámaras DJI, Insta360 y GoPro, mira alrededor, estabiliza y exporta un encuadre o la esfera completa
+• Quick Look y miniaturas del Finder para archivos 360° en el Mac
+• Extensión Photos Project en el Mac: aplica LUTs por lotes y captura fotogramas o Live Photos sin salir de Fotos
+• Espacios compartidos: invita a tus amigos por iCloud para revisar juntos el material del viaje, con ediciones sincronizadas en tiempo real
+• Interfaz principal rediseñada en Mac y iPad
+• Ahora requiere iOS, iPadOS, macOS o tvOS 26 o posterior
+
+Correcciones
+• Mejoras de interfaz, corrección de errores y mayor estabilidad

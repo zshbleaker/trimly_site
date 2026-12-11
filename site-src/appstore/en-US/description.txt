@@ -1,0 +1,72 @@
+Memories within Reach.
+
+More cameras than ever, yet most footage goes untouched once you hit stop. Hour-long recordings, Log and 360° files sit on a drive, far from where you look back: your Photos library.
+
+Trimly lets you shoot freely and keeps the moments worth revisiting close at hand. Find them, cut them out, and put them back in Photos on the right day. Wedding vows, a baby’s first steps, the chorus at a concert. No pro editing skills needed.
+
+Open originals in place
+• From Photos, Files, external drives, card readers, or a NAS over SMB or WebDAV
+• Reads the original directly, without copying it to your phone
+• MOV, MP4, MKV, WebM, audio and raw PCM recordings
+
+Pick the keepers
+• Drag in and out points, step frame by frame, mark as many clips as you like
+• Grab a still or Live Photo at any moment
+• Clips that need no re-encoding export losslessly, almost instantly, with HDR intact
+
+Find Clips with on-device AI
+Don’t want to scrub a long video? Let Trimly take the first pass. You make the call.
+• Transcript: tap a line to jump there, search by meaning, translate, export SRT
+• Sound: laughter, applause, singing, pets and hundreds more
+• Subject: tap a person or pet to find every moment they appear
+• On-screen text: search a street sign, menu or slide to jump right to it
+• Highlights: ranks the best stretches of an hour-long recording
+• Music & beats: snap clip edges to the beat
+
+Back to Photos, in the right place
+• Works out each clip’s real capture time, so it lands among that day’s photos, not under “Today”
+• Keeps location, camera and lens info, plus your notes, searchable in Photos
+
+Log made effortless
+• Pick a LUT and Trimly writes the grade straight back to the video in Photos. Reversible, and works in batches
+• Built-in LUTs for Apple Log 2, DJI, Insta360 and GoPro, plus your own .cube files synced via iCloud
+• On Mac, apply LUTs or make Live Photos without leaving Photos
+
+360° video, made simple
+• Open raw DJI, Insta360 and GoPro 360° files straight from the card
+• Drag to frame the angle, stabilize with horizon lock
+• Export a regular video to Photos, or the full sphere at up to 8K for Vision Pro
+• Quick Look previews and Finder thumbnails on Mac
+
+Shoot together, pick together
+• Share a trip workspace with friends over iCloud and sort the same footage together
+• Only edits are shared, never the videos
+
+Great on every device
+• iPhone, iPad, Mac and Apple TV, with edits synced via iCloud
+• Mark clips on the ride home, refine them at your desk, play them for the family on Apple TV
+• Tuned for iPhone Duo, keyboard and external display on iPad, Home Screen widgets
+
+Built for the AI era
+• Shortcuts, AppleScript and the trimly command-line tool on Mac each cover the entire app
+• Write your own scripts or hand your footage to an AI agent
+• Export FCPXML and EDL for pro editors
+
+Pay once, yours for good
+• Free to download: open footage, mark clips, try LUTs and 360° angles
+• 7-day full trial, no automatic charge
+• One purchase unlocks export and every feature on iPhone, iPad, Mac and Apple TV. No subscription
+• Bought Trimly 1.x? You already have the full version
+
+Privacy
+• No account, no ads, no personal data collected
+• Editing and AI run on device with Apple’s built-in frameworks
+• Network access is limited to your iCloud and the NAS you add
+• Some features require a device that supports Apple Intelligence
+
+Legal
+• Apple, iPhone, iPad, Mac, Apple TV and Apple Vision Pro are trademarks of Apple Inc. GoPro is a trademark of GoPro, Inc. DJI is a trademark of SZ DJI Technology Co., Ltd. Insta360 is a trademark of Arashi Vision Inc.
+• Trimly is independent and not affiliated with or endorsed by these companies
+• Built-in LUTs are for personal, non-commercial use
+
+© 2026 Trimly
