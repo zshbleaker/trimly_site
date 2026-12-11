@@ -521,15 +521,15 @@ a { color: inherit; }
 }
 .btn-store svg { width: 20px; height: 20px; filter: drop-shadow(var(--gel-text-shadow)); }
 .btn-small { padding: 8px 15px; font-size: 13px; }
-.btn-store.btn-small {
+.contact-card .btn-store.btn-small {
     border: 1px solid var(--btn-edge);
     background: linear-gradient(180deg, var(--btn-top), var(--btn-low));
     box-shadow: 0 1px 0 var(--btn-lip) inset, 0 1px 1px rgba(10, 20, 40, 0.18);
     text-shadow: 0 -1px 0 rgba(10, 30, 70, 0.4);
 }
-.btn-store.btn-small::before { display: none; }
-.btn-store.btn-small:hover { transform: none; filter: brightness(1.06); }
-.btn-store.btn-small:active {
+.contact-card .btn-store.btn-small::before { display: none; }
+.contact-card .btn-store.btn-small:hover { transform: none; filter: brightness(1.06); }
+.contact-card .btn-store.btn-small:active {
     filter: none;
     background: linear-gradient(180deg, var(--btn-low), var(--btn-top));
     box-shadow: 0 1px 3px rgba(0, 20, 60, 0.4) inset;
