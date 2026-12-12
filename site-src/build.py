@@ -224,20 +224,17 @@ def absolute(folder, page):
 # ---------- Chrome ----------
 
 def head(s, folder, page, title, description, root, scripts=""):
-    alternates = "\n".join(
-        f'    <link rel="alternate" hreflang="{hl}" href="{absolute(f, page)}">' for _, f, hl, _ in LANGS
-    )
+    localized = ' data-localized="true"' if folder else ''
     return f'''<!DOCTYPE html>
-<html lang="{s["meta"]["htmlLang"]}" dir="{s["meta"]["dir"]}">
+<html lang="{s["meta"]["htmlLang"]}" dir="{s["meta"]["dir"]}"{localized}>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <title>{title}</title>
     <meta name="description" content="{html.escape(description)}">
-    <link rel="canonical" href="{absolute(folder, page)}">
-{alternates}
-    <link rel="alternate" hreflang="x-default" href="{absolute("", page)}">
+    <link rel="canonical" href="{absolute("", page)}">
+    <script src="{root}next/{versioned("language.js")}"></script>
     <link rel="icon" type="image/png" sizes="32x32" href="{root}assets/icon/favicon-light-32x32.png">
     <link rel="stylesheet" href="{root}next/{versioned("next.css")}">{scripts}
 </head>'''
@@ -246,9 +243,9 @@ def head(s, folder, page, title, description, root, scripts=""):
 def lang_links(folder, page, indent):
     pad = " " * indent
     out = []
-    for _, f, hl, name in LANGS:
+    for code, f, hl, name in LANGS:
         current = ' aria-current="true"' if f == folder else ""
-        out.append(f'{pad}<a href="{rel(folder, f, page)}" hreflang="{hl}" lang="{hl}"{current}>{name}</a>')
+        out.append(f'{pad}<a href="{page}" data-language="{code}" lang="{hl}"{current}>{name}</a>')
     return "\n".join(out)
 
 
@@ -320,7 +317,7 @@ def footer(s, folder, page, root):
 
 
 def document(s, folder, page, title, description, body, scripts=""):
-    root = "../" if folder else ""
+    root = ""
     return f'''{head(s, folder, page, title, description, root, scripts)}
 <body>
 {nav(s, folder, page, root)}
@@ -540,6 +537,17 @@ def legacy_redirect(folder, page):
 """
 
 
+def language_redirect(folder, page):
+    target = "../" + page_path("", page)
+    return f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+    <link rel="canonical" href="{absolute("", page)}">
+    <script>try {{ localStorage.setItem("trimly-language", {json.dumps(folder)}); }} catch (e) {{}} location.replace({json.dumps(target)} + location.search + location.hash);</script>
+    <noscript><meta http-equiv="refresh" content="0; url={target}"></noscript>
+</head><body><a href="{target}">Trimly</a></body></html>
+'''
+
+
 def main():
     strict = "--strict" in sys.argv
     english = load("en")
@@ -575,11 +583,14 @@ def main():
             for p in problems:
                 print(f"    {p}")
 
-        asset_root = "../next/" if folder else "next/"
+        asset_root = "next/"
         out = OUT / folder
+        localized_out = ASSETS / "i18n" / code
         legacy = ASSETS / folder
         out.mkdir(parents=True, exist_ok=True)
         legacy.mkdir(parents=True, exist_ok=True)
+        if folder:
+            localized_out.mkdir(parents=True, exist_ok=True)
         site_js = f'\n    <script defer src="{asset_root}{versioned("sections.js")}"></script>'
         home_js = f'\n    <script defer src="{asset_root}{versioned("hero.js")}"></script>{site_js}'
         pages = {
@@ -590,7 +601,12 @@ def main():
             "trademarks.html": (s["trademarksPage"]["title"], s["trademarksPage"]["description"], trademarks_body(s), site_js),
         }
         for page, (title, description, body, page_scripts) in pages.items():
-            (out / page).write_text(document(s, folder, page, title, description, body, page_scripts))
+            rendered = document(s, folder, page, title, description, body, page_scripts)
+            if folder:
+                (localized_out / page).write_text(rendered)
+                (out / page).write_text(language_redirect(folder, page))
+            else:
+                (out / page).write_text(rendered)
             (legacy / page).write_text(legacy_redirect(folder, page))
         print(f"[{code}] wrote {len(pages)} pages to /{folder}")
 
