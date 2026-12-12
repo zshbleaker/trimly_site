@@ -252,6 +252,8 @@
 html {
     scroll-behavior: smooth;
     scroll-padding-block-start: var(--safe-top);
+    /* Clip decorative elements at the viewport without creating a scroll container. */
+    overflow-x: clip;
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
@@ -264,7 +266,7 @@ body {
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
     line-height: 1.55;
-    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 /* EditorStageBackground: a soft centre lift through the middle third, then an edge falloff
