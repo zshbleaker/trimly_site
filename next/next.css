@@ -563,10 +563,9 @@ a { color: inherit; }
 
 /* Tile the grid with the page so scrolling does not need a page-height mask. */
 main:not(.page) {
-    --page-grid: color-mix(in srgb, var(--grid) 40%, transparent);
     background:
-        linear-gradient(var(--page-grid) 1px, transparent 1px) center top / 28px 28px,
-        linear-gradient(90deg, var(--page-grid) 1px, transparent 1px) center top / 28px 28px;
+        linear-gradient(var(--grid) 1px, transparent 1px) center top / 28px 28px,
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px) center top / 28px 28px;
 }
 
 /* ---------- Hero ---------- */
