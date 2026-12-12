@@ -278,6 +278,24 @@ body::before {
         radial-gradient(circle farthest-corner at 50% 50%, transparent 38%, var(--vignette-1) 58%, var(--vignette-2) 80%, var(--vignette-3));
 }
 
+@media (hover: none) and (pointer: coarse) {
+    html {
+        /* Keep the iOS viewport from panning or bouncing sideways. */
+        overflow-x: hidden;
+        overscroll-behavior-x: none;
+    }
+    body {
+        /* Clip page overflow without becoming the sticky header's scroll container. */
+        overflow-x: clip;
+        /* Paint the lighting with the linen so it scrolls under Safari's bottom toolbar. */
+        background:
+            linear-gradient(90deg, var(--vignette-2), var(--stage-lift-2) 40% 60%, var(--vignette-2)),
+            var(--linen) 0 0 / 192px 192px repeat,
+            var(--paper);
+    }
+    body::before { content: none; }
+}
+
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 
@@ -1834,6 +1852,7 @@ main:not(.page) {
 /* An honest footnote: typed, with a pencil mark in the margin */
 .wf-aside {
     overflow-x: auto;
+    overscroll-behavior-x: contain;
     white-space: nowrap;
     margin-block-start: 22px;
     padding-inline-start: 16px;
@@ -3089,6 +3108,7 @@ main:not(.page) {
     min-width: 0;
     flex-wrap: nowrap;
     overflow-x: auto;
+    overscroll-behavior-x: contain;
     scrollbar-width: none;
     padding: 8px 4px 12px;
     mask-image: linear-gradient(to right, var(--fade-left), #000 20px, #000 calc(100% - 20px), var(--fade-right));
