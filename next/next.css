@@ -1840,7 +1840,8 @@ main:not(.page)::before {
 
 /* An honest footnote: typed, with a pencil mark in the margin */
 .wf-aside {
-    max-width: 44em;
+    overflow-x: auto;
+    white-space: nowrap;
     margin-block-start: 22px;
     padding-inline-start: 16px;
     border-inline-start: 3px solid color-mix(in srgb, var(--c) 55%, transparent);
