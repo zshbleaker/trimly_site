@@ -3,6 +3,8 @@
 // grabs one Live Photo: a short pause, a flash on the film, a LIVE badge.
 
 (() => {
+let cleanup = () => {};
+const init = () => {
     const hero = document.querySelector('.hero');
     if (!hero) {
         return;
@@ -141,7 +143,10 @@
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     let raf = 0;
+    let active = true;
+    cleanup = () => { active = false; cancelAnimationFrame(raf); };
     const run = () => {
+        if (!active) return;
         cancelAnimationFrame(raf);
         replay.hidden = true;
         ranges.forEach(r => {
@@ -243,4 +248,10 @@
         }
     }, { threshold: 0.12 });
     io.observe(hero);
+    const stop = cleanup;
+    cleanup = () => { stop(); io.disconnect(); };
+};
+document.addEventListener('trimly:before-language-change', () => cleanup());
+document.addEventListener('trimly:language-change', init);
+init();
 })();

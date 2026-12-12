@@ -1,25 +1,8 @@
 (() => {
-    const supported = new Set(['en', 'zh', 'ja', 'ko', 'es', 'ar']);
+    const translations = JSON.parse(document.getElementById('page-languages').textContent);
     const key = 'trimly-language';
     const normalize = value => (value || '').toLowerCase().split('-')[0];
-
-    document.addEventListener('click', event => {
-        const link = event.target.closest('a[data-language]');
-        if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        const language = link.dataset.language;
-        if (!supported.has(language)) return;
-        event.preventDefault();
-        try {
-            localStorage.setItem(key, language);
-            try { sessionStorage.removeItem(key); } catch (ignored) {}
-        } catch (error) {
-            // Session storage still allows switching when persistent storage is unavailable.
-            try { sessionStorage.setItem(key, language); } catch (ignored) { return; }
-        }
-        location.reload();
-    });
-
-    if (document.documentElement.dataset.localized) return;
+    let current = 'en';
 
     let saved;
     try { saved = sessionStorage.getItem(key); } catch (error) {}
@@ -27,28 +10,40 @@
         try { saved = localStorage.getItem(key); } catch (error) {}
     }
     const languages = [saved, ...(navigator.languages || []), navigator.language];
-    const language = languages.map(normalize).find(value => supported.has(value)) || 'en';
-    if (language === 'en') return;
+    const initial = languages.map(normalize).find(value => translations[value]) || 'en';
+    if (initial !== current) document.documentElement.style.visibility = 'hidden';
 
-    const page = location.pathname.split('/').pop() || 'index.html';
-    if (!['index.html', 'support.html', 'changelog.html', 'privacy.html', 'trademarks.html'].includes(page)) return;
+    const apply = language => {
+        const translation = translations[language];
+        if (!translation || language === current) return;
+        document.dispatchEvent(new Event('trimly:before-language-change'));
+        document.documentElement.lang = translation.lang;
+        document.documentElement.dir = translation.dir;
+        document.title = translation.title;
+        document.querySelector('meta[name="description"]').content = translation.description;
+        document.body.innerHTML = translation.body;
+        current = language;
+        document.dispatchEvent(new Event('trimly:language-change'));
+    };
 
-    document.documentElement.style.visibility = 'hidden';
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 4000);
-    fetch(`next/i18n/${language}/${page}`, { cache: 'no-cache', signal: controller.signal })
-        .then(response => {
-            if (!response.ok) throw new Error('Translation unavailable');
-            return response.text();
-        })
-        .then(pageHTML => {
-            clearTimeout(timeout);
-            document.open();
-            document.write(pageHTML);
-            document.close();
-        })
-        .catch(() => {
-            clearTimeout(timeout);
-            document.documentElement.style.visibility = '';
-        });
+    document.addEventListener('DOMContentLoaded', () => {
+        apply(initial);
+        document.documentElement.style.visibility = '';
+    });
+
+    document.addEventListener('click', event => {
+        const link = event.target.closest('a[data-language]');
+        if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const language = link.dataset.language;
+        if (!translations[language]) return;
+        event.preventDefault();
+        try {
+            localStorage.setItem(key, language);
+            try { sessionStorage.removeItem(key); } catch (ignored) {}
+        } catch (error) {
+            try { sessionStorage.setItem(key, language); } catch (ignored) {}
+        }
+        if (language === current) link.closest('details')?.removeAttribute('open');
+        else apply(language);
+    });
 })();

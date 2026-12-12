@@ -1,6 +1,13 @@
 // Shared site chrome + structure-draft demos below the hero.
 
 (() => {
+let cleanup = () => {};
+const init = () => {
+    const controller = new AbortController();
+    const cleanups = [() => controller.abort()];
+    cleanup = () => cleanups.forEach(fn => fn());
+
+(() => {
     // Language menu: close when clicking outside or pressing Escape.
     const menus = () => document.querySelectorAll("details.lang-menu[open]");
     document.addEventListener("click", e => {
@@ -9,7 +16,7 @@
                 menu.removeAttribute("open");
             }
         }
-    });
+    }, { signal: controller.signal });
     document.addEventListener("keydown", e => {
         if (e.key !== "Escape") {
             return;
@@ -17,7 +24,7 @@
         for (const menu of menus()) {
             menu.removeAttribute("open");
         }
-    });
+    }, { signal: controller.signal });
 })();
 
 (() => {
@@ -41,6 +48,7 @@
         setGrade(toggle.getAttribute('aria-pressed') === 'false');
     });
     io.observe(library);
+    cleanups.push(() => io.disconnect());
 })();
 
 (() => {
@@ -151,6 +159,7 @@
         track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
         track.addEventListener('wheel', () => { requested = -1; }, { passive: true });
         const resizeObserver = new ResizeObserver(refresh);
+        cleanups.push(() => resizeObserver.disconnect());
         resizeObserver.observe(track);
         slides.forEach(slide => resizeObserver.observe(slide));
 
@@ -184,7 +193,7 @@
             if (drag.moved) {
                 track.scrollLeft = drag.left - dx;
             }
-        });
+        }, { signal: controller.signal });
         addEventListener('pointerup', e => {
             if (!drag) {
                 return;
@@ -200,7 +209,7 @@
             const dx = (e.clientX - x) * direction;
             const to = dx < -60 ? start + 1 : dx > 60 ? start - 1 : start;
             requestAnimationFrame(() => go(to));
-        });
+        }, { signal: controller.signal });
         // Swallow the click that ends a drag.
         track.addEventListener('click', e => {
             if (track.classList.contains('is-dragging')) {
@@ -265,7 +274,7 @@
 
     darkMode.addEventListener('change', () => {
         if (dialog.open) show(current);
-    });
+    }, { signal: controller.signal });
     dialog.querySelector('[data-preview-prev]').addEventListener('click', () => show(current - 1));
     dialog.querySelector('[data-preview-next]').addEventListener('click', () => show(current + 1));
     dialog.querySelector('[data-preview-close]').addEventListener('click', () => dialog.close());
@@ -302,4 +311,10 @@
             }
         });
     }
+})();
+
+};
+document.addEventListener('trimly:before-language-change', () => cleanup());
+document.addEventListener('trimly:language-change', init);
+init();
 })();

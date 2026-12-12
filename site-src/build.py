@@ -566,6 +566,7 @@ def main():
             if dark.is_file():
                 previews[dark.stem] = build_previews(dark, widths, quality=SHOT_PREVIEW_QUALITY)
 
+    rendered_pages = {page: {} for page in PAGES}
     for code, folder, _, _ in LANGS:
         problems = []
         translated = load(code)
@@ -585,12 +586,9 @@ def main():
 
         asset_root = "next/"
         out = OUT / folder
-        localized_out = ASSETS / "i18n" / code
         legacy = ASSETS / folder
         out.mkdir(parents=True, exist_ok=True)
         legacy.mkdir(parents=True, exist_ok=True)
-        if folder:
-            localized_out.mkdir(parents=True, exist_ok=True)
         site_js = f'\n    <script defer src="{asset_root}{versioned("sections.js")}"></script>'
         home_js = f'\n    <script defer src="{asset_root}{versioned("hero.js")}"></script>{site_js}'
         pages = {
@@ -602,13 +600,26 @@ def main():
         }
         for page, (title, description, body, page_scripts) in pages.items():
             rendered = document(s, folder, page, title, description, body, page_scripts)
+            rendered_pages[page][code] = {
+                "lang": s["meta"]["htmlLang"], "dir": s["meta"]["dir"],
+                "title": title, "description": description,
+                "body": rendered.split("<body>\n", 1)[1].rsplit("\n</body>", 1)[0],
+            }
             if folder:
-                (localized_out / page).write_text(rendered)
                 (out / page).write_text(language_redirect(folder, page))
             else:
                 (out / page).write_text(rendered)
             (legacy / page).write_text(legacy_redirect(folder, page))
         print(f"[{code}] wrote {len(pages)} pages to /{folder}")
+
+    for page, translations in rendered_pages.items():
+        path = OUT / page
+        data = json.dumps(translations, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+        content = path.read_text()
+        content = content.replace('    <script src="next/' + versioned("language.js") + '"></script>',
+                                  f'    <script type="application/json" id="page-languages">{data}</script>\n'
+                                  f'    <script src="next/{versioned("language.js")}"></script>', 1)
+        path.write_text(content)
 
     if strict and failed:
         sys.exit(1)
