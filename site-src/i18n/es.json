@@ -323,7 +323,7 @@
         {
           "name": "Vista previa gratuita",
           "price": "Gratis",
-          "p": "Abre material, marca clips y prueba LUTs o ángulos 360°; solo están restringidos la exportación y el guardado en Fotos."
+          "p": "Abre y reproduce material compatible que no sea 360°, marca clips y prueba LUTs. Para reproducir o previsualizar videos 360° necesitas la versión completa."
         },
         {
           "name": "Prueba completa",
@@ -373,7 +373,7 @@
           },
           {
             "q": "¿Qué puedo hacer sin pagar?",
-            "a": "<p>Puedes abrir videos, reproducirlos, marcar clips y probar LUTs o ángulos 360° viendo el resultado en tiempo real. Exportar, guardar en Fotos, compartir, la inteligencia local, NAS, espacios múltiples y compartidos, y funciones de automatización como Atajos o la línea de comandos requieren la versión completa.</p>"
+            "a": "<p>Sin pagar puedes abrir y reproducir videos compatibles que no sean 360°, marcar clips y previsualizar LUTs en tiempo real. Reproducir o previsualizar videos 360°, exportar, guardar en Fotos, compartir, la inteligencia local, NAS, los espacios múltiples y compartidos y la automatización con Atajos o la línea de comandos requieren la versión completa.</p>"
           },
           {
             "q": "Compré Trimly en la versión 1.x. ¿Tengo que volver a pagar?",
@@ -483,7 +483,7 @@
           },
           {
             "q": "¿Puedo abrir videos 360° sin pagar?",
-            "a": "<p>Los archivos 360° originales, MKV/WebM y PCM son formatos de la versión completa. Sin pagar aparecen en tu biblioteca, pero no se abren en el editor. Durante la prueba de 7 días funcionan todos.</p>"
+            "a": "<p>Para reproducir o previsualizar videos 360° necesitas la versión completa. Los archivos 360° originales, MKV/WebM y PCM aparecen en tu biblioteca sin pagar, pero no se abren en el editor. Durante los 7 días de prueba completa puedes usar todas las funciones.</p>"
           }
         ]
       },

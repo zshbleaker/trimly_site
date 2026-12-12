@@ -323,7 +323,7 @@
         {
           "name": "Free preview",
           "price": "Free",
-          "p": "Open footage, mark clips, try LUTs and 360° angles; you just can’t export or write back to Photos."
+          "p": "Open and play supported non-360° footage, mark clips, and try LUTs. Playing or previewing 360° video requires the full version."
         },
         {
           "name": "Full trial",
@@ -373,7 +373,7 @@
           },
           {
             "q": "What can I do without paying?",
-            "a": "<p>You can open videos, play them, mark clips, and preview LUTs and 360° angles in real time. Exporting, saving to Photos, sharing, on-device intelligence, NAS, multiple and shared workspaces, plus automation like Shortcuts and the CLI require the full version.</p>"
+            "a": "<p>Without paying, you can open and play supported non-360° videos, mark clips, and preview LUTs in real time. Playing or previewing 360° videos, exporting, saving to Photos, sharing, on-device intelligence, NAS, multiple and shared workspaces, plus automation like Shortcuts and the CLI require the full version.</p>"
           },
           {
             "q": "I bought Trimly during 1.x. Do I have to pay again?",
@@ -483,7 +483,7 @@
           },
           {
             "q": "Can I open 360° videos without paying?",
-            "a": "<p>Raw 360° files, MKV/WebM, and PCM are full-version formats. Without paying, they appear in your library but won’t open in the editor. Everything works during the 7-day trial.</p>"
+            "a": "<p>Playing or previewing 360° videos requires the full version. Raw 360° files, MKV/WebM, and PCM appear in your library without payment but won’t open in the editor. Everything works during the 7-day full trial.</p>"
           }
         ]
       },
