@@ -1,106 +1,652 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <script>(function(){const s={en:1,zh:1,ja:1,ko:1,es:1,ar:1};function d(){try{const v=localStorage.getItem('trimly-lang');if(v&&s[v])return v}catch(e){}const l=(navigator.language||navigator.userLanguage||'en').toLowerCase();return l.startsWith('zh')?'zh':l.startsWith('ja')?'ja':l.startsWith('ko')?'ko':l.startsWith('ar')?'ar':l.startsWith('es')?'es':'en'}const l=d(),r=document.documentElement;window.__TRIMLY_INITIAL_LANG__=l;window.trimlyDetectLanguage=d;r.setAttribute('data-lang',l);r.lang=l==='zh'?'zh-Hans':l;r.dir=l==='ar'?'rtl':'ltr';document.addEventListener('DOMContentLoaded',()=>{document.body.dir=r.dir})})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trimly | Memories within Reach</title>
-    <meta name="description" content="Trimly is a highlight editor for long recordings. Open the original from Photos, an external drive, or your NAS, mark the moments worth keeping, and save them back to Photos with their real time, place, and quality intact.">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/icon/favicon-light-16x16.png" media="(prefers-color-scheme: light)">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icon/favicon-light-32x32.png" media="(prefers-color-scheme: light)">
-    <link rel="icon" type="image/png" sizes="48x48" href="assets/icon/favicon-light-48x48.png" media="(prefers-color-scheme: light)">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/icon/favicon-dark-16x16.png" media="(prefers-color-scheme: dark)">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/icon/favicon-dark-32x32.png" media="(prefers-color-scheme: dark)">
-    <link rel="icon" type="image/png" sizes="48x48" href="assets/icon/favicon-dark-48x48.png" media="(prefers-color-scheme: dark)">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icon/apple-touch-icon-light.png" media="(prefers-color-scheme: light)">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
     <meta name="color-scheme" content="light dark">
-    <style>
-        html { color-scheme: light; background-color: #F6EFE4; }
-        @media (prefers-color-scheme: dark) {
-            html { color-scheme: dark; background-color: #080B0F; }
-        }
-        html[data-lang]:not([data-lang="en"]):not(.i18n-ready) body {
-            visibility: hidden;
-        }
-    </style>
-    <link rel="stylesheet" href="assets/css/style.min.css?v=1.9.6">
-    <link rel="preload" as="image" href="assets/screenshots/hero-editor-light-960w.webp?v=20260720" imagesrcset="assets/screenshots/hero-editor-light-640w.webp?v=20260720 640w, assets/screenshots/hero-editor-light-960w.webp?v=20260720 960w, assets/screenshots/hero-editor-light-1440w.webp?v=20260720 1440w, assets/screenshots/hero-editor-light-2160w.webp?v=20260720 2160w" imagesizes="(min-width: 1004px) 884px, (min-width: 768px) calc(100vw - 84px), calc(100vw - 60px)" media="(prefers-color-scheme: light)">
-    <link rel="preload" as="image" href="assets/screenshots/hero-editor-dark-960w.webp?v=20260720" imagesrcset="assets/screenshots/hero-editor-dark-640w.webp?v=20260720 640w, assets/screenshots/hero-editor-dark-960w.webp?v=20260720 960w, assets/screenshots/hero-editor-dark-1440w.webp?v=20260720 1440w, assets/screenshots/hero-editor-dark-2160w.webp?v=20260720 2160w" imagesizes="(min-width: 1004px) 884px, (min-width: 768px) calc(100vw - 84px), calc(100vw - 60px)" media="(prefers-color-scheme: dark)">
-    <script defer src="assets/js/glow.js?v=1.3.0"></script>
-    <script defer src="assets/js/translations.min.js?v=2.1.4"></script>
-    <script defer src="assets/js/components.js?v=1.1.1"></script>
-    <script defer src="assets/js/main.js?v=1.3.5"></script>
+    <title>Trimly | Memories within Reach</title>
+    <meta name="description" content="Trimly handles what comes after you stop recording: pull the keepers out of long videos, grade Log footage with a LUT, edit raw 360° files directly, and save everything back to Photos at the time it was shot. Free to download, pay once to unlock.">
+    <link rel="canonical" href="https://trimly.zshbleaker.me/">
+    <link rel="alternate" hreflang="en" href="https://trimly.zshbleaker.me/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://trimly.zshbleaker.me/zh/">
+    <link rel="alternate" hreflang="ja" href="https://trimly.zshbleaker.me/ja/">
+    <link rel="alternate" hreflang="ko" href="https://trimly.zshbleaker.me/ko/">
+    <link rel="alternate" hreflang="es" href="https://trimly.zshbleaker.me/es/">
+    <link rel="alternate" hreflang="ar" href="https://trimly.zshbleaker.me/ar/">
+    <link rel="alternate" hreflang="x-default" href="https://trimly.zshbleaker.me/">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icon/favicon-light-32x32.png">
+    <link rel="stylesheet" href="next/next.css?v=8d4fc97c5d">
+    <script defer src="next/hero.js?v=456a5cea92"></script>
+    <script defer src="next/sections.js?v=a07b3e9ae1"></script>
 </head>
 <body>
-    <trimly-header></trimly-header>
+    <header class="nav">
+        <a class="brand" href="index.html">
+            <picture>
+                <source srcset="assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
+                <img src="assets/icon/apple-touch-icon-light.png" alt="" width="28" height="28">
+            </picture>
+            <span>Trimly</span>
+        </a>
+        <div class="nav-end">
+            <details class="lang-menu">
+                <summary class="lang" aria-label="Language">EN</summary>
+                <nav class="lang-list" aria-label="Language">
+                    <a href="index.html" hreflang="en" lang="en" aria-current="true">English</a>
+                    <a href="zh/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+                    <a href="ja/index.html" hreflang="ja" lang="ja">日本語</a>
+                    <a href="ko/index.html" hreflang="ko" lang="ko">한국어</a>
+                    <a href="es/index.html" hreflang="es" lang="es">Español</a>
+                    <a href="ar/index.html" hreflang="ar" lang="ar">العربية</a>
+                </nav>
+            </details>
+            <a class="btn-store btn-small" href="https://apps.apple.com/app/id6773276396">Get Trimly</a>
+        </div>
+    </header>
 
     <main>
-        <section class="hero">
-            <div class="hero-copy">
-                <h1 data-i18n="hero.heading">Memories<br>within Reach</h1>
-                <p class="hero-subtitle" data-i18n="hero.subtitle">Open the original from Photos, an external drive, or your NAS. Mark the clips, stills, and Live Photos worth keeping, then save them back to Photos with the moment's real time, place, and quality intact.</p>
+        <!-- 01 · HERO -->
+        <section class="hero" id="top">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <h1>Memories<br>within Reach</h1>
+                    <p class="lede">More cameras than ever, yet lost once you hit stop?<br>Trimly lets you shoot freely and keep the memories worth revisiting close at hand.</p>
+                    <div class="cta-row">
+                        <a class="btn-store" href="https://apps.apple.com/app/id6773276396">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                            <span>Download on the App Store</span>
+                        </a>
+                    </div>
+                    <p class="fine">Free to download and try. Buy once, no subscription, across all Apple platforms.</p>
+                </div>
 
-                <div class="hero-cta-row">
-                    <a class="hero-cta app-store-link" href="https://apps.apple.com/app/id6773276396" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-                        </svg>
-                        <span data-i18n="hero.cta">Download on the App Store</span>
-                    </a>
-                    <p class="hero-note" data-i18n="hero.purchaseNote">One purchase for iPhone, iPad, Mac, and Apple TV. No subscription.</p>
-                </div>
-            </div>
-
-            <div class="hero-showcase liquid-glass fade-in">
-                <div class="camera-top-rail" aria-hidden="true">
-                    <span class="camera-slot"></span>
-                    <span class="camera-meter"><i></i><i></i><i></i><i></i><i></i></span>
-                    <span class="camera-led"></span>
-                </div>
-                <div class="hero-lens-dial" aria-hidden="true">
-                    <span></span>
-                </div>
-                <div class="viewfinder-reticle" aria-hidden="true">
-                    <span></span><span></span><span></span><span></span>
-                </div>
-                <div class="hero-shot shot-frame" data-shot="hero-editor" data-shot-theme="adaptive" data-shot-alt="Trimly editor on Mac and iPad">
-                    <picture>
-                        <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/hero-editor-dark-640w.webp?v=20260720 640w, assets/screenshots/hero-editor-dark-960w.webp?v=20260720 960w, assets/screenshots/hero-editor-dark-1440w.webp?v=20260720 1440w, assets/screenshots/hero-editor-dark-2160w.webp?v=20260720 2160w" sizes="(min-width: 1004px) 884px, (min-width: 768px) calc(100vw - 84px), calc(100vw - 60px)">
-                        <img class="shot-img" src="assets/screenshots/hero-editor-light-960w.webp?v=20260720" srcset="assets/screenshots/hero-editor-light-640w.webp?v=20260720 640w, assets/screenshots/hero-editor-light-960w.webp?v=20260720 960w, assets/screenshots/hero-editor-light-1440w.webp?v=20260720 1440w, assets/screenshots/hero-editor-light-2160w.webp?v=20260720 2160w" sizes="(min-width: 1004px) 884px, (min-width: 768px) calc(100vw - 84px), calc(100vw - 60px)" width="2880" height="1800" alt="Trimly editor on Mac and iPad" loading="eager" fetchpriority="high" decoding="async">
-                    </picture>
-                    <div class="shot-missing">
-                        <span>assets/screenshots/hero-editor-light.webp</span>
-                        <span>assets/screenshots/hero-editor-dark.webp</span>
+                <div class="desk" role="img" aria-label="Three clips cut from one long recording, each saved back to Photos with the date and place it was shot">
+                    <div class="slot" style="--x:0%;--y:20%">
+                        <figure class="print" style="--c:var(--clip-1)" data-moment="0" data-r="-5">
+                            <img src="next/img/previews/moment-coast-160w.f0f1b4b296de.webp" srcset="next/img/previews/moment-coast-160w.f0f1b4b296de.webp 160w, next/img/previews/moment-coast-240w.f0f1b4b296de.webp 240w, next/img/previews/moment-coast-320w.f0f1b4b296de.webp 320w, next/img/previews/moment-coast-480w.f0f1b4b296de.webp 480w, next/img/previews/moment-coast-600w.f0f1b4b296de.webp 600w" sizes="(max-width: 860px) calc(42vw - 16px), (max-width: 1276px) calc(20vw - 16px), 232px" width="600" height="400" alt="" decoding="async">
+                            <figcaption data-stamp="'25 9 14">
+                                <span class="tag">Jeju coast</span>
+                                <span class="meta">14 Sep 2025 · 11:35</span>
+                                <span class="meta">DJI · Jeju, South Korea</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="slot" style="--x:31%;--y:0%">
+                        <figure class="print" style="--c:var(--clip-2)" data-moment="1" data-r="2.5">
+                            <img src="next/img/previews/moment-zebra-160w.0cb4693bc760.webp" srcset="next/img/previews/moment-zebra-160w.0cb4693bc760.webp 160w, next/img/previews/moment-zebra-240w.0cb4693bc760.webp 240w, next/img/previews/moment-zebra-320w.0cb4693bc760.webp 320w, next/img/previews/moment-zebra-480w.0cb4693bc760.webp 480w, next/img/previews/moment-zebra-600w.0cb4693bc760.webp 600w" sizes="(max-width: 860px) calc(42vw - 16px), (max-width: 1276px) calc(20vw - 16px), 232px" width="600" height="400" alt="" decoding="async">
+                            <figcaption data-stamp="'25 10 1">
+                                <span class="tag">Crossing</span>
+                                <span class="meta">1 Oct 2025 · 14:21</span>
+                                <span class="meta">Serengeti, Tanzania</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div class="slot" style="--x:58%;--y:26%">
+                        <figure class="print" style="--c:var(--clip-3)" data-moment="2" data-r="-1.5">
+                            <img src="next/img/previews/moment-bridge-160w.50eef8e38c45.webp" srcset="next/img/previews/moment-bridge-160w.50eef8e38c45.webp 160w, next/img/previews/moment-bridge-240w.50eef8e38c45.webp 240w, next/img/previews/moment-bridge-320w.50eef8e38c45.webp 320w, next/img/previews/moment-bridge-480w.50eef8e38c45.webp 480w, next/img/previews/moment-bridge-600w.50eef8e38c45.webp 600w" sizes="(max-width: 860px) calc(42vw - 16px), (max-width: 1276px) calc(20vw - 16px), 232px" width="600" height="400" alt="" decoding="async">
+                            <figcaption data-stamp="'26 1 2">
+                                <span class="tag">Snow bridge</span>
+                                <span class="meta">2 Jan 2026 · 15:36</span>
+                                <span class="meta">iPhone · Apple Log · Japan</span>
+                            </figcaption>
+                        </figure>
                     </div>
                 </div>
-                <div class="film-strip" aria-hidden="true">
-                    <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+
+            <div class="recorder" dir="ltr" aria-hidden="true"
+                data-t-scrubbing="Scrubbing"
+                data-t-mark-start="Mark Start"
+                data-t-mark-end="Mark End"
+                data-t-saved="Saved to Photos"
+                data-t-live="Live Photo captured">
+                <div class="rec-head">
+                    <div class="rec-file">
+                        <span class="rec-name">TRIP_DAY_01.MOV</span>
+                        <span class="rec-meta">4K · HEVC · 1:12:48</span>
+                    </div>
+                    <div class="rec-tc" data-tc>0:00:00.00</div>
+                    <div class="rec-status">
+                        <span class="rec-pill" data-pill>Scrubbing</span>
+                        <span class="rec-count"><b data-count>0</b> clips · <b data-live>0</b> Live Photo</span>
+                        <button class="rec-replay" type="button" data-replay hidden tabindex="-1">Replay</button>
+                    </div>
+                </div>
+                <div class="track" data-track>
+                    <div class="strip" data-strip data-base="next/img/"></div>
+                    <div class="wave" data-wave></div>
+                    <div class="bands">
+                        <div class="band" data-range="0" style="--a:.14;--b:.22;--c:var(--clip-1)"></div>
+                        <div class="band" data-range="1" style="--a:.47;--b:.56;--c:var(--clip-2)"></div>
+                        <div class="band" data-range="2" style="--a:.80;--b:.88;--c:var(--clip-3)"></div>
+                    </div>
+                    <div class="still" data-still style="--p:.70"><span class="still-frame"></span><span class="still-badge"><i></i>LIVE</span></div>
+                    <div class="playhead" data-playhead><span class="playhead-head"></span></div>
+                </div>
+                <div class="ruler">
+                    <span style="--p:0">0:00</span>
+                    <span style="--p:.206">15:00</span>
+                    <span style="--p:.412">30:00</span>
+                    <span style="--p:.618">45:00</span>
+                    <span style="--p:.824">1:00:00</span>
+                    <span style="--p:1">1:12:48</span>
                 </div>
             </div>
         </section>
 
-        <section class="use-cases section-band" id="use-cases">
-            <div class="section-heading">
-                <h2 data-i18n="useCasesHeading">Recordings run long. Memories stay short.</h2>
+        <div class="story">
+            <!-- 02 · WHY: the devices are ready; the trouble starts after you stop recording -->
+            <section class="wf" id="why">
+                <div class="wf-label">Shooting is only step one</div>
+                <h2>Make the most of your camera</h2>
+                <p class="wf-copy wf-summary">Cameras keep packing in more features, yet the workflow only gets more complicated and rewatching is a chore. Those advanced modes end up unused, the footage goes unwatched, and both the gear and the files gather dust. Trimly is built to fix that.</p>
+                <button type="button" class="more-btn" data-more="why-more">Learn more</button>
+                <div class="wf-visual wf-compare">
+                    <div class="wf-side">
+                        <span class="wf-chip">What your gear can shoot</span>
+                        <ul class="wf-list">
+                            <li>LOG format</li>
+                            <li>Hour-long continuous recordings</li>
+                            <li>HDR video and Live Photos</li>
+                            <li>8K 360° video</li>
+                        </ul>
+                    </div>
+                    <div class="wf-side wf-side-bad">
+                        <span class="wf-chip wf-chip-bad">What usually happens</span>
+                        <ul class="wf-list">
+                            <li>Log stays off because grading is a hassle</li>
+                            <li>You wait until something’s happening to hit record</li>
+                            <li>Long videos sit on a drive, never opened again</li>
+                            <li>The 360 camera gathers dust in a drawer</li>
+                        </ul>
+                    </div>
+                </div>
+                <dialog class="more" id="why-more" aria-labelledby="why-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Shooting is only step one</div>
+                        <h3 id="why-more-h">Make the most of your camera</h3>
+                        <div class="wf-prose">
+                            <p>Your iPhone can shoot Apple Log, yet it looks flat and grey, and getting normal colour means opening an editor and fussing with it.</p>
+                            <p>An action camera can run for an hour or two straight, yet nobody ever watches dozens of gigabytes from start to finish once they’re dumped on a drive.</p>
+                            <p>A 360 camera captures everything around you, yet even exporting the raw file just to take a look feels like a chore.</p>
+                            <p>Trimly tackles that exhausting part after you hit stop, so you can turn every feature on your camera up to full, knowing you’ll actually come back and watch what you shot.</p>
+                        </div>
+                    </div>
+                </dialog>
+            </section>
+
+            <!-- 03 · FLOW: from Photos, back to Photos — one step per slide -->
+            <section class="wf" id="flow">
+                <div class="wf-label">How it works</div>
+                <h2>All your footage,<br>One place to land</h2>
+                <p class="wf-copy">Photos is always the first place we go to revisit life’s moments. Yet long videos, 360° clips, and Log footage rarely live on your phone, and just watching a few seconds of them takes way too much work. How do we solve that?</p>
+                <button type="button" class="more-btn" data-more="flow-more">Originals archived, highlights at hand</button>
+                <div class="gal gal-steps" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-mac" style="--ratio:1876/1025;--ratio-dark:1876/1025"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(78vw, 720px)" width="1876" height="1025" srcset="next/img/previews/flow-import-dark-256w.b4f9490f0e20.webp 256w, next/img/previews/flow-import-dark-384w.b4f9490f0e20.webp 384w, next/img/previews/flow-import-dark-640w.b4f9490f0e20.webp 640w, next/img/previews/flow-import-dark-960w.b4f9490f0e20.webp 960w, next/img/previews/flow-import-dark-1440w.b4f9490f0e20.webp 1440w, next/img/previews/flow-import-dark-1876w.b4f9490f0e20.webp 1876w" data-full-src="next/img/shots/flow-import-dark.webp?v=b4f9490f0e20"><img src="next/img/previews/flow-import-256w.f2c037d2165c.webp" srcset="next/img/previews/flow-import-256w.f2c037d2165c.webp 256w, next/img/previews/flow-import-384w.f2c037d2165c.webp 384w, next/img/previews/flow-import-640w.f2c037d2165c.webp 640w, next/img/previews/flow-import-960w.f2c037d2165c.webp 960w, next/img/previews/flow-import-1440w.f2c037d2165c.webp 1440w, next/img/previews/flow-import-1876w.f2c037d2165c.webp 1876w" sizes="auto, min(78vw, 720px)" width="1876" height="1025" alt="Add Files menu above a library of travel clips in Trimly for Mac" decoding="async" loading="lazy" data-full-src="next/img/shots/flow-import.webp?v=f2c037d2165c"></picture></figure></div>
+                            <p class="gal-cap"><b>Open originals in place</b> From Photos, the Files app, an external drive or card reader, or a NAS over SMB or WebDAV. Trimly reads the original file directly without duplicating it and filling up your phone.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media" style="--shot-focus: right center; --shot-zoom: 1.3; --shot-origin: right bottom"><figure class="shot shot-mac" style="--ratio:2960/1440;--ratio-dark:2960/1440"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(78vw, 720px)" width="2960" height="1440" srcset="next/img/previews/flow-timeline-dark-256w.e5ea2eaa4399.webp 256w, next/img/previews/flow-timeline-dark-384w.e5ea2eaa4399.webp 384w, next/img/previews/flow-timeline-dark-640w.e5ea2eaa4399.webp 640w, next/img/previews/flow-timeline-dark-960w.e5ea2eaa4399.webp 960w, next/img/previews/flow-timeline-dark-1440w.e5ea2eaa4399.webp 1440w, next/img/previews/flow-timeline-dark-2160w.e5ea2eaa4399.webp 2160w" data-full-src="next/img/shots/flow-timeline-dark.webp?v=e5ea2eaa4399"><img src="next/img/previews/flow-timeline-256w.4162ddb3cc15.webp" srcset="next/img/previews/flow-timeline-256w.4162ddb3cc15.webp 256w, next/img/previews/flow-timeline-384w.4162ddb3cc15.webp 384w, next/img/previews/flow-timeline-640w.4162ddb3cc15.webp 640w, next/img/previews/flow-timeline-960w.4162ddb3cc15.webp 960w, next/img/previews/flow-timeline-1440w.4162ddb3cc15.webp 1440w, next/img/previews/flow-timeline-2160w.4162ddb3cc15.webp 2160w" sizes="auto, min(78vw, 720px)" width="2960" height="1440" alt="Three marked clips on the timeline in Trimly for Mac" decoding="async" loading="lazy" data-full-src="next/img/shots/flow-timeline.webp?v=4162ddb3cc15"></picture></figure></div>
+                            <p class="gal-cap"><b>Pick the keepers</b> Drag in and out points, nudge frame by frame, mark as many clips as you want, and grab a still or Live Photo along the way. Don’t feel like scrubbing a long video? Let Find Clips take a first pass.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media" style="--shot-focus: right center; --shot-zoom: 1.45; --shot-origin: 70% top"><figure class="shot shot-mac" style="--ratio:2960/1440;--ratio-dark:2960/1440"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(78vw, 720px)" width="2960" height="1440" srcset="next/img/previews/flow-export-dark-256w.830e09d23e16.webp 256w, next/img/previews/flow-export-dark-384w.830e09d23e16.webp 384w, next/img/previews/flow-export-dark-640w.830e09d23e16.webp 640w, next/img/previews/flow-export-dark-960w.830e09d23e16.webp 960w, next/img/previews/flow-export-dark-1440w.830e09d23e16.webp 1440w, next/img/previews/flow-export-dark-2160w.830e09d23e16.webp 2160w" data-full-src="next/img/shots/flow-export-dark.webp?v=830e09d23e16"><img src="next/img/previews/flow-export-256w.d71ee316455a.webp" srcset="next/img/previews/flow-export-256w.d71ee316455a.webp 256w, next/img/previews/flow-export-384w.d71ee316455a.webp 384w, next/img/previews/flow-export-640w.d71ee316455a.webp 640w, next/img/previews/flow-export-960w.d71ee316455a.webp 960w, next/img/previews/flow-export-1440w.d71ee316455a.webp 1440w, next/img/previews/flow-export-2160w.d71ee316455a.webp 2160w" sizes="auto, min(78vw, 720px)" width="2960" height="1440" alt="Apple Log 2 to Rec. 709 in the Trimly LUT menu on Mac" decoding="async" loading="lazy" data-full-src="next/img/shots/flow-export.webp?v=d71ee316455a"></picture></figure></div>
+                            <p class="gal-cap"><b>Fix it as you go</b> Drop a LUT on Log, frame the angle on 360° footage, and keep HDR intact. Clips that don’t need re-encoding export as a lossless passthrough, at full quality, almost instant.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot shot-mac" style="--ratio:2998/1784"><img src="next/img/previews/photos-project-256w.b8577aac336f.webp" srcset="next/img/previews/photos-project-256w.b8577aac336f.webp 256w, next/img/previews/photos-project-384w.b8577aac336f.webp 384w, next/img/previews/photos-project-640w.b8577aac336f.webp 640w, next/img/previews/photos-project-960w.b8577aac336f.webp 960w, next/img/previews/photos-project-1440w.b8577aac336f.webp 1440w, next/img/previews/photos-project-2160w.b8577aac336f.webp 2160w" sizes="auto, min(78vw, 720px)" width="2998" height="1784" alt="Trimly’s Projects extension inside Photos on Mac, batch-applying a LUT to multiple selected videos" decoding="async" loading="lazy" data-full-src="next/img/shots/photos-project.webp?v=b8577aac336f"></figure></div>
+                            <p class="gal-cap"><b>Never leave Photos</b> Apply a LUT with Trimly right inside Photos’ Edit view, and revert it any time. On Mac, you can even batch-apply LUTs, grab stills, or make Live Photos without switching apps.</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
+                <dialog class="more" id="flow-more" aria-labelledby="flow-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">How it works</div>
+                        <h3 id="flow-more-h">Originals archived, highlights at hand</h3>
+                        <div class="wf-prose"><p>Here’s my setup: long originals live on a hard drive or NAS, while Photos holds only the few minutes I’ll actually watch again. Since Trimly opens originals straight from the drive or NAS, whenever a memory pops into my head, I can always go back and cut another clip.</p></div>
+                    </div>
+                </dialog>
+            </section>
+
+            <!-- 04 · PHOTOS (signature): the clip goes back to the day it was shot — before, after, then the details -->
+            <section class="wf wf-signature" id="photos">
+                <div class="wf-label">Back to Photos</div>
+                <h2>Neat, orderly,<br>Never a mess</h2>
+                <p class="wf-copy wf-summary">Most apps file exports under “Today” and drop the metadata. Trimly works out when each clip was really shot, so it lands among that day’s photos.</p>
+                <button type="button" class="more-btn" data-more="photos-more">Learn more</button>
+                <div class="photos-export-layout">
+                    <div class="wf-compare">
+                        <div class="wf-side wf-side-bad">
+                            <span class="wf-chip">A typical export</span>
+                            <p>The clip sits alone under <b>Today</b>, months away from that day’s photos. No location and no camera in the Info panel.</p>
+                        </div>
+                        <div class="wf-side">
+                            <span class="wf-chip wf-chip-good">Exported with Trimly</span>
+                            <p>The exact same clip lands right among that afternoon’s photos. The Info panel keeps the original video’s location and lens, along with notes you added in Trimly, all directly searchable right in Photos.</p>
+                        </div>
+                    </div>
+                    <figure class="shot" style="--ratio:2000/1885;--ratio-dark:2000/1885"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="2000" height="1885" srcset="next/img/previews/photos-day-dark-256w.2ab9920077a8.webp 256w, next/img/previews/photos-day-dark-384w.2ab9920077a8.webp 384w, next/img/previews/photos-day-dark-640w.2ab9920077a8.webp 640w, next/img/previews/photos-day-dark-960w.2ab9920077a8.webp 960w, next/img/previews/photos-day-dark-1440w.2ab9920077a8.webp 1440w, next/img/previews/photos-day-dark-2000w.2ab9920077a8.webp 2000w" data-full-src="next/img/shots/photos-day-dark.webp?v=2ab9920077a8"><img src="next/img/previews/photos-day-256w.f30864361065.webp" srcset="next/img/previews/photos-day-256w.f30864361065.webp 256w, next/img/previews/photos-day-384w.f30864361065.webp 384w, next/img/previews/photos-day-640w.f30864361065.webp 640w, next/img/previews/photos-day-960w.f30864361065.webp 960w, next/img/previews/photos-day-1440w.f30864361065.webp 1440w, next/img/previews/photos-day-2000w.f30864361065.webp 2000w" sizes="auto, min(72vw, 720px)" width="2000" height="1885" alt="The day’s grid in Photos with the exported clip among that day’s photos, and the Info panel showing location and camera" decoding="async" loading="lazy" data-full-src="next/img/shots/photos-day.webp?v=f30864361065"></picture></figure>
+                </div>
+                <dialog class="more" id="photos-more" aria-labelledby="photos-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Back to Photos</div>
+                        <h3 id="photos-more-h">Neat, orderly,<br>Never a mess</h3>
+                        <div class="wf-prose">
+                            <p>Most editing apps save exported clips under “Today,” stripping away the location and camera info. Do that for a while and your library turns into chaos.</p>
+                            <p>Trimly calculates each clip’s real capture time from where it sits in the original video. Say you leave a Pocket rolling through a concert and snap a few photos on your phone along the way; your exported clips land right between those photos.</p>
+                        </div>
+                    </div>
+                </dialog>
+            </section>
+
+            <!-- 05 · ON-DEVICE INTELLIGENCE: Find Clips — the chips are the gallery's dots -->
+            <section class="wf" id="find">
+                <div class="wf-label">On-device intelligence</div>
+                <h2>AI narrows it down.<br>You make the call.</h2>
+                <p class="wf-copy">Trimly puts Apple’s built-in on-device AI to work so you can quickly find the moments you remember. It only surfaces the candidates worth a look; what stays is still completely up to you.</p>
+                <div class="gal" data-gallery>
+                    <div class="gal-toolbar">
+                        <div class="wf-chips gal-tabs" data-gal-tabs aria-label="Six on-device intelligence features in Find Clips">
+                            <button type="button">Transcript</button>
+                            <button type="button">Sound</button>
+                            <button type="button">Subject</button>
+                            <button type="button">On-screen text</button>
+                            <button type="button">Highlights</button>
+                            <button type="button">Music & beats</button>
+                        </div>
+                        <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                    </div>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1702/1380;--ratio-dark:1702/1380"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1702" height="1380" srcset="next/img/previews/find-transcript-dark-256w.57420c543679.webp 256w, next/img/previews/find-transcript-dark-384w.57420c543679.webp 384w, next/img/previews/find-transcript-dark-640w.57420c543679.webp 640w, next/img/previews/find-transcript-dark-960w.57420c543679.webp 960w, next/img/previews/find-transcript-dark-1440w.57420c543679.webp 1440w, next/img/previews/find-transcript-dark-1702w.57420c543679.webp 1702w" data-full-src="next/img/shots/find-transcript-dark.webp?v=57420c543679"><img src="next/img/previews/find-transcript-256w.7f10d74c8c0f.webp" srcset="next/img/previews/find-transcript-256w.7f10d74c8c0f.webp 256w, next/img/previews/find-transcript-384w.7f10d74c8c0f.webp 384w, next/img/previews/find-transcript-640w.7f10d74c8c0f.webp 640w, next/img/previews/find-transcript-960w.7f10d74c8c0f.webp 960w, next/img/previews/find-transcript-1440w.7f10d74c8c0f.webp 1440w, next/img/previews/find-transcript-1702w.7f10d74c8c0f.webp 1702w" sizes="auto, min(72vw, 720px)" width="1702" height="1380" alt="Podcast transcript search results for “turkey” in Find Clips" decoding="async" loading="lazy" data-full-src="next/img/shots/find-transcript.webp?v=7f10d74c8c0f"></picture></figure></div>
+                            <p class="gal-cap"><b>Transcript</b> Turns all dialogue and voiceover in a video into text. Tap any line to jump straight to that frame, or select clips right from the words. Search by keyword, topic, or meaning; for foreign-language videos, translate locally on-device to read along. Embed subtitles when exporting or save as an SRT file, and snap clip edges to speech and pauses.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1702/1380;--ratio-dark:1702/1380"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1702" height="1380" srcset="next/img/previews/find-sound-dark-256w.dd8d9071b140.webp 256w, next/img/previews/find-sound-dark-384w.dd8d9071b140.webp 384w, next/img/previews/find-sound-dark-640w.dd8d9071b140.webp 640w, next/img/previews/find-sound-dark-960w.dd8d9071b140.webp 960w, next/img/previews/find-sound-dark-1440w.dd8d9071b140.webp 1440w, next/img/previews/find-sound-dark-1702w.dd8d9071b140.webp 1702w" data-full-src="next/img/shots/find-sound-dark.webp?v=dd8d9071b140"><img src="next/img/previews/find-sound-256w.bc8d21021733.webp" srcset="next/img/previews/find-sound-256w.bc8d21021733.webp 256w, next/img/previews/find-sound-384w.bc8d21021733.webp 384w, next/img/previews/find-sound-640w.bc8d21021733.webp 640w, next/img/previews/find-sound-960w.bc8d21021733.webp 960w, next/img/previews/find-sound-1440w.bc8d21021733.webp 1440w, next/img/previews/find-sound-1702w.bc8d21021733.webp 1702w" sizes="auto, min(72vw, 720px)" width="1702" height="1380" alt="Three laughter segments found in a podcast" decoding="async" loading="lazy" data-full-src="next/img/shots/find-sound.webp?v=bc8d21021733"></picture></figure></div>
+                            <p class="gal-cap"><b>Sound</b> Recognises hundreds of everyday sounds (laughter, applause, cheering, singing, instruments, pets, running water, and ambient noise), marking each stretch on the timeline. Even after an afternoon-long party, concert, or outdoor shoot, skip scrubbing and jump straight to the liveliest moments.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1702/1318;--ratio-dark:1702/1318"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1702" height="1318" srcset="next/img/previews/find-subject-dark-256w.6b5e2be00a15.webp 256w, next/img/previews/find-subject-dark-384w.6b5e2be00a15.webp 384w, next/img/previews/find-subject-dark-640w.6b5e2be00a15.webp 640w, next/img/previews/find-subject-dark-960w.6b5e2be00a15.webp 960w, next/img/previews/find-subject-dark-1440w.6b5e2be00a15.webp 1440w, next/img/previews/find-subject-dark-1702w.6b5e2be00a15.webp 1702w" data-full-src="next/img/shots/find-subject-dark.webp?v=6b5e2be00a15"><img src="next/img/previews/find-subject-256w.b9e23d6826d1.webp" srcset="next/img/previews/find-subject-256w.b9e23d6826d1.webp 256w, next/img/previews/find-subject-384w.b9e23d6826d1.webp 384w, next/img/previews/find-subject-640w.b9e23d6826d1.webp 640w, next/img/previews/find-subject-960w.b9e23d6826d1.webp 960w, next/img/previews/find-subject-1440w.b9e23d6826d1.webp 1440w, next/img/previews/find-subject-1702w.b9e23d6826d1.webp 1702w" sizes="auto, min(72vw, 720px)" width="1702" height="1318" alt="Wildlife cutouts in the Find Clips Subject grid, with one matching segment for the selected subject" decoding="async" loading="lazy" data-full-src="next/img/shots/find-subject.webp?v=b9e23d6826d1"></picture></figure></div>
+                            <p class="gal-cap"><b>Subject</b> Tap a person, pet, or object in the frame and Trimly finds every stretch they appear in across the whole recording. Great for gathering every shot of the star of a trip or party, and any subject you lift out can be saved in one tap or sent straight as a Messages sticker.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1702/1380;--ratio-dark:1702/1380"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1702" height="1380" srcset="next/img/previews/find-text-dark-256w.af7bde3539c8.webp 256w, next/img/previews/find-text-dark-384w.af7bde3539c8.webp 384w, next/img/previews/find-text-dark-640w.af7bde3539c8.webp 640w, next/img/previews/find-text-dark-960w.af7bde3539c8.webp 960w, next/img/previews/find-text-dark-1440w.af7bde3539c8.webp 1440w, next/img/previews/find-text-dark-1702w.af7bde3539c8.webp 1702w" data-full-src="next/img/shots/find-text-dark.webp?v=af7bde3539c8"><img src="next/img/previews/find-text-256w.aea93510bfa2.webp" srcset="next/img/previews/find-text-256w.aea93510bfa2.webp 256w, next/img/previews/find-text-384w.aea93510bfa2.webp 384w, next/img/previews/find-text-640w.aea93510bfa2.webp 640w, next/img/previews/find-text-960w.aea93510bfa2.webp 960w, next/img/previews/find-text-1440w.aea93510bfa2.webp 1440w, next/img/previews/find-text-1702w.aea93510bfa2.webp 1702w" sizes="auto, min(72vw, 720px)" width="1702" height="1380" alt="On-screen text detected in a cycling video, including “Sehwa”" decoding="async" loading="lazy" data-full-src="next/img/shots/find-text.webp?v=aea93510bfa2"></picture></figure></div>
+                            <p class="gal-cap"><b>On-screen text</b> Automatically reads text caught on camera: street signs, station names, storefronts, menus, plaques, slides, even phone screens. When you’ve shot hours of travel or exhibition footage and want that one place, dish, or slide, just search the words to jump right to it.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1702/1380;--ratio-dark:1702/1380"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1702" height="1380" srcset="next/img/previews/find-highlight-dark-256w.f00b39b8c0c7.webp 256w, next/img/previews/find-highlight-dark-384w.f00b39b8c0c7.webp 384w, next/img/previews/find-highlight-dark-640w.f00b39b8c0c7.webp 640w, next/img/previews/find-highlight-dark-960w.f00b39b8c0c7.webp 960w, next/img/previews/find-highlight-dark-1440w.f00b39b8c0c7.webp 1440w, next/img/previews/find-highlight-dark-1702w.f00b39b8c0c7.webp 1702w" data-full-src="next/img/shots/find-highlight-dark.webp?v=f00b39b8c0c7"><img src="next/img/previews/find-highlight-256w.264a6ca722fc.webp" srcset="next/img/previews/find-highlight-256w.264a6ca722fc.webp 256w, next/img/previews/find-highlight-384w.264a6ca722fc.webp 384w, next/img/previews/find-highlight-640w.264a6ca722fc.webp 640w, next/img/previews/find-highlight-960w.264a6ca722fc.webp 960w, next/img/previews/find-highlight-1440w.264a6ca722fc.webp 1440w, next/img/previews/find-highlight-1702w.264a6ca722fc.webp 1702w" sizes="auto, min(72vw, 720px)" width="1702" height="1380" alt="A highlight suggested in a cycling video, with its timecode and thumbnail" decoding="async" loading="lazy" data-full-src="next/img/shots/find-highlight.webp?v=264a6ca722fc"></picture></figure></div>
+                            <p class="gal-cap"><b>Highlights</b> Lets an on-device model watch the whole recording and rank the most engaging stretches by motion and content. When an hour-long video leaves you wondering where to start, begin here.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1702/1380;--ratio-dark:1702/1380"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1702" height="1380" srcset="next/img/previews/find-music-dark-256w.803c7a99e5a1.webp 256w, next/img/previews/find-music-dark-384w.803c7a99e5a1.webp 384w, next/img/previews/find-music-dark-640w.803c7a99e5a1.webp 640w, next/img/previews/find-music-dark-960w.803c7a99e5a1.webp 960w, next/img/previews/find-music-dark-1440w.803c7a99e5a1.webp 1440w, next/img/previews/find-music-dark-1702w.803c7a99e5a1.webp 1702w" data-full-src="next/img/shots/find-music-dark.webp?v=803c7a99e5a1"><img src="next/img/previews/find-music-256w.3be25fb7cab3.webp" srcset="next/img/previews/find-music-256w.3be25fb7cab3.webp 256w, next/img/previews/find-music-384w.3be25fb7cab3.webp 384w, next/img/previews/find-music-640w.3be25fb7cab3.webp 640w, next/img/previews/find-music-960w.3be25fb7cab3.webp 960w, next/img/previews/find-music-1440w.3be25fb7cab3.webp 1440w, next/img/previews/find-music-1702w.3be25fb7cab3.webp 1702w" sizes="auto, min(72vw, 720px)" width="1702" height="1380" alt="A music map showing 118 BPM, beat layers and five sections" decoding="async" loading="lazy" data-full-src="next/img/shots/find-music.webp?v=3be25fb7cab3"></picture></figure></div>
+                            <p class="gal-cap"><b>Music & beats</b> Analyses live music or background tracks to map out intros, choruses, and clean cut points. Clip edges snap right to the beat, so even quick cuts made outside a pro NLE land on rhythm and flow naturally.</p>
+                        </article>
+                    </div>
+                </div>
+                <ul class="wf-points">
+                    <li>Automatically labels clips and picks a sharp, well-framed cover</li>
+                    <li>Generates a one-line summary of the whole video, searchable in Spotlight</li>
+                </ul>
+                <button type="button" class="more-btn" data-more="find-more">Privacy & device requirements</button>
+                <dialog class="more" id="find-more" aria-labelledby="find-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">On-device intelligence</div>
+                        <h3 id="find-more-h">AI narrows it down.<br>You make the call.</h3>
+                        <div class="wf-prose"><p>Everything runs locally on your device using Apple’s built-in frameworks. No footage is uploaded and no third-party AI is involved. Some features require a device that supports Apple Intelligence.</p></div>
+                    </div>
+                </dialog>
+            </section>
+
+            <!-- 07 · LOG: LUT written back to Photos — the library demo up top, then one detail per slide -->
+            <section class="wf" id="log">
+                <div class="wf-label">Log</div>
+                <h2>Log has never been<br>this effortless</h2>
+                <p class="wf-copy wf-summary">Pick a LUT and Trimly writes the grade straight back to the video in Photos. It’s reversible, and works in batches too.</p>
+                <button type="button" class="more-btn" data-more="log-more">Learn more</button>
+                <div class="wf-visual wf-library" data-grade role="group" aria-labelledby="log-library-title">
+                    <div class="wf-library-titlebar">
+                        <span class="wf-library-lights" dir="ltr" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="wf-library-title" id="log-library-title">Photos</span>
+                    </div>
+                    <div class="wf-library-toolbar">
+                        <button type="button" class="wf-library-grade" data-grade-toggle aria-pressed="false">
+                            <span class="wf-library-check" aria-hidden="true"></span>
+                            <span>Apply LUT <bdi dir="ltr">Apple Log 2 → Rec.&nbsp;709</bdi></span>
+                        </button>
+                    </div>
+                    <div class="wf-library-grid" aria-hidden="true">
+                        <div class="wf-library-tile" style="--i:0"><img src="next/img/previews/log-grid-1-graded-160w.244665dd1a83.webp" srcset="next/img/previews/log-grid-1-graded-160w.244665dd1a83.webp 160w, next/img/previews/log-grid-1-graded-240w.244665dd1a83.webp 240w, next/img/previews/log-grid-1-graded-320w.244665dd1a83.webp 320w, next/img/previews/log-grid-1-graded-480w.244665dd1a83.webp 480w, next/img/previews/log-grid-1-graded-600w.244665dd1a83.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"><img src="next/img/previews/log-grid-1-flat-160w.1cb8bcc5424d.webp" srcset="next/img/previews/log-grid-1-flat-160w.1cb8bcc5424d.webp 160w, next/img/previews/log-grid-1-flat-240w.1cb8bcc5424d.webp 240w, next/img/previews/log-grid-1-flat-320w.1cb8bcc5424d.webp 320w, next/img/previews/log-grid-1-flat-480w.1cb8bcc5424d.webp 480w, next/img/previews/log-grid-1-flat-600w.1cb8bcc5424d.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"></div>
+                        <div class="wf-library-tile" style="--i:1"><img src="next/img/previews/log-grid-2-graded-160w.70a78e6589d1.webp" srcset="next/img/previews/log-grid-2-graded-160w.70a78e6589d1.webp 160w, next/img/previews/log-grid-2-graded-240w.70a78e6589d1.webp 240w, next/img/previews/log-grid-2-graded-320w.70a78e6589d1.webp 320w, next/img/previews/log-grid-2-graded-480w.70a78e6589d1.webp 480w, next/img/previews/log-grid-2-graded-600w.70a78e6589d1.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"><img src="next/img/previews/log-grid-2-flat-160w.6941f3236a1b.webp" srcset="next/img/previews/log-grid-2-flat-160w.6941f3236a1b.webp 160w, next/img/previews/log-grid-2-flat-240w.6941f3236a1b.webp 240w, next/img/previews/log-grid-2-flat-320w.6941f3236a1b.webp 320w, next/img/previews/log-grid-2-flat-480w.6941f3236a1b.webp 480w, next/img/previews/log-grid-2-flat-600w.6941f3236a1b.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"></div>
+                        <div class="wf-library-tile" style="--i:2"><img src="next/img/previews/log-grid-3-graded-160w.de897e6fe600.webp" srcset="next/img/previews/log-grid-3-graded-160w.de897e6fe600.webp 160w, next/img/previews/log-grid-3-graded-240w.de897e6fe600.webp 240w, next/img/previews/log-grid-3-graded-320w.de897e6fe600.webp 320w, next/img/previews/log-grid-3-graded-480w.de897e6fe600.webp 480w, next/img/previews/log-grid-3-graded-600w.de897e6fe600.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"><img src="next/img/previews/log-grid-3-flat-160w.9c4da6f4a320.webp" srcset="next/img/previews/log-grid-3-flat-160w.9c4da6f4a320.webp 160w, next/img/previews/log-grid-3-flat-240w.9c4da6f4a320.webp 240w, next/img/previews/log-grid-3-flat-320w.9c4da6f4a320.webp 320w, next/img/previews/log-grid-3-flat-480w.9c4da6f4a320.webp 480w, next/img/previews/log-grid-3-flat-600w.9c4da6f4a320.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"></div>
+                        <div class="wf-library-tile" style="--i:3"><img src="next/img/previews/log-grid-4-graded-160w.1b3b7139c021.webp" srcset="next/img/previews/log-grid-4-graded-160w.1b3b7139c021.webp 160w, next/img/previews/log-grid-4-graded-240w.1b3b7139c021.webp 240w, next/img/previews/log-grid-4-graded-320w.1b3b7139c021.webp 320w, next/img/previews/log-grid-4-graded-480w.1b3b7139c021.webp 480w, next/img/previews/log-grid-4-graded-600w.1b3b7139c021.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"><img src="next/img/previews/log-grid-4-flat-160w.986834855e4d.webp" srcset="next/img/previews/log-grid-4-flat-160w.986834855e4d.webp 160w, next/img/previews/log-grid-4-flat-240w.986834855e4d.webp 240w, next/img/previews/log-grid-4-flat-320w.986834855e4d.webp 320w, next/img/previews/log-grid-4-flat-480w.986834855e4d.webp 480w, next/img/previews/log-grid-4-flat-600w.986834855e4d.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"></div>
+                        <div class="wf-library-tile" style="--i:4"><img src="next/img/previews/log-grid-5-graded-160w.c5aadee38cd8.webp" srcset="next/img/previews/log-grid-5-graded-160w.c5aadee38cd8.webp 160w, next/img/previews/log-grid-5-graded-240w.c5aadee38cd8.webp 240w, next/img/previews/log-grid-5-graded-320w.c5aadee38cd8.webp 320w, next/img/previews/log-grid-5-graded-480w.c5aadee38cd8.webp 480w, next/img/previews/log-grid-5-graded-600w.c5aadee38cd8.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"><img src="next/img/previews/log-grid-5-flat-160w.61d08cbddbc1.webp" srcset="next/img/previews/log-grid-5-flat-160w.61d08cbddbc1.webp 160w, next/img/previews/log-grid-5-flat-240w.61d08cbddbc1.webp 240w, next/img/previews/log-grid-5-flat-320w.61d08cbddbc1.webp 320w, next/img/previews/log-grid-5-flat-480w.61d08cbddbc1.webp 480w, next/img/previews/log-grid-5-flat-600w.61d08cbddbc1.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"></div>
+                        <div class="wf-library-tile" style="--i:5"><img src="next/img/previews/log-grid-6-graded-160w.1c7591f412a2.webp" srcset="next/img/previews/log-grid-6-graded-160w.1c7591f412a2.webp 160w, next/img/previews/log-grid-6-graded-240w.1c7591f412a2.webp 240w, next/img/previews/log-grid-6-graded-320w.1c7591f412a2.webp 320w, next/img/previews/log-grid-6-graded-480w.1c7591f412a2.webp 480w, next/img/previews/log-grid-6-graded-600w.1c7591f412a2.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"><img src="next/img/previews/log-grid-6-flat-160w.41eb7b16f496.webp" srcset="next/img/previews/log-grid-6-flat-160w.41eb7b16f496.webp 160w, next/img/previews/log-grid-6-flat-240w.41eb7b16f496.webp 240w, next/img/previews/log-grid-6-flat-320w.41eb7b16f496.webp 320w, next/img/previews/log-grid-6-flat-480w.41eb7b16f496.webp 480w, next/img/previews/log-grid-6-flat-600w.41eb7b16f496.webp 600w" sizes="auto, (max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px" width="640" height="640" alt="" decoding="async" loading="lazy"></div>
+                    </div>
+                    <div class="wf-library-status">6 videos</div>
+                </div>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1240/1092;--ratio-dark:1240/1092"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1240" height="1092" srcset="next/img/previews/log-cube-dark-256w.0721c4726952.webp 256w, next/img/previews/log-cube-dark-384w.0721c4726952.webp 384w, next/img/previews/log-cube-dark-640w.0721c4726952.webp 640w, next/img/previews/log-cube-dark-960w.0721c4726952.webp 960w, next/img/previews/log-cube-dark-1240w.0721c4726952.webp 1240w" data-full-src="next/img/shots/log-cube-dark.webp?v=0721c4726952"><img src="next/img/previews/log-cube-256w.8d48538ff3c2.webp" srcset="next/img/previews/log-cube-256w.8d48538ff3c2.webp 256w, next/img/previews/log-cube-384w.8d48538ff3c2.webp 384w, next/img/previews/log-cube-640w.8d48538ff3c2.webp 640w, next/img/previews/log-cube-960w.8d48538ff3c2.webp 960w, next/img/previews/log-cube-1240w.8d48538ff3c2.webp 1240w" sizes="auto, min(72vw, 720px)" width="1240" height="1092" alt="Mac LUT Manager showing the imported Qing AL LUT below the built-in conversion LUTs" decoding="async" loading="lazy" data-full-src="next/img/shots/log-cube.webp?v=8d48538ff3c2"></picture></figure></div>
+                            <p class="gal-cap">Import your own .cube files and sync them across devices with iCloud</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1940/1606;--ratio-dark:1940/1606"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1940" height="1606" srcset="next/img/previews/log-quicklook-dark-256w.d8be33f633df.webp 256w, next/img/previews/log-quicklook-dark-384w.d8be33f633df.webp 384w, next/img/previews/log-quicklook-dark-640w.d8be33f633df.webp 640w, next/img/previews/log-quicklook-dark-960w.d8be33f633df.webp 960w, next/img/previews/log-quicklook-dark-1440w.d8be33f633df.webp 1440w, next/img/previews/log-quicklook-dark-1940w.d8be33f633df.webp 1940w" data-full-src="next/img/shots/log-quicklook-dark.webp?v=d8be33f633df"><img src="next/img/previews/log-quicklook-256w.b0976b35ea3f.webp" srcset="next/img/previews/log-quicklook-256w.b0976b35ea3f.webp 256w, next/img/previews/log-quicklook-384w.b0976b35ea3f.webp 384w, next/img/previews/log-quicklook-640w.b0976b35ea3f.webp 640w, next/img/previews/log-quicklook-960w.b0976b35ea3f.webp 960w, next/img/previews/log-quicklook-1440w.b0976b35ea3f.webp 1440w, next/img/previews/log-quicklook-1940w.b0976b35ea3f.webp 1940w" sizes="auto, min(72vw, 720px)" width="1940" height="1606" alt="A .cube LUT in Mac Quick Look, with before-and-after color charts and SDR, HLG, and PQ controls" decoding="async" loading="lazy" data-full-src="next/img/shots/log-quicklook.webp?v=b0976b35ea3f"></picture></figure></div>
+                            <p class="gal-cap">On Mac, select a .cube file in Finder and press Space to preview its LUT instantly in Quick Look.</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
+                <dialog class="more" id="log-more" aria-labelledby="log-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Log</div>
+                        <h3 id="log-more-h">Log has never been<br>this effortless</h3>
+                        <div class="wf-prose">
+                            <p>Log’s dynamic range speaks for itself; the headache is how flat and grey it looks in Photos. Getting normal colour meant opening an editor, grading, exporting, and saving it back. After a few rounds of that, most people just turn Log off.</p>
+                            <p>Pick a LUT in Trimly and it writes the grade straight back to that video in Photos. The original stays intact, so you can revert any time. Select a batch of videos on the home screen to grade them all at once.</p>
+                            <p>Trimly includes built-in conversion LUTs for Apple, DJI, Insta360, and GoPro.</p>
+                        </div>
+                    </div>
+                </dialog>
+            </section>
+
+            <!-- 08 · 360°: raw files from the camera, no vendor app -->
+            <section class="wf" id="spherical">
+                <div class="wf-label">360°</div>
+                <h2>360° video,<br>Made simple</h2>
+                <div class="wf-cams" dir="ltr">
+                    <span><b>.osv</b>DJI</span>
+                    <span><b>.insv</b>Insta360</span>
+                    <span><b>.360</b>GoPro</span>
+                </div>
+                <p class="wf-copy wf-summary">Open raw 360° files directly, drag to find your angle, and export a regular video to Photos without having to constantly open bloated vendor apps.</p>
+                <button type="button" class="more-btn" data-more="spherical-more">Learn more</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1012/946"><img src="next/img/previews/spherical-editor-256w.f00e0b161880.webp" srcset="next/img/previews/spherical-editor-256w.f00e0b161880.webp 256w, next/img/previews/spherical-editor-384w.f00e0b161880.webp 384w, next/img/previews/spherical-editor-640w.f00e0b161880.webp 640w, next/img/previews/spherical-editor-960w.f00e0b161880.webp 960w, next/img/previews/spherical-editor-1012w.f00e0b161880.webp 1012w" sizes="auto, min(72vw, 720px)" width="1012" height="946" alt="A 300° reframed view of a city street in Trimly" decoding="async" loading="lazy" data-full-src="next/img/shots/spherical-editor.webp?v=f00e0b161880"></figure></div>
+                            <p class="gal-cap">Open the view up to 300°. Hold a fixed angle or record a camera move for each clip.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1042/1060"><img src="next/img/previews/spherical-stabilize-256w.91516977587a.webp" srcset="next/img/previews/spherical-stabilize-256w.91516977587a.webp 256w, next/img/previews/spherical-stabilize-384w.91516977587a.webp 384w, next/img/previews/spherical-stabilize-640w.91516977587a.webp 640w, next/img/previews/spherical-stabilize-960w.91516977587a.webp 960w, next/img/previews/spherical-stabilize-1042w.91516977587a.webp 1042w" sizes="auto, min(72vw, 720px)" width="1042" height="1060" alt="Stabilization and Horizon Lock enabled over a wide view of the crater" decoding="async" loading="lazy" data-full-src="next/img/shots/spherical-stabilize.webp?v=91516977587a"></figure></div>
+                            <p class="gal-cap">Turn on stabilization and horizon lock using the camera’s own gyro data.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:837/664;--ratio-dark:837/664"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="837" height="664" srcset="next/img/previews/spherical-grade-dark-256w.fdb51e016bfa.webp 256w, next/img/previews/spherical-grade-dark-384w.fdb51e016bfa.webp 384w, next/img/previews/spherical-grade-dark-640w.fdb51e016bfa.webp 640w, next/img/previews/spherical-grade-dark-837w.fdb51e016bfa.webp 837w" data-full-src="next/img/shots/spherical-grade-dark.webp?v=fdb51e016bfa"><img src="next/img/previews/spherical-grade-256w.e7a67657500c.webp" srcset="next/img/previews/spherical-grade-256w.e7a67657500c.webp 256w, next/img/previews/spherical-grade-384w.e7a67657500c.webp 384w, next/img/previews/spherical-grade-640w.e7a67657500c.webp 640w, next/img/previews/spherical-grade-837w.e7a67657500c.webp 837w" sizes="auto, min(72vw, 720px)" width="837" height="664" alt="The 360° output menu with 7,680 × 3,840 resolution" decoding="async" loading="lazy" data-full-src="next/img/shots/spherical-grade.webp?v=e7a67657500c"></picture></figure></div>
+                            <p class="gal-cap">Export the whole sphere at up to 8K when supported, or reframe the footage as a flat video.</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:2544/1431"><img src="next/img/previews/spherical-quicklook-256w.b690fd68881f.webp" srcset="next/img/previews/spherical-quicklook-256w.b690fd68881f.webp 256w, next/img/previews/spherical-quicklook-384w.b690fd68881f.webp 384w, next/img/previews/spherical-quicklook-640w.b690fd68881f.webp 640w, next/img/previews/spherical-quicklook-960w.b690fd68881f.webp 960w, next/img/previews/spherical-quicklook-1440w.b690fd68881f.webp 1440w, next/img/previews/spherical-quicklook-2160w.b690fd68881f.webp 2160w" sizes="auto, min(72vw, 720px)" width="2544" height="1431" alt="An ultra-wide view of the fiery crater from an original .insv file in Finder Quick Look, with playback controls below" decoding="async" loading="lazy" data-full-src="next/img/shots/spherical-quicklook.webp?v=b690fd68881f"></figure></div>
+                            <p class="gal-cap">On Mac, press Space in Finder to preview raw 360° files, with proper thumbnails too</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
+                <dialog class="more" id="spherical-more" aria-labelledby="spherical-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">360°</div>
+                        <h3 id="spherical-more-h">360° video,<br>Made simple</h3>
+                        <div class="wf-prose">
+                            <p>360° video can be a real headache. Photos can’t open the original files, so you have to use the camera maker’s app first. The footage is huge, and those apps are often packed with complicated features you’ll never use.</p>
+                            <p>Trimly opens original files straight from the camera card; just drag to look around. Find the angle you like and export it as a regular video to Photos.</p>
+                            <p>You can also use the Apple TV remote to watch 360° videos from network locations in Trimly on tvOS.</p>
+                            <p>Trimly can also export each maker’s proprietary format to the industry-standard 360° format, ready to watch in third-party video players or on Vision Pro.</p>
+                        </div>
+                    </div>
+                </dialog>
+            </section>
+        </div>
+
+        <!-- 09 · QUALITY & FORMATS: the dark edit bay -->
+        <section class="wf-bay" id="bay">
+            <div class="story">
+                <section class="wf">
+                    <div class="wf-label">Quality & formats</div>
+                    <h2>What you shot<br>is what you keep.</h2>
+                    <div class="wf-grid wf-grid-3">
+                        <div><b>End-to-end HDR</b>HDR footage keeps its full dynamic range from opening and previewing all the way to export.</div>
+                        <div><b>Lossless, no re-encode</b>When nothing needs re-encoding, original video and audio pass straight through untouched, almost instantly.</div>
+                        <div><b>Frame-accurate</b>In and out points align precisely to video frames and audio samples.</div>
+                        <div><b>More formats</b>Beyond standard formats, opens MKV, WebM, and raw PCM audio recordings.</div>
+                        <div><b>Edit straight off a NAS</b>Play and cut over SMB or WebDAV without pulling tens of gigabytes down to your device first.</div>
+                        <div><b>Hand off to pro editors</b>Export FCPXML and EDL projects, and save transcripts as SRT subtitles.</div>
+                    </div>
+                </section>
             </div>
-            <div class="use-case-grid" id="useCaseGrid"></div>
         </section>
 
-        <section class="proofs" id="features"></section>
+        <div class="story">
+            <!-- 10 · DEVICES, SYNC & SHARED WORKSPACES -->
+            <section class="wf" id="devices">
+                <div class="wf-label">Multi-device</div>
+                <h2>Great on every device</h2>
+                <p class="wf-copy">Mark a few clips on your phone on the ride home, refine them at your desk, and play them for the family on Apple TV in the living room. iCloud only syncs your edit history (the video itself is never uploaded), so any other device that can reach the same file picks right up.</p>
+                <div class="wf-visual wf-devices">
+                    <div>iPhone</div>
+                    <div>iPad</div>
+                    <div>Mac</div>
+                    <div>Apple TV</div>
+                </div>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:3840/2160"><img src="next/img/previews/devices-tv-256w.ffcacef7f9c8.webp" srcset="next/img/previews/devices-tv-256w.ffcacef7f9c8.webp 256w, next/img/previews/devices-tv-384w.ffcacef7f9c8.webp 384w, next/img/previews/devices-tv-640w.ffcacef7f9c8.webp 640w, next/img/previews/devices-tv-960w.ffcacef7f9c8.webp 960w, next/img/previews/devices-tv-1440w.ffcacef7f9c8.webp 1440w, next/img/previews/devices-tv-2160w.ffcacef7f9c8.webp 2160w" sizes="auto, min(72vw, 720px)" width="3840" height="2160" alt="Trimly on Apple TV showing a 360° video, timeline, and clip controls" decoding="async" loading="lazy" data-full-src="next/img/shots/devices-tv.webp?v=ffcacef7f9c8"></figure></div>
+                            <p class="gal-cap">tvOS gets the same attention, including full support for playing 360° videos and adjusting the view</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-device"><figure class="shot" style="--ratio:1729/1235;--ratio-dark:1729/1235"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1729" height="1235" srcset="next/img/previews/devices-duo-dark-256w.286ec1ed5d3c.webp 256w, next/img/previews/devices-duo-dark-384w.286ec1ed5d3c.webp 384w, next/img/previews/devices-duo-dark-640w.286ec1ed5d3c.webp 640w, next/img/previews/devices-duo-dark-960w.286ec1ed5d3c.webp 960w, next/img/previews/devices-duo-dark-1440w.286ec1ed5d3c.webp 1440w, next/img/previews/devices-duo-dark-1729w.286ec1ed5d3c.webp 1729w" data-full-src="next/img/shots/devices-duo-dark.webp?v=286ec1ed5d3c"><img src="next/img/previews/devices-duo-256w.4558b4025b57.webp" srcset="next/img/previews/devices-duo-256w.4558b4025b57.webp 256w, next/img/previews/devices-duo-384w.4558b4025b57.webp 384w, next/img/previews/devices-duo-640w.4558b4025b57.webp 640w, next/img/previews/devices-duo-960w.4558b4025b57.webp 960w, next/img/previews/devices-duo-1440w.4558b4025b57.webp 1440w, next/img/previews/devices-duo-1729w.4558b4025b57.webp 1729w" sizes="auto, min(72vw, 720px)" width="1729" height="1235" alt="A layout tuned for iPhone Duo" decoding="async" loading="lazy" data-full-src="next/img/shots/devices-duo.webp?v=4558b4025b57"></picture></figure></div>
+                            <p class="gal-cap">A layout tuned for iPhone Duo</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:3008/1433;--ratio-dark:3008/1433"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="3008" height="1433" srcset="next/img/previews/devices-ipad-dark-256w.09399aa2bcee.webp 256w, next/img/previews/devices-ipad-dark-384w.09399aa2bcee.webp 384w, next/img/previews/devices-ipad-dark-640w.09399aa2bcee.webp 640w, next/img/previews/devices-ipad-dark-960w.09399aa2bcee.webp 960w, next/img/previews/devices-ipad-dark-1440w.09399aa2bcee.webp 1440w, next/img/previews/devices-ipad-dark-2160w.09399aa2bcee.webp 2160w" data-full-src="next/img/shots/devices-ipad-dark.webp?v=09399aa2bcee"><img src="next/img/previews/devices-ipad-256w.3d2aa547ef46.webp" srcset="next/img/previews/devices-ipad-256w.3d2aa547ef46.webp 256w, next/img/previews/devices-ipad-384w.3d2aa547ef46.webp 384w, next/img/previews/devices-ipad-640w.3d2aa547ef46.webp 640w, next/img/previews/devices-ipad-960w.3d2aa547ef46.webp 960w, next/img/previews/devices-ipad-1440w.3d2aa547ef46.webp 1440w, next/img/previews/devices-ipad-2160w.3d2aa547ef46.webp 2160w" sizes="auto, min(72vw, 720px)" width="3008" height="1433" alt="Designed for iPad, with full support for an external keyboard and display" decoding="async" loading="lazy" data-full-src="next/img/shots/devices-ipad.webp?v=3d2aa547ef46"></picture></figure></div>
+                            <p class="gal-cap">Designed for iPad, with full support for an external keyboard and display</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media"><figure class="shot" style="--ratio:1340/670;--ratio-dark:1340/670"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1340" height="670" srcset="next/img/previews/devices-widget-dark-256w.a138dd2d4fc2.webp 256w, next/img/previews/devices-widget-dark-384w.a138dd2d4fc2.webp 384w, next/img/previews/devices-widget-dark-640w.a138dd2d4fc2.webp 640w, next/img/previews/devices-widget-dark-960w.a138dd2d4fc2.webp 960w, next/img/previews/devices-widget-dark-1340w.a138dd2d4fc2.webp 1340w" data-full-src="next/img/shots/devices-widget-dark.webp?v=a138dd2d4fc2"><img src="next/img/previews/devices-widget-256w.78e6edb72dc7.webp" srcset="next/img/previews/devices-widget-256w.78e6edb72dc7.webp 256w, next/img/previews/devices-widget-384w.78e6edb72dc7.webp 384w, next/img/previews/devices-widget-640w.78e6edb72dc7.webp 640w, next/img/previews/devices-widget-960w.78e6edb72dc7.webp 960w, next/img/previews/devices-widget-1340w.78e6edb72dc7.webp 1340w" sizes="auto, min(72vw, 720px)" width="1340" height="670" alt="Three sizes of Trimly widgets on the iPad Home Screen showing recent projects" decoding="async" loading="lazy" data-full-src="next/img/shots/devices-widget.webp?v=78e6edb72dc7"></picture></figure></div>
+                            <p class="gal-cap">Pick up recent projects from the Home Screen with widgets</p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="gal-media gal-media-sticker"><figure class="shot" style="--ratio:1206/2622;--ratio-dark:1206/2622"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1206" height="2622" srcset="next/img/previews/sticker-video-dark-256w.0d3b40b9fb6b.webp 256w, next/img/previews/sticker-video-dark-384w.0d3b40b9fb6b.webp 384w, next/img/previews/sticker-video-dark-640w.0d3b40b9fb6b.webp 640w, next/img/previews/sticker-video-dark-960w.0d3b40b9fb6b.webp 960w, next/img/previews/sticker-video-dark-1206w.0d3b40b9fb6b.webp 1206w" data-full-src="next/img/shots/sticker-video-dark.webp?v=0d3b40b9fb6b"><img src="next/img/previews/sticker-video-256w.eb7c8171fb10.webp" srcset="next/img/previews/sticker-video-256w.eb7c8171fb10.webp 256w, next/img/previews/sticker-video-384w.eb7c8171fb10.webp 384w, next/img/previews/sticker-video-640w.eb7c8171fb10.webp 640w, next/img/previews/sticker-video-960w.eb7c8171fb10.webp 960w, next/img/previews/sticker-video-1206w.eb7c8171fb10.webp 1206w" sizes="auto, min(72vw, 720px)" width="1206" height="2622" alt="A video subject in Trimly" decoding="async" loading="lazy" data-full-src="next/img/shots/sticker-video.webp?v=eb7c8171fb10"></picture></figure><figure class="shot" style="--ratio:1206/2622;--ratio-dark:1206/2622"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, min(72vw, 720px)" width="1206" height="2622" srcset="next/img/previews/sticker-message-dark-256w.060f80186cdf.webp 256w, next/img/previews/sticker-message-dark-384w.060f80186cdf.webp 384w, next/img/previews/sticker-message-dark-640w.060f80186cdf.webp 640w, next/img/previews/sticker-message-dark-960w.060f80186cdf.webp 960w, next/img/previews/sticker-message-dark-1206w.060f80186cdf.webp 1206w" data-full-src="next/img/shots/sticker-message-dark.webp?v=060f80186cdf"><img src="next/img/previews/sticker-message-256w.f29f59a07e36.webp" srcset="next/img/previews/sticker-message-256w.f29f59a07e36.webp 256w, next/img/previews/sticker-message-384w.f29f59a07e36.webp 384w, next/img/previews/sticker-message-640w.f29f59a07e36.webp 640w, next/img/previews/sticker-message-960w.f29f59a07e36.webp 960w, next/img/previews/sticker-message-1206w.f29f59a07e36.webp 1206w" sizes="auto, min(72vw, 720px)" width="1206" height="2622" alt="The video subject as an iMessage sticker" decoding="async" loading="lazy" data-full-src="next/img/shots/sticker-message.webp?v=f29f59a07e36"></picture></figure></div>
+                            <p class="gal-cap">Turn a subject from your video into an iMessage sticker</p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
+            </section>
 
-        <section class="privacy fade-in">
-            <div class="privacy-icon liquid-glass">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                    <path d="M9 12l2 2 4-4"/>
-                </svg>
-            </div>
-            <h2 data-i18n="privacy.heading">Local first. Private always.</h2>
-            <p data-i18n="privacy.body">No account, no tracking, no telemetry. iCloud syncs only your edits and LUTs, never your footage.</p>
+            <!-- 11 · COLLABORATION: shared workspaces -->
+            <section class="wf" id="collab">
+                <div class="wf-label">Collaboration</div>
+                <h2>Shoot together,<br>Pick together</h2>
+                <div class="collab-layout">
+                    <div class="collab-copy">
+                        <p class="wf-copy">Everyone comes back from a trip with a pile of footage, and sorting it all alone is exhausting. Share your trip workspace with friends in Trimly so everyone can go through the same videos together. New clips and updated labels show up for everyone right away.</p>
+                        <ul class="wf-points">
+                            <li>Everyone keeps their own copy of the files; Trimly matches videos by content even if filenames differ</li>
+                            <li>Edits sync across everyone via iCloud, and you can stop sharing any time</li>
+                            <li>Your default library stays private; only workspaces you explicitly share are visible to friends</li>
+                        </ul>
+                        <button type="button" class="more-btn" data-more="collab-more">What gets shared</button>
+                    </div>
+                    <figure class="shot" style="--ratio:1159/869;--ratio-dark:1159/869"><picture><source media="(prefers-color-scheme: dark)" sizes="auto, (max-width: 768px) calc(92vw - 32px), min(50vw, 720px)" width="1159" height="869" srcset="next/img/previews/collab-share-dark-256w.19c782d913f5.webp 256w, next/img/previews/collab-share-dark-384w.19c782d913f5.webp 384w, next/img/previews/collab-share-dark-640w.19c782d913f5.webp 640w, next/img/previews/collab-share-dark-960w.19c782d913f5.webp 960w, next/img/previews/collab-share-dark-1159w.19c782d913f5.webp 1159w" data-full-src="next/img/shots/collab-share-dark.webp?v=19c782d913f5"><img src="next/img/previews/collab-share-256w.a80bd76a1ecb.webp" srcset="next/img/previews/collab-share-256w.a80bd76a1ecb.webp 256w, next/img/previews/collab-share-384w.a80bd76a1ecb.webp 384w, next/img/previews/collab-share-640w.a80bd76a1ecb.webp 640w, next/img/previews/collab-share-960w.a80bd76a1ecb.webp 960w, next/img/previews/collab-share-1159w.a80bd76a1ecb.webp 1159w" sizes="auto, (max-width: 768px) calc(92vw - 32px), min(50vw, 720px)" width="1159" height="869" alt="Trimly Workspaces on iOS, showing Travel as shared with iCloud sync on" decoding="async" loading="lazy" data-full-src="next/img/shots/collab-share.webp?v=a80bd76a1ecb"></picture></figure>
+                </div>
+                <dialog class="more" id="collab-more" aria-labelledby="collab-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Collaboration</div>
+                        <h3 id="collab-more-h">Shoot together,<br>Pick together</h3>
+                        <div class="wf-prose"><p>Heads up: only edit records are shared, never the video files themselves. Footage in Photos can’t be shared right now, so place files somewhere everyone can reach first, like a shared NAS or cloud drive.</p></div>
+                    </div>
+                </dialog>
+            </section>
+
+            <!-- 11 · AUTOMATION: the CLI first, then Shortcuts and AppleScript; all three cover the whole app -->
+            <section class="wf" id="automation">
+                <div class="wf-label">Automation</div>
+                <h2>Built for the AI era</h2>
+                <p class="wf-copy wf-summary">On Mac, the trimly command-line tool covers everything the app does, and Shortcuts and AppleScript are just as complete, ready for your own scripts or an AI agent.</p>
+                <button type="button" class="more-btn" data-more="automation-more">Learn more</button>
+                <div class="gal" data-gallery>
+                    <div class="gal-track" data-gal-track>
+                        <article class="gal-slide">
+                            <pre class="wf-term" dir="ltr"><code><span class="c"># Back from a trip: sort NAS footage into Photos</span>
+<span class="p">$</span> trimly import network NAS Trip/day1.mov
+<span class="p">$</span> trimly analyze transcribe file-a1b2c3d4 --language en-US
+<span class="p">$</span> trimly candidates list file-a1b2c3d4 --source speech --query 'happy birthday'
+<span class="p">$</span> trimly clip add file-a1b2c3d4 --start 754 --end 781 --label 'Blowing out candles'
+<span class="p">$</span> trimly export file-a1b2c3d4 --photos --album 'Trips' --json</code></pre>
+                            <p class="gal-cap"><b>Command line</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <div class="wf-shortcut">
+                                <p class="wf-shortcut-name">Back from a trip</p>
+                                <div class="wf-action"><i style="--c:#f2a33a"></i><span>Find Photos Videos · Last 7 days</span></div>
+                                <div class="wf-action"><i style="--c:var(--clip-2)"></i><span>Save LUT to Photos · Apple Log 2 → Rec.&nbsp;709</span></div>
+                                <div class="wf-action"><i style="--c:var(--playhead-deep)"></i><span>Export Clips · To Photos</span></div>
+                            </div>
+                            <p class="gal-cap"><b>Shortcuts</b></p>
+                        </article>
+                        <article class="gal-slide">
+                            <pre class="wf-term wf-script" dir="ltr"><code><span class="c">-- Hit a shortcut while watching to save the last 10 seconds as a clip</span>
+<span class="k">tell</span> application "Trimly"
+    <span class="k">tell</span> front window
+        <span class="k">set</span> t <span class="k">to</span> playhead
+        <span class="k">make</span> new clip at end of clips ¬
+            of current document with properties ¬
+            {start time:(t - 10), end time:t}
+    <span class="k">end tell</span>
+<span class="k">end tell</span></code></pre>
+                            <p class="gal-cap"><b>AppleScript</b></p>
+                        </article>
+                    </div>
+                    <div class="gal-nav"><div class="gal-dots" data-gal-dots></div><div class="gal-arrows"><button type="button" class="gal-arrow gal-prev" data-gal-prev aria-label="Previous"></button><button type="button" class="gal-arrow gal-next" data-gal-next aria-label="Next"></button></div></div>
+                </div>
+                <dialog class="more" id="automation-more" aria-labelledby="automation-more-h">
+                    <div class="more-sheet">
+                        <button type="button" class="more-close" data-more-close aria-label="Close"></button>
+                        <div class="wf-label">Automation</div>
+                        <h3 id="automation-more-h">Built for the AI era</h3>
+                        <div class="wf-prose">
+                            <p>Trimly for Mac includes the trimly command-line tool. Import media, mark clips, apply LUTs, write back to Photos, frame 360° views, run any Find Clips analysis, export, manage workspaces and NAS locations: everything in the app has a command. Write your own scripts or hand it straight to an AI agent to organise your footage.</p>
+                            <p>Shortcuts and AppleScript are just as complete, covering the entire app rather than a token handful of actions. Use Shortcuts on iPhone and iPad; on Mac, AppleScript shines whenever you want to work with the active window.</p>
+                            <p>All three share the exact same underlying architecture, so you can mix and match freely.</p>
+                        </div>
+                        <ul class="wf-points">
+                            <li>CLI, Shortcuts, and AppleScript each cover the full app</li>
+                            <li>Standard JSON output, with background jobs you can check, wait on, or cancel</li>
+                            <li>All three share the same document and clip IDs so you can mix them any time</li>
+                            <li>One-click CLI install in Settings, complete with man pages and shell completions</li>
+                        </ul>
+                    </div>
+                </dialog>
+            </section>
+
+            <!-- 12 · PRIVACY -->
+            <section class="wf" id="privacy">
+                <div class="wf-label">Privacy</div>
+                <h2>Purely on-device</h2>
+                <ul class="wf-points">
+                    <li>No account or sign-in is required, and Trimly collects no personal data.</li>
+                    <li>Editing and intelligent features run on-device using Apple’s built-in frameworks.</li>
+                    <li>Network connections are limited to your own iCloud and NAS devices you add.</li>
+                    <li>Built with Apple-native technologies to make the most of your device’s GPU and Neural Engine.</li>
+                </ul>
+            </section>
+
+            <!-- 13 · PRICING: free download, 7-day trial, one-time purchase -->
+            <section class="wf" id="pricing">
+                <div class="wf-label">Pricing</div>
+                <h2>Pay once.<br>Yours for good.</h2>
+                <p class="wf-copy">Trimly is free to download with a full trial, and nothing is charged automatically when it ends. If it clicks for you, pay once to unlock everything permanently with no monthly renewals to worry about. One purchase covers iPhone, iPad, Mac, and Apple TV.</p>
+                <div class="wf-tickets">
+                    <div class="wf-ticket">
+                        <p class="wf-ticket-name">Free preview</p>
+                        <p class="wf-ticket-price">Free</p>
+                        <p>Open footage, mark clips, try LUTs and 360° angles; you just can’t export or write back to Photos.</p>
+                    </div>
+                    <div class="wf-ticket">
+                        <p class="wf-ticket-name">Full trial</p>
+                        <p class="wf-ticket-price">7 days</p>
+                        <p>Every feature unlocked, including on-device intelligence, NAS, shared workspaces, and automation. No auto-charge.</p>
+                    </div>
+                    <div class="wf-ticket wf-ticket-full">
+                        <p class="wf-ticket-name">Full version</p>
+                        <p class="wf-ticket-price">$4.99</p>
+                        <p>Pay once, unlocked for good. Export, write back to Photos, and every feature across all Apple platforms.</p>
+                    </div>
+                </div>
+                <p class="wf-aside">Already bought Trimly during 1.x? Upgrading to 2.0 unlocks the full version automatically, with not a penny more.</p>
+            </section>
+        </div>
+
+        <!-- 14 · CLOSING -->
+        <section class="closing">
+            <picture class="closing-icon">
+                <source srcset="next/img/icon-dark-256.webp" media="(prefers-color-scheme: dark)">
+                <img src="next/img/icon-light-256.webp" alt="" width="128" height="128" loading="lazy">
+            </picture>
+            <a class="btn-store" href="https://apps.apple.com/app/id6773276396">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                <span>Download on the App Store</span>
+            </a>
         </section>
+
+        <dialog class="shot-preview" id="shot-preview" aria-label="Screenshot preview">
+            <button type="button" class="more-close" data-preview-close aria-label="Close" autofocus></button>
+            <img alt="" draggable="false">
+            <div class="shot-preview-nav" data-preview-nav>
+                <button type="button" class="gal-arrow gal-prev" data-preview-prev aria-label="Previous"></button>
+                <span data-preview-position role="status" dir="ltr"></span>
+                <button type="button" class="gal-arrow gal-next" data-preview-next aria-label="Next"></button>
+            </div>
+        </dialog>
     </main>
 
-    <trimly-footer></trimly-footer>
+    <footer class="site-foot">
+        <div class="foot-rail" aria-hidden="true" dir="ltr">
+            <i style="--a:.06;--b:.13;--c:var(--clip-1)"></i>
+            <i style="--a:.41;--b:.5;--c:var(--clip-2)"></i>
+            <i style="--a:.77;--b:.84;--c:var(--clip-3)"></i>
+            <span class="foot-rail-head"></span>
+        </div>
+        <div class="foot-inner">
+            <div class="foot-brand">
+                <a class="brand" href="index.html">
+                    <picture>
+                        <source srcset="assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
+                        <img src="assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
+                    </picture>
+                    <span>Trimly</span>
+                </a>
+                <p class="foot-copy">&copy; 2026 Trimly · Crafted by <a href="https://zshbleaker.me" rel="noopener">@zshbleaker</a></p>
+            </div>
+            <nav class="foot-cols" aria-label="Footer">
+                <div>
+                    <h2>Help</h2>
+                    <ul>
+                        <li><a href="support.html">Support</a></li>
+                        <li><a href="changelog.html">What&rsquo;s New</a></li>
+                        <li><a href="mailto:hi@zshbleaker.me">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="trademarks.html">Trademarks</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </footer>
 </body>
 </html>

@@ -33,8 +33,9 @@ except ModuleNotFoundError:
     sys.exit("Install Pillow to build the site's responsive images: python3 -m pip install Pillow")
 
 SRC = Path(__file__).resolve().parent
-OUT = SRC.parent / "next"
-BASE_URL = "https://trimly.zshbleaker.me/next/"
+OUT = SRC.parent
+ASSETS = OUT / "next"
+BASE_URL = "https://trimly.zshbleaker.me/"
 STORE = "https://apps.apple.com/app/id6773276396"
 MAIL = "hi@zshbleaker.me"
 
@@ -57,7 +58,7 @@ PLACEHOLDER = re.compile(r"\{\{([\w.]+)\}\}")
 SHOT = re.compile(r"\{\{shot:([\w-]+)\}\}")
 HERO_IMAGE = re.compile(r"\{\{img:([\w-]+)\}\}")
 SHOTS = json.loads((SRC / "shots.json").read_text())
-IMG_DIR = OUT / "img"
+IMG_DIR = ASSETS / "img"
 SHOT_DIR = IMG_DIR / "shots"
 PREVIEW_DIR = IMG_DIR / "previews"
 HERO_IMAGES = ("moment-coast", "moment-zebra", "moment-bridge")
@@ -77,7 +78,7 @@ SHOT_SIZES = {
 
 def versioned(name):
     """Asset URL with a short content hash, so browsers never pair new HTML with an old cached script or stylesheet."""
-    digest = hashlib.sha256((OUT / name).read_bytes()).hexdigest()[:10]
+    digest = hashlib.sha256((ASSETS / name).read_bytes()).hexdigest()[:10]
     return f"{name}?v={digest}"
 
 
@@ -106,13 +107,13 @@ def build_previews(source, widths):
 
 
 def preview_srcset(asset, root):
-    return ", ".join(f"{root}{path.relative_to(OUT).as_posix()} {w}w" for w, path in asset[1].items())
+    return ", ".join(f"{root}{path.relative_to(ASSETS).as_posix()} {w}w" for w, path in asset[1].items())
 
 
 def responsive_img(asset, root, alt, sizes, *, original=None, lazy=False):
     (width, height), variants, version = asset
     srcset = preview_srcset(asset, root)
-    fallback = next(iter(variants.values())).relative_to(OUT).as_posix()
+    fallback = next(iter(variants.values())).relative_to(ASSETS).as_posix()
     loading = ' loading="lazy"' if lazy or original else ''
     full = f' data-full-src="{root}{original}?v={version}"' if original else ''
     return (
@@ -210,9 +211,13 @@ def rel(from_dir, to_dir, page):
     return f"{up}{down}{page}"
 
 
-def absolute(folder, page):
+def page_path(folder, page):
     path = f"{folder}/" if folder else ""
-    return BASE_URL + path + ("" if page == "index.html" else page)
+    return path + ("" if page == "index.html" else page)
+
+
+def absolute(folder, page):
+    return BASE_URL + page_path(folder, page)
 
 
 # ---------- Chrome ----------
@@ -232,8 +237,8 @@ def head(s, folder, page, title, description, root, scripts=""):
     <link rel="canonical" href="{absolute(folder, page)}">
 {alternates}
     <link rel="alternate" hreflang="x-default" href="{absolute("", page)}">
-    <link rel="icon" type="image/png" sizes="32x32" href="{root}../assets/icon/favicon-light-32x32.png">
-    <link rel="stylesheet" href="{root}{versioned("next.css")}">{scripts}
+    <link rel="icon" type="image/png" sizes="32x32" href="{root}assets/icon/favicon-light-32x32.png">
+    <link rel="stylesheet" href="{root}next/{versioned("next.css")}">{scripts}
 </head>'''
 
 
@@ -250,8 +255,8 @@ def nav(s, folder, page, root):
     return f'''    <header class="nav">
         <a class="brand" href="index.html">
             <picture>
-                <source srcset="{root}../assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
-                <img src="{root}../assets/icon/apple-touch-icon-light.png" alt="" width="28" height="28">
+                <source srcset="{root}assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
+                <img src="{root}assets/icon/apple-touch-icon-light.png" alt="" width="28" height="28">
             </picture>
             <span>Trimly</span>
         </a>
@@ -285,8 +290,8 @@ def footer(s, folder, page, root):
             <div class="foot-brand">
                 <a class="brand" href="index.html">
                     <picture>
-                        <source srcset="{root}../assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
-                        <img src="{root}../assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
+                        <source srcset="{root}assets/icon/apple-touch-icon-dark.png" media="(prefers-color-scheme: dark)">
+                        <img src="{root}assets/icon/apple-touch-icon-light.png" alt="" width="36" height="36">
                     </picture>
                     <span>Trimly</span>
                 </a>
@@ -518,6 +523,22 @@ def trademarks_body(s):
 
 # ---------- Build ----------
 
+def legacy_redirect(folder, page):
+    target = ("../../" if folder else "../") + page_path(folder, page)
+    return f"""<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Trimly</title>
+    <link rel="canonical" href="{absolute(folder, page)}">
+    <script>location.replace({json.dumps(target)} + location.search + location.hash);</script>
+    <noscript><meta http-equiv="refresh" content="0; url={target}"></noscript>
+</head>
+<body><a href="{target}">Trimly</a></body>
+</html>
+"""
+
+
 def main():
     strict = "--strict" in sys.argv
     english = load("en")
@@ -553,13 +574,15 @@ def main():
             for p in problems:
                 print(f"    {p}")
 
-        root = "../" if folder else ""
-        out = OUT / folder if folder else OUT
+        asset_root = "../next/" if folder else "next/"
+        out = OUT / folder
+        legacy = ASSETS / folder
         out.mkdir(parents=True, exist_ok=True)
-        site_js = f'\n    <script defer src="{root}{versioned("sections.js")}"></script>'
-        home_js = f'\n    <script defer src="{root}{versioned("hero.js")}"></script>{site_js}'
+        legacy.mkdir(parents=True, exist_ok=True)
+        site_js = f'\n    <script defer src="{asset_root}{versioned("sections.js")}"></script>'
+        home_js = f'\n    <script defer src="{asset_root}{versioned("hero.js")}"></script>{site_js}'
         pages = {
-            "index.html": (s["home"]["title"], s["home"]["description"], home_body(s, root, previews), home_js),
+            "index.html": (s["home"]["title"], s["home"]["description"], home_body(s, asset_root, previews), home_js),
             "support.html": (s["support"]["title"], s["support"]["description"], support_body(s), site_js),
             "changelog.html": (s["changelog"]["title"], s["changelog"]["description"], changelog_body(s), site_js),
             "privacy.html": (s["privacyPage"]["title"], s["privacyPage"]["description"], privacy_body(s), site_js),
@@ -567,7 +590,8 @@ def main():
         }
         for page, (title, description, body, page_scripts) in pages.items():
             (out / page).write_text(document(s, folder, page, title, description, body, page_scripts))
-        print(f"[{code}] wrote {len(pages)} pages to {out.relative_to(SRC.parent)}/")
+            (legacy / page).write_text(legacy_redirect(folder, page))
+        print(f"[{code}] wrote {len(pages)} pages to /{folder}")
 
     if strict and failed:
         sys.exit(1)

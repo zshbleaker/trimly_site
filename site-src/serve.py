@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Local preview server with auto-rebuild and live reload.
 
-Watches site-src and the source images and rebuilds into next/ on change.
+Watches site-src and the source images and rebuilds the published pages on change.
 Also watches next/*.css and next/*.js so direct asset edits refresh the browser.
 Every HTML response gets a tiny poll script; /__preview reports the current
 generation so the page reloads when something changes.
 
-    python3 site-src/serve.py [port]     # default 8743 → http://localhost:8743/next/
+    python3 site-src/serve.py [port]     # default 8743 → http://localhost:8743/
 """
 import json
 import subprocess
@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "site-src"
-OUT = ROOT / "next"
+ASSETS = ROOT / "next"
 BUILD = SRC / "build.py"
 
 RELOAD_JS = """<script>(function(){
@@ -62,8 +62,8 @@ def _sig(paths):
 def src_fingerprint():
     paths = list(SRC.glob("templates/**/*"))
     paths += list(SRC.glob("i18n/**/*"))
-    paths += list(OUT.glob("img/shots/*.webp")) + list(OUT.glob("img/moment-*.webp"))
-    paths += list(OUT.glob("img/log/*.webp"))
+    paths += list(ASSETS.glob("img/shots/*.webp")) + list(ASSETS.glob("img/moment-*.webp"))
+    paths += list(ASSETS.glob("img/log/*.webp"))
     for name in ("shots.json", "build.py"):
         p = SRC / name
         if p.exists():
@@ -72,7 +72,7 @@ def src_fingerprint():
 
 
 def asset_fingerprint():
-    return _sig(list(OUT.glob("*.css")) + list(OUT.glob("*.js")))
+    return _sig(list(ASSETS.glob("*.css")) + list(ASSETS.glob("*.js")))
 
 
 def bump(reason):
@@ -162,7 +162,7 @@ class PreviewHandler(SimpleHTTPRequestHandler):
         super().do_GET()
 
     def send_head(self):
-        """Inject the live-reload poll into HTML pages under next/."""
+        """Inject the live-reload poll into HTML pages in the preview."""
         path = Path(self.translate_path(self.path))
         if path.is_dir():
             for name in ("index.html", "index.htm"):
@@ -172,10 +172,10 @@ class PreviewHandler(SimpleHTTPRequestHandler):
                     break
         try:
             resolved = path.resolve()
-            under_out = resolved.is_relative_to(OUT.resolve())
+            under_root = resolved.is_relative_to(ROOT)
         except OSError:
-            under_out = False
-        if path.suffix == ".html" and under_out and path.is_file():
+            under_root = False
+        if path.suffix == ".html" and under_root and path.is_file():
             try:
                 data = path.read_bytes()
             except OSError:
@@ -204,6 +204,6 @@ if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8743
     threading.Thread(target=watch_loop, daemon=True).start()
     handler = partial(PreviewHandler, directory=str(ROOT))
-    print(f"Serving {ROOT} at http://localhost:{port}/next/", flush=True)
+    print(f"Serving {ROOT} at http://localhost:{port}/", flush=True)
     print("Watching site-src/ for rebuild + next/*.{css,js} for reload", flush=True)
     ThreadingHTTPServer(("", port), handler).serve_forever()
