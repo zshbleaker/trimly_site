@@ -66,8 +66,9 @@ HERO_WIDTHS = (160, 240, 320, 480, 600)
 HERO_SIZES = "(max-width: 860px) calc(42vw - 16px), (max-width: 1276px) calc(20vw - 16px), 232px"
 LOG_GRID_SIZES = "(max-width: 768px) 28vw, (max-width: 1280px) 15vw, 190px"
 LOG_GRID_SIZE = 6
-SHOT_WIDTHS = (256, 384, 640, 960, 1440, 2160)
+SHOT_WIDTHS = (256, 384, 640, 960)
 PHONE_WIDTHS = (192, 320, 480, 640)
+SHOT_PREVIEW_QUALITY = 70
 SHOT_SIZES = {
     "phone": "clamp(138px, (100svh - 420px) * 0.46, 202px)",
     "ipad": "min(78vw, clamp(300px, 100svh - 420px, 440px) * 1.3)",
@@ -84,9 +85,9 @@ def versioned(name):
 
 # ---------- Responsive images ----------
 
-def build_previews(source, widths):
+def build_previews(source, widths, *, quality=82):
     data = source.read_bytes()
-    options = {"quality": 82, "method": 4}
+    options = {"quality": quality, "method": 4}
     digest = hashlib.sha256(data + repr(options).encode()).hexdigest()[:12]
     with Image.open(BytesIO(data)) as original:
         variants = {
@@ -230,7 +231,7 @@ def head(s, folder, page, title, description, root, scripts=""):
 <html lang="{s["meta"]["htmlLang"]}" dir="{s["meta"]["dir"]}">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <title>{title}</title>
     <meta name="description" content="{html.escape(description)}">
@@ -552,10 +553,10 @@ def main():
         source = SHOT_DIR / f"{name}.webp"
         if source.is_file():
             widths = PHONE_WIDTHS if spec.get("kind") == "phone" else SHOT_WIDTHS
-            previews[name] = build_previews(source, widths)
+            previews[name] = build_previews(source, widths, quality=SHOT_PREVIEW_QUALITY)
             dark = SHOT_DIR / f"{name}-dark.webp"
             if dark.is_file():
-                previews[dark.stem] = build_previews(dark, widths)
+                previews[dark.stem] = build_previews(dark, widths, quality=SHOT_PREVIEW_QUALITY)
 
     for code, folder, _, _ in LANGS:
         problems = []

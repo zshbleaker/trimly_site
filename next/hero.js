@@ -50,6 +50,8 @@
     // Film strip
     for (let i = 1; i <= STRIP_FRAMES; i++) {
         const img = document.createElement('img');
+        img.loading = 'lazy';
+        img.fetchPriority = 'low';
         img.src = `${strip.dataset.base || 'img/'}strip-${String(i).padStart(2, '0')}.webp`;
         img.alt = '';
         img.decoding = 'async';

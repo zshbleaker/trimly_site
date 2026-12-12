@@ -218,20 +218,38 @@
     if (!dialog) {
         return;
     }
-    const image = dialog.querySelector('img');
+    let image = dialog.querySelector('img');
     const nav = dialog.querySelector('[data-preview-nav]');
     const position = dialog.querySelector('[data-preview-position]');
     const darkMode = matchMedia('(prefers-color-scheme: dark)');
     let shots = [];
     let current = 0;
     let opener;
+    let detailRequest = 0;
 
     const show = index => {
         current = (index + shots.length) % shots.length;
         const shot = shots[current];
+        const request = ++detailRequest;
         image.alt = shot.alt;
+        if (shot.complete && shot.naturalWidth) {
+            image.src = shot.currentSrc;
+        } else {
+            image.removeAttribute('src');
+        }
         const darkSource = shot.closest('picture')?.querySelector('source[data-full-src]');
-        image.src = (darkMode.matches && darkSource?.dataset.fullSrc) || shot.dataset.fullSrc;
+        const detail = new Image();
+        detail.alt = shot.alt;
+        detail.draggable = false;
+        detail.src = (darkMode.matches && darkSource?.dataset.fullSrc) || shot.dataset.fullSrc;
+        detail.decode().then(() => {
+            if (dialog.open && request === detailRequest) {
+                image.replaceWith(detail);
+                image = detail;
+            }
+        }, () => {
+            // Keep the thumbnail visible if the original cannot be loaded.
+        });
         position.textContent = `${current + 1} / ${shots.length}`;
     };
 

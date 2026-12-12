@@ -140,7 +140,8 @@
     --bar-lip: rgba(255, 255, 255, 0.9);
 
     --grain-opacity: 0.16;
-    --page-x: clamp(16px, 4vw, 48px);
+    --safe-top: env(safe-area-inset-top, 0px);
+    --page-x: max(clamp(16px, 4vw, 48px), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
     --max-w: 1180px;
     --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
@@ -248,7 +249,10 @@
     --type: "Geeza Pro", var(--font);
 }
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+    scroll-padding-block-start: var(--safe-top);
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* Linen: the app's stage tile at its own density (384 px drawn at 2x), lit by the stage light
@@ -399,20 +403,35 @@ a { color: inherit; }
 /* ---------- Nav ---------- */
 
 .nav {
+    --nav-padding: 7px;
     position: sticky;
     top: 0;
     z-index: 20;
     display: flex;
     align-items: center;
     gap: 24px;
-    padding: 7px var(--page-x);
+    padding: calc(var(--nav-padding) + var(--safe-top)) var(--page-x) var(--nav-padding);
     /* The apple.com global bar of 2008–2012: an opaque brushed-grey gradient with a white top
        lip and a crisp edge. No blur — frosted glass arrived with iOS 7. */
-    background: linear-gradient(180deg, var(--bar-top), var(--bar-low));
+    /* Paint behind the iPhone status bar while keeping the controls below it. */
+    background-color: var(--bar-top);
+    background-image: linear-gradient(180deg, var(--bar-top) var(--safe-top), var(--bar-low));
     border-block-end: 1px solid var(--bar-edge);
     box-shadow: 0 1px 0 var(--bar-lip) inset, 0 1px 3px rgba(16, 20, 28, 0.14);
 }
 
+@media (hover: none) and (pointer: coarse) {
+    .nav::before {
+        /* Safari can paint scrolled content above the sticky bar even with a zero inset. */
+        content: "";
+        position: absolute;
+        inset-inline: 0;
+        inset-block-end: 100%;
+        block-size: max(5rem, var(--safe-top));
+        background-color: var(--bar-top);
+        pointer-events: none;
+    }
+}
 
 .brand {
     display: flex;
@@ -3039,12 +3058,17 @@ main:not(.page)::before {
 }
 .shot-open:focus-visible { outline: 3px solid var(--aqua-mid); outline-offset: -3px; }
 .shot-preview {
+    --preview-padding: clamp(12px, 3vw, 32px);
     width: 100%;
     height: 100dvh;
     max-width: none;
     max-height: none;
     margin: auto;
-    padding: clamp(12px, 3vw, 32px);
+    padding:
+        max(var(--preview-padding), var(--safe-top))
+        max(var(--preview-padding), env(safe-area-inset-right, 0px))
+        max(var(--preview-padding), env(safe-area-inset-bottom, 0px))
+        max(var(--preview-padding), env(safe-area-inset-left, 0px));
     border: 0;
     background: transparent;
     color: #fff;
@@ -3213,7 +3237,7 @@ html:has(:is(.more, .shot-preview)[open]) { overflow: hidden; }
 
 /* Use the desktop columns to keep the demos and their context in view together. */
 @media (min-width: 861px) {
-    .nav { padding-block: 8px; }
+    .nav { --nav-padding: 8px; }
 
     .hero { padding-block: clamp(26px, 4svh, 50px) clamp(22px, 3svh, 40px); }
     .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(24px, 3vw, 44px); }
