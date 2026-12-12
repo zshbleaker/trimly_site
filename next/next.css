@@ -139,7 +139,6 @@
     --bar-edge: #a9adb3;
     --bar-lip: rgba(255, 255, 255, 0.9);
 
-    --grain-opacity: 0.16;
     --safe-top: env(safe-area-inset-top, 0px);
     --page-x: max(clamp(16px, 4vw, 48px), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
     --max-w: 1180px;
@@ -222,7 +221,6 @@
         --bar-low: #2e3035;
         --bar-edge: #141518;
         --bar-lip: rgba(255, 255, 255, 0.07);
-        --grain-opacity: 0.2;
     }
 }
 
@@ -257,8 +255,7 @@ html {
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-/* Linen: the app's stage tile at its own density (384 px drawn at 2x), lit by the stage light
-   below, with a little film grain over everything. */
+/* Linen: the app's stage tile at its own density (384 px drawn at 2x), lit by the stage light. */
 body {
     position: relative;
     font-family: var(--font);
@@ -266,7 +263,6 @@ body {
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
     line-height: 1.55;
-    overflow-x: clip;
 }
 
 /* EditorStageBackground: a soft centre lift through the middle third, then an edge falloff
@@ -280,17 +276,6 @@ body::before {
     background:
         radial-gradient(circle min(62vw, 62vh) at 50% 50%, var(--stage-lift), var(--stage-lift-2) 50%, transparent),
         radial-gradient(circle farthest-corner at 50% 50%, transparent 38%, var(--vignette-1) 58%, var(--vignette-2) 80%, var(--vignette-3));
-}
-
-body::after {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: 100;
-    pointer-events: none;
-    background:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .21 0 0 0 0 .24 1.6 0 0 0 -.62'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    opacity: var(--grain-opacity);
 }
 
 img { display: block; max-width: 100%; }
@@ -558,25 +543,12 @@ a { color: inherit; }
     box-shadow: 0 1px 3px rgba(0, 20, 60, 0.4) inset;
 }
 
-/* Grid paper from the app icon continues softly through the whole page. */
+/* Tile the grid with the page so scrolling does not need a page-height mask. */
 main:not(.page) {
-    position: relative;
-    isolation: isolate;
-}
-
-main:not(.page)::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background-image:
-        linear-gradient(var(--grid) 1px, transparent 1px),
-        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-    background-size: 28px 28px;
-    background-position: center top;
-    mask-image: linear-gradient(to bottom, #000 0, #000 45vh, rgba(0, 0, 0, 0.4) 120vh);
-    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 45vh, rgba(0, 0, 0, 0.4) 120vh);
-    pointer-events: none;
+    --page-grid: color-mix(in srgb, var(--grid) 40%, transparent);
+    background:
+        linear-gradient(var(--page-grid) 1px, transparent 1px) center top / 28px 28px,
+        linear-gradient(90deg, var(--page-grid) 1px, transparent 1px) center top / 28px 28px;
 }
 
 /* ---------- Hero ---------- */
@@ -709,7 +681,6 @@ main:not(.page)::before {
     box-shadow: var(--print-shadow);
     transform: rotate(calc(var(--r, 0) * 1deg));
     transform-origin: center;
-    will-change: transform, opacity;
 }
 .hero-armed .print:not(.is-landed) { opacity: 0; }
 
@@ -835,9 +806,11 @@ main:not(.page)::before {
         radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0) 40%),
         radial-gradient(circle, #ff6b5c, #c3271a);
     box-shadow: 0 0 8px rgba(255, 80, 60, 0.8);
-    animation: rec-blink 1.4s steps(1) infinite;
 }
-@keyframes rec-blink { 50% { opacity: 0.25; box-shadow: none; } }
+@media (prefers-reduced-motion: no-preference) {
+    .hero.is-playing .rec-name::before { animation: rec-blink 1.4s steps(1) infinite; }
+}
+@keyframes rec-blink { 50% { opacity: 0.25; } }
 .rec-meta { font-family: var(--mono); font-size: 10.5px; color: var(--bay-ink-2); padding-inline-start: 16px; }
 
 /* Timecode on a green fluorescent display */
@@ -1664,7 +1637,6 @@ main:not(.page)::before {
 }
 @media (prefers-reduced-motion: reduce) {
     .wf-library-tile img:last-child, .wf-library-grade { transition: none; }
-    .rec-name::before { animation: none; }
 }
 
 /* Every device: a small drawing of each one, joined by the playhead */
@@ -2048,7 +2020,6 @@ main:not(.page)::before {
     border-radius: 12px;
     overflow-x: auto;
     overscroll-behavior-x: contain;
-    -webkit-overflow-scrolling: touch;
     background: linear-gradient(180deg, #24272c, #1b1d21);
     box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), 0 18px 40px rgba(20, 20, 20, 0.25);
     color: #e8e6e1;

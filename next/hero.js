@@ -20,7 +20,6 @@ const init = () => {
     const HOLD_FOR_STILL_MS = 320; // the shutter press
 
     const recorder = hero.querySelector('.recorder');
-    const track = hero.querySelector('[data-track]');
     const strip = hero.querySelector('[data-strip]');
     const wave = hero.querySelector('[data-wave]');
     const playhead = hero.querySelector('[data-playhead]');
@@ -88,7 +87,10 @@ const init = () => {
         return `${h}:${pad(m)}:${pad(s)}.${pad(cs)}`;
     };
 
+    let playheadPosition;
     const setPlayhead = p => {
+        if (p === playheadPosition) return;
+        playheadPosition = p;
         playhead.style.setProperty('--p', p.toFixed(4));
         tc.textContent = formatTimecode(p);
     };
@@ -106,6 +108,7 @@ const init = () => {
             r.el.classList.add('is-marked');
         });
         prints.forEach(p => p.classList.add('is-landed'));
+        still?.classList.remove('is-flash');
         still?.classList.add('is-taken');
         setPlayhead(END_P);
         count.textContent = String(ranges.length);
@@ -141,22 +144,35 @@ const init = () => {
     };
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (reducedMotion.matches) {
+        showFinalState();
+        return;
+    }
 
     let raf = 0;
-    let active = true;
-    cleanup = () => { active = false; cancelAnimationFrame(raf); };
-    const run = () => {
-        if (!active) return;
+    let startTimer = 0;
+    let started = false;
+    const stop = () => {
+        clearTimeout(startTimer);
+        startTimer = 0;
         cancelAnimationFrame(raf);
+        raf = 0;
+        hero.classList.remove('is-playing');
+    };
+    const cancelPrintAnimations = () => {
+        prints.forEach(print => print.getAnimations().forEach(animation => animation.cancel()));
+    };
+    const run = () => {
+        stop();
+        started = true;
+        hero.classList.add('is-playing');
         replay.hidden = true;
         ranges.forEach(r => {
             r.el.classList.remove('is-marking', 'is-marked');
             r.el.style.removeProperty('--e');
         });
-        prints.forEach(p => {
-            p.getAnimations().forEach(a => a.cancel());
-            p.classList.remove('is-landed');
-        });
+        cancelPrintAnimations();
+        prints.forEach(p => p.classList.remove('is-landed'));
         count.textContent = '0';
         if (live) {
             live.textContent = '0';
@@ -167,6 +183,8 @@ const init = () => {
         let p = 0;
         let last = performance.now();
         let holdUntil = 0;
+        let flashUntil = 0;
+        let pillResetAt = 0;
         let landed = 0;
         let stillTaken = !still;
 
@@ -180,26 +198,31 @@ const init = () => {
             }
             setPlayhead(p);
 
+            if (flashUntil && now >= flashUntil) {
+                still.classList.remove('is-flash');
+                flashUntil = 0;
+            }
+            if (pillResetAt && now >= pillResetAt) {
+                setPill(label.scrubbing, null);
+                pillResetAt = 0;
+            }
             if (!stillTaken && p >= stillP) {
                 stillTaken = true;
                 still.classList.add('is-taken', 'is-flash');
-                setTimeout(() => still.classList.remove('is-flash'), 700);
+                flashUntil = now + 700;
                 if (live) {
                     live.textContent = '1';
                 }
                 setPill(label.live, 'marking');
                 holdUntil = now + HOLD_FOR_STILL_MS;
-                setTimeout(() => {
-                    if (p < END_P && !ranges.some(r => r.el.classList.contains('is-marking'))) {
-                        setPill(label.scrubbing, null);
-                    }
-                }, 1100);
+                pillResetAt = now + 1100;
             }
 
             ranges.forEach((r, i) => {
                 if (p >= r.a && !r.el.classList.contains('is-marking') && !r.el.classList.contains('is-marked')) {
                     r.el.classList.add('is-marking');
                     setPill(label.markStart, 'marking');
+                    pillResetAt = 0;
                 }
                 if (r.el.classList.contains('is-marking')) {
                     r.el.style.setProperty('--e', Math.min(p, r.b).toFixed(4));
@@ -211,18 +234,15 @@ const init = () => {
                     count.textContent = String(landed);
                     setPill(label.markEnd, 'marking');
                     holdUntil = now + HOLD_AFTER_MARK_MS;
+                    pillResetAt = now + 700;
                     land(i);
-                    setTimeout(() => {
-                        if (landed === i + 1 && p < END_P) {
-                            setPill(label.scrubbing, null);
-                        }
-                    }, 700);
                 }
             });
 
             if (p < END_P) {
                 raf = requestAnimationFrame(tick);
             } else {
+                stop();
                 setPill(label.saved, 'saved');
                 replay.hidden = false;
             }
@@ -231,25 +251,28 @@ const init = () => {
     };
 
     replay.addEventListener('click', run);
-
-    if (reducedMotion.matches) {
-        showFinalState();
-        return;
-    }
-
     hero.classList.add('hero-armed');
     setPlayhead(0);
 
-    const start = () => setTimeout(run, 80);
-    const io = new IntersectionObserver(entries => {
-        if (entries.some(e => e.isIntersecting)) {
-            io.disconnect();
-            start();
+    const io = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) {
+            if (!started && !startTimer) startTimer = setTimeout(run, 80);
+            return;
         }
-    }, { threshold: 0.12 });
-    io.observe(hero);
-    const stop = cleanup;
-    cleanup = () => { stop(); io.disconnect(); };
+        // Keep the finished desk visible on return, with replay available.
+        if (raf) {
+            showFinalState();
+            replay.hidden = false;
+        }
+        stop();
+        cancelPrintAnimations();
+    });
+    io.observe(recorder);
+    cleanup = () => {
+        io.disconnect();
+        stop();
+        cancelPrintAnimations();
+    };
 };
 document.addEventListener('trimly:before-language-change', () => cleanup());
 document.addEventListener('trimly:language-change', init);
