@@ -3111,7 +3111,19 @@ main:not(.page)::before {
 .gal-toolbar { display: flex; align-items: center; gap: 16px; margin-block-end: 14px; }
 .gal-toolbar .gal-nav { flex: none; margin: 0; }
 .gal-toolbar .gal-dots { display: none; }
-.gal-tabs { flex: 1; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-block: 4px; }
+.gal-tabs {
+    --fade-left: #000;
+    --fade-right: #000;
+    flex: 1;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 8px 4px 12px;
+    mask-image: linear-gradient(to right, var(--fade-left), #000 20px, #000 calc(100% - 20px), var(--fade-right));
+}
+.gal-tabs.has-overflow-left { --fade-left: transparent; }
+.gal-tabs.has-overflow-right { --fade-right: transparent; }
 .gal-tabs::-webkit-scrollbar { display: none; }
 .gal-tabs button { flex: none; }
 

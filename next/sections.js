@@ -69,6 +69,14 @@ const init = () => {
         let current = -1;
         let requested = -1;
 
+        const updateTabEdges = () => {
+            if (!tabsBox || !tabs.length) return;
+            const box = tabsBox.getBoundingClientRect();
+            const bounds = tabs.map(tab => tab.getBoundingClientRect());
+            tabsBox.classList.toggle('has-overflow-left', bounds.some(tab => tab.left < box.left - tolerance));
+            tabsBox.classList.toggle('has-overflow-right', bounds.some(tab => tab.right > box.right + tolerance));
+        };
+
         const dots = slides.map((slide, i) => {
             const b = document.createElement('button');
             b.type = 'button';
@@ -98,8 +106,8 @@ const init = () => {
             if (tabsBox && tabs[best]) {
                 const box = tabsBox.getBoundingClientRect();
                 const tab = tabs[best].getBoundingClientRect();
-                const shift = tab.left < box.left ? tab.left - box.left :
-                    tab.right > box.right ? tab.right - box.right : 0;
+                const shift = tab.left < box.left + 20 ? tab.left - box.left - 20 :
+                    tab.right > box.right - 20 ? tab.right - box.right + 20 : 0;
                 if (shift) tabsBox.scrollBy({ left: shift, behavior: behavior() });
             }
         };
@@ -121,6 +129,7 @@ const init = () => {
             if (next) next.disabled = !positions.at(-1) || selected >= slides.length - 1;
         };
         const refresh = () => {
+            updateTabEdges();
             direction = getComputedStyle(track).direction === 'rtl' ? -1 : 1;
             const bounds = slides.map(slide => slide.getBoundingClientRect());
             const start = direction === 1 ? bounds[0].left : bounds[0].right;
@@ -161,6 +170,10 @@ const init = () => {
         const resizeObserver = new ResizeObserver(refresh);
         cleanups.push(() => resizeObserver.disconnect());
         resizeObserver.observe(track);
+        if (tabsBox) {
+            resizeObserver.observe(tabsBox);
+            tabsBox.addEventListener('scroll', updateTabEdges, { passive: true });
+        }
         slides.forEach(slide => resizeObserver.observe(slide));
 
         // Arrow keys while focus is inside the gallery.
