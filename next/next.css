@@ -774,7 +774,6 @@ main:not(.page) {
 
 .recorder {
     position: relative;
-    -webkit-box-reflect: below 4px linear-gradient(transparent 80%, rgba(255, 255, 255, 0.16));
     max-width: var(--max-w);
     margin: clamp(28px, 4vw, 48px) auto 0;
     padding: 18px 20px 12px;
@@ -791,9 +790,7 @@ main:not(.page) {
     box-shadow:
         0 1px 0 rgba(255, 255, 255, 0.12) inset,
         0 -1px 0 rgba(0, 0, 0, 0.5) inset,
-        0 0 0 1px rgba(0, 0, 0, 0.35),
-        0 2px 4px rgba(16, 19, 26, 0.2),
-        0 26px 60px rgba(16, 19, 26, 0.25);
+        0 0 0 1px rgba(0, 0, 0, 0.35);
 }
 
 .rec-head {
