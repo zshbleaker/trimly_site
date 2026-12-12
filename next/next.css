@@ -2284,6 +2284,13 @@ main:not(.page) {
         linear-gradient(180deg, var(--pane), var(--pane-shade));
     box-shadow: var(--card-shadow);
 }
+@media (prefers-color-scheme: dark) {
+    .contact-card {
+        background:
+            linear-gradient(150deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0) 40%),
+            linear-gradient(180deg, var(--pane), var(--pane-shade));
+    }
+}
 .contact-card::before {
     content: "";
     position: absolute;
