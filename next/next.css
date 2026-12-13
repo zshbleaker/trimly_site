@@ -255,11 +255,16 @@ html {
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-/* Linen: the app's stage tile at its own density (384 px drawn at 2x), lit by the stage light. */
+/* Stage: grid paper over the app's linen tile (384 px drawn at 2x), lit by the stage light.
+   The grid lives on body — not only on main — so the mobile Safari override below cannot drop it. */
 body {
     position: relative;
     font-family: var(--font);
-    background: var(--linen) 0 0 / 192px 192px repeat, var(--paper);
+    background:
+        linear-gradient(var(--grid) 1px, transparent 1px) center top / 28px 28px,
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px) center top / 28px 28px,
+        var(--linen) 0 0 / 192px 192px repeat,
+        var(--paper);
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
     line-height: 1.55;
@@ -287,8 +292,10 @@ body::before {
     body {
         /* Clip page overflow without becoming the sticky header's scroll container. */
         overflow-x: clip;
-        /* Paint the lighting with the linen so it scrolls under Safari's bottom toolbar. */
+        /* Paint grid + lighting with the linen so it scrolls under Safari's bottom toolbar. */
         background:
+            linear-gradient(var(--grid) 1px, transparent 1px) center top / 28px 28px,
+            linear-gradient(90deg, var(--grid) 1px, transparent 1px) center top / 28px 28px,
             linear-gradient(90deg, var(--vignette-2), var(--stage-lift-2) 40% 60%, var(--vignette-2)),
             var(--linen) 0 0 / 192px 192px repeat,
             var(--paper);
@@ -559,13 +566,6 @@ a { color: inherit; }
     filter: none;
     background: linear-gradient(180deg, var(--btn-low), var(--btn-top));
     box-shadow: 0 1px 3px rgba(0, 20, 60, 0.4) inset;
-}
-
-/* Tile the grid with the page so scrolling does not need a page-height mask. */
-main:not(.page) {
-    background:
-        linear-gradient(var(--grid) 1px, transparent 1px) center top / 28px 28px,
-        linear-gradient(90deg, var(--grid) 1px, transparent 1px) center top / 28px 28px;
 }
 
 /* ---------- Hero ---------- */
