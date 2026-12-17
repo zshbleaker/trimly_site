@@ -26,6 +26,7 @@
 | `spherical-stabilize` | 局部 | 360° 全景（滑动卡片） | Trimly · 火山口取景，防抖和地平线锁定开关均已开启 |
 | `spherical-grade` | 局部 | 360° 全景（滑动卡片） | Trimly · 整球输出菜单中的 7,680 × 3,840 分辨率 |
 | `spherical-quicklook` | 16:9 | 360° 全景（滑动卡片） | Mac 访达 · 按空格快速查看 `.insv` 原片，调到最大视场角，保留底部播放控件，画面不含人脸 |
+| `spherical-vision` | 16:9 | 360° 全景（滑动卡片） | Apple Vision Pro · 沉浸式全屏播放 360° 视频，悬浮控制条露出「退出全屏」、播放、进度和缩放 |
 | `devices-duo` | 16:10 | 多设备（滑动卡片） | iPhone Duo · Trimly 编辑器的专属布局 |
 | `devices-ipad` | 16:10 | 多设备（滑动卡片） | iPad 外接键盘和显示器 · Trimly 编辑器 |
 | `devices-tv` | 16:9 | 多设备（滑动卡片） | Apple TV · Trimly 的 tvOS 界面 |

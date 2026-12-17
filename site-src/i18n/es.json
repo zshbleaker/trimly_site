@@ -179,6 +179,17 @@
       ],
       "moreLabel": "Privacidad y dispositivos compatibles"
     },
+    "marks": {
+      "label": "Momentos marcados",
+      "h2": "Márcalo al momento.<br>Encuéntralo después.",
+      "copy": "Mientras la cámara graba, toca tu muñeca. Trimly guarda la hora y, al importar la grabación, cada marca aparece como una bandera en su línea de tiempo, así sabes por dónde empezar.",
+      "points": [
+        "En el Apple Watch, usa una complicación de esfera, un widget de la Pila inteligente o el Centro de control. En el Apple Watch Ultra, puedes asignarlo al botón de acción.",
+        "En iPhone, asigna Marcar momento al botón de acción o ejecútalo desde Atajos.",
+        "Las marcas del botón HiLight de GoPro o del botón de momentos destacados de DJI aparecen en la misma línea de tiempo.",
+        "Las marcas se sincronizan entre tus dispositivos por iCloud."
+      ]
+    },
     "log": {
       "label": "Log",
       "h2": "Grabar en Log nunca fue<br>tan cómodo",
@@ -205,13 +216,15 @@
         "El video 360° puede ser un verdadero quebradero de cabeza. Fotos no abre los archivos originales, así que tienes que pasar primero por la app del fabricante. Los videos ocupan muchísimo y esas apps suelen estar llenas de funciones complejas que nunca vas a usar.",
         "Trimly abre los archivos originales directamente desde la tarjeta de la cámara; solo tienes que arrastrar para cambiar el punto de vista. Elige el ángulo que más te guste y expórtalo como un video normal a Fotos.",
         "También puedes usar el mando del Apple TV para ver en Trimly, en tvOS, videos 360° guardados en ubicaciones de red.",
+        "En Apple Vision Pro, elige Pantalla completa para quedar rodeado por tu vídeo 360°, pellizca para hacer zoom y arrastra para girar.",
         "Trimly también exporta los formatos propietarios de cada fabricante al formato panorámico 360° estándar del sector, para que puedas verlos en otros reproductores de vídeo o en Vision Pro."
       ],
       "points": [
         "Amplía el campo de visión hasta 300°. Mantén un ángulo fijo o graba un movimiento de cámara para cada clip.",
         "Activa la estabilización y el bloqueo del horizonte con los datos del giroscopio de la cámara.",
         "Exporta la esfera completa en hasta 8K si el archivo es compatible, o reencuadra el vídeo para exportarlo en plano.",
-        "En el Mac, pulsa Espacio en el Finder para previsualizar archivos 360° originales con sus miniaturas"
+        "En el Mac, pulsa Espacio en el Finder para previsualizar archivos 360° originales con sus miniaturas",
+        "En Apple Vision Pro, pasa a pantalla completa y vive tu vídeo 360° a tu alrededor: pellizca para hacer zoom y arrastra para girar."
       ],
       "summary": "Abre los archivos 360° originales directamente, arrastra para elegir el ángulo y exporta un vídeo normal a Fotos, sin tener que abrir a cada paso la pesada app del fabricante."
     },
@@ -248,7 +261,7 @@
     "devices": {
       "label": "Multidispositivo",
       "h2": "Funciona de maravilla en todos tus dispositivos",
-      "copy": "Marca unos cuantos clips en el móvil durante el camino de regreso, afínalos en tu escritorio al llegar y ponlos por la noche en el Apple TV del salón para verlos en familia. iCloud solo sincroniza tu historial de edición y nunca sube los videos, así que cualquier dispositivo con acceso al mismo archivo puede continuar al instante.",
+      "copy": "Marca unos cuantos clips en el móvil durante el camino de regreso, afínalos en tu escritorio al llegar y ponlos por la noche en el Apple TV del salón para verlos en familia. iCloud solo sincroniza tu historial de edición y nunca sube los videos, así que cualquier dispositivo con acceso al mismo archivo puede continuar al instante. El Apple Watch marca el momento mientras grabas, y Apple Vision Pro te rodea con tu material 360°.",
       "widget": "Retoma proyectos recientes desde los widgets de la pantalla de inicio",
       "points": [
         "Interfaz optimizada para iPhone Duo",
@@ -318,7 +331,7 @@
     "pricing": {
       "label": "Precio",
       "h2": "Paga una vez.<br>Disfrútalo para siempre.",
-      "copy": "Trimly se descarga gratis e incluye una prueba completa sin cobros automáticos al terminar. Si te encaja, un único pago desbloquea todas las funciones de forma permanente, sin renovaciones mensuales que vigilar. Una sola compra cubre iPhone, iPad, Mac y Apple TV.",
+      "copy": "Trimly se descarga gratis e incluye una prueba completa sin cobros automáticos al terminar. Si te encaja, un único pago desbloquea todas las funciones de forma permanente, sin renovaciones mensuales que vigilar. Una sola compra cubre iPhone, iPad, Mac, Apple TV y Apple Vision Pro.",
       "tiers": [
         {
           "name": "Vista previa gratuita",
@@ -365,11 +378,11 @@
         "items": [
           {
             "q": "¿En qué dispositivos funciona Trimly?",
-            "a": "<p>En iPhone con iOS&nbsp;26 o posterior, iPad con iPadOS&nbsp;26 o posterior, Mac con chip de Apple y macOS&nbsp;26 o posterior, y Apple&nbsp;TV con tvOS&nbsp;26 o posterior.</p>"
+            "a": "<p>En iPhone con iOS&nbsp;26 o posterior, iPad con iPadOS&nbsp;26 o posterior, Mac con chip de Apple y macOS&nbsp;26 o posterior, y Apple&nbsp;TV con tvOS&nbsp;26 o posterior.</p><p>Apple Vision Pro con visionOS&nbsp;26 o posterior también ejecuta Trimly. La app de Trimly para Apple Watch requiere watchOS&nbsp;26 o posterior.</p>"
           },
           {
             "q": "¿Cuánto cuesta Trimly?",
-            "a": "<p>A partir de la versión 2.0, Trimly se descarga gratis. Tienes 7 días de prueba completa sin cobros automáticos al terminar. Después, un pago único de $4.99 desbloquea la versión completa para siempre, sin suscripciones. Una compra cubre iPhone, iPad, Mac y Apple&nbsp;TV.</p>"
+            "a": "<p>A partir de la versión 2.0, Trimly se descarga gratis. Tienes 7 días de prueba completa sin cobros automáticos al terminar. Después, un pago único de $4.99 desbloquea la versión completa para siempre, sin suscripciones. Una compra cubre iPhone, iPad, Mac, Apple&nbsp;TV y Apple Vision Pro.</p>"
           },
           {
             "q": "¿Qué puedo hacer sin pagar?",
@@ -418,6 +431,10 @@
           {
             "q": "¿Qué puede buscar Encontrar clips?",
             "a": "<p>Lo que se dijo (y, una vez transcrito, buscar por tema), sonidos como risas o música, personas y animales, texto en pantalla, momentos destacados y el ritmo de la música. También aparecen las marcas que pusiste al grabar en cámaras GoPro y DJI. Todo el análisis se hace en el dispositivo; algunas funciones requieren un dispositivo compatible con Apple Intelligence.</p>"
+          },
+          {
+            "q": "¿Cómo marco momentos mientras grabo?",
+            "a": "<p>En el Apple Watch, abre Trimly una vez para terminar la introducción y añade la complicación, el widget de la Pila inteligente o el control Marcar momento; en el Apple Watch Ultra puedes asignar el control al botón de acción. En iPhone, asigna Marcar momento al botón de acción o ejecútalo en Atajos.</p><p>Al importar la grabación, cada marca aparece como una bandera en su línea de tiempo, junto con las marcas HiLight de GoPro y las de momentos destacados de DJI. Si el reloj de la cámara iba mal, corrígelo en Hora de grabación. Sincronizar las marcas con otros dispositivos requiere la versión completa y la sincronización de iCloud.</p>"
           }
         ]
       },
@@ -493,7 +510,7 @@
         "items": [
           {
             "q": "¿Qué sincroniza iCloud?",
-            "a": "<p>Tus clips, etiquetas, demás registros de edición y tu biblioteca de LUTs. Los videos no se suben nunca.</p>"
+            "a": "<p>Tus clips, etiquetas, demás registros de edición y tu biblioteca de LUTs. Los videos no se suben nunca.</p><p>Los momentos marcados (la hora a la que pulsaste Marcar momento) también se sincronizan.</p>"
           },
           {
             "q": "¿Puedo empezar en un dispositivo y seguir en otro?",
@@ -552,6 +569,24 @@
     "whatsNew": "Novedades",
     "bugFixes": "Correcciones de errores",
     "releases": [
+      {
+        "version": "2.1",
+        "date": "dic 2026",
+        "headline": "Momentos marcados y Apple Vision Pro",
+        "new": [
+          "Marca momentos mientras grabas, desde el Apple Watch, el Centro de control o Atajos, y verás cada uno como una bandera en la línea de tiempo del vídeo",
+          "Nueva app para Apple Watch con complicación de esfera y widget de la Pila inteligente, además de compatibilidad con el botón de acción del Apple Watch Ultra",
+          "Las marcas HiLight de GoPro y las de momentos destacados de DJI aparecen junto a las tuyas, y las marcas se sincronizan entre tus dispositivos con iCloud",
+          "Trimly ya funciona en Apple Vision Pro, con reproducción inmersiva a pantalla completa para vídeo 360°",
+          "Elige en Ajustes cuánto saltan los botones de retroceso y avance, de 1 a 60 segundos"
+        ],
+        "fixes": [
+          "Las fotos HDR se exportan con una base SDR y un mapa de ganancia que coinciden con el aspecto del vídeo en Trimly",
+          "Los clips exportados conservan el modelo de objetivo y la distancia focal",
+          "Corregida la restauración de compras",
+          "Mejoras de interfaz, correcciones y mayor estabilidad"
+        ]
+      },
       {
         "version": "2.0",
         "date": "dic 2026",
@@ -979,11 +1014,11 @@
         "p": "El procesado y el análisis ocurren en local."
       },
       {
-        "h": "iCloud solo sincroniza ediciones",
+        "h": "iCloud solo sincroniza ediciones y marcas",
         "p": "Los videos nunca se suben."
       }
     ],
-    "intro": "Trimly procesa todo tu material en el propio dispositivo, por lo que tus archivos permanecen en tu iPhone, iPad, Mac o Apple&nbsp;TV. Las ediciones y los LUTs pueden sincronizarse entre tus dispositivos mediante iCloud, pero los archivos de video nunca se suben. Aquí tienes, en palabras claras, qué significa esto para tu privacidad.",
+    "intro": "Trimly procesa todo tu material en el propio dispositivo, por lo que tus archivos permanecen en tu iPhone, iPad, Mac, Apple&nbsp;TV o Apple Vision Pro. Las ediciones, los LUTs y los momentos marcados pueden sincronizarse entre tus dispositivos mediante iCloud, pero los archivos de video nunca se suben. Aquí tienes, en palabras claras, qué significa esto para tu privacidad.",
     "sections": [
       {
         "h": "Sin recopilación de datos",
@@ -991,7 +1026,7 @@
       },
       {
         "h": "Sincronización con iCloud",
-        "p": "Trimly no tiene servidores propios. Al activar iCloud, tus ediciones y LUTs se sincronizan entre tus dispositivos a través de tu propio iCloud, sujetos a los términos y la política de privacidad de iCloud de Apple. Los archivos de video y audio nunca se suben ni se sincronizan mediante iCloud."
+        "p": "Trimly no tiene servidores propios. Al activar iCloud, tus ediciones, LUTs y momentos marcados se sincronizan entre tus dispositivos a través de tu propio iCloud, sujetos a los términos y la política de privacidad de iCloud de Apple. Un momento marcado solo registra la hora a la que pulsaste Marcar momento, y las marcas hechas en el Apple Watch pasan primero a tu iPhone. Los archivos de video y audio nunca se suben ni se sincronizan mediante iCloud."
       },
       {
         "h": "Espacios de trabajo compartidos",
@@ -1033,7 +1068,7 @@
     "sections": [
       {
         "h": "Marcas comerciales de terceros",
-        "p": "Apple, Apple Log, iPhone, iPad, Mac y Apple TV son marcas comerciales de Apple Inc. GoPro es una marca comercial de GoPro, Inc. DJI es una marca comercial de SZ DJI Technology Co., Ltd. Insta360 es una marca comercial de Arashi Vision Inc. Todas las marcas pertenecen a sus respectivos propietarios."
+        "p": "Apple, Apple Log, iPhone, iPad, Mac, Apple TV, Apple Watch y Apple Vision Pro son marcas comerciales de Apple Inc. GoPro es una marca comercial de GoPro, Inc. DJI es una marca comercial de SZ DJI Technology Co., Ltd. Insta360 es una marca comercial de Arashi Vision Inc. Todas las marcas pertenecen a sus respectivos propietarios."
       },
       {
         "h": "Desarrollo independiente",
@@ -1066,6 +1101,7 @@
     "spherical-stabilize": "Estabilización y bloqueo de horizonte activados junto a una vista amplia del cráter",
     "spherical-grade": "Menú de salida de 360° con resolución de 7.680 × 3.840",
     "spherical-quicklook": "Vista ultra gran angular de un cráter en llamas en un archivo .insv original abierto en Vista Rápida del Finder, con controles de reproducción en la parte inferior",
+    "spherical-vision": "Reproducción inmersiva a pantalla completa de un vídeo 360° en Apple Vision Pro, con una barra flotante de controles: salir de pantalla completa, reproducir, línea de tiempo y zoom",
     "devices-tv": "Trimly en Apple TV con un vídeo de 360°, la línea de tiempo y los controles de clips",
     "devices-duo": "Interfaz optimizada para iPhone Duo",
     "devices-widget": "Tres tamaños de widgets de Trimly en la pantalla de inicio del iPad con proyectos recientes",

@@ -95,6 +95,10 @@
         "ratio": "16/9",
         "spec": "Mac 访达 · 选中 .insv 全景原片后按空格打开快速查看，将视场角调到最大，横向裁切并保留底部播放控件，画面不含人脸"
     },
+    "spherical-vision": {
+        "ratio": "16/9",
+        "spec": "Apple Vision Pro · 沉浸式全屏播放 360° 视频，悬浮控制条露出「退出全屏」、播放、进度和缩放"
+    },
     "devices-duo": {
         "ratio": "16/10",
         "spec": "iPhone Duo · Trimly 编辑器的专属布局"

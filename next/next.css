@@ -1145,6 +1145,7 @@ a { color: inherit; }
 #photos { --c: var(--clip-1); }
 #rolling { --c: var(--clip-3); }
 #find { --c: var(--clip-3); }
+#marks { --c: var(--clip-2); }
 #log { --c: var(--clip-2); }
 #spherical { --c: var(--clip-1); }
 #devices { --c: var(--clip-3); }
@@ -1652,7 +1653,7 @@ a { color: inherit; }
 }
 
 /* Every device: a small drawing of each one, joined by the playhead */
-.wf-devices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.wf-devices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .wf-devices > div {
     display: flex;
     flex-direction: column;
@@ -1688,6 +1689,8 @@ a { color: inherit; }
 .wf-devices > div:nth-child(2) { --w: 54px; --h: 68px; --rad: 7px; --c: var(--clip-2); }
 .wf-devices > div:nth-child(3) { --w: 84px; --h: 54px; --rad: 5px; --c: var(--clip-3); }
 .wf-devices > div:nth-child(4) { --w: 96px; --h: 56px; --rad: 4px; --c: var(--playhead-deep); }
+.wf-devices > div:nth-child(5) { --w: 40px; --h: 48px; --rad: 12px; --c: var(--clip-2); }
+.wf-devices > div:nth-child(6) { --w: 92px; --h: 40px; --rad: 20px; --c: var(--clip-1); }
 .wf-devices > div:nth-child(3)::before { border-width: 3px 3px 5px; border-radius: 6px 6px 2px 2px; }
 /* Mac keyboard deck and the TV's stand */
 .wf-devices > div:nth-child(3)::after {
@@ -1706,6 +1709,90 @@ a { color: inherit; }
     margin-left: -15px;
     border-radius: 2px;
     background: linear-gradient(180deg, #3a3a3c, #1c1c1e);
+}
+/* Moment marks: a recording's film strip in the dark bay, a pushpin flag planted at each mark */
+.wf-flags { margin-block: 14px 26px; }
+.wf-flags-well {
+    position: relative;
+    height: 112px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, var(--bay-top, #2c2f34), var(--bay));
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4) inset, 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+.wf-flags-film {
+    position: absolute;
+    inset-inline: 12px;
+    top: 38px;
+    display: flex;
+    gap: 2px;
+    height: 46px;
+    padding-block: 6px;
+    border-radius: 4px;
+    overflow: hidden;
+    background:
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0 5px, transparent 5px 11px) 0 1px / 100% 3px no-repeat,
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0 5px, transparent 5px 11px) 0 calc(100% - 1px) / 100% 3px no-repeat,
+        #141517;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.1) inset, 0 3px 6px rgba(0, 0, 0, 0.55);
+}
+.wf-flags-film img {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(0.85) brightness(0.92) sepia(0.08);
+}
+.wf-flags i {
+    --f: var(--playhead);
+    position: absolute;
+    left: var(--x);
+    top: 12px;
+    bottom: 28px;
+    width: 3px;
+    margin-left: -1.5px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #f6f7f9, #a1a6ae 55%, #5b5f66);
+    filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.55));
+}
+/* The cloth: glossy enamel, swallow-tailed */
+.wf-flags i::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 3px;
+    width: 26px;
+    height: 17px;
+    background:
+        linear-gradient(165deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0) 52%),
+        linear-gradient(180deg, color-mix(in srgb, var(--f) 100%, #fff 10%), color-mix(in srgb, var(--f) 72%, #000));
+    clip-path: polygon(0 0, 100% 0, 80% 50%, 100% 100%, 0 100%);
+}
+/* Pin head where the pole meets the film */
+.wf-flags i::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -4px;
+    width: 11px;
+    height: 7px;
+    margin-left: -5.5px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at 40% 30%, #fff, #b4b9c1 45%, #5b5f66);
+}
+/* Timecode label stuck under the pin */
+.wf-flags i b {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-top: 9px;
+    padding: 0 6px;
+    transform: translateX(-50%);
+    border-radius: 3px;
+    background: var(--print);
+    color: var(--print-ink);
+    font: 600 10px/15px var(--type);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
 }
 .wf-devices small { display: block; font-weight: 400; color: var(--ink-3); font-family: var(--hand); font-size: 16px; }
 
@@ -1832,6 +1919,8 @@ a { color: inherit; }
     .wf-devices > div:nth-child(3)::after { top: 47px; width: 60px; height: 5px; margin-left: -30px; }
     .wf-devices > div:nth-child(4) { --w: 54px; --h: 34px; --rad: 3px; }
     .wf-devices > div:nth-child(4)::after { top: 49px; width: 20px; height: 4px; margin-left: -10px; }
+    .wf-devices > div:nth-child(5) { --w: 26px; --h: 32px; --rad: 8px; }
+    .wf-devices > div:nth-child(6) { --w: 54px; --h: 24px; --rad: 12px; }
 }
 @media (max-width: 520px) {
     .wf-visual:not(.wf-library) { padding: 18px 16px; }

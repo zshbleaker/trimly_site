@@ -256,6 +256,36 @@
                 </dialog>
             </section>
 
+            <!-- 06b · MOMENT MARKS: tap on the wrist while recording; each mark is a flag on the imported video's timeline -->
+            <section class="wf" id="marks">
+                <div class="wf-label">{{home.marks.label}}</div>
+                <h2>{{home.marks.h2}}</h2>
+                <p class="wf-copy">{{home.marks.copy}}</p>
+                <div class="wf-flags" aria-hidden="true" dir="ltr">
+                    <div class="wf-flags-well">
+                        <div class="wf-flags-film">
+                            <img src="{{root}}img/strip-03.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-07.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-11.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-14.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-16.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-18.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-05.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-09.webp" alt="" width="224" height="126" loading="lazy">
+                        </div>
+                        <i style="--x:13%"><b>00:12:40</b></i>
+                        <i style="--x:38%"><b>00:31:05</b></i>
+                        <i style="--x:61%; --f:var(--clip-3)"><b>00:47:52</b></i>
+                        <i style="--x:86%"><b>01:08:19</b></i>
+                    </div>
+                </div>
+                <ul class="wf-points">
+                    {{#each home.marks.points}}
+                    <li>{{this}}</li>
+                    {{/each}}
+                </ul>
+            </section>
+
             <!-- 07 · LOG: LUT written back to Photos — the library demo up top, then one detail per slide -->
             <section class="wf" id="log">
                 <div class="wf-label">{{home.log.label}}</div>
@@ -334,6 +364,10 @@
                             <div class="gal-media">{{shot:spherical-quicklook}}</div>
                             <p class="gal-cap">{{home.spherical.points.3}}</p>
                         </article>
+                        <article class="gal-slide">
+                            <div class="gal-media">{{shot:spherical-vision}}</div>
+                            <p class="gal-cap">{{home.spherical.points.4}}</p>
+                        </article>
                     </div>
                     {{galleryNav}}
                 </div>
@@ -378,6 +412,8 @@
                     <div>iPad</div>
                     <div>Mac</div>
                     <div>Apple TV</div>
+                    <div>Apple Watch</div>
+                    <div>Vision Pro</div>
                 </div>
                 <div class="gal" data-gallery>
                     <div class="gal-track" data-gal-track>

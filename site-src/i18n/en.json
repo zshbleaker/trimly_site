@@ -179,6 +179,17 @@
       ],
       "moreLabel": "Privacy & device requirements"
     },
+    "marks": {
+      "label": "Moment marks",
+      "h2": "Mark it as it happens.<br>Find it later.",
+      "copy": "While the camera rolls, tap your wrist. Trimly remembers the time, and once you import the recording, each mark is a flag on its timeline, so you know where to start.",
+      "points": [
+        "On Apple Watch, use a watch face complication, a Smart Stack widget, or Control Center. On Apple Watch Ultra, assign it to the Action button.",
+        "On iPhone, assign Mark Moment to the Action button, or run it from Shortcuts.",
+        "Marks from a GoPro HiLight or DJI highlight button land on the same timeline.",
+        "Marks sync across your devices over iCloud."
+      ]
+    },
     "log": {
       "label": "Log",
       "h2": "Log has never been<br>this effortless",
@@ -205,13 +216,15 @@
         "360° video can be a real headache. Photos can’t open the original files, so you have to use the camera maker’s app first. The footage is huge, and those apps are often packed with complicated features you’ll never use.",
         "Trimly opens original files straight from the camera card; just drag to look around. Find the angle you like and export it as a regular video to Photos.",
         "You can also use the Apple TV remote to watch 360° videos from network locations in Trimly on tvOS.",
+        "On Apple Vision Pro, choose Full Screen to be surrounded by your 360° video, pinch to zoom, and drag to turn.",
         "Trimly can also export each maker’s proprietary format to the industry-standard 360° format, ready to watch in third-party video players or on Vision Pro."
       ],
       "points": [
         "Open the view up to 300°. Hold a fixed angle or record a camera move for each clip.",
         "Turn on stabilization and horizon lock using the camera’s own gyro data.",
         "Export the whole sphere at up to 8K when supported, or reframe the footage as a flat video.",
-        "On Mac, press Space in Finder to preview raw 360° files, with proper thumbnails too"
+        "On Mac, press Space in Finder to preview raw 360° files, with proper thumbnails too",
+        "On Apple Vision Pro, go full screen and watch your 360° video all around you: pinch to zoom, drag to turn."
       ],
       "summary": "Open raw 360° files directly, drag to find your angle, and export a regular video to Photos without having to constantly open bloated vendor apps."
     },
@@ -248,7 +261,7 @@
     "devices": {
       "label": "Multi-device",
       "h2": "Great on every device",
-      "copy": "Mark a few clips on your phone on the ride home, refine them at your desk, and play them for the family on Apple TV in the living room. iCloud only syncs your edit history (the video itself is never uploaded), so any other device that can reach the same file picks right up.",
+      "copy": "Mark a few clips on your phone on the ride home, refine them at your desk, and play them for the family on Apple TV in the living room. iCloud only syncs your edit history (the video itself is never uploaded), so any other device that can reach the same file picks right up. Apple Watch marks the moment while you shoot, and Apple Vision Pro puts your 360° footage all around you.",
       "widget": "Pick up recent projects from the Home Screen with widgets",
       "points": [
         "A layout tuned for iPhone Duo",
@@ -318,7 +331,7 @@
     "pricing": {
       "label": "Pricing",
       "h2": "Pay once.<br>Yours for good.",
-      "copy": "Trimly is free to download with a full trial, and nothing is charged automatically when it ends. If it clicks for you, pay once to unlock everything permanently with no monthly renewals to worry about. One purchase covers iPhone, iPad, Mac, and Apple TV.",
+      "copy": "Trimly is free to download with a full trial, and nothing is charged automatically when it ends. If it clicks for you, pay once to unlock everything permanently with no monthly renewals to worry about. One purchase covers iPhone, iPad, Mac, Apple TV, and Apple Vision Pro.",
       "tiers": [
         {
           "name": "Free preview",
@@ -365,11 +378,11 @@
         "items": [
           {
             "q": "Which devices does Trimly run on?",
-            "a": "<p>iPhone with iOS&nbsp;26 or later, iPad with iPadOS&nbsp;26 or later, Mac with Apple silicon and macOS&nbsp;26 or later, and Apple&nbsp;TV with tvOS&nbsp;26 or later.</p>"
+            "a": "<p>iPhone with iOS&nbsp;26 or later, iPad with iPadOS&nbsp;26 or later, Mac with Apple silicon and macOS&nbsp;26 or later, and Apple&nbsp;TV with tvOS&nbsp;26 or later.</p><p>Apple Vision Pro with visionOS&nbsp;26 or later runs Trimly too. The Trimly app for Apple Watch needs watchOS&nbsp;26 or later.</p>"
           },
           {
             "q": "How is Trimly priced?",
-            "a": "<p>Starting with 2.0, Trimly is free to download. You get a 7-day full trial with no automatic charge when it ends. After that, pay $4.99 once to unlock the full version for good, with no subscription. One purchase covers iPhone, iPad, Mac, and Apple&nbsp;TV.</p>"
+            "a": "<p>Starting with 2.0, Trimly is free to download. You get a 7-day full trial with no automatic charge when it ends. After that, pay $4.99 once to unlock the full version for good, with no subscription. One purchase covers iPhone, iPad, Mac, Apple&nbsp;TV, and Apple Vision Pro.</p>"
           },
           {
             "q": "What can I do without paying?",
@@ -418,6 +431,10 @@
           {
             "q": "What can Find Clips find?",
             "a": "<p>Spoken words (and once transcribed, you can search by topic), sounds like laughter and music, people and animals, on-screen text, highlights, and music beats. Markers added while recording on GoPro and DJI cameras show up too. All analysis runs locally on your device; some features require a device that supports Apple Intelligence.</p>"
+          },
+          {
+            "q": "How do I mark moments while I’m recording?",
+            "a": "<p>On Apple Watch, open Trimly once to finish the introduction, then add the complication, Smart Stack widget, or Mark Moment control; on Apple Watch Ultra, you can assign the control to the Action button. On iPhone, assign Mark Moment to the Action button, or run it from Shortcuts.</p><p>After you import the recording, each mark appears as a flag on its timeline. GoPro HiLight and DJI highlight marks appear there too. If the camera clock was wrong, fix it in Capture Time. Syncing marks to other devices requires the full version and iCloud sync.</p>"
           }
         ]
       },
@@ -493,7 +510,7 @@
         "items": [
           {
             "q": "What does iCloud sync?",
-            "a": "<p>Clips, labels, other edit records, and your LUT library. Videos themselves are never uploaded.</p>"
+            "a": "<p>Clips, labels, other edit records, and your LUT library. Videos themselves are never uploaded.</p><p>Moment marks (the times you pressed Mark Moment) sync too.</p>"
           },
           {
             "q": "Can I start on one device and continue on another?",
@@ -552,6 +569,24 @@
     "whatsNew": "What&rsquo;s New",
     "bugFixes": "Bug Fixes",
     "releases": [
+      {
+        "version": "2.1",
+        "date": "Dec 2026",
+        "headline": "Moment marks and Apple Vision Pro",
+        "new": [
+          "Mark moments while you record, from Apple Watch, Control Center, or Shortcuts, and see each one as a flag on the video’s timeline",
+          "New Apple Watch app with a watch face complication and Smart Stack widget, plus Action button support on Apple Watch Ultra",
+          "GoPro HiLight and DJI highlight marks now appear alongside your own marks, and marks sync across your devices with iCloud",
+          "Trimly now runs on Apple Vision Pro, with full-screen immersive playback for 360° video",
+          "Choose how far the back and forward buttons jump, from 1 to 60 seconds, in Settings"
+        ],
+        "fixes": [
+          "HDR stills now export with an SDR base and a gain map that match how the video looks in Trimly",
+          "Exported clips keep their lens model and focal length",
+          "Fixed restoring purchases",
+          "UI refinements, bug fixes, and stability improvements"
+        ]
+      },
       {
         "version": "2.0",
         "date": "Dec 2026",
@@ -979,11 +1014,11 @@
         "p": "Processing and analysis happen on your device."
       },
       {
-        "h": "iCloud syncs edits only",
+        "h": "iCloud syncs edits and marks",
         "p": "Videos are never uploaded."
       }
     ],
-    "intro": "Trimly processes all media on your device, keeping your footage on your iPhone, iPad, Mac, or Apple&nbsp;TV. Edits and LUTs can sync across your devices via iCloud; video files are never uploaded. Here’s what that means for your privacy in plain language.",
+    "intro": "Trimly processes all media on your device, keeping your footage on your iPhone, iPad, Mac, Apple&nbsp;TV, or Apple Vision Pro. Edits, LUTs, and moment marks can sync across your devices via iCloud; video files are never uploaded. Here’s what that means for your privacy in plain language.",
     "sections": [
       {
         "h": "No data collection",
@@ -991,7 +1026,7 @@
       },
       {
         "h": "iCloud sync",
-        "p": "Trimly has no servers of its own. With iCloud enabled, edits and LUTs sync between your devices via your own iCloud under Apple’s iCloud terms and privacy policy. Video and audio files are never uploaded or synced via iCloud."
+        "p": "Trimly has no servers of its own. With iCloud enabled, edits, LUTs, and moment marks sync between your devices via your own iCloud under Apple’s iCloud terms and privacy policy. A moment mark records only the time you pressed Mark Moment, and marks made on Apple Watch are passed to your iPhone first. Video and audio files are never uploaded or synced via iCloud."
       },
       {
         "h": "Shared workspaces",
@@ -1033,7 +1068,7 @@
     "sections": [
       {
         "h": "Third-party trademarks",
-        "p": "Apple, Apple Log, iPhone, iPad, Mac, and Apple TV are trademarks of Apple Inc. GoPro is a trademark of GoPro, Inc. DJI is a trademark of SZ DJI Technology Co., Ltd. Insta360 is a trademark of Arashi Vision Inc. All trademarks belong to their respective owners."
+        "p": "Apple, Apple Log, iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro are trademarks of Apple Inc. GoPro is a trademark of GoPro, Inc. DJI is a trademark of SZ DJI Technology Co., Ltd. Insta360 is a trademark of Arashi Vision Inc. All trademarks belong to their respective owners."
       },
       {
         "h": "Independent development",
@@ -1066,6 +1101,7 @@
     "spherical-stabilize": "Stabilization and Horizon Lock enabled over a wide view of the crater",
     "spherical-grade": "The 360° output menu with 7,680 × 3,840 resolution",
     "spherical-quicklook": "An ultra-wide view of the fiery crater from an original .insv file in Finder Quick Look, with playback controls below",
+    "spherical-vision": "Full-screen immersive playback of a 360° video on Apple Vision Pro, with a floating control bar: Exit Full Screen, play, timeline, and zoom",
     "devices-tv": "Trimly on Apple TV showing a 360° video, timeline, and clip controls",
     "devices-duo": "A layout tuned for iPhone Duo",
     "devices-widget": "Three sizes of Trimly widgets on the iPad Home Screen showing recent projects",
