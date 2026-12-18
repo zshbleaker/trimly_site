@@ -263,6 +263,7 @@
       "h2": "모든 기기에서 편리하게",
       "copy": "귀갓길에 스마트폰으로 몇 개 표시해 두고, 집에 돌아와 책상 앞 Mac에서 세밀하게 다듬은 뒤, 저녁엔 거실 Apple TV로 가족들과 함께 감상하세요. iCloud는 편집 기록만 동기화하고 영상 자체는 절대 업로드하지 않으므로, 같은 파일에 접근할 수 있는 다른 기기라면 어디서든 곧바로 이어서 작업할 수 있습니다. 촬영 중에는 Apple Watch로 순간을 표시하고, Apple Vision Pro에서는 360° 영상이 사방을 감쌉니다.",
       "widget": "홈 화면 위젯에서 최근 프로젝트를 빠르게 이어서 편집",
+      "watch": "손목만 들어 보면 워치 페이스에서 오늘 표시한 순간의 수를 바로 확인",
       "points": [
         "iPhone Duo에 맞춰 레이아웃을 세밀하게 최적화",
         "iPad에 맞게 설계하고 외장 키보드와 디스플레이도 완벽하게 지원",
@@ -1105,6 +1106,7 @@
     "devices-tv": "Apple TV의 Trimly에서 360° 동영상, 타임라인 및 클립 제어 화면",
     "devices-duo": "iPhone Duo에 맞춰 레이아웃을 세밀하게 최적화",
     "devices-widget": "최근 프로젝트를 보여 주는 iPad 홈 화면의 세 가지 크기 Trimly 위젯",
+    "devices-watch": "Apple Watch 페이스의 Trimly 컴플리케이션에 오늘 표시한 순간 3개와 마지막 표시 시각이 나타난 모습",
     "devices-ipad": "iPad에 맞게 설계하고 외장 키보드와 디스플레이도 완벽하게 지원",
     "sticker-video": "Trimly 동영상 속 피사체",
     "sticker-message": "동영상 속 피사체로 만든 iMessage 스티커"

@@ -2618,6 +2618,9 @@ a { color: inherit; }
     width: calc(var(--shot-height) * (var(--selected-ratio)));
     height: var(--shot-height);
 }
+/* Apple Watch face: the capture is a plain square, so round it like the device. */
+.gal-media-watch > .shot:not(.shot-empty) { border-radius: 16%; overflow: hidden; }
+.gal-media-watch:has(> .shot:not(.shot-empty)) { border-radius: 16%; }
 .gal-media-sticker:has(> .shot:not(.shot-empty)) {
     display: flex;
     gap: 8px;

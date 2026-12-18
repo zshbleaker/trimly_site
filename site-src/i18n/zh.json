@@ -263,6 +263,7 @@
       "h2": "全平台都好用",
       "copy": "回家路上用手机先标几段，到家坐到电脑前接着精修，晚上在客厅的 Apple TV 上放给家人看。iCloud 只同步你的编辑记录，视频本身绝不上传，所以另一台设备只要能访问到同一个文件就能接着做。拍摄时用 Apple Watch 标记精彩瞬间，回头在 Apple Vision Pro 上让 360° 素材环绕在你身边。",
       "widget": "通过主屏幕小组件，快速回到最近编辑的项目",
+      "watch": "抬手一瞥，表盘上就能看到今天用 Apple Watch 标了几个时刻",
       "points": [
         "针对 iPhone Duo 深度优化布局",
         "为 iPad 专门设计，完美支持外接键盘与显示器",
@@ -1105,6 +1106,7 @@
     "devices-tv": "Apple TV 上的 Trimly，显示 360° 视频、时间线和片段控制",
     "devices-duo": "针对 iPhone Duo 深度优化布局",
     "devices-widget": "iPad 主屏幕上三种尺寸的 Trimly 小组件，显示最近编辑的项目",
+    "devices-watch": "Apple Watch 表盘上的 Trimly 复杂功能，显示今天已标记 3 个时刻和最近一次标记的时间",
     "devices-ipad": "为 iPad 专门设计，完美支持外接键盘与显示器",
     "sticker-video": "Trimly 视频中的主体",
     "sticker-message": "视频主体制成的 iMessage 贴纸"

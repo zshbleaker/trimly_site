@@ -111,6 +111,10 @@
         "ratio": "2/1",
         "spec": "iPad · 主屏幕上的 Trimly 小组件，显示不同尺寸的最近编辑项目"
     },
+    "devices-watch": {
+        "ratio": "374/446",
+        "spec": "Apple Watch · 表盘上的 Trimly 复杂功能，显示今天已标记的时刻数"
+    },
     "devices-tv": {
         "ratio": "16/9",
         "spec": "Apple TV · Trimly 的 tvOS 界面"
