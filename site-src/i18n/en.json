@@ -180,15 +180,36 @@
       "moreLabel": "Privacy & device requirements"
     },
     "marks": {
-      "label": "Moment marks",
-      "h2": "Mark it as it happens.<br>Find it later.",
-      "copy": "While the camera rolls, tap your wrist. Trimly remembers the time, and once you import the recording, each mark is a flag on its timeline, so you know where to start.",
-      "points": [
-        "On Apple Watch, use a watch face complication, a Smart Stack widget, or Control Center. On Apple Watch Ultra, assign it to the Action button.",
-        "On iPhone, assign Mark Moment to the Action button, or run it from Shortcuts.",
-        "Marks from a GoPro HiLight or DJI highlight button land on the same timeline.",
-        "Marks sync across your devices over iCloud."
-      ]
+      "label": "Same moment",
+      "h2": "One moment,<br>Every angle",
+      "copy": "The action camera is rolling, you snap a photo on your phone, you tap your watch. Different devices and different files, but the same moment in real life. Trimly treats that time as the thread between them: open one video and follow it to the rest.",
+      "items": [
+        {
+          "h": "Your photos fall into place",
+          "p": "Photos you take while a camera is rolling can appear on that video’s timeline; tap one to see it. If the original has no location, a nearby photo can suggest one for you to confirm."
+        },
+        {
+          "h": "So do the moments you marked",
+          "p": "Open Trimly on Apple Watch, tap a control on iPhone, or press your camera’s highlight button. Each one is a flag on the video’s timeline."
+        },
+        {
+          "h": "See the other angles",
+          "p": "Choose Other Angles from a clip’s menu to see which videos in the same workspace were recording then, and jump to that very second. Videos your friends added to a shared workspace are listed too."
+        }
+      ],
+      "p": [
+        "All of this rests on the capture time each device records, so the better the clocks, the closer the match. If a camera’s clock was wrong, correct it once in Capture Time; if it recorded no time zone, you can choose one there.",
+        "Photos on the timeline are off by default. Turn on Photos Taken While Recording in Marks and allow access to Photos. They’re only a reference: they aren’t imported or synced.",
+        "Other Angles finds and jumps; it isn’t multicam editing, and it’s available on iPhone, iPad and Mac. For a GoPro recording split into chapters, import the earlier chapters too.",
+        "Ways to mark: on Apple Watch, a watch face complication, a Smart Stack widget or a control, and the Action button on Apple Watch Ultra; on iPhone, assign Mark Moment to the Action button or run it from Shortcuts. GoPro HiLight and DJI highlight marks land on the same timeline. Syncing marks between devices over iCloud requires the full version."
+      ],
+      "ui": {
+        "when": "1 Oct 2025, 14:32:07",
+        "photo": "You took a photo at this moment.",
+        "anglesTitle": "Other Angles",
+        "startsLater": "Starts 00:04 later",
+        "alt": "The Trimly timeline with a mark and a phone photo on it, next to the Other Angles list for the same clip"
+      }
     },
     "log": {
       "label": "Log",
@@ -431,11 +452,19 @@
           },
           {
             "q": "What can Find Clips find?",
-            "a": "<p>Spoken words (and once transcribed, you can search by topic), sounds like laughter and music, people and animals, on-screen text, highlights, and music beats. Markers added while recording on GoPro and DJI cameras show up too. All analysis runs locally on your device; some features require a device that supports Apple Intelligence.</p>"
+            "a": "<p>Spoken words (and once transcribed, you can search by topic), sounds like laughter and music, people and animals, on-screen text, highlights, and music beats. Markers added while recording on GoPro and DJI cameras don’t need it; they appear on the timeline by themselves. All analysis runs locally on your device; some features require a device that supports Apple Intelligence.</p>"
           },
           {
             "q": "How do I mark moments while I’m recording?",
             "a": "<p>On Apple Watch, open Trimly once to finish the introduction, then add the complication, Smart Stack widget, or Mark Moment control; on Apple Watch Ultra, you can assign the control to the Action button. On iPhone, assign Mark Moment to the Action button, or run it from Shortcuts.</p><p>After you import the recording, each mark appears as a flag on its timeline. GoPro HiLight and DJI highlight marks appear there too. If the camera clock was wrong, fix it in Capture Time. Syncing marks to other devices requires the full version and iCloud sync.</p>"
+          },
+          {
+            "q": "How do I show my phone photos on the timeline?",
+            "a": "<p>Turn on Photos Taken While Recording in Marks and allow access to Photos. Photos taken on your devices during the recording then appear as lighter marks; screenshots and pictures saved from others are filtered out.</p>"
+          },
+          {
+            "q": "Why can’t Other Angles find a video, or why is it off by a bit?",
+            "a": "<p>Both videos need to be in the same workspace and carry a capture time. Check each camera’s time in Capture Time. For GoPro chapters, import the earlier ones too. A video just imported with the command line or Shortcuts is checked once you’ve opened it in Trimly.</p>"
           }
         ]
       },
@@ -1031,11 +1060,11 @@
       },
       {
         "h": "Shared workspaces",
-        "p": "If you share a workspace with others, its edit records (which files were imported, filenames and durations, clips, labels, etc.) are shared via iCloud with the people you invite, and their changes sync back to you. The videos themselves are never shared. You can stop sharing at any time, and the default library cannot be shared."
+        "p": "If you share a workspace with others, its edit records (which files were imported, filenames, durations and capture times, clips, labels, locations you’ve confirmed, etc.) are shared via iCloud with the people you invite, and their changes sync back to you. The videos themselves are never shared. You can stop sharing at any time, and the default library cannot be shared."
       },
       {
         "h": "Files & Photos access",
-        "p": "When you open media from Files, external storage, a network share, or Photos, Trimly only reads it for editing and export. Trimly accesses Photos only with your permission, to open the media you select, save your exported clips, and write LUT grades back to Photos videos when you ask."
+        "p": "When you open media from Files, external storage, a network share, or Photos, Trimly only reads it for editing and export. Trimly accesses Photos only with your permission, to open the media you select, save your exported clips, and write LUT grades back to Photos videos when you ask. If you turn on Photos Taken While Recording, it also reads photos taken during your recordings, on your device, to show them on the timeline and suggest a location."
       },
       {
         "h": "Network shares",
