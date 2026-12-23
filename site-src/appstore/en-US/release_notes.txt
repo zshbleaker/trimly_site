@@ -1,14 +1,9 @@
-Trimly 2.0: 360° video, shared workspaces, and a new way to buy
+Trimly 2.1.1: Default playback speed and better SMB
 
 What’s New
-• Free to download with a 7-day full trial, then pay once to unlock everything for good. No subscription, no automatic charge
-• Bought Trimly during 1.x? You get the full version automatically, at no extra cost
-• 360° video: open raw files from DJI, Insta360 and GoPro cameras, look around, stabilize, and export a framed view or the full sphere
-• Quick Look previews and Finder thumbnails for raw 360° files on Mac
-• Photos Project extension on Mac: batch-apply LUTs and grab stills or Live Photos without leaving Photos
-• Shared workspaces: invite friends over iCloud and sort a trip’s footage together, with edits syncing in real time
-• Redesigned main interface on Mac and iPad
-• Trimly now requires iOS, iPadOS, macOS or tvOS 26 or later
+• Improved Apple Watch widgets and Control Center controls
+• Choose your default playback speed
 
 Bug Fixes
+• Greatly improved SMB connection quality
 • UI refinements, bug fixes and stability improvements

@@ -600,6 +600,19 @@
     "bugFixes": "Correcciones de errores",
     "releases": [
       {
+        "version": "2.1.1",
+        "date": "dic 2026",
+        "headline": "Velocidad de reproducción predeterminada y mejor SMB",
+        "new": [
+          "Mejora de los widgets del Apple Watch y de los controles del Centro de control",
+          "Elige tu velocidad de reproducción predeterminada"
+        ],
+        "fixes": [
+          "Gran mejora de la calidad de conexión SMB",
+          "Mejoras de interfaz, correcciones y mayor estabilidad"
+        ]
+      },
+      {
         "version": "2.1",
         "date": "dic 2026",
         "headline": "Momentos marcados y Apple Vision Pro",

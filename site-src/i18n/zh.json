@@ -600,6 +600,19 @@
     "bugFixes": "问题修复",
     "releases": [
       {
+        "version": "2.1.1",
+        "date": "2026 年 12 月",
+        "headline": "默认播放速度与更稳的 SMB",
+        "new": [
+          "改进了 Apple Watch 小组件和控制中心控件",
+          "可选择默认播放速度"
+        ],
+        "fixes": [
+          "大幅提升 SMB 连接质量",
+          "UI 改进、问题修复与稳定性提升"
+        ]
+      },
+      {
         "version": "2.1",
         "date": "2026 年 12 月",
         "headline": "标记时刻，以及 Apple Vision Pro",
