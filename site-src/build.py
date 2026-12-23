@@ -21,6 +21,7 @@ tags is not.
 import hashlib
 import html
 import json
+import math
 import re
 import sys
 from io import BytesIO
@@ -375,6 +376,20 @@ def log_grid(root, previews):
     return "\n                        ".join(tiles)
 
 
+def marks_wave():
+    """The Same moment diagram's waveform: the hero's recipe (next/hero.js), louder at each clip."""
+    bars, count, seed = [], 90, 7
+    for i in range(count):
+        x = i / (count - 1)
+        seed = seed * 16807 % 2147483647
+        h = 0.12 + seed / 2147483647 * 0.28
+        for center in (0.10, 0.33, 0.56, 0.72):
+            seed = seed * 16807 % 2147483647
+            h += 0.7 * math.exp(-((x - center) ** 2) / 0.0012) * (0.75 + seed / 2147483647 * 0.25)
+        bars.append(f'<i style="--h:{min(1, h):.3f}"></i>')
+    return "".join(bars)
+
+
 def home_body(s, root, previews):
     template = (SRC / "templates" / "index.html").read_text()
     template = expand_each(template, s)
@@ -382,6 +397,7 @@ def home_body(s, root, previews):
     template = HERO_IMAGE.sub(lambda m: responsive_img(previews[m.group(1)], root, "", HERO_SIZES), template)
     extra = {"root": root, "store": STORE, "appleLogo": APPLE_LOGO, "supportHref": "support.html",
              "logGrid": log_grid(root, previews),
+             "marksWave": marks_wave(),
              "logLibraryCount": s["home"]["log"]["libraryCount"].replace("{count}", str(LOG_GRID_SIZE))}
     c = s["common"]
     extra["galleryNav"] = (

@@ -262,46 +262,64 @@
                 <h2>{{home.marks.h2}}</h2>
                 <p class="wf-copy">{{home.marks.copy}}</p>
                 <div class="wf-app" role="img" aria-label="{{home.marks.ui.alt}}">
-                    <div class="wf-app-panel wf-app-timeline" dir="ltr">
-                        <div class="wf-app-pop">
-                            <img src="{{root}}img/moment-zebra.webp" alt="" width="600" height="400" loading="lazy">
-                            <b dir="auto">{{home.marks.ui.when}}</b>
-                            <span dir="auto">{{home.marks.ui.photo}}</span>
-                        </div>
-                        <div class="wf-app-arrow"></div>
-                        <div class="wf-app-track">
-                            <div class="wf-app-film">
-                                    <img src="{{root}}img/strip-03.webp" alt="" width="224" height="126" loading="lazy">
-                                    <img src="{{root}}img/strip-05.webp" alt="" width="224" height="126" loading="lazy">
-                                    <img src="{{root}}img/strip-07.webp" alt="" width="224" height="126" loading="lazy">
-                                    <img src="{{root}}img/strip-09.webp" alt="" width="224" height="126" loading="lazy">
-                                    <img src="{{root}}img/strip-11.webp" alt="" width="224" height="126" loading="lazy">
-                                    <img src="{{root}}img/strip-08.webp" alt="" width="224" height="126" loading="lazy">
-                                    <img src="{{root}}img/strip-14.webp" alt="" width="224" height="126" loading="lazy">
-                                    <img src="{{root}}img/strip-16.webp" alt="" width="224" height="126" loading="lazy">
+                    <div class="recorder wf-app-deck" dir="ltr">
+                        <div class="rec-head">
+                            <div class="rec-file">
+                                <span class="rec-name">DJI_0156.MP4</span>
+                                <span class="rec-meta">4K · HEVC · 12:48</span>
                             </div>
-                            <div class="wf-app-wave"><i style="--h:30%"></i><i style="--h:44%"></i><i style="--h:51%"></i><i style="--h:51%"></i><i style="--h:29%"></i><i style="--h:25%"></i><i style="--h:31%"></i><i style="--h:39%"></i><i style="--h:60%"></i><i style="--h:82%"></i><i style="--h:72%"></i><i style="--h:51%"></i><i style="--h:35%"></i><i style="--h:62%"></i><i style="--h:84%"></i><i style="--h:94%"></i><i style="--h:69%"></i><i style="--h:42%"></i><i style="--h:34%"></i><i style="--h:38%"></i><i style="--h:36%"></i><i style="--h:32%"></i><i style="--h:31%"></i><i style="--h:31%"></i><i style="--h:36%"></i><i style="--h:52%"></i><i style="--h:74%"></i><i style="--h:92%"></i><i style="--h:74%"></i><i style="--h:45%"></i><i style="--h:43%"></i><i style="--h:66%"></i><i style="--h:80%"></i><i style="--h:83%"></i><i style="--h:55%"></i><i style="--h:32%"></i><i style="--h:35%"></i><i style="--h:28%"></i><i style="--h:26%"></i><i style="--h:47%"></i><i style="--h:43%"></i><i style="--h:33%"></i><i style="--h:44%"></i><i style="--h:65%"></i><i style="--h:85%"></i><i style="--h:96%"></i><i style="--h:70%"></i><i style="--h:37%"></i><i style="--h:50%"></i><i style="--h:65%"></i><i style="--h:71%"></i><i style="--h:68%"></i><i style="--h:41%"></i><i style="--h:25%"></i><i style="--h:31%"></i><i style="--h:30%"></i></div>
-                            <div class="wf-app-clips">
-                                <i style="--a:.03;--b:.17;--c:var(--clip-1)"></i>
-                                <i style="--a:.27;--b:.39;--c:var(--clip-2)"></i>
-                                <i style="--a:.48;--b:.82;--c:var(--clip-3)"></i>
+                            <div class="rec-tc">0:02:49.12</div>
+                        </div>
+                        <figure class="print wf-app-print" style="--c:var(--clip-3)">
+                            <img src="{{root}}img/moment-zebra.webp" alt="" width="600" height="400" loading="lazy">
+                            <figcaption data-stamp="'25 10 1">
+                                <span class="tag" dir="auto">{{home.marks.ui.photo}}</span>
+                                <span class="meta" dir="auto">{{home.marks.ui.when}}</span>
+                            </figcaption>
+                        </figure>
+                        <div class="track">
+                            <div class="strip">
+                            <img src="{{root}}img/strip-03.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-05.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-07.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-09.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-11.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-08.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-14.webp" alt="" width="224" height="126" loading="lazy">
+                            <img src="{{root}}img/strip-16.webp" alt="" width="224" height="126" loading="lazy">
+                            </div>
+                            <div class="wave">{{marksWave}}</div>
+                            <div class="bands">
+                                <div class="band is-marked" style="--a:.03;--e:.17;--c:var(--clip-1)"></div>
+                                <div class="band is-marked" style="--a:.27;--e:.39;--c:var(--clip-2)"></div>
+                                <div class="band is-marked" style="--a:.48;--e:.82;--c:var(--clip-3)"></div>
                             </div>
                             <div class="wf-app-mark is-photo" style="--x:56%"><i class="wf-badge wf-badge-photo"></i></div>
                             <div class="wf-app-mark" style="--x:72%"><i class="wf-badge wf-badge-mark"></i></div>
-                            <div class="wf-app-head" style="--x:22%"></div>
+                            <div class="playhead" style="--p:.22"><span class="playhead-head"></span></div>
                         </div>
-                        <div class="wf-app-time"><span>00:00.00</span><b>02:49.12</b><span>12:48.00</span></div>
+                        <div class="ruler">
+                            <span style="--p:0">0:00</span>
+                            <span style="--p:.234">3:00</span>
+                            <span style="--p:.469">6:00</span>
+                            <span style="--p:.703">9:00</span>
+                            <span style="--p:1">12:48</span>
+                        </div>
                     </div>
-                    <div class="wf-app-panel wf-app-sheet">
-                        <p class="wf-app-sheet-title"><i class="wf-badge wf-badge-angles"></i>{{home.marks.ui.anglesTitle}}</p>
-                        <div class="wf-app-rows">
-                            <div class="wf-app-row">
-                                <img src="{{root}}img/strip-08.webp" alt="" width="224" height="126" loading="lazy">
-                                <p><b><bdi dir="ltr">GX010482.MP4</bdi></b><span><bdi dir="ltr">03:12.40</bdi></span></p>
+                    <div class="recorder wf-app-angles">
+                        <p class="wf-app-angles-title"><i class="wf-badge wf-badge-angles"></i>{{home.marks.ui.anglesTitle}}</p>
+                        <div class="wf-app-angle">
+                            <div class="strip"><img src="{{root}}img/strip-08.webp" alt="" width="224" height="126" loading="lazy"></div>
+                            <div>
+                                <span class="rec-name"><bdi dir="ltr">GX010482.MP4</bdi></span>
+                                <span class="rec-meta"><bdi dir="ltr">03:12.40</bdi></span>
                             </div>
-                            <div class="wf-app-row">
-                                <img src="{{root}}img/strip-12.webp" alt="" width="224" height="126" loading="lazy">
-                                <p><b><bdi dir="ltr">IMG_2041.MOV</bdi></b><span>{{home.marks.ui.startsLater}}</span></p>
+                        </div>
+                        <div class="wf-app-angle">
+                            <div class="strip"><img src="{{root}}img/strip-12.webp" alt="" width="224" height="126" loading="lazy"></div>
+                            <div>
+                                <span class="rec-name"><bdi dir="ltr">IMG_2041.MOV</bdi></span>
+                                <span class="rec-meta">{{home.marks.ui.startsLater}}</span>
                             </div>
                         </div>
                     </div>
