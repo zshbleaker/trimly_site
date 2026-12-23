@@ -451,6 +451,10 @@
             "a": "<p>Sí, todos los que quieras. Cada clip puede llevar su propia etiqueta y puedes capturar una imagen fija o una Live Photo desde cualquier fotograma.</p>"
           },
           {
+            "q": "¿Las marcas de entrada y salida pueden ajustarse a las pausas del habla?",
+            "a": "<p>Sí. Transcribe el video en <b>Encontrar clips</b> y activa <b>Ajustar las marcas de entrada y salida a las pausas del habla</b> en <b>Opciones de transcripción</b>. La marca de entrada va donde se reanuda el habla y la de salida donde se detiene, para que no se corten las palabras.</p><p>Con música, haz el análisis musical y activa <b>Ajustar las marcas de entrada y salida al ritmo</b>. Si las dos están activas, gana el punto más cercano.</p>"
+          },
+          {
             "q": "¿Qué puede buscar Encontrar clips?",
             "a": "<p>Lo que se dijo (y, una vez transcrito, buscar por tema), sonidos como risas o música, personas y animales, texto en pantalla, momentos destacados y el ritmo de la música. Las marcas que pusiste al grabar en cámaras GoPro y DJI no requieren análisis: aparecen directamente en la línea de tiempo. Todo el análisis se hace en el dispositivo; algunas funciones requieren un dispositivo compatible con Apple Intelligence.</p>"
           },
@@ -460,11 +464,19 @@
           },
           {
             "q": "¿Cómo muestro las fotos del móvil en la línea de tiempo?",
-            "a": "<p>Abre una grabación y permite el acceso a Fotos cuando Trimly lo pida. Las fotos hechas con tus dispositivos durante la grabación aparecen como marcas más tenues; se descartan las capturas de pantalla y las imágenes recibidas de otras personas.</p>"
+            "a": "<p>Abre una grabación y permite el acceso a Fotos cuando Trimly lo pida. Las fotos hechas con tus dispositivos durante la grabación aparecen como marcas más tenues, y puedes tocar una para ver la foto; se descartan las capturas de pantalla y las imágenes recibidas de otras personas. Para desactivarlo, usa <b>Fotos tomadas durante la grabación</b> en <b>Marcas</b>.</p>"
+          },
+          {
+            "q": "¿Cómo salto a otros ángulos del mismo momento?",
+            "a": "<p>Añade los videos de todas las cámaras al mismo espacio de trabajo y elige <b>Otros ángulos…</b> en el menú de un clip (mantén pulsado, o Control-clic en Mac). Trimly muestra los videos que estaban grabando en ese momento y los abre justo ahí.</p>"
           },
           {
             "q": "¿Por qué Otros ángulos no encuentra un video o hay un desfase?",
             "a": "<p>Los dos videos deben estar en el mismo espacio de trabajo y tener hora de captura. Revisa la hora de cada cámara en Hora de grabación. En capítulos de GoPro, importa también los anteriores. Un video recién importado por línea de comandos o Atajos se comprueba cuando lo abres en Trimly.</p>"
+          },
+          {
+            "q": "¿Puedo cambiar la velocidad y el intervalo de salto predeterminados?",
+            "a": "<p>Sí, en <b>Ajustes&nbsp;▸ Reproducción predeterminada</b>. Los videos que abras pueden empezar a 0,5×, 1×, 1,5× o 2×, y los botones de retroceder y avanzar pueden saltar entre 1 y 60 segundos. Con teclado, J y L usan el mismo intervalo.</p>"
           }
         ]
       },
@@ -478,11 +490,19 @@
           },
           {
             "q": "La hora de mis clips de viaje está mal. ¿Qué hago?",
-            "a": "<p>Indica una zona horaria en Ajustes y los clips se guardarán con la hora local del lugar donde grabaste. Si el reloj de la cámara estaba desajustado, corrige una sola vez la hora de grabación de ese archivo y todos sus clips exportados seguirán ese cambio.</p>"
+            "a": "<p>Indica una zona horaria en Ajustes y los clips se guardarán con la hora local del lugar donde grabaste. Si el reloj de la cámara estaba desajustado, corrige la hora una sola vez en <b>Hora de grabación</b> y todos los clips exportados de ese archivo seguirán ese cambio.</p><p>Con cámaras DJI, GoPro e Insta360 también puedes activar <b>Aplicar a otros vídeos de esta cámara de ese día</b>. Incluye los videos que ya hayas abierto en la ventana actual y deja como están los que corregiste por separado.</p>"
+          },
+          {
+            "q": "Mi video no tiene ubicación. ¿Puedo añadirla?",
+            "a": "<p>Sí, si hiciste una foto con ubicación durante la grabación, o hasta una hora antes o después. Abre <b>Hora de grabación</b>, elige <b>Añadir ubicación</b> y después <b>Listo</b>. Si ves <b>Buscar en Fotos</b>, elígelo primero. Los clips que exportes llevarán ese lugar y el video original no se modifica.</p>"
           },
           {
             "q": "¿Exportar reduce la calidad?",
             "a": "<p>Con Transcodificación en <b>Desactivado</b>, Trimly copia el video y el audio originales tal cual, sin perder calidad y casi al instante. Aplicar LUTs, recortar, encuadrar en 360° o ciertas rotaciones requieren recodificar, y ahí puedes elegir entre <b>Calidad</b>, <b>Equilibrio</b> y <b>Eficiencia</b>.</p>"
+          },
+          {
+            "q": "¿Cómo se guardan las capturas y las Live Photos de un video HDR?",
+            "a": "<p>La imagen fija es SDR con mapa de ganancia: las pantallas HDR muestran las altas luces y en el resto se ve una imagen normal, fiel a cómo se ve el video en Trimly. Para la parte animada de una Live Photo, elige HDR o SDR en <b>Ajustes&nbsp;▸ Exportación predeterminada ▸ Vídeo asociado de Live Photo</b>.</p>"
           },
           {
             "q": "¿Puedo llevar mis clips a Final Cut Pro u otro editor?",
@@ -497,6 +517,10 @@
           {
             "q": "¿Qué LUTs vienen incluidos?",
             "a": "<p>LUTs de conversión a Rec.&nbsp;709 para Apple Log&nbsp;2, DJI D-Log y D-Log&nbsp;M, GoPro GP-Log e Insta360 I-Log. También puedes importar tus propios archivos .cube y se sincronizan con tus otros dispositivos mediante iCloud.</p>"
+          },
+          {
+            "q": "¿Trimly reconoce por sí solo el material Log?",
+            "a": "<p>Detecta material Log de Apple Log, DJI, GoPro e Insta360. Cuando ya has elegido una LUT para el Log de una cámara, Trimly te la propone la próxima vez: toca <b>Aplicar</b> sobre el video para usarla. No se etalona nada hasta que tú lo digas, y cada dispositivo recuerda sus propias elecciones. En Apple&nbsp;TV, la última LUT aparece al principio de la lista.</p>"
           },
           {
             "q": "¿Cómo hago que los videos Log se vean con color normal en Fotos?",
@@ -523,6 +547,10 @@
           {
             "q": "¿Qué puedo exportar de un video 360°?",
             "a": "<p>Un encuadre concreto como video normal (con un ángulo distinto por clip o siguiendo el movimiento de cámara que traces arrastrando), o bien el video 360° completo.</p>"
+          },
+          {
+            "q": "¿Cómo veo video 360° de forma inmersiva en Apple Vision Pro?",
+            "a": "<p>Abre un video 360° y elige <b>Pantalla completa</b> en los controles del reproductor. Gira la cabeza para mirar alrededor, arrastra con una mano para rotar la vista, pellizca con ambas manos para ampliar y toca para mostrar u ocultar los controles. Mirar alrededor aquí nunca cambia tus clips.</p><p>Sal con <b>Salir de pantalla completa</b> o con la Digital Crown.</p>"
           },
           {
             "q": "¿Por qué tiembla la imagen o se nota una línea de unión?",
@@ -565,6 +593,10 @@
             "a": "<p>Sí, por SMB o WebDAV. Trimly reproduce y recorta directamente desde el recurso compartido sin descargar antes el archivo entero.</p>"
           },
           {
+            "q": "Los videos de mi NAS se entrecortan o cargan despacio. ¿Qué hago?",
+            "a": "<p>Actualiza primero a la última versión: las conexiones SMB han mejorado mucho y se detienen menos, incluso en redes lentas. Si sigue entrecortándose, suele ayudar una señal Wi‑Fi más fuerte o una conexión por cable. Los comentarios enviados desde <b>Ajustes</b> incluyen los registros que necesito para investigarlo.</p>"
+          },
+          {
             "q": "¿Dónde se guarda la contraseña de mi NAS?",
             "a": "<p>En el llavero de tu dispositivo.</p>"
           }
@@ -599,6 +631,21 @@
     "whatsNew": "Novedades",
     "bugFixes": "Correcciones de errores",
     "releases": [
+      {
+        "version": "2.1.2",
+        "date": "dic 2026",
+        "headline": "Otros ángulos, fotos en la línea de tiempo y LUT para Log",
+        "new": [
+          "Reconoce automáticamente el material Log y te propone la LUT, integrada o importada, que usaste la última vez",
+          "Las fotos hechas durante una grabación aparecen ahora en su línea de tiempo",
+          "Desde el menú de un clip, ve otros ángulos del mismo momento en los vídeos del mismo espacio de trabajo",
+          "Corrige la hora de grabación de un vídeo y aplícala a los demás de la misma cámara de ese día"
+        ],
+        "fixes": [
+          "Corregido que las descripciones de clips se generaran siempre en inglés",
+          "Mejoras de interfaz, correcciones y mayor estabilidad"
+        ]
+      },
       {
         "version": "2.1.1",
         "date": "dic 2026",

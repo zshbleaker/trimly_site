@@ -451,6 +451,10 @@
             "a": "<p>Yes, as many as you like. Each clip can have its own label, and you can grab a still or Live Photo from any frame.</p>"
           },
           {
+            "q": "Can Mark In and Mark Out snap to pauses in speech?",
+            "a": "<p>Yes. Transcribe the video in <b>Find Clips</b>, then turn on <b>Snap Mark In and Out to Pauses</b> in <b>Transcription Options</b>. Mark In goes to where speech resumes and Mark Out to where it stops, which helps you avoid cutting words off.</p><p>For music, run music analysis and turn on <b>Snap Mark In and Out to the Beat</b>. With both on, the nearer point wins.</p>"
+          },
+          {
             "q": "What can Find Clips find?",
             "a": "<p>Spoken words (and once transcribed, you can search by topic), sounds like laughter and music, people and animals, on-screen text, highlights, and music beats. Markers added while recording on GoPro and DJI cameras don’t need it; they appear on the timeline by themselves. All analysis runs locally on your device; some features require a device that supports Apple Intelligence.</p>"
           },
@@ -460,11 +464,19 @@
           },
           {
             "q": "How do I show my phone photos on the timeline?",
-            "a": "<p>Open a recording and allow access to Photos when Trimly asks. Photos taken on your devices during the recording then appear as lighter marks; screenshots and pictures saved from others are filtered out.</p>"
+            "a": "<p>Open a recording and allow access to Photos when Trimly asks. Photos taken on your devices during the recording then appear as lighter marks, and you can tap one to see the photo; screenshots and pictures saved from others are filtered out. To turn this off, use <b>Photos Taken While Recording</b> in <b>Marks</b>.</p>"
+          },
+          {
+            "q": "How do I jump to other angles of the same moment?",
+            "a": "<p>Add the videos from every camera to the same workspace, then choose <b>Other Angles…</b> from a clip’s menu (touch and hold, or Control-click on Mac). Trimly lists the videos that were recording at that moment and opens them right there.</p>"
           },
           {
             "q": "Why can’t Other Angles find a video, or why is it off by a bit?",
             "a": "<p>Both videos need to be in the same workspace and carry a capture time. Check each camera’s time in Capture Time. For GoPro chapters, import the earlier ones too. A video just imported with the command line or Shortcuts is checked once you’ve opened it in Trimly.</p>"
+          },
+          {
+            "q": "Can I change the default playback speed and jump interval?",
+            "a": "<p>Yes, under <b>Settings&nbsp;▸ Default Playback</b>. Newly opened videos can start at 0.5×, 1×, 1.5×, or 2×, and the back and forward buttons can jump anywhere from 1 to 60 seconds. With a keyboard, J and L use the same interval.</p>"
           }
         ]
       },
@@ -478,11 +490,19 @@
           },
           {
             "q": "My travel clip times are off. What should I do?",
-            "a": "<p>Set a time zone in Settings and clips will save in the local time where you shot them. If the camera’s own clock was wrong, adjust the capture time on that file once and every clip exported from it follows.</p>"
+            "a": "<p>Set a time zone in Settings and clips will save in the local time where you shot them. If the camera’s own clock was wrong, adjust the time in <b>Capture Time</b> once and every clip exported from that file follows.</p><p>For DJI, GoPro, and Insta360 cameras, you can also turn on <b>Apply to This Camera’s Other Videos That Day</b>. It covers videos you’ve already opened in the current window, and leaves any you corrected separately as they are.</p>"
+          },
+          {
+            "q": "My video has no location. Can I add one?",
+            "a": "<p>Yes, if a photo with a location was taken during the recording, or within an hour before or after it. Open <b>Capture Time</b>, choose <b>Add Location</b>, then <b>Done</b>. If you see <b>Find in Photos</b>, choose that first. Clips you export then carry the place, and your original video isn’t changed.</p>"
           },
           {
             "q": "Does exporting reduce quality?",
             "a": "<p>With Transcode set to <b>Off</b>, Trimly copies original video and audio untouched, with zero quality loss and almost instant. Applying LUTs, cropping, 360° reframing, or certain rotations requires re-encoding, where you can choose between <b>Quality</b>, <b>Balance</b>, and <b>Efficiency</b>.</p>"
+          },
+          {
+            "q": "How are screenshots and Live Photos from HDR video saved?",
+            "a": "<p>The still is an SDR image with a gain map: HDR screens show the highlights, and everywhere else you get a normal picture that matches how the video looks in Trimly. For the moving part of a Live Photo, choose HDR or SDR under <b>Settings&nbsp;▸ Default Export ▸ Live Photo Paired Video</b>.</p>"
           },
           {
             "q": "Can I hand my picks off to Final Cut Pro or another editor?",
@@ -497,6 +517,10 @@
           {
             "q": "Which LUTs are built in?",
             "a": "<p>Rec.&nbsp;709 conversion LUTs for Apple Log&nbsp;2, DJI D-Log and D-Log&nbsp;M, GoPro GP-Log, and Insta360 I-Log. You can also import your own .cube files, which sync across your devices via iCloud.</p>"
+          },
+          {
+            "q": "Does Trimly recognise Log footage by itself?",
+            "a": "<p>It detects Apple Log, DJI, GoPro, and Insta360 Log footage. Once you’ve picked a LUT for a camera’s Log, Trimly offers it the next time: tap <b>Apply</b> over the video to use it. Nothing is graded until you say so, and each device remembers its own choices. On Apple&nbsp;TV, the last LUT sits at the top of the LUT list.</p>"
           },
           {
             "q": "How do I make Log videos look normal in Photos?",
@@ -523,6 +547,10 @@
           {
             "q": "What can I export from a 360° video?",
             "a": "<p>Export a framed view as a regular video (each clip can hold its own angle or follow a camera move you drag out), or export the full 360° video.</p>"
+          },
+          {
+            "q": "How do I watch 360° video immersively on Apple Vision Pro?",
+            "a": "<p>Open a 360° video and choose <b>Full Screen</b> in the player controls. Turn your head to look around, drag with one hand to rotate the view, pinch with both hands to zoom, and tap to show or hide the controls. Looking around here never changes your clips.</p><p>Leave with <b>Exit Full Screen</b> or the Digital Crown.</p>"
           },
           {
             "q": "Why does the footage shake, or why can I see a seam?",
@@ -565,6 +593,10 @@
             "a": "<p>Yes, over SMB or WebDAV. Trimly plays and cuts straight from the share without downloading the whole file first.</p>"
           },
           {
+            "q": "Videos on my NAS stutter or load slowly. What can I do?",
+            "a": "<p>Update to the latest version first: SMB connections have been greatly improved and stall less, even on slower networks. If it still stutters, a stronger Wi‑Fi signal or a wired connection usually helps. Feedback sent from <b>Settings</b> includes the logs I need to look into it.</p>"
+          },
+          {
             "q": "Where is my NAS password stored?",
             "a": "<p>In your device’s Keychain.</p>"
           }
@@ -599,6 +631,21 @@
     "whatsNew": "What&rsquo;s New",
     "bugFixes": "Bug Fixes",
     "releases": [
+      {
+        "version": "2.1.2",
+        "date": "Dec 2026",
+        "headline": "Other angles, timeline photos, and Log LUT suggestions",
+        "new": [
+          "Recognizes Log footage automatically and suggests the built-in or imported LUT you last used for it",
+          "Photos taken during a recording now show on its timeline",
+          "Open a clip’s menu to see other angles of the same moment from videos in the same workspace",
+          "Correct one video’s capture time and apply it to the same camera’s other videos from that day"
+        ],
+        "fixes": [
+          "Fixed clip descriptions always being generated in English",
+          "UI refinements, bug fixes, and stability improvements"
+        ]
+      },
       {
         "version": "2.1.1",
         "date": "Dec 2026",
