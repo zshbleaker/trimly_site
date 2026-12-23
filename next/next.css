@@ -2290,7 +2290,7 @@ a { color: inherit; }
 .foot-copy { margin-block-start: 8px; font-size: 11.5px; color: var(--ink-3); }
 .foot-copy a { color: var(--ink-2); }
 
-.foot-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.foot-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .foot-cols h2 {
     margin-block-end: 12px;
     font-size: 11.5px;

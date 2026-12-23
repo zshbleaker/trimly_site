@@ -271,7 +271,7 @@
         },
         {
           "h": "Edita directo desde el NAS",
-          "p": "Reproduce y recorta por SMB o WebDAV sin tener que descargar decenas de gigabytes a tu dispositivo."
+          "p": "Reproduce y recorta por SMB o WebDAV con el motor SMB propio de Trimly, diseñado para streaming de medios, sin tener que descargar decenas de gigabytes a tu dispositivo."
         },
         {
           "h": "Listo para editores pro",
@@ -382,6 +382,8 @@
     "legal": "Legal",
     "privacy": "Política de privacidad",
     "trademarks": "Marcas comerciales",
+    "openSource": "Código abierto",
+    "smbKit": "TrimlySMBKit",
     "crafted": "Creado por"
   },
   "support": {
@@ -590,11 +592,11 @@
         "items": [
           {
             "q": "¿Puedo editar videos que están en mi NAS?",
-            "a": "<p>Sí, por SMB o WebDAV. Trimly reproduce y recorta directamente desde el recurso compartido sin descargar antes el archivo entero.</p>"
+            "a": "<p>Sí, por SMB o WebDAV. Trimly reproduce y recorta directamente desde el recurso compartido sin descargar antes el archivo entero. La última versión usa el motor SMB propio de Trimly, diseñado para streaming de medios.</p>"
           },
           {
             "q": "Los videos de mi NAS se entrecortan o cargan despacio. ¿Qué hago?",
-            "a": "<p>Actualiza primero a la última versión: las conexiones SMB han mejorado mucho y se detienen menos, incluso en redes lentas. Si sigue entrecortándose, suele ayudar una señal Wi‑Fi más fuerte o una conexión por cable. Los comentarios enviados desde <b>Ajustes</b> incluyen los registros que necesito para investigarlo.</p>"
+            "a": "<p>Actualiza primero a la última versión: usa el motor SMB propio de Trimly, diseñado para streaming de medios, así que las conexiones se detienen menos incluso en redes lentas. Si sigue entrecortándose, suele ayudar una señal Wi‑Fi más fuerte o una conexión por cable. Los comentarios enviados desde <b>Ajustes</b> incluyen los registros que necesito para investigarlo.</p>"
           },
           {
             "q": "¿Dónde se guarda la contraseña de mi NAS?",
@@ -655,7 +657,7 @@
           "Elige tu velocidad de reproducción predeterminada"
         ],
         "fixes": [
-          "Gran mejora de la calidad de conexión SMB",
+          "Gran mejora de la calidad de conexión SMB con el motor SMB propio de Trimly, diseñado para streaming de medios",
           "Mejoras de interfaz, correcciones y mayor estabilidad"
         ]
       },

@@ -271,7 +271,7 @@
         },
         {
           "h": "Edit straight off a NAS",
-          "p": "Play and cut over SMB or WebDAV without pulling tens of gigabytes down to your device first."
+          "p": "Play and cut over SMB or WebDAV with Trimly’s own SMB engine, built for media streaming, without pulling tens of gigabytes down to your device first."
         },
         {
           "h": "Hand off to pro editors",
@@ -382,6 +382,8 @@
     "legal": "Legal",
     "privacy": "Privacy Policy",
     "trademarks": "Trademarks",
+    "openSource": "Open Source",
+    "smbKit": "TrimlySMBKit",
     "crafted": "Crafted by"
   },
   "support": {
@@ -590,11 +592,11 @@
         "items": [
           {
             "q": "Can I edit videos on my NAS?",
-            "a": "<p>Yes, over SMB or WebDAV. Trimly plays and cuts straight from the share without downloading the whole file first.</p>"
+            "a": "<p>Yes, over SMB or WebDAV. Trimly plays and cuts straight from the share without downloading the whole file first. The latest version uses Trimly’s own SMB engine, built for media streaming.</p>"
           },
           {
             "q": "Videos on my NAS stutter or load slowly. What can I do?",
-            "a": "<p>Update to the latest version first: SMB connections have been greatly improved and stall less, even on slower networks. If it still stutters, a stronger Wi‑Fi signal or a wired connection usually helps. Feedback sent from <b>Settings</b> includes the logs I need to look into it.</p>"
+            "a": "<p>Update to the latest version first: it uses Trimly’s own SMB engine, built for media streaming, so connections stall less even on slower networks. If it still stutters, a stronger Wi‑Fi signal or a wired connection usually helps. Feedback sent from <b>Settings</b> includes the logs I need to look into it.</p>"
           },
           {
             "q": "Where is my NAS password stored?",
@@ -655,7 +657,7 @@
           "Choose your default playback speed"
         ],
         "fixes": [
-          "Greatly improved SMB connection quality",
+          "Greatly improved SMB connection quality with Trimly’s own SMB engine, built for media streaming",
           "UI refinements, bug fixes, and stability improvements"
         ]
       },

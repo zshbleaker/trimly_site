@@ -306,6 +306,12 @@ def footer(s, folder, page, root):
                     </ul>
                 </div>
                 <div>
+                    <h2>{f["openSource"]}</h2>
+                    <ul>
+                        <li><a href="https://github.com/zshbleaker/TrimlySMBKit" rel="noopener">{f["smbKit"]}</a></li>
+                    </ul>
+                </div>
+                <div>
                     <h2>{f["legal"]}</h2>
                     <ul>
                         {link("privacy.html", f["privacy"], "privacy.html")}
