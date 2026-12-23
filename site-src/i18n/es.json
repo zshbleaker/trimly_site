@@ -199,7 +199,7 @@
       ],
       "p": [
         "Todo se basa en la hora de captura que guarda cada dispositivo: cuanto mejores sus relojes, más exacto el resultado. Si una cámara tenía la hora mal, corrígela una vez en Hora de grabación; allí también puedes elegir la zona horaria que falte.",
-        "Las fotos en la línea de tiempo vienen desactivadas. Activa «Fotos tomadas durante la grabación» en Marcas y permite el acceso a Fotos. Son solo una referencia: no se importan ni se sincronizan.",
+        "Permite el acceso a Fotos cuando Trimly lo pida y esas fotos aparecerán en la línea de tiempo. Son solo una referencia: no se importan ni se sincronizan.",
         "Otros ángulos busca y salta; no es edición multicámara. Está en iPhone, iPad y Mac. En grabaciones GoPro divididas en capítulos, importa también los anteriores.",
         "Formas de marcar: en el Apple Watch, una complicación, un widget de la pila inteligente o un control, y el botón de acción en el Apple Watch Ultra; en el iPhone, asigna «Marcar momento» al botón de acción o ejecútalo desde Atajos. Los HiLight de GoPro y los destacados de DJI aparecen en la misma línea de tiempo. Sincronizar marcas entre dispositivos por iCloud requiere la versión completa."
       ],
@@ -460,7 +460,7 @@
           },
           {
             "q": "¿Cómo muestro las fotos del móvil en la línea de tiempo?",
-            "a": "<p>Activa «Fotos tomadas durante la grabación» en Marcas y permite el acceso a Fotos. Las fotos hechas con tus dispositivos durante la grabación aparecen como marcas más tenues; se descartan las capturas de pantalla y las imágenes recibidas de otras personas.</p>"
+            "a": "<p>Abre una grabación y permite el acceso a Fotos cuando Trimly lo pida. Las fotos hechas con tus dispositivos durante la grabación aparecen como marcas más tenues; se descartan las capturas de pantalla y las imágenes recibidas de otras personas.</p>"
           },
           {
             "q": "¿Por qué Otros ángulos no encuentra un video o hay un desfase?",
@@ -1077,7 +1077,7 @@
       },
       {
         "h": "Acceso a Archivos y Fotos",
-        "p": "Cuando abres contenido desde la app Archivos, almacenamiento externo, un recurso de red o Fotos, Trimly solo lo lee para editar y exportar. Trimly accede a Fotos únicamente con tu permiso para abrir el contenido que elijas, guardar los clips que exportes y escribir ajustes LUT de vuelta en los videos de Fotos cuando tú lo solicites. Si activas «Fotos tomadas durante la grabación», también lee en tu dispositivo las fotos hechas mientras grababas, para mostrarlas en la línea de tiempo y sugerir una ubicación."
+        "p": "Cuando abres contenido desde la app Archivos, almacenamiento externo, un recurso de red o Fotos, Trimly solo lo lee para editar y exportar. Trimly accede a Fotos únicamente con tu permiso para abrir el contenido que elijas, guardar los clips que exportes y escribir ajustes LUT de vuelta en los videos de Fotos cuando tú lo solicites. Con tu permiso, y mientras «Fotos tomadas durante la grabación» esté activado, también lee en tu dispositivo las fotos hechas mientras grababas, para mostrarlas en la línea de tiempo y sugerir una ubicación."
       },
       {
         "h": "Recursos compartidos de red",

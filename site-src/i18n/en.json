@@ -199,7 +199,7 @@
       ],
       "p": [
         "All of this rests on the capture time each device records, so the better the clocks, the closer the match. If a camera’s clock was wrong, correct it once in Capture Time; if it recorded no time zone, you can choose one there.",
-        "Photos on the timeline are off by default. Turn on Photos Taken While Recording in Marks and allow access to Photos. They’re only a reference: they aren’t imported or synced.",
+        "Allow access to Photos when Trimly asks, and those photos appear on the timeline. They’re only a reference: they aren’t imported or synced.",
         "Other Angles finds and jumps; it isn’t multicam editing, and it’s available on iPhone, iPad and Mac. For a GoPro recording split into chapters, import the earlier chapters too.",
         "Ways to mark: on Apple Watch, a watch face complication, a Smart Stack widget or a control, and the Action button on Apple Watch Ultra; on iPhone, assign Mark Moment to the Action button or run it from Shortcuts. GoPro HiLight and DJI highlight marks land on the same timeline. Syncing marks between devices over iCloud requires the full version."
       ],
@@ -460,7 +460,7 @@
           },
           {
             "q": "How do I show my phone photos on the timeline?",
-            "a": "<p>Turn on Photos Taken While Recording in Marks and allow access to Photos. Photos taken on your devices during the recording then appear as lighter marks; screenshots and pictures saved from others are filtered out.</p>"
+            "a": "<p>Open a recording and allow access to Photos when Trimly asks. Photos taken on your devices during the recording then appear as lighter marks; screenshots and pictures saved from others are filtered out.</p>"
           },
           {
             "q": "Why can’t Other Angles find a video, or why is it off by a bit?",
@@ -1077,7 +1077,7 @@
       },
       {
         "h": "Files & Photos access",
-        "p": "When you open media from Files, external storage, a network share, or Photos, Trimly only reads it for editing and export. Trimly accesses Photos only with your permission, to open the media you select, save your exported clips, and write LUT grades back to Photos videos when you ask. If you turn on Photos Taken While Recording, it also reads photos taken during your recordings, on your device, to show them on the timeline and suggest a location."
+        "p": "When you open media from Files, external storage, a network share, or Photos, Trimly only reads it for editing and export. Trimly accesses Photos only with your permission, to open the media you select, save your exported clips, and write LUT grades back to Photos videos when you ask. With your permission, and while Photos Taken While Recording is on, it also reads photos taken during your recordings, on your device, to show them on the timeline and suggest a location."
       },
       {
         "h": "Network shares",
