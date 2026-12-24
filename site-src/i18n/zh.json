@@ -385,6 +385,7 @@
     "openSource": "开源",
     "smbKit": "TrimlySMBKit",
     "muxKit": "TrimlyMuxKit",
+    "cliKit": "TrimlyCLIKit",
     "crafted": "出品"
   },
   "support": {
