@@ -257,16 +257,41 @@ html {
 
 /* Stage: grid paper (icon graphic), lit by the stage light. No linen tile here — the webp
    loads async and used to flash grid-then-cloth; linen stays on footers / sheets only. */
+html { position: relative; }
 body {
     position: relative;
+    min-height: 100vh;
     font-family: var(--font);
-    background:
-        linear-gradient(var(--grid) 1px, transparent 1px) center top / 28px 28px,
-        linear-gradient(90deg, var(--grid) 1px, transparent 1px) center top / 28px 28px,
-        var(--paper);
+    background: var(--paper);
     color: var(--ink);
     -webkit-font-smoothing: antialiased;
     line-height: 1.55;
+}
+
+/* The grid sits on element layers: on the page background, a Safari window showed only the paper.
+   It is full at the top and fades to 40%: a faint grid down the whole page, plus the rest of
+   the ink in a top slice. Only that slice is masked, so scrolling needs no page-height mask. */
+html::before,
+body::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    inset-inline: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        linear-gradient(var(--ink-line) 1px, transparent 1px) center top / 28px 28px,
+        linear-gradient(90deg, var(--ink-line) 1px, transparent 1px) center top / 28px 28px;
+}
+html::before {
+    --ink-line: color-mix(in srgb, var(--grid) 60%, transparent);
+    height: min(120vh, 100%);
+    mask-image: linear-gradient(#000 45vh, transparent 120vh);
+    -webkit-mask-image: linear-gradient(#000 45vh, transparent 120vh);
+}
+body::after {
+    --ink-line: color-mix(in srgb, var(--grid) 40%, transparent);
+    bottom: 0;
 }
 
 /* EditorStageBackground: a soft centre lift through the middle third, then an edge falloff
@@ -291,10 +316,8 @@ body::before {
     body {
         /* Clip page overflow without becoming the sticky header's scroll container. */
         overflow-x: clip;
-        /* Paint grid + lighting so it scrolls under Safari's bottom toolbar. */
+        /* Paint the lighting here so it scrolls under Safari's bottom toolbar. */
         background:
-            linear-gradient(var(--grid) 1px, transparent 1px) center top / 28px 28px,
-            linear-gradient(90deg, var(--grid) 1px, transparent 1px) center top / 28px 28px,
             linear-gradient(90deg, var(--vignette-2), var(--stage-lift-2) 40% 60%, var(--vignette-2)),
             var(--paper);
     }
