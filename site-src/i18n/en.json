@@ -1173,11 +1173,10 @@
   },
   "openSourcePage": {
     "title": "Trimly | Open Source",
-    "description": "Libraries built while making Trimly — SMB streaming, container playback, and a signed macOS CLI bridge — now open source.",
+    "description": "Libraries built while making Trimly: SMB streaming, container playback, 360° video, and a signed macOS CLI bridge, now open source.",
     "eyebrow": "Legal",
     "h1": "Open Source",
-    "lede": "Libraries I wrote while building Trimly, then chose to open source.",
-    "intro": "Trimly keeps hitting places Apple’s frameworks don’t cover on their own: streaming a movie off a NAS over crowded Wi-Fi, opening an MKV that AVPlayer refuses, or letting a command-line tool talk to the Mac app without reinventing IPC. I wrote those pieces as Swift packages for Trimly itself. The ones below stood on their own well enough to share — same code the app ships with.",
+    "intro": "Trimly keeps hitting places Apple’s frameworks don’t cover on their own. I wrote those pieces as Swift packages for Trimly itself. The ones below stood on their own well enough to share: same code the app ships with.",
     "onGitHub": "On GitHub",
     "projects": [
       {
@@ -1185,7 +1184,7 @@
         "tag": "SMB · streaming",
         "role": "What Trimly uses to open footage that still lives on a NAS.",
         "body": [
-          "A read-only SMB client in Swift, for media that stays on the server — players, editors, and analysis tools on iOS, macOS, tvOS, and visionOS, often on Wi-Fi or farther from the server than that.",
+          "A read-only SMB client in Swift, for media that stays on the server: players, editors, and analysis tools on iOS, macOS, tvOS, and visionOS, often on Wi-Fi or farther from the server than that.",
           "Instead of asking for one piece and waiting, it keeps the link full: pipelined 256&nbsp;KiB blocks, a window that sizes itself to the round trip, read-ahead so the next chunks are already moving, and priorities so playback goes first while thumbnails and analysis still get through. One bad file doesn’t stall the rest."
         ]
       },
@@ -1194,8 +1193,17 @@
         "tag": "Containers · AVFoundation",
         "role": "How Trimly plays MKV, WebM, and raw PCM as if they were QuickTime.",
         "body": [
-          "AVPlayer and AVFoundation can’t open Matroska or raw PCM on their own. TrimlyMuxKit presents those files as a QuickTime movie while your app runs — no transcoding, no temporary files — so preview, analysis, and export all stay on the same AVFoundation path.",
+          "AVPlayer and AVFoundation can’t open Matroska or raw PCM on their own. TrimlyMuxKit presents those files as a QuickTime movie while your app runs, with no transcoding and no temporary files, so preview, analysis, and export all stay on the same AVFoundation path.",
           "Hand it a custom byte reader (including one backed by TrimlySMBKit) and the file can stay on a network share. Formats people actually shoot and download become first-class citizens next to MOV and MP4."
+        ]
+      },
+      {
+        "name": "Trimly360Kit",
+        "tag": "360° · stitching",
+        "role": "How Trimly opens, plays, and exports raw 360° camera files.",
+        "body": [
+          "A Swift library for 360° video on Apple platforms. It inspects lens layout and camera attitude, then stitches on the GPU so AVPlayer, export, and thumbnails all work through AVFoundation.",
+          "It reads Insta360, DJI Osmo 360, and GoPro MAX originals, plus equirectangular MP4 or MOV. Hand it a custom byte source and the file can stay on a network share. iOS, macOS, tvOS, and visionOS."
         ]
       },
       {
@@ -1203,7 +1211,7 @@
         "tag": "macOS · CLI",
         "role": "The bridge behind Trimly’s Mac command-line tool.",
         "body": [
-          "A Swift package for macOS apps that ship their own CLI. The tool finds the app it is embedded in — even through a symlink — starts it in the background when needed, and talks to the running app over a local socket.",
+          "A Swift package for macOS apps that ship their own CLI. The tool finds the app it is embedded in, even through a symlink, starts it in the background when needed, and talks to the running app over a local socket.",
           "Each side checks the other’s code signature: Apple’s anchor, the same team, the expected identifier. Commands are typed, with progress, cancellation, and stable error codes. The app keeps its database and decisions; the tool just sends a request a script can use."
         ]
       }

@@ -1173,11 +1173,10 @@
   },
   "openSourcePage": {
     "title": "Trimly | 开源",
-    "description": "开发 Trimly 时自己实现、并选择开源的库：SMB 流式读取、容器格式播放，以及带签名校验的 macOS 命令行桥接。",
+    "description": "开发 Trimly 时自己实现、并选择开源的库：SMB 流式读取、容器格式播放、360° 全景视频，以及带签名校验的 macOS 命令行桥接。",
     "eyebrow": "法律",
     "h1": "开源",
-    "lede": "开发 Trimly 时自己写的库，后来决定开源出来。",
-    "intro": "做 Trimly 时总会碰到 Apple 框架本身盖不住的地方：在拥挤的 Wi-Fi 上从 NAS 流式读一段片子，打开 AVPlayer 拒绝的 MKV，或者让命令行工具跟 Mac 版 App 说话又不想重造一套 IPC。这些缺口我都做成了 Swift 包，先给 Trimly 自己用。下面这些包独立得够好，也值得分享——和 App 里跑的是同一份代码。",
+    "intro": "做 Trimly 时总会碰到 Apple 框架本身盖不住的地方。这些缺口我都做成了 Swift 包，先给 Trimly 自己用。下面这些包独立得够好，也值得分享：和 App 里跑的是同一份代码。",
     "onGitHub": "在 GitHub 上查看",
     "projects": [
       {
@@ -1185,7 +1184,7 @@
         "tag": "SMB · 流式读取",
         "role": "Trimly 用来打开还留在 NAS 上的素材。",
         "body": [
-          "用 Swift 写的只读 SMB 客户端，面向仍留在服务器上的媒体——在 iOS、macOS、tvOS 和 visionOS 上的播放、剪辑和分析，常常走 Wi-Fi，甚至离服务器更远。",
+          "用 Swift 写的只读 SMB 客户端，面向仍留在服务器上的媒体：在 iOS、macOS、tvOS 和 visionOS 上的播放、剪辑和分析，常常走 Wi-Fi，甚至离服务器更远。",
           "它不会读一块、等一块。链路尽量打满：256&nbsp;KiB 分块流水线，窗口随往返时延自调，预读让下一批数据提前上路，优先级保证播放抢在前面，缩略图和分析照样能过。一个坏文件不会拖死其余读取。"
         ]
       },
@@ -1194,8 +1193,17 @@
         "tag": "容器 · AVFoundation",
         "role": "让 Trimly 把 MKV、WebM 和原始 PCM 当成 QuickTime 来播。",
         "body": [
-          "AVPlayer 和 AVFoundation 本身打不开 Matroska 或原始 PCM。TrimlyMuxKit 在应用运行时把这些文件呈现成 QuickTime 影片——不转码，也不落临时文件——预览、分析和导出都走同一条 AVFoundation 路径。",
+          "AVPlayer 和 AVFoundation 本身打不开 Matroska 或原始 PCM。TrimlyMuxKit 在应用运行时把这些文件呈现成 QuickTime 影片：不转码，也不落临时文件，预览、分析和导出都走同一条 AVFoundation 路径。",
           "再配上自定义字节读取器（包括基于 TrimlySMBKit 的），文件可以继续留在网络共享上。人们真正拍到、下到的格式，就能和 MOV、MP4 平起平坐。"
+        ]
+      },
+      {
+        "name": "Trimly360Kit",
+        "tag": "360° · 拼接",
+        "role": "让 Trimly 打开、播放并导出全景相机的原始文件。",
+        "body": [
+          "面向 Apple 平台的 360° 视频 Swift 库。它会读出镜头布局和相机姿态，再在 GPU 上拼接，让 AVPlayer、导出和缩略图都走 AVFoundation。",
+          "可读 Insta360、DJI Osmo 360 和 GoPro MAX 原片，以及等距柱状投影的 MP4 或 MOV。配上自定义字节源，文件可以继续留在网络共享上。支持 iOS、macOS、tvOS 和 visionOS。"
         ]
       },
       {
@@ -1203,7 +1211,7 @@
         "tag": "macOS · 命令行",
         "role": "Trimly Mac 版命令行工具背后的桥。",
         "body": [
-          "给会自带命令行工具的 macOS 应用用的 Swift 包。工具会找到自己随附的 App——走符号链接也能找到——需要时在后台启动，再通过本地套接字跟正在跑的 App 通信。",
+          "给会自带命令行工具的 macOS 应用用的 Swift 包。工具会找到自己随附的 App，走符号链接也能找到，需要时在后台启动，再通过本地套接字跟正在跑的 App 通信。",
           "两边都校验对方的代码签名：Apple 锚点、同一开发者团队、预期的标识符。命令是类型化的，带进度、取消和稳定的错误码。数据库和判断仍在 App 里；工具只发出脚本用得上的请求。"
         ]
       }

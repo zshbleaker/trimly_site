@@ -53,6 +53,7 @@ PAGES = ["index.html", "support.html", "changelog.html", "privacy.html", "tradem
 OPEN_SOURCE_REPOS = {
     "TrimlySMBKit": "https://github.com/zshbleaker/TrimlySMBKit",
     "TrimlyMuxKit": "https://github.com/zshbleaker/TrimlyMuxKit",
+    "Trimly360Kit": "https://github.com/zshbleaker/Trimly360Kit",
     "TrimlyCLIKit": "https://github.com/zshbleaker/TrimlyCLIKit",
 }
 CLIP_COLORS = ["var(--clip-1)", "var(--clip-2)", "var(--clip-3)"]
@@ -548,22 +549,20 @@ def open_source_body(s):
         paragraphs = "\n".join(f"            <p>{para}</p>" for para in x["body"])
         href = OPEN_SOURCE_REPOS[x["name"]]
         items.append(f'''        <article class="oss-item" id="{x["name"]}" style="--c:{CLIP_COLORS[i % 3]}">
+            <div class="oss-card">
             <p class="oss-meta"><span class="oss-tag">{x["tag"]}</span></p>
             <h2><a href="{href}" rel="noopener">{x["name"]}</a></h2>
             <p class="oss-role">{x["role"]}</p>
 {paragraphs}
             <p class="oss-actions"><a class="oss-link" href="{href}" rel="noopener">{p["onGitHub"]}</a></p>
+            </div>
         </article>''')
     items = "\n\n".join(items)
     return f'''        <header class="page-head">
             <p class="page-eyebrow">{p["eyebrow"]}</p>
             <h1>{p["h1"]}</h1>
-            <p class="page-lede">{p["lede"]}</p>
+            <p class="page-lede">{p["intro"]}</p>
         </header>
-
-        <aside class="oss-intro" aria-label="{p["h1"]}">
-            <p>{p["intro"]}</p>
-        </aside>
 
         <div class="oss-list">
 {items}

@@ -1173,11 +1173,10 @@
   },
   "openSourcePage": {
     "title": "Trimly | Código abierto",
-    "description": "Bibliotecas escritas al hacer Trimly — streaming SMB, reproducción de contenedores y un puente CLI firmado para macOS — ahora en código abierto.",
+    "description": "Bibliotecas escritas al hacer Trimly: streaming SMB, reproducción de contenedores, vídeo 360° y un puente CLI firmado para macOS, ahora en código abierto.",
     "eyebrow": "Legal",
     "h1": "Código abierto",
-    "lede": "Bibliotecas que escribí al construir Trimly y luego decidí abrir.",
-    "intro": "Al hacer Trimly uno tropieza una y otra vez con lo que los frameworks de Apple no cubren solos: transmitir una película desde un NAS por un Wi-Fi saturado, abrir un MKV que AVPlayer rechaza, o dejar que una herramienta de línea de comandos hable con la app de Mac sin reinventar el IPC. Escribí esas piezas como paquetes Swift para el propio Trimly. Las de abajo se sostenían lo bastante por sí solas como para compartirlas: el mismo código que lleva la app.",
+    "intro": "Al hacer Trimly uno tropieza una y otra vez con lo que los frameworks de Apple no cubren solos. Escribí esas piezas como paquetes Swift para el propio Trimly. Las de abajo se sostenían lo bastante por sí solas como para compartirlas: el mismo código que lleva la app.",
     "onGitHub": "En GitHub",
     "projects": [
       {
@@ -1194,8 +1193,17 @@
         "tag": "Contenedores · AVFoundation",
         "role": "Cómo Trimly reproduce MKV, WebM y PCM en bruto como si fueran QuickTime.",
         "body": [
-          "AVPlayer y AVFoundation no pueden abrir Matroska ni PCM en bruto por sí solos. TrimlyMuxKit presenta esos archivos como una película QuickTime mientras corre tu app — sin transcodificar ni archivos temporales — para que la vista previa, el análisis y la exportación sigan el mismo camino de AVFoundation.",
+          "AVPlayer y AVFoundation no pueden abrir Matroska ni PCM en bruto por sí solos. TrimlyMuxKit presenta esos archivos como una película QuickTime mientras corre tu app, sin transcodificar ni archivos temporales, para que la vista previa, el análisis y la exportación sigan el mismo camino de AVFoundation.",
           "Pásale un lector de bytes propio (incluido uno basado en TrimlySMBKit) y el archivo puede quedarse en un recurso de red. Los formatos que la gente realmente graba y descarga pasan a ser ciudadanos de primera junto a MOV y MP4."
+        ]
+      },
+      {
+        "name": "Trimly360Kit",
+        "tag": "360° · stitching",
+        "role": "Cómo Trimly abre, reproduce y exporta archivos originales de cámaras 360°.",
+        "body": [
+          "Una biblioteca Swift para vídeo 360° en plataformas Apple. Inspecciona el diseño de las lentes y la actitud de la cámara, y cose en la GPU para que AVPlayer, la exportación y las miniaturas pasen por AVFoundation.",
+          "Lee originales de Insta360, DJI Osmo 360 y GoPro MAX, además de MP4 o MOV equirectangulares. Pásale una fuente de bytes propia y el archivo puede quedarse en un recurso de red. iOS, macOS, tvOS y visionOS."
         ]
       },
       {
@@ -1203,7 +1211,7 @@
         "tag": "macOS · CLI",
         "role": "El puente detrás de la herramienta de línea de comandos de Trimly en Mac.",
         "body": [
-          "Un paquete Swift para apps de macOS que llevan su propia CLI. La herramienta encuentra la app en la que va embebida — incluso por un enlace simbólico —, la inicia en segundo plano cuando hace falta y habla con la app en ejecución por un socket local.",
+          "Un paquete Swift para apps de macOS que llevan su propia CLI. La herramienta encuentra la app en la que va embebida, incluso por un enlace simbólico, la inicia en segundo plano cuando hace falta y habla con la app en ejecución por un socket local.",
           "Cada lado comprueba la firma de código del otro: el ancla de Apple, el mismo equipo, el identificador esperado. Los comandos están tipados, con progreso, cancelación y códigos de error estables. La app conserva su base de datos y sus decisiones; la herramienta solo envía una petición que un script pueda usar."
         ]
       }
