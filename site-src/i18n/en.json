@@ -267,7 +267,7 @@
         },
         {
           "h": "More formats",
-          "p": "Beyond standard formats, opens MKV, WebM, and raw PCM audio recordings."
+          "p": "Beyond standard formats, opens MKV, WebM, and raw PCM audio recordings with no transcoding."
         },
         {
           "h": "Edit straight off a NAS",
@@ -384,6 +384,7 @@
     "trademarks": "Trademarks",
     "openSource": "Open Source",
     "smbKit": "TrimlySMBKit",
+    "muxKit": "TrimlyMuxKit",
     "crafted": "Crafted by"
   },
   "support": {

@@ -267,7 +267,7 @@
         },
         {
           "h": "더 다양한 포맷",
-          "p": "일반적인 동영상 포맷 외에도 MKV, WebM, 원시 PCM 녹음 파일까지 열어 줍니다."
+          "p": "일반적인 동영상 포맷 외에도 MKV, WebM, 원시 PCM 녹음 파일을 트랜스코딩 없이 바로 엽니다."
         },
         {
           "h": "NAS에서 바로 편집",
@@ -384,6 +384,7 @@
     "trademarks": "상표",
     "openSource": "오픈소스",
     "smbKit": "TrimlySMBKit",
+    "muxKit": "TrimlyMuxKit",
     "crafted": "제작"
   },
   "support": {

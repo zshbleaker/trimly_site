@@ -267,7 +267,7 @@
         },
         {
           "h": "Más formatos",
-          "p": "Además de los formatos habituales, abre MKV, WebM y grabaciones de audio PCM sin procesar."
+          "p": "Además de los formatos habituales, abre MKV, WebM y grabaciones de audio PCM sin procesar, sin transcodificar."
         },
         {
           "h": "Edita directo desde el NAS",
@@ -384,6 +384,7 @@
     "trademarks": "Marcas comerciales",
     "openSource": "Código abierto",
     "smbKit": "TrimlySMBKit",
+    "muxKit": "TrimlyMuxKit",
     "crafted": "Creado por"
   },
   "support": {

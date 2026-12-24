@@ -267,7 +267,7 @@
         },
         {
           "h": "更多格式",
-          "p": "除了常见视频格式，MKV、WebM 和原始 PCM 录音也能打开。"
+          "p": "除了常见视频格式，MKV、WebM 和原始 PCM 录音也能打开，无需转码。"
         },
         {
           "h": "NAS 上直接剪",
@@ -384,6 +384,7 @@
     "trademarks": "商标",
     "openSource": "开源",
     "smbKit": "TrimlySMBKit",
+    "muxKit": "TrimlyMuxKit",
     "crafted": "出品"
   },
   "support": {

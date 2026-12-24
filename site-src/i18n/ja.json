@@ -267,7 +267,7 @@
         },
         {
           "h": "さらに多くのフォーマット",
-          "p": "一般的な動画形式に加え、MKV、WebM、非圧縮PCM音声ファイルにも対応しています。"
+          "p": "一般的な動画形式に加え、MKV、WebM、非圧縮PCM音声ファイルもトランスコードなしで開けます。"
         },
         {
           "h": "NASの上でそのまま編集",
@@ -384,6 +384,7 @@
     "trademarks": "商標",
     "openSource": "オープンソース",
     "smbKit": "TrimlySMBKit",
+    "muxKit": "TrimlyMuxKit",
     "crafted": "制作"
   },
   "support": {

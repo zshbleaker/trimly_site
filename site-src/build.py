@@ -309,6 +309,7 @@ def footer(s, folder, page, root):
                     <h2>{f["openSource"]}</h2>
                     <ul>
                         <li><a href="https://github.com/zshbleaker/TrimlySMBKit" rel="noopener">{f["smbKit"]}</a></li>
+                        <li><a href="https://github.com/zshbleaker/TrimlyMuxKit" rel="noopener">{f["muxKit"]}</a></li>
                     </ul>
                 </div>
                 <div>
