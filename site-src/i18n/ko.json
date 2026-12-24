@@ -383,9 +383,6 @@
     "privacy": "개인정보 처리방침",
     "trademarks": "상표",
     "openSource": "오픈소스",
-    "smbKit": "TrimlySMBKit",
-    "muxKit": "TrimlyMuxKit",
-    "cliKit": "TrimlyCLIKit",
     "crafted": "제작"
   },
   "support": {
@@ -1171,6 +1168,27 @@
       {
         "h": "내장 LUT 파일",
         "p": "내장 LUT 파일은 개인적이고 비상업적인 용도로, 사용자 자신의 촬영본을 처리하는 데만 제공됩니다."
+      }
+    ]
+  },
+  "openSourcePage": {
+    "title": "Trimly | 오픈소스",
+    "description": "Trimly가 사용하고 공개하는 Swift 패키지: SMB 스트리밍, 컨테이너 재생, 서명 검증이 있는 macOS CLI 브리지.",
+    "eyebrow": "법적 고지",
+    "h1": "오픈소스",
+    "lede": "Trimly에서 따로 떼어내 오픈소스 Swift 패키지로 공개한 부분입니다.",
+    "projects": [
+      {
+        "name": "TrimlySMBKit",
+        "p": "대역폭이 제한된 연결에서 최대한을 끌어내는 Swift 읽기 전용 SMB 클라이언트입니다. 파이프라인, 자체 크기 조절, 우선순위 읽기로 iOS, macOS, tvOS, visionOS에서 미디어를 스트리밍합니다."
+      },
+      {
+        "name": "TrimlyMuxKit",
+        "p": "AVPlayer와 AVFoundation만으로는 열 수 없는 MKV, WebM, 원시 PCM을 재생하고 처리합니다. 트랜스코딩도, 임시 파일도 없습니다. iOS, macOS, tvOS, visionOS용입니다."
+      },
+      {
+        "name": "TrimlyCLIKit",
+        "p": "macOS 앱에 자체 명령줄 도구를 붙입니다. 도구는 함께 배포된 앱을 찾고, 필요하면 백그라운드에서 시작한 뒤, 형식화된 명령·진행 상황·취소를 로컬 소켓으로 주고받습니다. 양쪽이 서로의 코드 서명을 확인합니다."
       }
     ]
   },

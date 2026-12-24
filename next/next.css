@@ -2313,7 +2313,7 @@ a { color: inherit; }
 .foot-copy { margin-block-start: 8px; font-size: 11.5px; color: var(--ink-3); }
 .foot-copy a { color: var(--ink-2); }
 
-.foot-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.foot-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .foot-cols h2 {
     margin-block-end: 12px;
     font-size: 11.5px;
@@ -2342,7 +2342,7 @@ a { color: inherit; }
     .foot-inner { grid-template-columns: 1fr; }
 }
 
-/* ---------- Subpages: support, changelog, privacy, trademarks ---------- */
+/* ---------- Subpages: support, changelog, privacy, trademarks, open source ---------- */
 
 .page {
     max-width: 860px;
@@ -2492,6 +2492,8 @@ a { color: inherit; }
 .prose-intro { max-width: 38em; margin-block-start: 36px; font-size: 18px; }
 .prose section { padding-block-start: 28px; }
 .prose h2 { margin-block-end: 6px; font-size: 19px; letter-spacing: -0.01em; }
+.prose h2 a { color: inherit; text-decoration: none; }
+.prose h2 a:hover { text-decoration: underline; text-decoration-color: var(--playhead); text-underline-offset: 3px; }
 .prose p { max-width: 40em; font-size: 16px; line-height: 1.65; color: var(--ink-2); }
 .prose-contact { margin-block-start: 40px; padding-block-start: 20px; border-block-start: 1px dashed var(--line); color: var(--ink-2); }
 .prose-contact a { color: var(--ink); }

@@ -383,9 +383,6 @@
     "privacy": "Privacy Policy",
     "trademarks": "Trademarks",
     "openSource": "Open Source",
-    "smbKit": "TrimlySMBKit",
-    "muxKit": "TrimlyMuxKit",
-    "cliKit": "TrimlyCLIKit",
     "crafted": "Crafted by"
   },
   "support": {
@@ -1171,6 +1168,27 @@
       {
         "h": "Built-in LUT files",
         "p": "Built-in LUT files are provided solely for processing your own footage for personal, non-commercial use."
+      }
+    ]
+  },
+  "openSourcePage": {
+    "title": "Trimly | Open Source",
+    "description": "Swift packages Trimly uses and shares: SMB streaming, container playback, and a signed macOS CLI bridge.",
+    "eyebrow": "Legal",
+    "h1": "Open Source",
+    "lede": "Parts of Trimly that stand on their own as open-source Swift packages.",
+    "projects": [
+      {
+        "name": "TrimlySMBKit",
+        "p": "A read-only SMB client in Swift that gets all it can out of a limited link: pipelined, self-sizing, prioritized reads for streaming media on iOS, macOS, tvOS, and visionOS."
+      },
+      {
+        "name": "TrimlyMuxKit",
+        "p": "Play and process MKV, WebM, and raw PCM with AVPlayer and AVFoundation, which cannot open them on their own. No transcoding, no temporary files. For iOS, macOS, tvOS, and visionOS."
+      },
+      {
+        "name": "TrimlyCLIKit",
+        "p": "Give your macOS app its own command-line tool. The tool finds the app it ships in, starts it in the background when needed, and talks to it over a local socket with typed commands, progress, and cancellation. Each side checks the other’s code signature."
       }
     ]
   },

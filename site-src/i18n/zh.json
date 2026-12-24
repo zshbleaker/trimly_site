@@ -383,9 +383,6 @@
     "privacy": "隐私政策",
     "trademarks": "商标",
     "openSource": "开源",
-    "smbKit": "TrimlySMBKit",
-    "muxKit": "TrimlyMuxKit",
-    "cliKit": "TrimlyCLIKit",
     "crafted": "出品"
   },
   "support": {
@@ -1171,6 +1168,27 @@
       {
         "h": "内置 LUT 文件",
         "p": "内置 LUT 文件仅供你为个人、非商业用途处理自己的素材。"
+      }
+    ]
+  },
+  "openSourcePage": {
+    "title": "Trimly | 开源",
+    "description": "Trimly 使用并公开的 Swift 包：SMB 流式读取、容器格式播放，以及带签名校验的 macOS 命令行桥接。",
+    "eyebrow": "法律",
+    "h1": "开源",
+    "lede": "Trimly 里独立拆出来、以开源 Swift 包形式分享的部分。",
+    "projects": [
+      {
+        "name": "TrimlySMBKit",
+        "p": "用 Swift 写的只读 SMB 客户端，专为带宽有限的链路榨出尽可能多的吞吐：流水线、自适应分块、带优先级的读取，方便在 iOS、macOS、tvOS 和 visionOS 上流式播放媒体。"
+      },
+      {
+        "name": "TrimlyMuxKit",
+        "p": "用 AVPlayer 和 AVFoundation 播放并处理它们本身打不开的 MKV、WebM 和原始 PCM。不转码，也不落临时文件。支持 iOS、macOS、tvOS 和 visionOS。"
+      },
+      {
+        "name": "TrimlyCLIKit",
+        "p": "给 macOS 应用配上自己的命令行工具。工具会找到它随附的 App，需要时在后台启动，再通过本地套接字用类型化命令、进度和取消与之通信。两边都会校验对方的代码签名。"
       }
     ]
   },
