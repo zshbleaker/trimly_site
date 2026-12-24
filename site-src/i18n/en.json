@@ -1173,22 +1173,39 @@
   },
   "openSourcePage": {
     "title": "Trimly | Open Source",
-    "description": "Swift packages Trimly uses and shares: SMB streaming, container playback, and a signed macOS CLI bridge.",
+    "description": "Libraries built while making Trimly — SMB streaming, container playback, and a signed macOS CLI bridge — now open source.",
     "eyebrow": "Legal",
     "h1": "Open Source",
-    "lede": "Parts of Trimly that stand on their own as open-source Swift packages.",
+    "lede": "Libraries I wrote while building Trimly, then chose to open source.",
+    "intro": "Trimly keeps hitting places Apple’s frameworks don’t cover on their own: streaming a movie off a NAS over crowded Wi-Fi, opening an MKV that AVPlayer refuses, or letting a command-line tool talk to the Mac app without reinventing IPC. I wrote those pieces as Swift packages for Trimly itself. The ones below stood on their own well enough to share — same code the app ships with.",
+    "onGitHub": "On GitHub",
     "projects": [
       {
         "name": "TrimlySMBKit",
-        "p": "A read-only SMB client in Swift that gets all it can out of a limited link: pipelined, self-sizing, prioritized reads for streaming media on iOS, macOS, tvOS, and visionOS."
+        "tag": "SMB · streaming",
+        "role": "What Trimly uses to open footage that still lives on a NAS.",
+        "body": [
+          "A read-only SMB client in Swift, for media that stays on the server — players, editors, and analysis tools on iOS, macOS, tvOS, and visionOS, often on Wi-Fi or farther from the server than that.",
+          "Instead of asking for one piece and waiting, it keeps the link full: pipelined 256&nbsp;KiB blocks, a window that sizes itself to the round trip, read-ahead so the next chunks are already moving, and priorities so playback goes first while thumbnails and analysis still get through. One bad file doesn’t stall the rest."
+        ]
       },
       {
         "name": "TrimlyMuxKit",
-        "p": "Play and process MKV, WebM, and raw PCM with AVPlayer and AVFoundation, which cannot open them on their own. No transcoding, no temporary files. For iOS, macOS, tvOS, and visionOS."
+        "tag": "Containers · AVFoundation",
+        "role": "How Trimly plays MKV, WebM, and raw PCM as if they were QuickTime.",
+        "body": [
+          "AVPlayer and AVFoundation can’t open Matroska or raw PCM on their own. TrimlyMuxKit presents those files as a QuickTime movie while your app runs — no transcoding, no temporary files — so preview, analysis, and export all stay on the same AVFoundation path.",
+          "Hand it a custom byte reader (including one backed by TrimlySMBKit) and the file can stay on a network share. Formats people actually shoot and download become first-class citizens next to MOV and MP4."
+        ]
       },
       {
         "name": "TrimlyCLIKit",
-        "p": "Give your macOS app its own command-line tool. The tool finds the app it ships in, starts it in the background when needed, and talks to it over a local socket with typed commands, progress, and cancellation. Each side checks the other’s code signature."
+        "tag": "macOS · CLI",
+        "role": "The bridge behind Trimly’s Mac command-line tool.",
+        "body": [
+          "A Swift package for macOS apps that ship their own CLI. The tool finds the app it is embedded in — even through a symlink — starts it in the background when needed, and talks to the running app over a local socket.",
+          "Each side checks the other’s code signature: Apple’s anchor, the same team, the expected identifier. Commands are typed, with progress, cancellation, and stable error codes. The app keeps its database and decisions; the tool just sends a request a script can use."
+        ]
       }
     ]
   },

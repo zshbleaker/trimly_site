@@ -543,20 +543,30 @@ def trademarks_body(s):
 
 def open_source_body(s):
     p = s["openSourcePage"]
-    sections = "\n".join(
-        f'''            <section>
-                <h2><a href="{OPEN_SOURCE_REPOS[x["name"]]}" rel="noopener">{x["name"]}</a></h2>
-                <p>{x["p"]}</p>
-            </section>''' for x in p["projects"]
-    )
+    items = []
+    for i, x in enumerate(p["projects"]):
+        paragraphs = "\n".join(f"            <p>{para}</p>" for para in x["body"])
+        href = OPEN_SOURCE_REPOS[x["name"]]
+        items.append(f'''        <article class="oss-item" id="{x["name"]}" style="--c:{CLIP_COLORS[i % 3]}">
+            <p class="oss-meta"><span class="oss-tag">{x["tag"]}</span></p>
+            <h2><a href="{href}" rel="noopener">{x["name"]}</a></h2>
+            <p class="oss-role">{x["role"]}</p>
+{paragraphs}
+            <p class="oss-actions"><a class="oss-link" href="{href}" rel="noopener">{p["onGitHub"]}</a></p>
+        </article>''')
+    items = "\n\n".join(items)
     return f'''        <header class="page-head">
             <p class="page-eyebrow">{p["eyebrow"]}</p>
             <h1>{p["h1"]}</h1>
             <p class="page-lede">{p["lede"]}</p>
         </header>
 
-        <div class="prose">
-{sections}
+        <aside class="oss-intro" aria-label="{p["h1"]}">
+            <p>{p["intro"]}</p>
+        </aside>
+
+        <div class="oss-list">
+{items}
         </div>'''
 
 

@@ -1173,22 +1173,39 @@
   },
   "openSourcePage": {
     "title": "Trimly | Código abierto",
-    "description": "Paquetes Swift que Trimly usa y comparte: streaming SMB, reproducción de contenedores y un puente CLI firmado para macOS.",
+    "description": "Bibliotecas escritas al hacer Trimly — streaming SMB, reproducción de contenedores y un puente CLI firmado para macOS — ahora en código abierto.",
     "eyebrow": "Legal",
     "h1": "Código abierto",
-    "lede": "Partes de Trimly que viven por su cuenta como paquetes Swift de código abierto.",
+    "lede": "Bibliotecas que escribí al construir Trimly y luego decidí abrir.",
+    "intro": "Al hacer Trimly uno tropieza una y otra vez con lo que los frameworks de Apple no cubren solos: transmitir una película desde un NAS por un Wi-Fi saturado, abrir un MKV que AVPlayer rechaza, o dejar que una herramienta de línea de comandos hable con la app de Mac sin reinventar el IPC. Escribí esas piezas como paquetes Swift para el propio Trimly. Las de abajo se sostenían lo bastante por sí solas como para compartirlas: el mismo código que lleva la app.",
+    "onGitHub": "En GitHub",
     "projects": [
       {
         "name": "TrimlySMBKit",
-        "p": "Cliente SMB de solo lectura en Swift que saca el máximo de un enlace limitado: lecturas en pipeline, de tamaño adaptable y priorizadas para transmitir medios en iOS, macOS, tvOS y visionOS."
+        "tag": "SMB · streaming",
+        "role": "Lo que Trimly usa para abrir material que sigue en un NAS.",
+        "body": [
+          "Un cliente SMB de solo lectura en Swift, para medios que se quedan en el servidor: reproductores, editores y herramientas de análisis en iOS, macOS, tvOS y visionOS, a menudo por Wi-Fi o más lejos del servidor.",
+          "En lugar de pedir un trozo y esperar, mantiene el enlace lleno: bloques de 256&nbsp;KiB en pipeline, una ventana que se ajusta al viaje de ida y vuelta, lectura anticipada para que los siguientes trozos ya vayan de camino, y prioridades para que la reproducción vaya primero mientras las miniaturas y el análisis siguen pasando. Un archivo malo no detiene al resto."
+        ]
       },
       {
         "name": "TrimlyMuxKit",
-        "p": "Reproduce y procesa MKV, WebM y PCM en bruto con AVPlayer y AVFoundation, que no pueden abrirlos por sí solos. Sin transcodificación ni archivos temporales. Para iOS, macOS, tvOS y visionOS."
+        "tag": "Contenedores · AVFoundation",
+        "role": "Cómo Trimly reproduce MKV, WebM y PCM en bruto como si fueran QuickTime.",
+        "body": [
+          "AVPlayer y AVFoundation no pueden abrir Matroska ni PCM en bruto por sí solos. TrimlyMuxKit presenta esos archivos como una película QuickTime mientras corre tu app — sin transcodificar ni archivos temporales — para que la vista previa, el análisis y la exportación sigan el mismo camino de AVFoundation.",
+          "Pásale un lector de bytes propio (incluido uno basado en TrimlySMBKit) y el archivo puede quedarse en un recurso de red. Los formatos que la gente realmente graba y descarga pasan a ser ciudadanos de primera junto a MOV y MP4."
+        ]
       },
       {
         "name": "TrimlyCLIKit",
-        "p": "Dale a tu app de macOS su propia herramienta de línea de comandos. La herramienta encuentra la app con la que se distribuye, la inicia en segundo plano cuando hace falta y habla con ella por un socket local con comandos tipados, progreso y cancelación. Cada lado comprueba la firma de código del otro."
+        "tag": "macOS · CLI",
+        "role": "El puente detrás de la herramienta de línea de comandos de Trimly en Mac.",
+        "body": [
+          "Un paquete Swift para apps de macOS que llevan su propia CLI. La herramienta encuentra la app en la que va embebida — incluso por un enlace simbólico —, la inicia en segundo plano cuando hace falta y habla con la app en ejecución por un socket local.",
+          "Cada lado comprueba la firma de código del otro: el ancla de Apple, el mismo equipo, el identificador esperado. Los comandos están tipados, con progreso, cancelación y códigos de error estables. La app conserva su base de datos y sus decisiones; la herramienta solo envía una petición que un script pueda usar."
+        ]
       }
     ]
   },
