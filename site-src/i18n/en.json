@@ -356,17 +356,14 @@
       "copy": "Trimly is free to download with a full trial, and nothing is charged automatically when it ends. If it clicks for you, pay once to unlock everything permanently with no monthly renewals to worry about. One purchase covers iPhone, iPad, Mac, Apple TV, and Apple Vision Pro.",
       "tiers": [
         {
-          "name": "Free preview",
           "price": "Free",
           "p": "Open and play supported non-360° footage, mark clips, and try LUTs. Playing or previewing 360° video requires the full version."
         },
         {
-          "name": "Full trial",
           "price": "7 days",
           "p": "Every feature unlocked, including on-device intelligence, NAS, shared workspaces, and automation. No auto-charge."
         },
         {
-          "name": "Full version",
           "price": "$4.99",
           "p": "Pay once, unlocked for good. Export, write back to Photos, and every feature across all Apple platforms."
         }

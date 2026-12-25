@@ -356,17 +356,14 @@
       "copy": "Trimly se descarga gratis e incluye una prueba completa sin cobros automáticos al terminar. Si te encaja, un único pago desbloquea todas las funciones de forma permanente, sin renovaciones mensuales que vigilar. Una sola compra cubre iPhone, iPad, Mac, Apple TV y Apple Vision Pro.",
       "tiers": [
         {
-          "name": "Vista previa gratuita",
           "price": "Gratis",
           "p": "Abre y reproduce material compatible que no sea 360°, marca clips y prueba LUTs. Para reproducir o previsualizar videos 360° necesitas la versión completa."
         },
         {
-          "name": "Prueba completa",
           "price": "7 días",
           "p": "Todas las funciones abiertas, incluida la inteligencia local, NAS, espacios compartidos y automatización. Sin cobro automático."
         },
         {
-          "name": "Versión completa",
           "price": "$4.99",
           "p": "Pago único, desbloqueo permanente. Exportación, guardado en Fotos y todas las funciones en todas las plataformas."
         }

@@ -16,6 +16,7 @@
                 <div class="desk" role="img" aria-label="{{home.hero.deskLabel}}">
                     <div class="slot" style="--x:0%;--y:20%">
                         <figure class="print" style="--c:var(--clip-1)" data-moment="0" data-r="-5">
+                            <span class="print-tape" aria-hidden="true"></span>
                             {{img:moment-coast}}
                             <figcaption data-stamp="'25 9 14">
                                 <span class="tag">{{home.prints.0.tag}}</span>
@@ -26,6 +27,7 @@
                     </div>
                     <div class="slot" style="--x:31%;--y:0%">
                         <figure class="print" style="--c:var(--clip-2)" data-moment="1" data-r="2.5">
+                            <span class="print-tape" aria-hidden="true"></span>
                             {{img:moment-zebra}}
                             <figcaption data-stamp="'25 10 1">
                                 <span class="tag">{{home.prints.1.tag}}</span>
@@ -36,6 +38,7 @@
                     </div>
                     <div class="slot" style="--x:58%;--y:26%">
                         <figure class="print" style="--c:var(--clip-3)" data-moment="2" data-r="-1.5">
+                            <span class="print-tape" aria-hidden="true"></span>
                             {{img:moment-bridge}}
                             <figcaption data-stamp="'26 1 2">
                                 <span class="tag">{{home.prints.2.tag}}</span>
@@ -175,7 +178,7 @@
                             <span class="wf-chip">{{home.photos.typical}}</span>
                             <p>{{home.photos.typicalDesc}}</p>
                         </div>
-                        <div class="wf-side">
+                        <div class="wf-side wf-side-good">
                             <span class="wf-chip wf-chip-good">{{home.photos.trimly}}</span>
                             <p>{{home.photos.trimlyDesc}}</p>
                         </div>
@@ -271,6 +274,7 @@
                             <div class="rec-tc">0:02:49.12</div>
                         </div>
                         <figure class="print wf-app-print" style="--c:var(--clip-3)">
+                            <span class="print-tape" aria-hidden="true"></span>
                             <img src="{{root}}img/moment-photo.webp" alt="" width="600" height="400" loading="lazy">
                             <figcaption data-stamp="'25 10 1">
                                 <span class="tag" dir="auto">{{home.marks.ui.photo}}</span>
@@ -608,17 +612,14 @@
                 <p class="wf-copy">{{home.pricing.copy}}</p>
                 <div class="wf-tickets">
                     <div class="wf-ticket">
-                        <p class="wf-ticket-name">{{home.pricing.tiers.0.name}}</p>
                         <p class="wf-ticket-price">{{home.pricing.tiers.0.price}}</p>
                         <p>{{home.pricing.tiers.0.p}}</p>
                     </div>
                     <div class="wf-ticket">
-                        <p class="wf-ticket-name">{{home.pricing.tiers.1.name}}</p>
                         <p class="wf-ticket-price">{{home.pricing.tiers.1.price}}</p>
                         <p>{{home.pricing.tiers.1.p}}</p>
                     </div>
                     <div class="wf-ticket wf-ticket-full">
-                        <p class="wf-ticket-name">{{home.pricing.tiers.2.name}}</p>
                         <p class="wf-ticket-price">{{home.pricing.tiers.2.price}}</p>
                         <p>{{home.pricing.tiers.2.p}}</p>
                     </div>
