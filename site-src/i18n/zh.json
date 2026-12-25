@@ -1173,7 +1173,7 @@
   },
   "openSourcePage": {
     "title": "Trimly | 开源",
-    "description": "开发 Trimly 时自己实现、并选择开源的库：SMB 流式读取、容器格式播放、360° 全景视频，以及带签名校验的 macOS 命令行桥接。",
+    "description": "开发 Trimly 时自己实现、并选择开源的库：SMB 流式读取、容器格式播放、360° 全景视频、3D LUT 调色，以及带签名校验的 macOS 命令行桥接。",
     "eyebrow": "法律",
     "h1": "开源",
     "intro": "做 Trimly 时总会碰到 Apple 框架本身盖不住的地方。这些缺口我都做成了 Swift 包，先给 Trimly 自己用。下面这些包独立得够好，也值得分享：和 App 里跑的是同一份代码。",
@@ -1204,6 +1204,15 @@
         "body": [
           "面向 Apple 平台的 360° 视频 Swift 库。它会读出镜头布局和相机姿态，再在 GPU 上拼接，让 AVPlayer、导出和缩略图都走 AVFoundation。",
           "可读 Insta360、DJI Osmo 360 和 GoPro MAX 原片，以及等距柱状投影的 MP4 或 MOV。配上自定义字节源，文件可以继续留在网络共享上。支持 iOS、macOS、tvOS 和 visionOS。"
+        ]
+      },
+      {
+        "name": "TrimlyLUTKit",
+        "tag": "LUT · 调色",
+        "role": "Trimly 用 3D LUT 给照片和视频调色的方式。",
+        "body": [
+          "面向 Apple 平台的 Swift 库：从 .cube 文件或数值加载三维查找表，应用到图片和视频。它处理查找表周围的色彩：表吃什么、输出是什么意思，以及 SDR、HLG 和 PQ。静态图、预览和导出走同一套规则。",
+          "基于 Core Image 和 AVFoundation，无第三方依赖。可以喂相机 Log 再要 SDR，也可以保留 HLG 和 PQ。支持 iOS、macOS、tvOS 和 visionOS。"
         ]
       },
       {

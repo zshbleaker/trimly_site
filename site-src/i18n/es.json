@@ -1173,7 +1173,7 @@
   },
   "openSourcePage": {
     "title": "Trimly | Código abierto",
-    "description": "Bibliotecas escritas al hacer Trimly: streaming SMB, reproducción de contenedores, vídeo 360° y un puente CLI firmado para macOS, ahora en código abierto.",
+    "description": "Bibliotecas escritas al hacer Trimly: streaming SMB, reproducción de contenedores, vídeo 360°, grading con LUT 3D y un puente CLI firmado para macOS, ahora en código abierto.",
     "eyebrow": "Legal",
     "h1": "Código abierto",
     "intro": "Al hacer Trimly uno tropieza una y otra vez con lo que los frameworks de Apple no cubren solos. Escribí esas piezas como paquetes Swift para el propio Trimly. Las de abajo se sostenían lo bastante por sí solas como para compartirlas: el mismo código que lleva la app.",
@@ -1204,6 +1204,15 @@
         "body": [
           "Una biblioteca Swift para vídeo 360° en plataformas Apple. Inspecciona el diseño de las lentes y la actitud de la cámara, y cose en la GPU para que AVPlayer, la exportación y las miniaturas pasen por AVFoundation.",
           "Lee originales de Insta360, DJI Osmo 360 y GoPro MAX, además de MP4 o MOV equirectangulares. Pásale una fuente de bytes propia y el archivo puede quedarse en un recurso de red. iOS, macOS, tvOS y visionOS."
+        ]
+      },
+      {
+        "name": "TrimlyLUTKit",
+        "tag": "LUT · color",
+        "role": "Cómo Trimly gradúa fotos y vídeo con una LUT 3D.",
+        "body": [
+          "Una biblioteca Swift que aplica una tabla de búsqueda 3D, desde un archivo .cube o desde números, a fotos y vídeo en plataformas Apple. Se ocupa del color alrededor de la búsqueda: qué come la tabla, qué significa su salida, SDR, HLG y PQ. Una foto fija, una vista previa y una exportación siguen las mismas reglas.",
+          "Construida sobre Core Image y AVFoundation, sin dependencias de terceros. Dale log de cámara y pide SDR, o mantén HLG y PQ intactos. iOS, macOS, tvOS y visionOS."
         ]
       },
       {

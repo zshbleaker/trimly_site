@@ -54,10 +54,12 @@
 
     --playhead: #3fcb5a;
     --playhead-deep: #1f9a3d;
-    /* First three slots of the app's clip palette (ClipPalette.specs 0–2) */
+    /* First three slots of the app's clip palette (ClipPalette.specs 0–2), plus two extras for OSS stickies */
     --clip-1: #f56152;
     --clip-2: #3d61f0;
     --clip-3: #ff851f;
+    --clip-4: #2bbf8a;
+    --clip-5: #8b63d4;
 
     --bay: #26282d;
     --bay-2: #303238;
@@ -2507,79 +2509,149 @@ a { color: inherit; }
 .prose-contact { margin-block-start: 40px; padding-block-start: 20px; border-block-start: 1px dashed var(--line); color: var(--ink-2); }
 .prose-contact a { color: var(--ink); }
 
-/* Open source: prose intro, then a stack of package cards */
+/* Open source: sticky notes — desktop 3+2, tablet 2-up, phone stack */
+.page:has(.oss-list) { max-width: 1280px; }
+
 .oss-list {
     display: grid;
-    gap: 22px;
-    margin-block-start: 44px;
-    max-width: 44em;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: 14px;
+    row-gap: 8px;
+    margin-block-start: 28px;
+    padding-block: 8px 4px;
+    align-items: start;
 }
 
-/* Outer shell: same stitched stock + tape as .wf-visual */
+/* Each item is one sticky: tinted paper, tape, a little twist */
 .oss-item {
+    --sticky: color-mix(in srgb, var(--c) 26%, var(--print));
     position: relative;
-    padding: 18px;
-    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
-    border-radius: 14px;
+    z-index: 1;
+    min-width: 0;
+    padding: 20px 18px 18px;
+    border-radius: 2px 2px 3px 3px;
+    border: 1px solid color-mix(in srgb, var(--print-ink) 8%, transparent);
     background:
-        linear-gradient(150deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0) 40%),
-        linear-gradient(180deg, var(--pane), var(--pane-shade));
-    box-shadow: var(--card-shadow);
+        linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0 14px, transparent 42px),
+        linear-gradient(145deg, rgba(255, 255, 255, 0.28), transparent 42%),
+        var(--sticky);
+    color: var(--print-ink);
+    box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.65) inset,
+        0 1px 2px rgba(24, 28, 38, 0.1),
+        0 10px 28px rgba(24, 28, 38, 0.12),
+        0 28px 48px rgba(24, 28, 38, 0.06);
     scroll-margin-top: 80px;
-    animation: oss-rise 0.7s var(--ease-out) both;
+    transition:
+        translate 0.28s var(--ease-out),
+        box-shadow 0.28s var(--ease-out),
+        z-index 0s;
+    animation: oss-rise 0.75s var(--ease-out) both;
 }
 @media (prefers-color-scheme: dark) {
     .oss-item {
-        background: linear-gradient(180deg, var(--pane), var(--pane-shade));
+        --sticky: color-mix(in srgb, var(--c) 28%, var(--print));
+        background:
+            linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0 14px, transparent 42px),
+            var(--sticky);
+        border-color: color-mix(in srgb, var(--print-ink) 14%, transparent);
     }
 }
-.oss-item:nth-child(1) { animation-delay: 0.05s; }
-.oss-item:nth-child(2) { animation-delay: 0.14s; }
-.oss-item:nth-child(3) { animation-delay: 0.23s; }
-.oss-item:nth-child(4) { animation-delay: 0.32s; }
+.oss-item:hover {
+    z-index: 6;
+    translate: 0 -7px;
+    box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.7) inset,
+        0 2px 4px rgba(24, 28, 38, 0.12),
+        0 16px 36px rgba(24, 28, 38, 0.16),
+        0 36px 64px rgba(24, 28, 38, 0.1);
+}
+
+/* Row 1: three notes. Row 2: two notes centered under them. */
+.oss-item:nth-child(1) {
+    grid-column: 1 / 3;
+    margin-block-start: 8px;
+    transform: rotate(-2.6deg);
+    animation-delay: 0.04s;
+}
+.oss-item:nth-child(2) {
+    grid-column: 3 / 5;
+    margin-block-start: 28px;
+    transform: rotate(2deg);
+    animation-delay: 0.12s;
+}
+.oss-item:nth-child(3) {
+    grid-column: 5 / 7;
+    margin-block-start: 4px;
+    transform: rotate(-2deg);
+    animation-delay: 0.2s;
+}
+.oss-item:nth-child(4) {
+    grid-column: 2 / 4;
+    margin-block-start: -8px;
+    transform: rotate(2.4deg);
+    animation-delay: 0.28s;
+}
+.oss-item:nth-child(5) {
+    grid-column: 4 / 6;
+    margin-block-start: 16px;
+    transform: rotate(-1.8deg);
+    animation-delay: 0.36s;
+}
+
+/* Adhesive strip along the top edge */
 .oss-item::before {
     content: "";
     position: absolute;
-    inset: 7px;
-    border: 1.5px dashed var(--stitch);
-    border-radius: 9px;
+    inset-inline: 0;
+    top: 0;
+    height: 16px;
+    border-radius: inherit;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0));
     pointer-events: none;
 }
+@media (prefers-color-scheme: dark) {
+    .oss-item::before {
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), transparent);
+    }
+}
+
+/* Washi tape: different spot on each note */
 .oss-item::after {
     top: -11px;
-    inset-inline-start: 26px;
-    transform: rotate(-4deg);
+    inset-inline-start: 22px;
+    transform: rotate(-6deg);
 }
 .oss-item:nth-child(2)::after {
     inset-inline-start: auto;
-    inset-inline-end: 32px;
-    transform: rotate(5deg);
+    inset-inline-end: 28px;
+    transform: rotate(7deg);
 }
 .oss-item:nth-child(3)::after {
-    inset-inline-start: 42%;
-    transform: rotate(-2deg);
+    inset-inline-start: 44%;
+    width: 78px;
+    transform: rotate(-3deg);
 }
 .oss-item:nth-child(4)::after {
     inset-inline-start: auto;
-    inset-inline-end: 48px;
-    transform: rotate(3deg);
+    inset-inline-end: 36px;
+    transform: rotate(4deg);
+}
+.oss-item:nth-child(5)::after {
+    inset-inline-start: 30px;
+    transform: rotate(-5deg);
 }
 
-/* Inner print: cream paper like .wf-side */
+/* Content sits on the sticky; no nested card chrome */
 .oss-card {
     position: relative;
     z-index: 1;
-    padding: 20px 22px 22px;
-    border-radius: 4px;
-    border: 1px solid var(--line);
-    background: var(--print);
-    color: var(--print-ink);
-    box-shadow: var(--print-shadow);
-    transform: rotate(-0.5deg);
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+    color: inherit;
 }
-.oss-item:nth-child(2) .oss-card { transform: rotate(0.55deg); }
-.oss-item:nth-child(3) .oss-card { transform: rotate(-0.3deg); }
-.oss-item:nth-child(4) .oss-card { transform: rotate(0.4deg); }
 
 .oss-meta { margin-block-end: 12px; }
 .oss-tag {
@@ -2604,13 +2676,14 @@ a { color: inherit; }
         0 4px 10px rgba(16, 20, 28, 0.14);
     transform: rotate(-1.2deg);
 }
-.oss-item:nth-child(2) .oss-tag { transform: rotate(1deg); }
-.oss-item:nth-child(3) .oss-tag { transform: rotate(-0.6deg); }
-.oss-item:nth-child(4) .oss-tag { transform: rotate(0.8deg); }
+.oss-item:nth-child(2) .oss-tag { transform: rotate(1.1deg); }
+.oss-item:nth-child(3) .oss-tag { transform: rotate(-0.7deg); }
+.oss-item:nth-child(4) .oss-tag { transform: rotate(0.9deg); }
+.oss-item:nth-child(5) .oss-tag { transform: rotate(-1deg); }
 .oss-card h2 {
     margin-block: 0 6px;
     font-family: var(--font-title);
-    font-size: clamp(24px, 3vw, 30px);
+    font-size: clamp(22px, 2.6vw, 28px);
     letter-spacing: -0.02em;
     color: var(--print-ink);
 }
@@ -2622,17 +2695,15 @@ a { color: inherit; }
 }
 .oss-card h2 a:hover { color: color-mix(in srgb, var(--print-ink) 80%, #000); }
 .oss-role {
-    max-width: 36em;
     margin-block-end: 12px;
-    font-size: 16.5px;
+    font-size: 15.5px;
     font-weight: 700;
     color: var(--print-ink);
 }
 .oss-card > p:not(.oss-meta):not(.oss-role):not(.oss-actions) {
-    max-width: 40em;
-    margin-block: 0 0.85em;
-    font-size: 16px;
-    line-height: 1.65;
+    margin-block: 0 0.8em;
+    font-size: 15px;
+    line-height: 1.6;
     color: color-mix(in srgb, var(--print-ink) 72%, transparent);
 }
 .oss-actions { margin-block-start: 4px; }
@@ -2663,21 +2734,58 @@ a { color: inherit; }
     box-shadow: 0 1px 0 rgba(255, 255, 255, 0.85) inset, 0 2px 6px rgba(24, 28, 38, 0.16);
 }
 
+/* Rise with translate so each note keeps its own rotate */
 @keyframes oss-rise {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: none; }
+    from { opacity: 0; translate: 0 18px; }
+    to { opacity: 1; translate: 0 0; }
 }
 @media (prefers-reduced-motion: reduce) {
     .oss-item { animation: none; }
+    .oss-item:hover { translate: none; }
+}
+
+@media (max-width: 980px) {
+    .page:has(.oss-list) { max-width: 860px; }
+    .oss-list {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 12px;
+        row-gap: 4px;
+    }
+    .oss-item:nth-child(1) { grid-column: 1; transform: rotate(-2deg); margin-block-start: 0; }
+    .oss-item:nth-child(2) { grid-column: 2; transform: rotate(1.8deg); margin-block-start: 22px; }
+    .oss-item:nth-child(3) { grid-column: 1; transform: rotate(-1.1deg); margin-block-start: -8px; }
+    .oss-item:nth-child(4) { grid-column: 2; transform: rotate(2.1deg); margin-block-start: 14px; }
+    .oss-item:nth-child(5) {
+        grid-column: 1 / -1;
+        width: min(100%, 34rem);
+        margin-inline: auto;
+        margin-block-start: -4px;
+        transform: rotate(-1.6deg);
+    }
 }
 
 @media (max-width: 720px) {
     .contact-card { flex-direction: column; align-items: flex-start; }
     .releases { padding-inline-start: 28px; }
     .release::before { inset-inline-start: -37px; }
-    .oss-list { gap: 16px; }
-    .oss-item { padding: 14px; }
-    .oss-card { padding: 16px 16px 18px; }
+    .oss-list {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding-block: 2px 0;
+    }
+    .oss-item {
+        padding: 16px 15px 15px;
+    }
+    .oss-item:nth-child(n) {
+        grid-column: auto;
+        width: auto;
+        margin: 0;
+    }
+    .oss-item:nth-child(1) { transform: rotate(-1.3deg); }
+    .oss-item:nth-child(2) { transform: rotate(1.4deg); margin-inline-start: 3%; }
+    .oss-item:nth-child(3) { transform: rotate(-0.9deg); margin-inline-end: 3%; margin-block-start: -4px; }
+    .oss-item:nth-child(4) { transform: rotate(1.2deg); margin-inline-start: 2%; margin-block-start: -4px; }
+    .oss-item:nth-child(5) { transform: rotate(-1.3deg); margin-inline-end: 3%; margin-block-start: -4px; }
 }
 
 /* ---------- Scripts other than Latin ---------- */
@@ -3609,7 +3717,7 @@ html:has(:is(.more, .shot-preview)[open]) { overflow: hidden; }
     .prose section { padding-block-start: 18px; }
     .prose p { max-width: 49em; line-height: 1.55; }
     .prose-contact { margin-block-start: 26px; padding-block-start: 14px; }
-    .oss-list { margin-block-start: 28px; max-width: 52em; }
-    .oss-role { max-width: 46em; }
-    .oss-card > p:not(.oss-meta):not(.oss-role):not(.oss-actions) { max-width: 49em; line-height: 1.55; }
+    .oss-list { margin-block-start: 24px; }
+    .oss-role { font-size: 15px; }
+    .oss-card > p:not(.oss-meta):not(.oss-role):not(.oss-actions) { font-size: 14.5px; line-height: 1.55; }
 }

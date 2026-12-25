@@ -1173,7 +1173,7 @@
   },
   "openSourcePage": {
     "title": "Trimly | 오픈소스",
-    "description": "Trimly를 만들며 직접 구현하고 오픈소스로 공개한 라이브러리: SMB 스트리밍, 컨테이너 재생, 360° 영상, 서명 검증이 있는 macOS CLI 브리지.",
+    "description": "Trimly를 만들며 직접 구현하고 오픈소스로 공개한 라이브러리: SMB 스트리밍, 컨테이너 재생, 360° 영상, 3D LUT 그레이딩, 서명 검증이 있는 macOS CLI 브리지.",
     "eyebrow": "법적 고지",
     "h1": "오픈소스",
     "intro": "Trimly를 만들다 보면 Apple 프레임워크만으로는 닿지 않는 지점에 반복해서 부딪힙니다. 그 빈자리를 Swift 패키지로 만들어 Trimly 자신에게 먼저 썼습니다. 아래에 있는 것들은 혼자 서 있을 만큼 충분하고, 나눌 가치가 있다고 본 것들입니다. 앱에 들어간 것과 같은 코드입니다.",
@@ -1204,6 +1204,15 @@
         "body": [
           "Apple 플랫폼용 360° 영상 Swift 라이브러리입니다. 렌즈 배치와 카메라 자세를 검사한 뒤 GPU에서 스티칭해, AVPlayer·내보내기·썸네일이 모두 AVFoundation을 타게 합니다.",
           "Insta360, DJI Osmo 360, GoPro MAX 원본과 등정방형 MP4·MOV를 읽습니다. 사용자 정의 바이트 소스를 넘기면 파일은 네트워크 공유에 그대로 둘 수 있습니다. iOS, macOS, tvOS, visionOS를 지원합니다."
+        ]
+      },
+      {
+        "name": "TrimlyLUTKit",
+        "tag": "LUT · 컬러",
+        "role": "Trimly가 사진과 영상을 3D LUT로 그레이딩하는 방식입니다.",
+        "body": [
+          "Apple 플랫폼용 Swift 라이브러리로, .cube 파일이나 숫자에서 가져온 3D 룩업 테이블을 사진과 영상에 적용합니다. 룩업 주변의 색도 다룹니다. 테이블에 무엇을 넣고, 출력이 무엇을 뜻하는지, SDR·HLG·PQ. 스틸, 미리보기, 내보내기는 같은 규칙을 따릅니다.",
+          "Core Image와 AVFoundation 위에 만들어졌고 서드파티 의존성이 없습니다. 카메라 Log를 넣고 SDR을 요청하거나, HLG와 PQ를 그대로 둘 수 있습니다. iOS, macOS, tvOS, visionOS를 지원합니다."
         ]
       },
       {

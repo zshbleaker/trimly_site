@@ -1173,7 +1173,7 @@
   },
   "openSourcePage": {
     "title": "Trimly | Open Source",
-    "description": "Libraries built while making Trimly: SMB streaming, container playback, 360° video, and a signed macOS CLI bridge, now open source.",
+    "description": "Libraries built while making Trimly: SMB streaming, container playback, 360° video, 3D LUT grading, and a signed macOS CLI bridge, now open source.",
     "eyebrow": "Legal",
     "h1": "Open Source",
     "intro": "Trimly keeps hitting places Apple’s frameworks don’t cover on their own. I wrote those pieces as Swift packages for Trimly itself. The ones below stood on their own well enough to share: same code the app ships with.",
@@ -1204,6 +1204,15 @@
         "body": [
           "A Swift library for 360° video on Apple platforms. It inspects lens layout and camera attitude, then stitches on the GPU so AVPlayer, export, and thumbnails all work through AVFoundation.",
           "It reads Insta360, DJI Osmo 360, and GoPro MAX originals, plus equirectangular MP4 or MOV. Hand it a custom byte source and the file can stay on a network share. iOS, macOS, tvOS, and visionOS."
+        ]
+      },
+      {
+        "name": "TrimlyLUTKit",
+        "tag": "LUT · colour",
+        "role": "How Trimly grades photos and video with a 3D LUT.",
+        "body": [
+          "A Swift library that applies a 3D lookup table, from a .cube file or from numbers, to pictures and video on Apple platforms. It handles the colour around the lookup: what the table is fed, what its output means, SDR, HLG, and PQ. A still, a preview, and an export follow the same rules.",
+          "Built on Core Image and AVFoundation, with no third-party dependencies. Feed it camera log and ask for SDR, or keep HLG and PQ intact. iOS, macOS, tvOS, and visionOS."
         ]
       },
       {
