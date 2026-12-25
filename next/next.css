@@ -187,7 +187,7 @@
         --pane-shade: #393b41;
         --stitch: rgba(255, 255, 255, 0.15);
         --panel-glint: rgba(255, 255, 255, 0.11);
-        --panel-groove: rgba(0, 0, 0, 0.42);
+        --panel-groove: rgba(0, 0, 0, 0.22);
         --print-shadow:
             0 1px 1px rgba(0, 0, 0, 0.4),
             0 12px 28px rgba(0, 0, 0, 0.45),
@@ -196,8 +196,8 @@
             0 1px 0 rgba(255, 255, 255, 0.14) inset,
             1px 0 0 rgba(255, 255, 255, 0.06) inset,
             -1px 0 0 rgba(255, 255, 255, 0.06) inset,
-            0 -1px 0 rgba(0, 0, 0, 0.3) inset,
-            0 0 0 1px rgba(0, 0, 0, 0.28),
+            0 -10px 14px -10px rgba(0, 0, 0, 0.28) inset,
+            0 0 0 1px rgba(0, 0, 0, 0.22),
             0 1px 2px rgba(0, 0, 0, 0.3),
             0 14px 32px rgba(0, 0, 0, 0.34);
         --note: #3a3c43;
@@ -348,7 +348,7 @@ a { color: inherit; }
 
 :is(.wf-visual, .wf-devices > div, .wf-grid > div, .contact-card, .gal-media) {
     --panel-surface:
-        linear-gradient(180deg, var(--panel-glint), transparent 18px, transparent calc(100% - 8px), var(--panel-groove)),
+        linear-gradient(180deg, var(--panel-glint), transparent 18px, transparent calc(100% - 18px), var(--panel-groove)),
         var(--paper-fibers),
         linear-gradient(180deg, var(--pane), var(--pane-shade));
 }
@@ -1888,15 +1888,15 @@ a { color: inherit; }
     --pane: #45474e;
     --pane-shade: #36383e;
     --panel-glint: rgba(255, 255, 255, 0.11);
-    --panel-groove: rgba(0, 0, 0, 0.42);
+    --panel-groove: rgba(0, 0, 0, 0.22);
     --emboss: 0 -1px 0 rgba(0, 0, 0, 0.6);
     --link: #7ab8f7;
     --card-shadow:
         0 1px 0 rgba(255, 255, 255, 0.14) inset,
         1px 0 0 rgba(255, 255, 255, 0.06) inset,
         -1px 0 0 rgba(255, 255, 255, 0.06) inset,
-        0 -1px 0 rgba(0, 0, 0, 0.4) inset,
-        0 0 0 1px rgba(0, 0, 0, 0.35),
+        0 -10px 14px -10px rgba(0, 0, 0, 0.32) inset,
+        0 0 0 1px rgba(0, 0, 0, 0.28),
         0 12px 28px rgba(0, 0, 0, 0.35);
     --pill-top: #4a4c53;
     --pill-low: #33353b;
